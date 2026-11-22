@@ -21,6 +21,19 @@ export function playButton(text, { dialect = 'fusha', label = 'Beluister' } = {}
   return btn;
 }
 
+/** Wortel als losse letters voor weergave: ['ك','ت','ب'] of 'كتب' → 'ك ت ب'. */
+export function rootLetters(root) {
+  return [...(Array.isArray(root) ? root.join('') : String(root))].join(' ');
+}
+
+/** Klein label met de wortel, als link naar de woordfamilie (#/wortel/<letters>). */
+export function rootChip(root, { label = 'wortel' } = {}) {
+  if (!root || !root.length) return null;
+  const key = Array.isArray(root) ? root.join('') : String(root);
+  return h('a.root-chip', { href: '#/wortel/' + encodeURIComponent(key), title: 'Woordfamilie van deze wortel', onclick: (e) => e.stopPropagation() },
+    h('span.root-chip__label', label), h('span', { lang: 'ar', dir: 'rtl' }, rootLetters(key)));
+}
+
 /** Markering voor inhoud die door een moedertaalspreker gecontroleerd moet worden. */
 export function reviewFlag(review) {
   if (!review) return null;

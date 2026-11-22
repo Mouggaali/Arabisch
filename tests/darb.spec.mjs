@@ -3,6 +3,7 @@
 // - De inhoudstest uit tools/selftest.js: alles goed (run), alles fout (runFout), alle werkwoorden (runTrainer).
 // - Zoeken, diepe links en offline gebruik (service worker).
 // - Leesteksten (runLezen: woord aantikken, vragen goed en fout) en zwakke plekken oefenen (runHerhalen).
+// - Woordfamilies (runWortels: elke wortelpagina toont de juiste woorden; het patroon klopt).
 // Steekproef bij elke push; met DARB_FULL=1 alle 228 eenheden (per jaar een test).
 
 import { test, expect } from '@playwright/test';
@@ -14,7 +15,7 @@ const SAMPLE = ['j1-p1-l01', 'j2-p5-l50', 'j3-p12-l139', 'j3-p12-d29', 'j3-p12-n
 const ROUTES = [
   '#/vandaag', '#/lessen', '#/les/j1-p1-l01/woorden', '#/les/j1-p1-l01/grammatica', '#/les/j1-p1-l01/oefeningen',
   '#/les/j1-p1-l01/toets', '#/les/j3-p12-d29/woorden', '#/kaarten', '#/trainer', '#/trainer/qaala', '#/voortgang',
-  '#/instellingen', '#/controle', '#/zoeken/huis', '#/herhalen', '#/lezen', '#/lezen/j1-p1-t1', '#/lezen/j3-p12-t2',
+  '#/instellingen', '#/controle', '#/zoeken/huis', '#/herhalen', '#/lezen', '#/lezen/j1-p1-t1', '#/lezen/j3-p12-t2', '#/wortel/كتب', '#/zoeken/ك ت ب',
 ];
 
 /** Open de app en wacht tot de eerste pagina getekend is. */
@@ -64,6 +65,18 @@ test.describe('pagina\'s', () => {
   });
 });
 
+test.describe('woordfamilie', () => {
+  test('het wortellabel bij een woord in de les opent de woordfamilie', async ({ page }) => {
+    await openApp(page, '#/les/j1-p1-l04/woorden');
+    const chip = page.locator('.word-row[data-target="j1-p1-l04-w19"] .root-chip');
+    await expect(chip).toContainText('ك ت ب');
+    await chip.click();
+    await expect(page).toHaveURL(/#\/wortel\//);
+    await expect(page.locator('main .word-row').filter({ hasText: 'كِتابٌ' })).toBeVisible();
+    await expect(page.locator('main .pattern').first()).toBeVisible();
+  });
+});
+
 test.describe('inhoud', () => {
   if (!FULL) {
     test('steekproef: alle items goed beantwoord geven "Goed!" en 100% op de toets', async ({ page }) => {
@@ -102,6 +115,12 @@ test.describe('inhoud', () => {
     await openApp(page);
     const report = await selftest(page, 'runHerhalen');
     expect(report, report).toMatch(/ronde 10 \+ 5.*afwijkingen: 0$/);
+  });
+
+  test('woordfamilies: wortelpagina toont de juiste woorden en patronen', async ({ page }) => {
+    await openApp(page);
+    const report = await selftest(page, 'runWortels', FULL ? undefined : 40);
+    expect(report, report).toMatch(/afwijkingen: 0$/);
   });
 
   test('trainer: alle werkwoorden in alle tijden en wijzen', async ({ page }) => {

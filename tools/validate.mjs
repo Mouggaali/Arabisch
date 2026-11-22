@@ -80,6 +80,39 @@ for (const v of read('content/werkwoorden.json').werkwoorden) {
 }
 console.log(`\nWerkwoorden: ${verbIds.size} (${[...verbIds].length - read('content/werkwoorden.json').werkwoorden.filter((v) => !v.vormen).length} met eigen tabel)`);
 
+// Wortels: 3–4 Arabische letters; elke sterke wortelletter staat in volgorde in het woord (zonder harakat,
+// hamzadragers gelijk). Zwakke letters (و ي) en hamza mogen ontbreken, net als de herhaalde letter van een
+// verdubbelde wortel. Wijkt een woord af, dan moet het een review-markering hebben.
+const ROOT_LETTERS = /^[ءبتثجحخدذرزسشصضطظعغفقكلمنهوي]$/;
+const bare = (s) => s.normalize('NFC').replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, '')
+  .replace(/[أإآؤئ]/g, 'ء').replace(/ى/g, 'ي').replace(/ة/g, 'ت');
+let withRoot = 0, rootReview = 0;
+const rootFits = (word, root) => {
+  const w = bare(word);
+  let pos = 0;
+  for (let i = 0; i < root.length; i++) {
+    const r = root[i];
+    if ('ويء'.includes(r) || (i > 0 && r === root[i - 1])) continue;
+    const at = w.indexOf(r, pos);
+    if (at < 0) return false;
+    pos = at + 1;
+  }
+  return true;
+};
+for (const { unit, data } of lessons) {
+  for (const w of data.woorden) {
+    if (!w.wortel) continue;
+    withRoot++;
+    if (w.review) rootReview++;
+    if (!Array.isArray(w.wortel) || w.wortel.length < 3 || w.wortel.length > 4 || !w.wortel.every((l) => ROOT_LETTERS.test(l))) {
+      problems.push(`${unit.code}: ongeldige wortel bij ${w.ar}: ${JSON.stringify(w.wortel)}`);
+    } else if (!rootFits(w.ar, w.wortel) && !w.review) {
+      problems.push(`${unit.code}: wortel ${w.wortel.join(' ')} past niet bij ${w.ar} (controleer of markeer met review)`);
+    }
+  }
+}
+console.log(`Wortels: ${withRoot} woorden met een wortel, waarvan ${rootReview} met een review-markering`);
+
 // Leesteksten (content/teksten): index klopt met de bestanden, elk token heeft een woordkaart (w) of een glosse (g),
 // elke woordkaart komt uit een eenheid tot en met naLes ("alleen bekende woorden"), 4–6 vragen met geldige items.
 const order = curriculum.jaren.flatMap((j) => j.periodes.flatMap((p) => p.eenheden));

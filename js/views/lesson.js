@@ -6,7 +6,7 @@ import { content } from '../core/content.js';
 import { store } from '../core/store.js';
 import { newCard } from '../core/srs.js';
 import { speech } from '../core/speech.js';
-import { ar, tr, playButton, reviewFlag, meter } from '../ui/components.js';
+import { ar, tr, playButton, reviewFlag, meter, rootChip } from '../ui/components.js';
 import { PARTS, lightPart } from '../ui/world.js';
 import { runExercises, score, smart, typeLabel } from '../exercises/runner.js';
 import { applyTranslit } from '../ui/translit.js';
@@ -96,7 +96,8 @@ function renderWords(body, lesson, dialect) {
       h('div', { style: { textAlign: 'right' } }, ar(w.ar, 'lg'), h('div', tr(w.tr))),
       h('div.nl-wrap', { onclick: () => row.classList.remove('hide-nl') },
         h('span.nl', w.nl.join(' · ')),
-        w.notitie ? h('span.note', { html: rich(w.notitie) }) : null),
+        w.notitie ? h('span.note', { html: rich(w.notitie) }) : null,
+        w.wortel ? rootChip(w.wortel) : null),
       h('div', reviewFlag(w.review)));
     return row;
   });

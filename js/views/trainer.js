@@ -5,7 +5,7 @@ import { h, icon, pct, shuffle, bidi } from '../core/util.js';
 import { content } from '../core/content.js';
 import { store } from '../core/store.js';
 import { conjugate, PERSONS, TENSES } from '../core/conjugate.js';
-import { ar, tr, playButton, reviewFlag } from '../ui/components.js';
+import { ar, tr, playButton, reviewFlag, rootChip } from '../ui/components.js';
 import { runExercises, score } from '../exercises/runner.js';
 import { lightPart } from '../ui/world.js';
 
@@ -70,7 +70,7 @@ export async function renderTrainer(main, [verbId] = []) {
     const soort = `vorm ${ROMAN[v.vorm || 1]}${v.zwak ? ' · ' + v.zwak : ''}`;
     panel.replaceChildren(
       h('div.kv', { style: { flexWrap: 'wrap' } },
-        h('div', h('h2', { style: { marginBottom: '2px' } }, `${v.nl}`), h('p.soft.small', { style: { margin: 0 } }, `Wortel ${v.wortel.join(' - ')} · ${soort} · ${TENSES[sel.tijd].naam}`)),
+        h('div', h('h2', { style: { marginBottom: '2px' } }, `${v.nl}`), h('p.soft.small', { style: { margin: 0 } }, `${soort} · ${TENSES[sel.tijd].naam}`), rootChip(v.wortel, { label: 'woordfamilie' })),
         h('div', { style: { display: 'flex', alignItems: 'center', gap: '10px' } }, ar(v.ar, 'lg'), tr(v.tr), reviewFlag(v.review))),
       v.notitie ? h('p.soft.small', { html: bidi(v.notitie) }) : '',
       MOOD_HINT[sel.tijd] ? h('p.small', { html: bidi(MOOD_HINT[sel.tijd]) }) : '',

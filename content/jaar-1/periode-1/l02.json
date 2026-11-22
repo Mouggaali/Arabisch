@@ -20,7 +20,7 @@
       "notitie": "Ook voor een mannelijk ding: het Arabisch heeft geen *het*." },
     { "id": "j1-p1-l02-w05", "ar": "هِيَ", "tr": "hiya", "nl": ["zij (enkelvoud)"], "soort": "voornaamwoord",
       "notitie": "Ook voor een vrouwelijk ding." },
-    { "id": "j1-p1-l02-w06", "ar": "اِسْمٌ", "tr": "ism", "nl": ["naam"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p1-l02-w06", "ar": "اِسْمٌ", "wortel": ["س", "م", "و"], "tr": "ism", "nl": ["naam"], "soort": "zelfstandig naamwoord" },
     { "id": "j1-p1-l02-w07", "ar": "اِسْمي", "tr": "ismī", "nl": ["mijn naam", "ik heet"], "soort": "uitdrukking",
       "notitie": "{ar|اِسْمي سامي} = mijn naam is Sami, ik heet Sami." },
     { "id": "j1-p1-l02-w08", "ar": "ما اسْمُكَ؟", "tr": "mā smuka?", "nl": ["hoe heet je? (tegen een man)"], "soort": "uitdrukking",
@@ -36,12 +36,12 @@
     { "id": "j1-p1-l02-w15", "ar": "لا", "tr": "lā", "nl": ["nee"], "soort": "partikel" },
     { "id": "j1-p1-l02-w16", "ar": "وَ", "tr": "wa-", "nl": ["en"], "soort": "voegwoord",
       "notitie": "Wordt altijd aan het volgende woord vastgeschreven: {ar|وَأَنْتَ}." },
-    { "id": "j1-p1-l02-w17", "ar": "طالِبٌ", "tr": "ṭālib", "nl": ["student (m)", "leerling (m)"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p1-l02-w18", "ar": "طالِبَةٌ", "tr": "ṭāliba", "nl": ["student (v)", "leerling (v)"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p1-l02-w19", "ar": "مُعَلِّمٌ", "tr": "muʿallim", "nl": ["leraar"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p1-l02-w20", "ar": "مُعَلِّمَةٌ", "tr": "muʿallima", "nl": ["lerares"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p1-l02-w21", "ar": "صَديقٌ", "tr": "ṣadīq", "nl": ["vriend"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p1-l02-w22", "ar": "صَديقَةٌ", "tr": "ṣadīqa", "nl": ["vriendin"], "soort": "zelfstandig naamwoord" }
+    { "id": "j1-p1-l02-w17", "ar": "طالِبٌ", "wortel": ["ط", "ل", "ب"], "tr": "ṭālib", "nl": ["student (m)", "leerling (m)"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p1-l02-w18", "ar": "طالِبَةٌ", "wortel": ["ط", "ل", "ب"], "tr": "ṭāliba", "nl": ["student (v)", "leerling (v)"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p1-l02-w19", "ar": "مُعَلِّمٌ", "wortel": ["ع", "ل", "م"], "tr": "muʿallim", "nl": ["leraar"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p1-l02-w20", "ar": "مُعَلِّمَةٌ", "wortel": ["ع", "ل", "م"], "tr": "muʿallima", "nl": ["lerares"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p1-l02-w21", "ar": "صَديقٌ", "wortel": ["ص", "د", "ق"], "tr": "ṣadīq", "nl": ["vriend"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p1-l02-w22", "ar": "صَديقَةٌ", "wortel": ["ص", "د", "ق"], "tr": "ṣadīqa", "nl": ["vriendin"], "soort": "zelfstandig naamwoord" }
   ],
 
   "grammatica": [

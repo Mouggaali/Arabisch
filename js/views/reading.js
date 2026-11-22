@@ -8,7 +8,7 @@ import { store } from '../core/store.js';
 import { stripMarks } from '../core/arabic.js';
 import { speech } from '../core/speech.js';
 import { newCard } from '../core/srs.js';
-import { ar, tr, playButton, reviewFlag } from '../ui/components.js';
+import { ar, tr, playButton, reviewFlag, rootLetters } from '../ui/components.js';
 import { lightPart } from '../ui/world.js';
 import { runExercises, score } from '../exercises/runner.js';
 import { unitStatus } from './progress-model.js';
@@ -20,7 +20,7 @@ let words = null;
 async function wordMap() {
   if (!words) {
     const idx = await content.searchIndex();
-    words = new Map(idx.woorden.map(([a, t, nl, soort, unit, code, id]) => [id, { id, ar: a, tr: t, nl, soort, unit, code }]));
+    words = new Map(idx.woorden.map(([a, t, nl, soort, unit, code, id, , root = '']) => [id, { id, ar: a, tr: t, nl, soort, unit, code, root }]));
   }
   return words;
 }
@@ -140,7 +140,8 @@ async function renderText(main, id) {
       w ? h('div.btn-row', { style: { marginTop: '8px' } },
         playButton(w.ar),
         h('button.btn.btn--small', { type: 'button', onclick: () => toCards(w) }, icon('cards'), 'Oefen in flashcards'),
-        h('a.btn.btn--ghost.btn--small', { href: `#/les/${w.unit}/woorden/${w.id}` }, `Naar ${w.code}`)) : null));
+        h('a.btn.btn--ghost.btn--small', { href: `#/les/${w.unit}/woorden/${w.id}` }, `Naar ${w.code}`),
+        w.root ? h('a.btn.btn--ghost.btn--small', { href: '#/wortel/' + encodeURIComponent(w.root) }, 'Woordfamilie ', h('span', { lang: 'ar', dir: 'rtl' }, rootLetters(w.root))) : null) : null));
   }
 
   function toCards(w) {

@@ -58,28 +58,29 @@ js/
     util.js             h() elementbouwer, ar()/tr(), rich() (mini-opmaak), bidi(), icon(), datums
     store.js            ENIGE module die localStorage aanraakt (sleutel arabisch.v1, versie + migrate)
     content.js          laadt content/*.json (curriculum, lessen, werkwoorden), cache
-    arabic.js           normaliseren/vergelijken (harakat, hamza-hints, eindklinker), Nederlands vergelijken
+    arabic.js           normaliseren/vergelijken (harakat, hamza-hints, eindklinker), Nederlands vergelijken,
+                        rootKey/looksLikeRoot, pattern(ar, wortel) → patroon (wazn) met ف ع ل
     srs.js              SM-2 spaced repetition (kaarten, dueToday, grade, lapseWord)
     speech.js           Web Speech API (Arabische stem kiezen, fallback)
     conjugate.js        generator māḍī/muḍāriʿ/manṣūb/majzūm/gebiedende wijs (amr) voor regelmatige werkwoorden van vorm I–VIII en X; expliciete tabellen (vormen) voor zwakke werkwoorden
-  ui/                   components.js (playButton, answerField, textArea, meter, reviewFlag), keyboard.js,
+  ui/                   components.js (playButton, answerField, textArea, meter, reviewFlag, rootChip), keyboard.js,
                         world.js (signature), translit.js, theme.js
   exercises/            één module per oefentype + runner.js (feedback, toetsmodus, score)
   views/                today (dagdoel, reeks, weekplanning, aanbevolen leestekst), lessons (+ leesteksten per periode),
                         lesson (diepe links #/les/<id>/<onderdeel>/<woord-id|grammatica-nr>), flashcards, trainer (#/trainer/<werkwoord>),
-                        progress (planning), settings (+ controlelijst), search (#/zoeken/<term>),
+                        progress (planning), settings (+ controlelijst), search (#/zoeken/<term>; renderRoot: #/wortel/<letters>),
                         review (#/herhalen[/<tag,…>]: zwakke plekken oefenen), reading (#/lezen[/<id>]: leesteksten),
                         progress-model.js (afgeleide cijfers, geen DOM; weakTags, weakItemPool, tagSource)
 content/
   curriculum.json       GEGENEREERD uit leerplan.md, niet met de hand bewerken
   tags.json             labels van grammatica-tags (voor dashboard en toetsuitslag)
   werkwoorden.json      werkwoorden voor de trainer
-  zoekindex.json        GEGENEREERD door tools/build-search-index.mjs (woorden, grammatica, lessen, werkwoorden), niet met de hand bewerken
+  zoekindex.json        GEGENEREERD door tools/build-search-index.mjs (woorden met wortel en patroon, grammatica, lessen, werkwoorden), niet met de hand bewerken
   teksten/index.json    lijst van de 24 leesteksten (2 per periode); teksten/jaar-<j>/<id>.json, bijv. jaar-1/j1-p2-t1.json
   jaar-<j>/periode-<p>/<code>.json   uitgewerkte eenheden, bijv. jaar-1/periode-1/l01.json
 tools/build-curriculum.mjs   leerplan.md + content/tags.json → content/curriculum.json
 tools/selftest.js            browsertest: run() (alles goed), runFout() (alles fout: feedback, uitleg, tag, flashcard), runTrainer(),
-                             runLezen() (leesteksten), runHerhalen() (zwakke plekken), ids()
+                             runLezen() (leesteksten), runHerhalen() (zwakke plekken), runWortels() (woordfamilies), ids()
 tools/build-dist.mjs         bouwt dist/ voor publicatie en stempelt de cacheversie in sw.js (bouwt eerst de zoekindex opnieuw)
 tools/build-search-index.mjs content/*.json → content/zoekindex.json; draai na het wijzigen van lesinhoud
 tools/validate.mjs           structuurcontrole van alle lesbestanden (node tools/validate.mjs)
@@ -108,7 +109,7 @@ tools/add_words.py           voegt woordkaarten toe aan een bestaand lesbestand 
   "id": "j1-p1-l01", "code": "L01", "type": "les",       // les | herhaling | darija | periodetoets | evaluatie
   "titel": "...", "thema": "...", "translitStandaard": true, "dialect": "fusha",   // "darija" bij D-lessen
   "leerdoelen": ["... (zonder 'Ik kan')"],
-  "woorden": [{ "id": "j1-p1-l01-w01", "ar": "...", "tr": "...", "nl": ["..."], "soort": "...", "notitie": "...", "review": {...} }],
+  "woorden": [{ "id": "j1-p1-l01-w01", "ar": "...", "wortel": ["ك","ت","ب"], "tr": "...", "nl": ["..."], "soort": "...", "notitie": "...", "review": {...} }],
   "grammatica": [{ "titel": "...", "blokken": [
       { "type": "tekst", "md": ["alinea", "..."] },
       { "type": "tabel", "kop": [...], "rijen": [["ar|translit", "nl", ...]], "arKolommen": [0, 2] },
@@ -189,6 +190,37 @@ In tekstvelden is de mini-opmaak toegestaan:
   - Elk item krijgt `_lesId` en `_dialect`; de runner gebruikt die per item.
 - **Ronde:** 10 vragen met feedback, daarna een mini-toets van 5 (`splitRound` in `review.js`). De uitslag toont per tag het percentage vóór en na.
 
+### Wortels en woordfamilies (`#/wortel/<letters>`)
+- **Veld `wortel`** op een woordkaart: een array van 3–4 letters, met hamza als `ء`, bijv. `["ك","ت","ب"]`. Werkwoorden in `werkwoorden.json` hebben hetzelfde veld.
+- **Welke woorden een wortel hebben:** losse Fusha-woorden van Arabische oorsprong. Dat zijn er 1.614: naamwoorden, werkwoorden, maṣdars, deelwoorden, meervouden, de vergrotende trap en bijwoorden.
+- **Welke niet:**
+  - uitdrukkingen en woordgroepen
+  - eigennamen
+  - voornaamwoorden, partikels en voorzetsels
+  - leenwoorden
+  - Darija-woorden
+- **Herkomst:** de wortels zijn met een script voorgesteld en per periode met de hand nagekeken (sessie 2026-11-21).
+- **Twijfel:** een twijfelachtige wortel krijgt `review` met de notitie "Wortel onzeker: …" en staat op de controlelijst.
+- **Nieuwe woorden:** geef zelf een `wortel` mee als het een gewoon Arabisch woord is.
+- **`validate.mjs`:**
+  - Een wortel heeft 3–4 Arabische letters.
+  - Elke sterke wortelletter staat in volgorde in het woord. Zwakke letters (و ي), hamza en de herhaalde letter van een verdubbelde wortel mogen ontbreken.
+  - Wijkt een woord af (bijv. ماء: م و ه), dan moet het `review` hebben.
+- **Zoekindex:** `build-search-index.mjs` zet `wortel` en `patroon` in de zoekindex.
+  - `pattern()` in `arabic.js` koppelt de wortelletters van rechts naar links aan ف ع ل (ل bij vier letters). Lidwoord en naamvalsuitgang vallen weg.
+  - Zonder patroon blijven: holle en defectieve vormen waarin een wortelletter ontbreekt, en vormen met een voorzetsel, een twijfelachtige koppeling of een samengetrokken verdubbeling na een voorvoegsel.
+  - Alleen patronen die minstens 3 keer voorkomen, komen in de index. Zeldzame patronen zijn meestal randgevallen.
+- **Wortelpagina (`renderRoot` in `search.js`):**
+  - de basisbetekenis
+  - de trainer-werkwoorden
+  - de woorden per soort, met hun patroon
+  - woorden uit lessen die je nog niet begonnen bent, gedimd
+- **Ingangen:**
+  - zoeken op `ك ت ب` / `ك-ت-ب` (`looksLikeRoot`)
+  - een wortellabel (`rootChip`) bij woorden in de les en in de zoekresultaten
+  - het woordpaneel van de leesteksten
+  - de trainer
+
 ## Arabische conventies (kwaliteitseisen)
 - **Volledige vocalisatie** in jaar 1 en 2. Controleer elk woord op spelling, harakat, shadda en hamza.
 - **Transliteratie** volgens DIN 31635 met j voor ج: ʾ ṯ j ḥ ḫ ḏ š ṣ ḍ ṭ ẓ ʿ ġ q, lange klinkers ā ī ū, lidwoord geassimileerd (aš-šams).
@@ -266,6 +298,7 @@ In tekstvelden is de mini-opmaak toegestaan:
 - `await t.runLezen()` opent alle leesteksten. Per tekst:
   - tikt hij een woord aan
   - beantwoordt hij de vragen goed (100%) en daarna fout ("Niet goed" met uitleg)
+- `await t.runWortels()` opent elke wortelpagina (809) en controleert het aantal woorden. Daarnaast controleert hij `pattern()` op een vaste set woorden.
 - `await t.runHerhalen()` zaait voortgang en speelt een ronde zwakke plekken helemaal af. Hij controleert:
   - de pool (alleen de gekozen tag, ≤ 3 per les)
   - dat er 10 + 5 vragen zijn
@@ -280,6 +313,7 @@ In tekstvelden is de mini-opmaak toegestaan:
   - `run`/`runFout` op de steekproef
   - `runTrainer`
   - `runLezen` op 3 teksten (met `DARB_FULL=1` alle 24) en `runHerhalen`
+  - `runWortels` op 45 wortels (met `DARB_FULL=1` alle) en het wortellabel in L04
   - offline na "Alle lessen offline beschikbaar maken", inclusief een leestekst (alleen Chromium)
 - `DARB_FULL=1 npx playwright test --project=chromium` test alle 228 eenheden (PowerShell: `$env:DARB_FULL=1`). Dat duurt een paar uur.
 - **In GitHub Actions:**

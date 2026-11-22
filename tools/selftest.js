@@ -5,6 +5,7 @@
 //   await t.runTrainer();                           // alle werkwoorden van de trainer: goed en fout
 //   await t.runLezen();                             // alle leesteksten: woord aantikken, vragen goed en fout
 //   await t.runHerhalen();                          // zwakke plekken oefenen: pool, ronde, mini-toets, tags bijgewerkt
+//   await t.runWortels();                           // woordfamilies: elke wortelpagina toont de juiste woorden; patroon
 //   t.ids({ jaar: 1 }) / t.ids({ jaar: 3, periode: 12 })   // lijst met les-id's om door te geven
 // run() schrijft voortgang weg (toetsresultaten, tags). runFout() bewaart de voortgang vooraf en zet die achteraf terug.
 
@@ -374,6 +375,42 @@ export async function runHerhalen(lesIds = ['j1-p1-l02', 'j1-p1-l03', 'j1-p1-l04
   } finally {
     store.importJson(snapshot);
   }
+  console.log(report.join('\n'));
+  return report.join('\n');
+}
+
+/**
+ * Woordfamilies: elke wortelpagina toont precies de woorden met die wortel uit de zoekindex, zonder fouten,
+ * en pattern() geeft voor een vaste set woorden het juiste patroon. Met limit alleen de eerste n wortels
+ * (plus een paar vaste: hol, defectief, verdubbeld, vierletterig).
+ */
+export async function runWortels(limit) {
+  const { rootCounts } = await import('/js/views/search.js');
+  const { pattern } = await import('/js/core/arabic.js');
+  const report = [];
+  const expected = [
+    ['كِتابٌ', 'كتب', 'فِعال'], ['مَكْتَبَةٌ', 'كتب', 'مَفْعَلَة'], ['كاتِبٌ', 'كتب', 'فاعِل'], ['مُعَلِّمٌ', 'علم', 'مُفَعِّل'],
+    ['مَمْلَكَةٌ', 'ملك', 'مَفْعَلَة'], ['مَسْرورٌ', 'سرر', 'مَفْعول'], ['اِسْتِقْبالٌ', 'قبل', 'اِسْتِفْعال'], ['قالَ', 'قول', null],
+  ];
+  for (const [w, r, p] of expected) {
+    const got = pattern(w, r);
+    if (got !== p) report.push(`patroon ${w} (${r}): ${got} i.p.v. ${p}`);
+  }
+  const counts = await rootCounts();
+  let keys = Object.keys(counts);
+  if (limit) keys = [...new Set(['كتب', 'قول', 'مشي', 'شقق', 'ترجم', ...keys.slice(0, limit)])].filter((k) => counts[k]);
+  for (const key of keys) {
+    location.hash = '#/wortel/' + encodeURIComponent(key);
+    let rows = [];
+    for (let t = 0; t < 40; t++) {
+      await wait(50);
+      rows = [...document.querySelectorAll('main .word-row')];
+      if (rows.length && rows.every((r) => r.dataset.root === key)) break;
+    }
+    if (document.body.innerText.includes('Er ging iets mis')) report.push(`${key}: fout op de pagina`);
+    if (rows.length !== counts[key] || rows.some((r) => r.dataset.root !== key)) report.push(`${key}: ${rows.length} woorden getoond i.p.v. ${counts[key]}`);
+  }
+  report.push(`Wortels gecontroleerd: ${keys.length}; afwijkingen: ${report.length}`);
   console.log(report.join('\n'));
   return report.join('\n');
 }

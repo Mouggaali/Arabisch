@@ -430,3 +430,15 @@ button.tok.is-open { background: color-mix(in srgb, var(--part-woorden) 28%, tra
 .trainer-controls .segment { flex-wrap: wrap; height: auto; }
 .trainer-controls select.sel { min-width: 0; width: 100%; }
 @media (min-width: 861px) { .trainer-controls select.sel { width: auto; } }
+
+/* Woordfamilie (wortel) */
+.root-chip { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; padding: 1px 9px 1px 8px; border-radius: 999px;
+  background: var(--track); color: var(--sc-ink); text-decoration: none; font-size: var(--sc-t-xs); line-height: 1.9; width: fit-content; }
+.root-chip [lang="ar"] { font-family: var(--font-ar); font-size: 1.15em; }
+.root-chip__label { color: var(--sc-ink-soft); }
+@media (hover: hover) and (pointer: fine) { .root-chip:hover { background: color-mix(in srgb, var(--sc-accent) 22%, var(--track)); } }
+.root-chip:focus-visible { outline: 2px solid var(--sc-accent); outline-offset: 2px; }
+.nl-wrap .root-chip { display: flex; }
+.pattern { display: inline-block; font-family: var(--font-ar); font-size: 1.15rem; line-height: 1.9; color: var(--sc-ink-soft); white-space: nowrap; }
+.word-row.is-later { opacity: 0.62; }
+.root-card { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }

@@ -22,15 +22,15 @@
     { "id": "j1-p2-l13-w07", "ar": "سَبْعَةَ عَشَرَ", "tr": "sabʿata ʿašar", "nl": ["zeventien", "17"], "soort": "telwoord", "notitie": "١٧" },
     { "id": "j1-p2-l13-w08", "ar": "ثَمانِيَةَ عَشَرَ", "tr": "ṯamāniyata ʿašar", "nl": ["achttien", "18"], "soort": "telwoord", "notitie": "١٨" },
     { "id": "j1-p2-l13-w09", "ar": "تِسْعَةَ عَشَرَ", "tr": "tisʿata ʿašar", "nl": ["negentien", "19"], "soort": "telwoord", "notitie": "١٩" },
-    { "id": "j1-p2-l13-w10", "ar": "عِشْرونَ", "tr": "ʿišrūn", "nl": ["twintig", "20"], "soort": "telwoord", "notitie": "٢٠" },
-    { "id": "j1-p2-l13-w11", "ar": "عامٌ", "tr": "ʿām", "nl": ["jaar"], "soort": "zelfstandig naamwoord", "notitie": "Mannelijk; {ar|سَنَةٌ} is vrouwelijk. Voor leeftijd met 11–99 is {ar|عامًا} het makkelijkst." },
-    { "id": "j1-p2-l13-w12", "ar": "دَقيقَةٌ", "tr": "daqīqa", "nl": ["minuut"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p2-l13-w13", "ar": "فَريقٌ", "tr": "farīq", "nl": ["team", "ploeg"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p2-l13-w14", "ar": "لاعِبٌ", "tr": "lāʿib", "nl": ["speler"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p2-l13-w15", "ar": "صَفْحَةٌ", "tr": "ṣafḥa", "nl": ["pagina", "bladzijde"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p2-l13-w16", "ar": "تَمْرينٌ", "tr": "tamrīn", "nl": ["oefening", "training"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p2-l13-w17", "ar": "نُقْطَةٌ", "tr": "nuqṭa", "nl": ["punt"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p2-l13-w18", "ar": "تَقْريبًا", "tr": "taqrīban", "nl": ["ongeveer"], "soort": "bijwoord" }
+    { "id": "j1-p2-l13-w10", "ar": "عِشْرونَ", "wortel": ["ع", "ش", "ر"], "tr": "ʿišrūn", "nl": ["twintig", "20"], "soort": "telwoord", "notitie": "٢٠" },
+    { "id": "j1-p2-l13-w11", "ar": "عامٌ", "wortel": ["ع", "و", "م"], "tr": "ʿām", "nl": ["jaar"], "soort": "zelfstandig naamwoord", "notitie": "Mannelijk; {ar|سَنَةٌ} is vrouwelijk. Voor leeftijd met 11–99 is {ar|عامًا} het makkelijkst." },
+    { "id": "j1-p2-l13-w12", "ar": "دَقيقَةٌ", "wortel": ["د", "ق", "ق"], "tr": "daqīqa", "nl": ["minuut"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p2-l13-w13", "ar": "فَريقٌ", "wortel": ["ف", "ر", "ق"], "tr": "farīq", "nl": ["team", "ploeg"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p2-l13-w14", "ar": "لاعِبٌ", "wortel": ["ل", "ع", "ب"], "tr": "lāʿib", "nl": ["speler"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p2-l13-w15", "ar": "صَفْحَةٌ", "wortel": ["ص", "ف", "ح"], "tr": "ṣafḥa", "nl": ["pagina", "bladzijde"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p2-l13-w16", "ar": "تَمْرينٌ", "wortel": ["م", "ر", "ن"], "tr": "tamrīn", "nl": ["oefening", "training"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p2-l13-w17", "ar": "نُقْطَةٌ", "wortel": ["ن", "ق", "ط"], "tr": "nuqṭa", "nl": ["punt"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p2-l13-w18", "ar": "تَقْريبًا", "wortel": ["ق", "ر", "ب"], "tr": "taqrīban", "nl": ["ongeveer"], "soort": "bijwoord" }
   ],
 
   "grammatica": [

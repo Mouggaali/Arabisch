@@ -17,8 +17,8 @@
       "notitie": "Voor ال wordt het {ar|مِنَ}: {ar|مِنَ المَغْرِبِ}." },
     { "id": "j1-p1-l03-w02", "ar": "أَيْنَ", "tr": "ayna", "nl": ["waar"], "soort": "vraagwoord" },
     { "id": "j1-p1-l03-w03", "ar": "مِنْ أَيْنَ؟", "tr": "min ayna?", "nl": ["waarvandaan?", "waar kom je vandaan?"], "soort": "uitdrukking" },
-    { "id": "j1-p1-l03-w04", "ar": "بَلَدٌ", "tr": "balad", "nl": ["land"], "soort": "zelfstandig naamwoord" },
-    { "id": "j1-p1-l03-w05", "ar": "مَدينَةٌ", "tr": "madīna", "nl": ["stad"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p1-l03-w04", "ar": "بَلَدٌ", "wortel": ["ب", "ل", "د"], "tr": "balad", "nl": ["land"], "soort": "zelfstandig naamwoord" },
+    { "id": "j1-p1-l03-w05", "ar": "مَدينَةٌ", "wortel": ["م", "د", "ن"], "tr": "madīna", "nl": ["stad"], "soort": "zelfstandig naamwoord" },
     { "id": "j1-p1-l03-w06", "ar": "هولَنْدا", "tr": "Hūlandā", "nl": ["Nederland"], "soort": "eigennaam",
       "review": { "status": "onzeker", "note": "Vocalisatie van de leenwoordnaam (هولَنْدا, Hūlandā). Controleer de gangbare spelling; ook هُولَنْدا komt voor." } },
     { "id": "j1-p1-l03-w07", "ar": "بَلْجيكا", "tr": "Baljīkā", "nl": ["België"], "soort": "eigennaam",
@@ -35,13 +35,13 @@
     { "id": "j1-p1-l03-w16", "ar": "تُرْكِيا", "tr": "Turkiyā", "nl": ["Turkije"], "soort": "eigennaam" },
     { "id": "j1-p1-l03-w17", "ar": "هولَنْدِيٌّ", "tr": "hūlandī", "nl": ["Nederlander", "Nederlands (m)"], "soort": "bijvoeglijk naamwoord",
       "notitie": "Vrouwelijk: {ar|هولَنْدِيَّةٌ} (*hūlandiyya*)." },
-    { "id": "j1-p1-l03-w18", "ar": "مَغْرِبِيٌّ", "tr": "maġribī", "nl": ["Marokkaan", "Marokkaans (m)"], "soort": "bijvoeglijk naamwoord",
+    { "id": "j1-p1-l03-w18", "ar": "مَغْرِبِيٌّ", "wortel": ["غ", "ر", "ب"], "tr": "maġribī", "nl": ["Marokkaan", "Marokkaans (m)"], "soort": "bijvoeglijk naamwoord",
       "notitie": "Vrouwelijk: {ar|مَغْرِبِيَّةٌ} (*maġribiyya*)." },
     { "id": "j1-p1-l03-w19", "ar": "مِصْرِيٌّ", "tr": "miṣrī", "nl": ["Egyptenaar", "Egyptisch (m)"], "soort": "bijvoeglijk naamwoord" },
-    { "id": "j1-p1-l03-w20", "ar": "عَرَبِيٌّ", "tr": "ʿarabī", "nl": ["Arabier", "Arabisch (m)"], "soort": "bijvoeglijk naamwoord" },
-    { "id": "j1-p1-l03-w21", "ar": "العَرَبِيَّةُ", "tr": "al-ʿarabiyya", "nl": ["het Arabisch (de taal)"], "soort": "zelfstandig naamwoord",
+    { "id": "j1-p1-l03-w20", "ar": "عَرَبِيٌّ", "wortel": ["ع", "ر", "ب"], "tr": "ʿarabī", "nl": ["Arabier", "Arabisch (m)"], "soort": "bijvoeglijk naamwoord" },
+    { "id": "j1-p1-l03-w21", "ar": "العَرَبِيَّةُ", "wortel": ["ع", "ر", "ب"], "tr": "al-ʿarabiyya", "nl": ["het Arabisch (de taal)"], "soort": "zelfstandig naamwoord",
       "notitie": "Kort voor {ar|اللُّغَةُ العَرَبِيَّةُ}, de Arabische taal." },
-    { "id": "j1-p1-l03-w22", "ar": "لُغَةٌ", "tr": "luġa", "nl": ["taal"], "soort": "zelfstandig naamwoord" }
+    { "id": "j1-p1-l03-w22", "ar": "لُغَةٌ", "wortel": ["ل", "غ", "و"], "tr": "luġa", "nl": ["taal"], "soort": "zelfstandig naamwoord" }
   ],
 
   "grammatica": [
