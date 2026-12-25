@@ -1,0 +1,5129 @@
+{
+ "uitleg": "Werkwoorden voor de trainer in het Darija. De vormen maakt js/core/conjugate-darija.js uit de stammen.",
+ "werkwoorden": [
+  {
+   "id": "kteb",
+   "ar": "كتب",
+   "tr": "ktəb",
+   "nl": "schrijven",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ك",
+    "ت",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "كتب",
+      "ktəb"
+     ],
+     "hij": [
+      "كتب",
+      "ktəb"
+     ],
+     "zij": [
+      "كتبات",
+      "kətbat"
+     ],
+     "zij_mv": [
+      "كتبو",
+      "kətbu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "كتب",
+      "ktəb"
+     ],
+     "jij_v": [
+      "كتبي",
+      "kətbi"
+     ],
+     "mv": [
+      "كتبو",
+      "kətbu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "shreb",
+   "ar": "شرب",
+   "tr": "šrəb",
+   "nl": "drinken",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ش",
+    "ر",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "شرب",
+      "šrəb"
+     ],
+     "hij": [
+      "شرب",
+      "šrəb"
+     ],
+     "zij": [
+      "شربات",
+      "šərbat"
+     ],
+     "zij_mv": [
+      "شربو",
+      "šərbu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "شرب",
+      "šrəb"
+     ],
+     "jij_v": [
+      "شربي",
+      "šərbi"
+     ],
+     "mv": [
+      "شربو",
+      "šərbu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "khdem",
+   "ar": "خدم",
+   "tr": "xdəm",
+   "nl": "werken",
+   "groep": "Regelmatig",
+   "wortel": [
+    "خ",
+    "د",
+    "م"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "خدم",
+      "xdəm"
+     ],
+     "hij": [
+      "خدم",
+      "xdəm"
+     ],
+     "zij": [
+      "خدمات",
+      "xədmat"
+     ],
+     "zij_mv": [
+      "خدمو",
+      "xədmu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "خدم",
+      "xdəm"
+     ],
+     "jij_v": [
+      "خدمي",
+      "xədmi"
+     ],
+     "mv": [
+      "خدمو",
+      "xədmu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "leb",
+   "ar": "لعب",
+   "tr": "lʿəb",
+   "nl": "spelen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ل",
+    "ع",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "لعب",
+      "lʿəb"
+     ],
+     "hij": [
+      "لعب",
+      "lʿəb"
+     ],
+     "zij": [
+      "لعبات",
+      "ləʿbat"
+     ],
+     "zij_mv": [
+      "لعبو",
+      "ləʿbu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "لعب",
+      "lʿəb"
+     ],
+     "jij_v": [
+      "لعبي",
+      "ləʿbi"
+     ],
+     "mv": [
+      "لعبو",
+      "ləʿbu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "aref",
+   "ar": "عرف",
+   "tr": "ʿrəf",
+   "nl": "weten, kennen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ع",
+    "ر",
+    "ف"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "عرف",
+      "ʿrəf"
+     ],
+     "hij": [
+      "عرف",
+      "ʿrəf"
+     ],
+     "zij": [
+      "عرفات",
+      "ʿərfat"
+     ],
+     "zij_mv": [
+      "عرفو",
+      "ʿərfu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "عرف",
+      "ʿrəf"
+     ],
+     "jij_v": [
+      "عرفي",
+      "ʿərfi"
+     ],
+     "mv": [
+      "عرفو",
+      "ʿərfu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fhem",
+   "ar": "فهم",
+   "tr": "fhəm",
+   "nl": "begrijpen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ف",
+    "ه",
+    "م"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "فهم",
+      "fhəm"
+     ],
+     "hij": [
+      "فهم",
+      "fhəm"
+     ],
+     "zij": [
+      "فهمات",
+      "fəhmat"
+     ],
+     "zij_mv": [
+      "فهمو",
+      "fəhmu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "فهم",
+      "fhəm"
+     ],
+     "jij_v": [
+      "فهمي",
+      "fəhmi"
+     ],
+     "mv": [
+      "فهمو",
+      "fəhmu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "khrej",
+   "ar": "خرج",
+   "tr": "xrəj",
+   "nl": "naar buiten gaan",
+   "groep": "Regelmatig",
+   "wortel": [
+    "خ",
+    "ر",
+    "ج"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "خرج",
+      "xrəj"
+     ],
+     "hij": [
+      "خرج",
+      "xrəj"
+     ],
+     "zij": [
+      "خرجات",
+      "xərjat"
+     ],
+     "zij_mv": [
+      "خرجو",
+      "xərju"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "خرج",
+      "xrəj"
+     ],
+     "jij_v": [
+      "خرجي",
+      "xərji"
+     ],
+     "mv": [
+      "خرجو",
+      "xərju"
+     ]
+    }
+   }
+  },
+  {
+   "id": "naes",
+   "ar": "نعس",
+   "tr": "nʿəs",
+   "nl": "slapen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ن",
+    "ع",
+    "س"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "نعس",
+      "nʿəs"
+     ],
+     "hij": [
+      "نعس",
+      "nʿəs"
+     ],
+     "zij": [
+      "نعسات",
+      "nəʿsat"
+     ],
+     "zij_mv": [
+      "نعسو",
+      "nəʿsu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "نعس",
+      "nʿəs"
+     ],
+     "jij_v": [
+      "نعسي",
+      "nəʿsi"
+     ],
+     "mv": [
+      "نعسو",
+      "nəʿsu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "shaf",
+   "ar": "شاف",
+   "tr": "šāf",
+   "nl": "zien, kijken",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ش",
+    "و",
+    "ف"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "شف",
+      "šəf"
+     ],
+     "hij": [
+      "شاف",
+      "šāf"
+     ],
+     "zij": [
+      "شافت",
+      "šāfət"
+     ],
+     "zij_mv": [
+      "شافو",
+      "šāfu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "شوف",
+      "šūf"
+     ],
+     "jij_v": [
+      "شوفي",
+      "šūfi"
+     ],
+     "mv": [
+      "شوفو",
+      "šūfu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "qal",
+   "ar": "قال",
+   "tr": "qāl",
+   "nl": "zeggen",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ق",
+    "و",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "قل",
+      "qəl"
+     ],
+     "hij": [
+      "قال",
+      "qāl"
+     ],
+     "zij": [
+      "قالت",
+      "qālət"
+     ],
+     "zij_mv": [
+      "قالو",
+      "qālu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "قول",
+      "qūl"
+     ],
+     "jij_v": [
+      "قولي",
+      "qūli"
+     ],
+     "mv": [
+      "قولو",
+      "qūlu"
+     ]
+    }
+   },
+   "notitie": "In Casablanca hoor je vaak een g: gāl, kangūl."
+  },
+  {
+   "id": "jab",
+   "ar": "جاب",
+   "tr": "jāb",
+   "nl": "brengen, meenemen",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ج",
+    "ي",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "جب",
+      "jəb"
+     ],
+     "hij": [
+      "جاب",
+      "jāb"
+     ],
+     "zij": [
+      "جابت",
+      "jābət"
+     ],
+     "zij_mv": [
+      "جابو",
+      "jābu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "جيب",
+      "jīb"
+     ],
+     "jij_v": [
+      "جيبي",
+      "jībi"
+     ],
+     "mv": [
+      "جيبو",
+      "jību"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nad",
+   "ar": "ناض",
+   "tr": "nāḍ",
+   "nl": "opstaan",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ن",
+    "و",
+    "ض"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "نض",
+      "nəḍ"
+     ],
+     "hij": [
+      "ناض",
+      "nāḍ"
+     ],
+     "zij": [
+      "ناضت",
+      "nāḍət"
+     ],
+     "zij_mv": [
+      "ناضو",
+      "nāḍu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "نوض",
+      "nūḍ"
+     ],
+     "jij_v": [
+      "نوضي",
+      "nūḍi"
+     ],
+     "mv": [
+      "نوضو",
+      "nūḍu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dar",
+   "ar": "دار",
+   "tr": "dār",
+   "nl": "doen, maken",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "د",
+    "ي",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "در",
+      "dər"
+     ],
+     "hij": [
+      "دار",
+      "dār"
+     ],
+     "zij": [
+      "دارت",
+      "dārət"
+     ],
+     "zij_mv": [
+      "دارو",
+      "dāru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "دير",
+      "dīr"
+     ],
+     "jij_v": [
+      "ديري",
+      "dīri"
+     ],
+     "mv": [
+      "ديرو",
+      "dīru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "msha",
+   "ar": "مشا",
+   "tr": "mša",
+   "nl": "gaan",
+   "groep": "Op een klinker",
+   "wortel": [
+    "م",
+    "ش",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "مشي",
+      "mši"
+     ],
+     "hij": [
+      "مشا",
+      "mša"
+     ],
+     "zij": [
+      "مشات",
+      "mšāt"
+     ],
+     "zij_mv": [
+      "مشاو",
+      "mšāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "مشي",
+      "mši"
+     ],
+     "jij_v": [
+      "مشي",
+      "mši"
+     ],
+     "mv": [
+      "مشيو",
+      "mšiw"
+     ]
+    },
+    "gebiedend": {
+     "jij_m": [
+      "سير",
+      "sīr"
+     ],
+     "jij_v": [
+      "سيري",
+      "sīri"
+     ],
+     "jullie": [
+      "سيرو",
+      "sīru"
+     ]
+    }
+   },
+   "notitie": "De gebiedende wijs komt van een ander werkwoord: سير."
+  },
+  {
+   "id": "qra",
+   "ar": "قرا",
+   "tr": "qra",
+   "nl": "lezen, studeren",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ق",
+    "ر",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "قري",
+      "qri"
+     ],
+     "hij": [
+      "قرا",
+      "qra"
+     ],
+     "zij": [
+      "قرات",
+      "qrāt"
+     ],
+     "zij_mv": [
+      "قراو",
+      "qrāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "قرا",
+      "qra"
+     ],
+     "jij_v": [
+      "قراي",
+      "qrāy"
+     ],
+     "mv": [
+      "قراو",
+      "qrāw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kla",
+   "ar": "كلا",
+   "tr": "kla",
+   "nl": "eten",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ء",
+    "ك",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "كلي",
+      "kli"
+     ],
+     "hij": [
+      "كلا",
+      "kla"
+     ],
+     "zij": [
+      "كلات",
+      "klāt"
+     ],
+     "zij_mv": [
+      "كلاو",
+      "klāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "اكل",
+      "ākul"
+     ],
+     "jij_v": [
+      "اكلي",
+      "ākli"
+     ],
+     "mv": [
+      "اكلو",
+      "āklu"
+     ]
+    },
+    "gebiedend": {
+     "jij_m": [
+      "كول",
+      "kūl"
+     ],
+     "jij_v": [
+      "كولي",
+      "kūli"
+     ],
+     "jullie": [
+      "كولو",
+      "kūlu"
+     ]
+    }
+   },
+   "notitie": "Onregelmatig: in het heden komt er een ā voor (كاناكل)."
+  },
+  {
+   "id": "ja",
+   "ar": "جا",
+   "tr": "ja",
+   "nl": "komen",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ج",
+    "ي",
+    "ء"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "جي",
+      "ji"
+     ],
+     "hij": [
+      "جا",
+      "ja"
+     ],
+     "zij": [
+      "جات",
+      "jāt"
+     ],
+     "zij_mv": [
+      "جاو",
+      "jāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "جي",
+      "ji"
+     ],
+     "jij_v": [
+      "جي",
+      "ji"
+     ],
+     "mv": [
+      "جيو",
+      "jiw"
+     ]
+    },
+    "gebiedend": {
+     "jij_m": [
+      "أجي",
+      "āji"
+     ],
+     "jij_v": [
+      "أجي",
+      "āji"
+     ],
+     "jullie": [
+      "أجيو",
+      "ājiw"
+     ]
+    }
+   },
+   "notitie": "De gebiedende wijs is أجي."
+  },
+  {
+   "id": "hell",
+   "ar": "حل",
+   "tr": "ḥəll",
+   "nl": "openen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ح",
+    "ل",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "حلي",
+      "ḥəlli"
+     ],
+     "hij": [
+      "حل",
+      "ḥəll"
+     ],
+     "zij": [
+      "حلات",
+      "ḥəllat"
+     ],
+     "zij_mv": [
+      "حلو",
+      "ḥəllu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "حل",
+      "ḥəll"
+     ],
+     "jij_v": [
+      "حلي",
+      "ḥəlli"
+     ],
+     "mv": [
+      "حلو",
+      "ḥəllu"
+     ]
+    }
+   },
+   "notitie": "In het verleden komt er een -i- tussen: حليت."
+  },
+  {
+   "id": "faq",
+   "ar": "فاق",
+   "tr": "fāq",
+   "nl": "wakker worden",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ف",
+    "ي",
+    "ق"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "فق",
+      "fəq"
+     ],
+     "hij": [
+      "فاق",
+      "fāq"
+     ],
+     "zij": [
+      "فاقت",
+      "fāqət"
+     ],
+     "zij_mv": [
+      "فاقو",
+      "fāqu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "فيق",
+      "fīq"
+     ],
+     "jij_v": [
+      "فيقي",
+      "fīqi"
+     ],
+     "mv": [
+      "فيقو",
+      "fīqu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fter",
+   "ar": "فطر",
+   "tr": "fṭər",
+   "nl": "ontbijten",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ف",
+    "ط",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "فطر",
+      "fṭər"
+     ],
+     "hij": [
+      "فطر",
+      "fṭər"
+     ],
+     "zij": [
+      "فطرات",
+      "fəṭrat"
+     ],
+     "zij_mv": [
+      "فطرو",
+      "fəṭru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "فطر",
+      "fṭər"
+     ],
+     "jij_v": [
+      "فطري",
+      "fəṭri"
+     ],
+     "mv": [
+      "فطرو",
+      "fəṭru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rjee",
+   "ar": "رجع",
+   "tr": "rjəʿ",
+   "nl": "terugkomen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ر",
+    "ج",
+    "ع"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "رجع",
+      "rjəʿ"
+     ],
+     "hij": [
+      "رجع",
+      "rjəʿ"
+     ],
+     "zij": [
+      "رجعات",
+      "rəjʿat"
+     ],
+     "zij_mv": [
+      "رجعو",
+      "rəjʿu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "رجع",
+      "rjəʿ"
+     ],
+     "jij_v": [
+      "رجعي",
+      "rəjʿi"
+     ],
+     "mv": [
+      "رجعو",
+      "rəjʿu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hder",
+   "ar": "هضر",
+   "tr": "hḍər",
+   "nl": "praten",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ه",
+    "ض",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "هضر",
+      "hḍər"
+     ],
+     "hij": [
+      "هضر",
+      "hḍər"
+     ],
+     "zij": [
+      "هضرات",
+      "həḍrat"
+     ],
+     "zij_mv": [
+      "هضرو",
+      "həḍru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "هضر",
+      "hḍər"
+     ],
+     "jij_v": [
+      "هضري",
+      "həḍri"
+     ],
+     "mv": [
+      "هضرو",
+      "həḍru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "smee",
+   "ar": "سمع",
+   "tr": "sməʿ",
+   "nl": "horen, luisteren",
+   "groep": "Regelmatig",
+   "wortel": [
+    "س",
+    "م",
+    "ع"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "سمع",
+      "sməʿ"
+     ],
+     "hij": [
+      "سمع",
+      "sməʿ"
+     ],
+     "zij": [
+      "سمعات",
+      "səmʿat"
+     ],
+     "zij_mv": [
+      "سمعو",
+      "səmʿu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "سمع",
+      "sməʿ"
+     ],
+     "jij_v": [
+      "سمعي",
+      "səmʿi"
+     ],
+     "mv": [
+      "سمعو",
+      "səmʿu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ghsel",
+   "ar": "غسل",
+   "tr": "ġsəl",
+   "nl": "wassen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "غ",
+    "س",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "غسل",
+      "ġsəl"
+     ],
+     "hij": [
+      "غسل",
+      "ġsəl"
+     ],
+     "zij": [
+      "غسلات",
+      "ġəslat"
+     ],
+     "zij_mv": [
+      "غسلو",
+      "ġəslu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "غسل",
+      "ġsəl"
+     ],
+     "jij_v": [
+      "غسلي",
+      "ġəsli"
+     ],
+     "mv": [
+      "غسلو",
+      "ġəslu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sken",
+   "ar": "سكن",
+   "tr": "skən",
+   "nl": "wonen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "س",
+    "ك",
+    "ن"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "سكن",
+      "skən"
+     ],
+     "hij": [
+      "سكن",
+      "skən"
+     ],
+     "zij": [
+      "سكنات",
+      "səknat"
+     ],
+     "zij_mv": [
+      "سكنو",
+      "səknu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "سكن",
+      "skən"
+     ],
+     "jij_v": [
+      "سكني",
+      "səkni"
+     ],
+     "mv": [
+      "سكنو",
+      "səknu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dhek",
+   "ar": "ضحك",
+   "tr": "ḍḥək",
+   "nl": "lachen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ض",
+    "ح",
+    "ك"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "ضحك",
+      "ḍḥək"
+     ],
+     "hij": [
+      "ضحك",
+      "ḍḥək"
+     ],
+     "zij": [
+      "ضحكات",
+      "ḍəḥkat"
+     ],
+     "zij_mv": [
+      "ضحكو",
+      "ḍəḥku"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "ضحك",
+      "ḍḥək"
+     ],
+     "jij_v": [
+      "ضحكي",
+      "ḍəḥki"
+     ],
+     "mv": [
+      "ضحكو",
+      "ḍəḥku"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tiyeb",
+   "ar": "طيب",
+   "tr": "ṭəyyəb",
+   "nl": "koken",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ط",
+    "ي",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "طيب",
+      "ṭəyyəb"
+     ],
+     "hij": [
+      "طيب",
+      "ṭəyyəb"
+     ],
+     "zij": [
+      "طيبات",
+      "ṭəyybat"
+     ],
+     "zij_mv": [
+      "طيبو",
+      "ṭəyybu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "طيب",
+      "ṭəyyəb"
+     ],
+     "jij_v": [
+      "طيبي",
+      "ṭəyybi"
+     ],
+     "mv": [
+      "طيبو",
+      "ṭəyybu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "khelles",
+   "ar": "خلص",
+   "tr": "xəlləṣ",
+   "nl": "betalen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "خ",
+    "ل",
+    "ص"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "خلص",
+      "xəlləṣ"
+     ],
+     "hij": [
+      "خلص",
+      "xəlləṣ"
+     ],
+     "zij": [
+      "خلصات",
+      "xəllṣat"
+     ],
+     "zij_mv": [
+      "خلصو",
+      "xəllṣu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "خلص",
+      "xəlləṣ"
+     ],
+     "jij_v": [
+      "خلصي",
+      "xəllṣi"
+     ],
+     "mv": [
+      "خلصو",
+      "xəllṣu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "awen",
+   "ar": "عاون",
+   "tr": "ʿāwən",
+   "nl": "helpen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ع",
+    "و",
+    "ن"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "عاون",
+      "ʿāwən"
+     ],
+     "hij": [
+      "عاون",
+      "ʿāwən"
+     ],
+     "zij": [
+      "عاونات",
+      "ʿāwnat"
+     ],
+     "zij_mv": [
+      "عاونو",
+      "ʿāwnu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "عاون",
+      "ʿāwən"
+     ],
+     "jij_v": [
+      "عاوني",
+      "ʿāwni"
+     ],
+     "mv": [
+      "عاونو",
+      "ʿāwnu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "shra",
+   "ar": "شرا",
+   "tr": "šra",
+   "nl": "kopen",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ش",
+    "ر",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "شري",
+      "šri"
+     ],
+     "hij": [
+      "شرا",
+      "šra"
+     ],
+     "zij": [
+      "شرات",
+      "šrāt"
+     ],
+     "zij_mv": [
+      "شراو",
+      "šrāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "شري",
+      "šri"
+     ],
+     "jij_v": [
+      "شري",
+      "šri"
+     ],
+     "mv": [
+      "شريو",
+      "šriw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kma",
+   "ar": "كما",
+   "tr": "kma",
+   "nl": "roken",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ك",
+    "م",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "كمي",
+      "kmi"
+     ],
+     "hij": [
+      "كما",
+      "kma"
+     ],
+     "zij": [
+      "كمات",
+      "kmāt"
+     ],
+     "zij_mv": [
+      "كماو",
+      "kmāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "كمي",
+      "kmi"
+     ],
+     "jij_v": [
+      "كمي",
+      "kmi"
+     ],
+     "mv": [
+      "كميو",
+      "kmiw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bgha",
+   "ar": "بغا",
+   "tr": "bġa",
+   "nl": "willen, houden van",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ب",
+    "غ",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "بغي",
+      "bġi"
+     ],
+     "hij": [
+      "بغا",
+      "bġa"
+     ],
+     "zij": [
+      "بغات",
+      "bġāt"
+     ],
+     "zij_mv": [
+      "بغاو",
+      "bġāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "بغي",
+      "bġi"
+     ],
+     "jij_v": [
+      "بغي",
+      "bġi"
+     ],
+     "mv": [
+      "بغيو",
+      "bġiw"
+     ]
+    }
+   },
+   "notitie": "Voor \"ik wil\" gebruik je de verleden vorm: بغيت."
+  },
+  {
+   "id": "ata",
+   "ar": "عطا",
+   "tr": "ʿṭa",
+   "nl": "geven",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ع",
+    "ط",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "عطي",
+      "ʿṭi"
+     ],
+     "hij": [
+      "عطا",
+      "ʿṭa"
+     ],
+     "zij": [
+      "عطات",
+      "ʿṭāt"
+     ],
+     "zij_mv": [
+      "عطاو",
+      "ʿṭāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "عطي",
+      "ʿṭi"
+     ],
+     "jij_v": [
+      "عطي",
+      "ʿṭi"
+     ],
+     "mv": [
+      "عطيو",
+      "ʿṭiw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "teccha",
+   "ar": "تعشى",
+   "tr": "tʿəšša",
+   "nl": "avondeten",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ع",
+    "ش",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "تعشي",
+      "tʿəšši"
+     ],
+     "hij": [
+      "تعشى",
+      "tʿəšša"
+     ],
+     "zij": [
+      "تعشات",
+      "tʿəššāt"
+     ],
+     "zij_mv": [
+      "تعشاو",
+      "tʿəššāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "تعشى",
+      "tʿəšša"
+     ],
+     "jij_v": [
+      "تعشاي",
+      "tʿəššāy"
+     ],
+     "mv": [
+      "تعشاو",
+      "tʿəššāw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kan",
+   "ar": "كان",
+   "tr": "kān",
+   "nl": "zijn (in verleden en toekomst)",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ك",
+    "و",
+    "ن"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "كن",
+      "kun"
+     ],
+     "hij": [
+      "كان",
+      "kān"
+     ],
+     "zij": [
+      "كانت",
+      "kānət"
+     ],
+     "zij_mv": [
+      "كانو",
+      "kānu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "كون",
+      "kūn"
+     ],
+     "jij_v": [
+      "كوني",
+      "kūni"
+     ],
+     "mv": [
+      "كونو",
+      "kūnu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "khda",
+   "ar": "خدا",
+   "tr": "xda",
+   "nl": "nemen, pakken",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ا",
+    "خ",
+    "د"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "خدي",
+      "xdi"
+     ],
+     "hij": [
+      "خدا",
+      "xda"
+     ],
+     "zij": [
+      "خدات",
+      "xdāt"
+     ],
+     "zij_mv": [
+      "خداو",
+      "xdāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "اخد",
+      "āxud"
+     ],
+     "jij_v": [
+      "اخدي",
+      "āxdi"
+     ],
+     "mv": [
+      "اخدو",
+      "āxdu"
+     ]
+    },
+    "gebiedend": {
+     "jij_m": [
+      "خود",
+      "xūd"
+     ],
+     "jij_v": [
+      "خودي",
+      "xūdi"
+     ],
+     "jullie": [
+      "خودو",
+      "xūdu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bda",
+   "ar": "بدا",
+   "tr": "bda",
+   "nl": "beginnen",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ب",
+    "د",
+    "ا"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "بدي",
+      "bdi"
+     ],
+     "hij": [
+      "بدا",
+      "bda"
+     ],
+     "zij": [
+      "بدات",
+      "bdāt"
+     ],
+     "zij_mv": [
+      "بداو",
+      "bdāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "بدا",
+      "bda"
+     ],
+     "jij_v": [
+      "بداي",
+      "bdāy"
+     ],
+     "mv": [
+      "بداو",
+      "bdāw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bqa",
+   "ar": "بقا",
+   "tr": "bqa",
+   "nl": "blijven",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ب",
+    "ق",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "بقي",
+      "bqi"
+     ],
+     "hij": [
+      "بقا",
+      "bqa"
+     ],
+     "zij": [
+      "بقات",
+      "bqāt"
+     ],
+     "zij_mv": [
+      "بقاو",
+      "bqāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "بقا",
+      "bqa"
+     ],
+     "jij_v": [
+      "بقاي",
+      "bqāy"
+     ],
+     "mv": [
+      "بقاو",
+      "bqāw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nsa",
+   "ar": "نسا",
+   "tr": "nsa",
+   "nl": "vergeten",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ن",
+    "س",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "نسي",
+      "nsi"
+     ],
+     "hij": [
+      "نسا",
+      "nsa"
+     ],
+     "zij": [
+      "نسات",
+      "nsāt"
+     ],
+     "zij_mv": [
+      "نساو",
+      "nsāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "نسا",
+      "nsa"
+     ],
+     "jij_v": [
+      "نساي",
+      "nsāy"
+     ],
+     "mv": [
+      "نساو",
+      "nsāw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "lqa",
+   "ar": "لقا",
+   "tr": "lqa",
+   "nl": "vinden",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ل",
+    "ق",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "لقي",
+      "lqi"
+     ],
+     "hij": [
+      "لقا",
+      "lqa"
+     ],
+     "zij": [
+      "لقات",
+      "lqāt"
+     ],
+     "zij_mv": [
+      "لقاو",
+      "lqāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "لقا",
+      "lqa"
+     ],
+     "jij_v": [
+      "لقاي",
+      "lqāy"
+     ],
+     "mv": [
+      "لقاو",
+      "lqāw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tlaqa",
+   "ar": "تلاقى",
+   "tr": "tlāqa",
+   "nl": "elkaar ontmoeten, afspreken",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ل",
+    "ق",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "تلاقي",
+      "tlāqi"
+     ],
+     "hij": [
+      "تلاقى",
+      "tlāqa"
+     ],
+     "zij": [
+      "تلاقات",
+      "tlāqāt"
+     ],
+     "zij_mv": [
+      "تلاقاو",
+      "tlāqāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "تلاقى",
+      "tlāqa"
+     ],
+     "jij_v": [
+      "تلاقاي",
+      "tlāqāy"
+     ],
+     "mv": [
+      "تلاقاو",
+      "tlāqāw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tsenna",
+   "ar": "تسنى",
+   "tr": "tsənna",
+   "nl": "wachten",
+   "groep": "Op een klinker",
+   "wortel": [
+    "س",
+    "ن",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "تسني",
+      "tsənni"
+     ],
+     "hij": [
+      "تسنى",
+      "tsənna"
+     ],
+     "zij": [
+      "تسنات",
+      "tsənnāt"
+     ],
+     "zij_mv": [
+      "تسناو",
+      "tsənnāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "تسنى",
+      "tsənna"
+     ],
+     "jij_v": [
+      "تسناي",
+      "tsənnāy"
+     ],
+     "mv": [
+      "تسناو",
+      "tsənnāw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "zar",
+   "ar": "زار",
+   "tr": "zār",
+   "nl": "bezoeken",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ز",
+    "و",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "زر",
+      "zər"
+     ],
+     "hij": [
+      "زار",
+      "zār"
+     ],
+     "zij": [
+      "زارت",
+      "zārət"
+     ],
+     "zij_mv": [
+      "زارو",
+      "zāru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "زور",
+      "zūr"
+     ],
+     "jij_v": [
+      "زوري",
+      "zūri"
+     ],
+     "mv": [
+      "زورو",
+      "zūru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "saq",
+   "ar": "ساق",
+   "tr": "sāq",
+   "nl": "rijden, besturen",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "س",
+    "و",
+    "ق"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "سق",
+      "səq"
+     ],
+     "hij": [
+      "ساق",
+      "sāq"
+     ],
+     "zij": [
+      "ساقت",
+      "sāqət"
+     ],
+     "zij_mv": [
+      "ساقو",
+      "sāqu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "سوق",
+      "sūq"
+     ],
+     "jij_v": [
+      "سوقي",
+      "sūqi"
+     ],
+     "mv": [
+      "سوقو",
+      "sūqu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tah",
+   "ar": "طاح",
+   "tr": "ṭāḥ",
+   "nl": "vallen",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ط",
+    "ي",
+    "ح"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "طح",
+      "ṭəḥ"
+     ],
+     "hij": [
+      "طاح",
+      "ṭāḥ"
+     ],
+     "zij": [
+      "طاحت",
+      "ṭāḥət"
+     ],
+     "zij_mv": [
+      "طاحو",
+      "ṭāḥu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "طيح",
+      "ṭīḥ"
+     ],
+     "jij_v": [
+      "طيحي",
+      "ṭīḥi"
+     ],
+     "mv": [
+      "طيحو",
+      "ṭīḥu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "wsel",
+   "ar": "وصل",
+   "tr": "wṣəl",
+   "nl": "aankomen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "و",
+    "ص",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "وصل",
+      "wṣəl"
+     ],
+     "hij": [
+      "وصل",
+      "wṣəl"
+     ],
+     "zij": [
+      "وصلات",
+      "wəṣlat"
+     ],
+     "zij_mv": [
+      "وصلو",
+      "wəṣlu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "وصل",
+      "wṣəl"
+     ],
+     "jij_v": [
+      "وصلي",
+      "wəṣli"
+     ],
+     "mv": [
+      "وصلو",
+      "wəṣlu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rkeb",
+   "ar": "ركب",
+   "tr": "rkəb",
+   "nl": "instappen, opstappen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ر",
+    "ك",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "ركب",
+      "rkəb"
+     ],
+     "hij": [
+      "ركب",
+      "rkəb"
+     ],
+     "zij": [
+      "ركبات",
+      "rəkbat"
+     ],
+     "zij_mv": [
+      "ركبو",
+      "rəkbu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "ركب",
+      "rkəb"
+     ],
+     "jij_v": [
+      "ركبي",
+      "rəkbi"
+     ],
+     "mv": [
+      "ركبو",
+      "rəkbu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gles",
+   "ar": "گلس",
+   "tr": "gləs",
+   "nl": "zitten, gaan zitten",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ج",
+    "ل",
+    "س"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "گلس",
+      "gləs"
+     ],
+     "hij": [
+      "گلس",
+      "gləs"
+     ],
+     "zij": [
+      "گلسات",
+      "gəlsat"
+     ],
+     "zij_mv": [
+      "گلسو",
+      "gəlsu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "گلس",
+      "gləs"
+     ],
+     "jij_v": [
+      "گلسي",
+      "gəlsi"
+     ],
+     "mv": [
+      "گلسو",
+      "gəlsu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "weqef",
+   "ar": "وقف",
+   "tr": "wqəf",
+   "nl": "stoppen, gaan staan",
+   "groep": "Regelmatig",
+   "wortel": [
+    "و",
+    "ق",
+    "ف"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "وقف",
+      "wqəf"
+     ],
+     "hij": [
+      "وقف",
+      "wqəf"
+     ],
+     "zij": [
+      "وقفات",
+      "wəqfat"
+     ],
+     "zij_mv": [
+      "وقفو",
+      "wəqfu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "وقف",
+      "wqəf"
+     ],
+     "jij_v": [
+      "وقفي",
+      "wəqfi"
+     ],
+     "mv": [
+      "وقفو",
+      "wəqfu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "qder",
+   "ar": "قدر",
+   "tr": "qdər",
+   "nl": "kunnen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ق",
+    "د",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "قدر",
+      "qdər"
+     ],
+     "hij": [
+      "قدر",
+      "qdər"
+     ],
+     "zij": [
+      "قدرات",
+      "qədrat"
+     ],
+     "zij_mv": [
+      "قدرو",
+      "qədru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "قدر",
+      "qdər"
+     ],
+     "jij_v": [
+      "قدري",
+      "qədri"
+     ],
+     "mv": [
+      "قدرو",
+      "qədru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dkhel",
+   "ar": "دخل",
+   "tr": "dxəl",
+   "nl": "binnenkomen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "د",
+    "خ",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "دخل",
+      "dxəl"
+     ],
+     "hij": [
+      "دخل",
+      "dxəl"
+     ],
+     "zij": [
+      "دخلات",
+      "dəxlat"
+     ],
+     "zij_mv": [
+      "دخلو",
+      "dəxlu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "دخل",
+      "dxəl"
+     ],
+     "jij_v": [
+      "دخلي",
+      "dəxli"
+     ],
+     "mv": [
+      "دخلو",
+      "dəxlu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "safer",
+   "ar": "سافر",
+   "tr": "sāfər",
+   "nl": "reizen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "س",
+    "ف",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "سافر",
+      "sāfər"
+     ],
+     "hij": [
+      "سافر",
+      "sāfər"
+     ],
+     "zij": [
+      "سافرات",
+      "sāfrat"
+     ],
+     "zij_mv": [
+      "سافرو",
+      "sāfru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "سافر",
+      "sāfər"
+     ],
+     "jij_v": [
+      "سافري",
+      "sāfri"
+     ],
+     "mv": [
+      "سافرو",
+      "sāfru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tferrej",
+   "ar": "تفرج",
+   "tr": "tfərrəj",
+   "nl": "kijken (tv, film)",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ف",
+    "ر",
+    "ج"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "تفرج",
+      "tfərrəj"
+     ],
+     "hij": [
+      "تفرج",
+      "tfərrəj"
+     ],
+     "zij": [
+      "تفرجات",
+      "tfərrjat"
+     ],
+     "zij_mv": [
+      "تفرجو",
+      "tfərrju"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "تفرج",
+      "tfərrəj"
+     ],
+     "jij_v": [
+      "تفرجي",
+      "tfərrji"
+     ],
+     "mv": [
+      "تفرجو",
+      "tfərrju"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sewwel",
+   "ar": "سول",
+   "tr": "səwwəl",
+   "nl": "vragen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "س",
+    "و",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "سول",
+      "səwwəl"
+     ],
+     "hij": [
+      "سول",
+      "səwwəl"
+     ],
+     "zij": [
+      "سولات",
+      "səwwlat"
+     ],
+     "zij_mv": [
+      "سولو",
+      "səwwlu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "سول",
+      "səwwəl"
+     ],
+     "jij_v": [
+      "سولي",
+      "səwwli"
+     ],
+     "mv": [
+      "سولو",
+      "səwwlu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sedd",
+   "ar": "سد",
+   "tr": "sədd",
+   "nl": "dichtdoen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "س",
+    "د",
+    "د"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "سدي",
+      "səddi"
+     ],
+     "hij": [
+      "سد",
+      "sədd"
+     ],
+     "zij": [
+      "سدات",
+      "səddat"
+     ],
+     "zij_mv": [
+      "سدو",
+      "səddu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "سد",
+      "sədd"
+     ],
+     "jij_v": [
+      "سدي",
+      "səddi"
+     ],
+     "mv": [
+      "سدو",
+      "səddu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tlee",
+   "ar": "طلع",
+   "tr": "ṭləʿ",
+   "nl": "omhooggaan, instappen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ط",
+    "ل",
+    "ع"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "طلع",
+      "ṭləʿ"
+     ],
+     "hij": [
+      "طلع",
+      "ṭləʿ"
+     ],
+     "zij": [
+      "طلعات",
+      "ṭəlʿat"
+     ],
+     "zij_mv": [
+      "طلعو",
+      "ṭəlʿu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "طلع",
+      "ṭləʿ"
+     ],
+     "jij_v": [
+      "طلعي",
+      "ṭəlʿi"
+     ],
+     "mv": [
+      "طلعو",
+      "ṭəlʿu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nzel",
+   "ar": "نزل",
+   "tr": "nzəl",
+   "nl": "omlaaggaan, uitstappen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ن",
+    "ز",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "نزل",
+      "nzəl"
+     ],
+     "hij": [
+      "نزل",
+      "nzəl"
+     ],
+     "zij": [
+      "نزلات",
+      "nəzlat"
+     ],
+     "zij_mv": [
+      "نزلو",
+      "nəzlu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "نزل",
+      "nzəl"
+     ],
+     "jij_v": [
+      "نزلي",
+      "nəzli"
+     ],
+     "mv": [
+      "نزلو",
+      "nəzlu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "lbes",
+   "ar": "لبس",
+   "tr": "lbəs",
+   "nl": "aantrekken, dragen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ل",
+    "ب",
+    "س"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "لبس",
+      "lbəs"
+     ],
+     "hij": [
+      "لبس",
+      "lbəs"
+     ],
+     "zij": [
+      "لبسات",
+      "ləbsat"
+     ],
+     "zij_mv": [
+      "لبسو",
+      "ləbsu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "لبس",
+      "lbəs"
+     ],
+     "jij_v": [
+      "لبسي",
+      "ləbsi"
+     ],
+     "mv": [
+      "لبسو",
+      "ləbsu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hbes",
+   "ar": "حبس",
+   "tr": "ḥbəs",
+   "nl": "stoppen, ophouden",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ح",
+    "ب",
+    "س"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "حبس",
+      "ḥbəs"
+     ],
+     "hij": [
+      "حبس",
+      "ḥbəs"
+     ],
+     "zij": [
+      "حبسات",
+      "ḥəbsat"
+     ],
+     "zij_mv": [
+      "حبسو",
+      "ḥəbsu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "حبس",
+      "ḥbəs"
+     ],
+     "jij_v": [
+      "حبسي",
+      "ḥəbsi"
+     ],
+     "mv": [
+      "حبسو",
+      "ḥəbsu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "jaweb",
+   "ar": "جاوب",
+   "tr": "jāwəb",
+   "nl": "antwoorden",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ج",
+    "و",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "جاوب",
+      "jāwəb"
+     ],
+     "hij": [
+      "جاوب",
+      "jāwəb"
+     ],
+     "zij": [
+      "جاوبات",
+      "jāwbat"
+     ],
+     "zij_mv": [
+      "جاوبو",
+      "jāwbu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "جاوب",
+      "jāwəb"
+     ],
+     "jij_v": [
+      "جاوبي",
+      "jāwbi"
+     ],
+     "mv": [
+      "جاوبو",
+      "jāwbu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sift",
+   "ar": "صيفط",
+   "tr": "ṣīfəṭ",
+   "nl": "sturen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ص",
+    "ف",
+    "ط"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "صيفط",
+      "ṣīfəṭ"
+     ],
+     "hij": [
+      "صيفط",
+      "ṣīfəṭ"
+     ],
+     "zij": [
+      "صيفطات",
+      "ṣīfṭat"
+     ],
+     "zij_mv": [
+      "صيفطو",
+      "ṣīfṭu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "صيفط",
+      "ṣīfəṭ"
+     ],
+     "jij_v": [
+      "صيفطي",
+      "ṣīfṭi"
+     ],
+     "mv": [
+      "صيفطو",
+      "ṣīfṭu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "jerreb",
+   "ar": "جرب",
+   "tr": "jərrəb",
+   "nl": "proberen, passen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ج",
+    "ر",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "جرب",
+      "jərrəb"
+     ],
+     "hij": [
+      "جرب",
+      "jərrəb"
+     ],
+     "zij": [
+      "جربات",
+      "jərrbat"
+     ],
+     "zij_mv": [
+      "جربو",
+      "jərrbu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "جرب",
+      "jərrəb"
+     ],
+     "jij_v": [
+      "جربي",
+      "jərrbi"
+     ],
+     "mv": [
+      "جربو",
+      "jərrbu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "beddel",
+   "ar": "بدل",
+   "tr": "bəddəl",
+   "nl": "veranderen, wisselen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ب",
+    "د",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "بدل",
+      "bəddəl"
+     ],
+     "hij": [
+      "بدل",
+      "bəddəl"
+     ],
+     "zij": [
+      "بدلات",
+      "bəddlat"
+     ],
+     "zij_mv": [
+      "بدلو",
+      "bəddlu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "بدل",
+      "bəddəl"
+     ],
+     "jij_v": [
+      "بدلي",
+      "bəddli"
+     ],
+     "mv": [
+      "بدلو",
+      "bəddlu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "teellem",
+   "ar": "تعلم",
+   "tr": "tʿəlləm",
+   "nl": "leren",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ع",
+    "ل",
+    "م"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "تعلم",
+      "tʿəlləm"
+     ],
+     "hij": [
+      "تعلم",
+      "tʿəlləm"
+     ],
+     "zij": [
+      "تعلمات",
+      "tʿəllmat"
+     ],
+     "zij_mv": [
+      "تعلمو",
+      "tʿəllmu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "تعلم",
+      "tʿəlləm"
+     ],
+     "jij_v": [
+      "تعلمي",
+      "tʿəllmi"
+     ],
+     "mv": [
+      "تعلمو",
+      "tʿəllmu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "eeyyet",
+   "ar": "عيط",
+   "tr": "ʿəyyəṭ",
+   "nl": "bellen, roepen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ع",
+    "ي",
+    "ط"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "عيط",
+      "ʿəyyəṭ"
+     ],
+     "hij": [
+      "عيط",
+      "ʿəyyəṭ"
+     ],
+     "zij": [
+      "عيطات",
+      "ʿəyyṭat"
+     ],
+     "zij_mv": [
+      "عيطو",
+      "ʿəyyṭu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "عيط",
+      "ʿəyyəṭ"
+     ],
+     "jij_v": [
+      "عيطي",
+      "ʿəyyṭi"
+     ],
+     "mv": [
+      "عيطو",
+      "ʿəyyṭu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hess",
+   "ar": "حس",
+   "tr": "ḥəss",
+   "nl": "voelen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ح",
+    "س",
+    "س"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "حسي",
+      "ḥəssi"
+     ],
+     "hij": [
+      "حس",
+      "ḥəss"
+     ],
+     "zij": [
+      "حسات",
+      "ḥəssat"
+     ],
+     "zij_mv": [
+      "حسو",
+      "ḥəssu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "حس",
+      "ḥəss"
+     ],
+     "jij_v": [
+      "حسي",
+      "ḥəssi"
+     ],
+     "mv": [
+      "حسو",
+      "ḥəssu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hka",
+   "ar": "حكا",
+   "tr": "ḥka",
+   "nl": "vertellen",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ح",
+    "ك",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "حكي",
+      "ḥki"
+     ],
+     "hij": [
+      "حكا",
+      "ḥka"
+     ],
+     "zij": [
+      "حكات",
+      "ḥkāt"
+     ],
+     "zij_mv": [
+      "حكاو",
+      "ḥkāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "حكي",
+      "ḥki"
+     ],
+     "jij_v": [
+      "حكي",
+      "ḥki"
+     ],
+     "mv": [
+      "حكيو",
+      "ḥkiw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "khella",
+   "ar": "خلى",
+   "tr": "xəlla",
+   "nl": "laten, achterlaten",
+   "groep": "Op een klinker",
+   "wortel": [
+    "خ",
+    "ل",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "خلي",
+      "xəlli"
+     ],
+     "hij": [
+      "خلى",
+      "xəlla"
+     ],
+     "zij": [
+      "خلات",
+      "xəllāt"
+     ],
+     "zij_mv": [
+      "خلاو",
+      "xəllāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "خلي",
+      "xəlli"
+     ],
+     "jij_v": [
+      "خلي",
+      "xəlli"
+     ],
+     "mv": [
+      "خليو",
+      "xəlliw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "werra",
+   "ar": "ورى",
+   "tr": "wərra",
+   "nl": "laten zien",
+   "groep": "Op een klinker",
+   "wortel": [
+    "و",
+    "ر",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "وري",
+      "wərri"
+     ],
+     "hij": [
+      "ورى",
+      "wərra"
+     ],
+     "zij": [
+      "ورات",
+      "wərrāt"
+     ],
+     "zij_mv": [
+      "وراو",
+      "wərrāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "وري",
+      "wərri"
+     ],
+     "jij_v": [
+      "وري",
+      "wərri"
+     ],
+     "mv": [
+      "وريو",
+      "wərriw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "wella",
+   "ar": "ولى",
+   "tr": "wəlla",
+   "nl": "worden",
+   "groep": "Op een klinker",
+   "wortel": [
+    "و",
+    "ل",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "ولي",
+      "wəlli"
+     ],
+     "hij": [
+      "ولى",
+      "wəlla"
+     ],
+     "zij": [
+      "ولات",
+      "wəllāt"
+     ],
+     "zij_mv": [
+      "ولاو",
+      "wəllāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "ولي",
+      "wəlli"
+     ],
+     "jij_v": [
+      "ولي",
+      "wəlli"
+     ],
+     "mv": [
+      "وليو",
+      "wəlliw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bae",
+   "ar": "باع",
+   "tr": "bāʿ",
+   "nl": "verkopen",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ب",
+    "ي",
+    "ع"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "بع",
+      "bəʿ"
+     ],
+     "hij": [
+      "باع",
+      "bāʿ"
+     ],
+     "zij": [
+      "باعت",
+      "bāʿət"
+     ],
+     "zij_mv": [
+      "باعو",
+      "bāʿu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "بيع",
+      "bīʿ"
+     ],
+     "jij_v": [
+      "بيعي",
+      "bīʿi"
+     ],
+     "mv": [
+      "بيعو",
+      "bīʿu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "daz",
+   "ar": "داز",
+   "tr": "dāz",
+   "nl": "langskomen, voorbijgaan",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "د",
+    "و",
+    "ز"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "دز",
+      "dəz"
+     ],
+     "hij": [
+      "داز",
+      "dāz"
+     ],
+     "zij": [
+      "دازت",
+      "dāzət"
+     ],
+     "zij_mv": [
+      "دازو",
+      "dāzu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "دوز",
+      "dūz"
+     ],
+     "jij_v": [
+      "دوزي",
+      "dūzi"
+     ],
+     "mv": [
+      "دوزو",
+      "dūzu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hett",
+   "ar": "حط",
+   "tr": "ḥəṭṭ",
+   "nl": "neerleggen, neerzetten",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ح",
+    "ط",
+    "ط"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "حطي",
+      "ḥəṭṭi"
+     ],
+     "hij": [
+      "حط",
+      "ḥəṭṭ"
+     ],
+     "zij": [
+      "حطات",
+      "ḥəṭṭat"
+     ],
+     "zij_mv": [
+      "حطو",
+      "ḥəṭṭu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "حط",
+      "ḥəṭṭ"
+     ],
+     "jij_v": [
+      "حطي",
+      "ḥəṭṭi"
+     ],
+     "mv": [
+      "حطو",
+      "ḥəṭṭu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "redd",
+   "ar": "رد",
+   "tr": "rədd",
+   "nl": "teruggeven",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ر",
+    "د",
+    "د"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "ردي",
+      "rəddi"
+     ],
+     "hij": [
+      "رد",
+      "rədd"
+     ],
+     "zij": [
+      "ردات",
+      "rəddat"
+     ],
+     "zij_mv": [
+      "ردو",
+      "rəddu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "رد",
+      "rədd"
+     ],
+     "jij_v": [
+      "ردي",
+      "rəddi"
+     ],
+     "mv": [
+      "ردو",
+      "rəddu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "qettee",
+   "ar": "قطع",
+   "tr": "qəṭṭəʿ",
+   "nl": "snijden",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ق",
+    "ط",
+    "ع"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "قطع",
+      "qəṭṭəʿ"
+     ],
+     "hij": [
+      "قطع",
+      "qəṭṭəʿ"
+     ],
+     "zij": [
+      "قطعات",
+      "qəṭṭʿat"
+     ],
+     "zij_mv": [
+      "قطعو",
+      "qəṭṭʿu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "قطع",
+      "qəṭṭəʿ"
+     ],
+     "jij_v": [
+      "قطعي",
+      "qəṭṭʿi"
+     ],
+     "mv": [
+      "قطعو",
+      "qəṭṭʿu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "khellet",
+   "ar": "خلط",
+   "tr": "xəlləṭ",
+   "nl": "mengen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "خ",
+    "ل",
+    "ط"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "خلط",
+      "xəlləṭ"
+     ],
+     "hij": [
+      "خلط",
+      "xəlləṭ"
+     ],
+     "zij": [
+      "خلطات",
+      "xəllṭat"
+     ],
+     "zij_mv": [
+      "خلطو",
+      "xəllṭu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "خلط",
+      "xəlləṭ"
+     ],
+     "jij_v": [
+      "خلطي",
+      "xəllṭi"
+     ],
+     "mv": [
+      "خلطو",
+      "xəllṭu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kherrej",
+   "ar": "خرج",
+   "tr": "xərrəj",
+   "nl": "naar buiten brengen, eruit halen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "خ",
+    "ر",
+    "ج"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "خرج",
+      "xərrəj"
+     ],
+     "hij": [
+      "خرج",
+      "xərrəj"
+     ],
+     "zij": [
+      "خرجات",
+      "xərrjat"
+     ],
+     "zij_mv": [
+      "خرجو",
+      "xərrju"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "خرج",
+      "xərrəj"
+     ],
+     "jij_v": [
+      "خرجي",
+      "xərrji"
+     ],
+     "mv": [
+      "خرجو",
+      "xərrju"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dekhkhel",
+   "ar": "دخل",
+   "tr": "dəxxəl",
+   "nl": "naar binnen brengen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "د",
+    "خ",
+    "ل"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "دخل",
+      "dəxxəl"
+     ],
+     "hij": [
+      "دخل",
+      "dəxxəl"
+     ],
+     "zij": [
+      "دخلات",
+      "dəxxlat"
+     ],
+     "zij_mv": [
+      "دخلو",
+      "dəxxlu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "دخل",
+      "dəxxəl"
+     ],
+     "jij_v": [
+      "دخلي",
+      "dəxxli"
+     ],
+     "mv": [
+      "دخلو",
+      "dəxxlu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fiyeq",
+   "ar": "فيق",
+   "tr": "fiyyəq",
+   "nl": "wakker maken",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ف",
+    "ي",
+    "ق"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "فيق",
+      "fiyyəq"
+     ],
+     "hij": [
+      "فيق",
+      "fiyyəq"
+     ],
+     "zij": [
+      "فيقات",
+      "fiyyqat"
+     ],
+     "zij_mv": [
+      "فيقو",
+      "fiyyqu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "فيق",
+      "fiyyəq"
+     ],
+     "jij_v": [
+      "فيقي",
+      "fiyyqi"
+     ],
+     "mv": [
+      "فيقو",
+      "fiyyqu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "qerra",
+   "ar": "قرى",
+   "tr": "qərra",
+   "nl": "lesgeven",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ق",
+    "ر",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "قري",
+      "qərri"
+     ],
+     "hij": [
+      "قرى",
+      "qərra"
+     ],
+     "zij": [
+      "قرات",
+      "qərrāt"
+     ],
+     "zij_mv": [
+      "قراو",
+      "qərrāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "قري",
+      "qərri"
+     ],
+     "jij_v": [
+      "قري",
+      "qərri"
+     ],
+     "mv": [
+      "قريو",
+      "qərriw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "neqqa",
+   "ar": "نقى",
+   "tr": "nəqqa",
+   "nl": "schoonmaken",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ن",
+    "ق",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "نقي",
+      "nəqqi"
+     ],
+     "hij": [
+      "نقى",
+      "nəqqa"
+     ],
+     "zij": [
+      "نقات",
+      "nəqqāt"
+     ],
+     "zij_mv": [
+      "نقاو",
+      "nəqqāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "نقي",
+      "nəqqi"
+     ],
+     "jij_v": [
+      "نقي",
+      "nəqqi"
+     ],
+     "mv": [
+      "نقيو",
+      "nəqqiw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kra",
+   "ar": "كرا",
+   "tr": "kra",
+   "nl": "huren, verhuren",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ك",
+    "ر",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "كري",
+      "kri"
+     ],
+     "hij": [
+      "كرا",
+      "kra"
+     ],
+     "zij": [
+      "كرات",
+      "krāt"
+     ],
+     "zij_mv": [
+      "كراو",
+      "krāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "كري",
+      "kri"
+     ],
+     "jij_v": [
+      "كري",
+      "kri"
+     ],
+     "mv": [
+      "كريو",
+      "kriw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bka",
+   "ar": "بكا",
+   "tr": "bka",
+   "nl": "huilen",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ب",
+    "ك",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "بكي",
+      "bki"
+     ],
+     "hij": [
+      "بكا",
+      "bka"
+     ],
+     "zij": [
+      "بكات",
+      "bkāt"
+     ],
+     "zij_mv": [
+      "بكاو",
+      "bkāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "بكي",
+      "bki"
+     ],
+     "jij_v": [
+      "بكي",
+      "bki"
+     ],
+     "mv": [
+      "بكيو",
+      "bkiw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "jra",
+   "ar": "جرا",
+   "tr": "jra",
+   "nl": "rennen",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ج",
+    "ر",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "جري",
+      "jri"
+     ],
+     "hij": [
+      "جرا",
+      "jra"
+     ],
+     "zij": [
+      "جرات",
+      "jrāt"
+     ],
+     "zij_mv": [
+      "جراو",
+      "jrāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "جري",
+      "jri"
+     ],
+     "jij_v": [
+      "جري",
+      "jri"
+     ],
+     "mv": [
+      "جريو",
+      "jriw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sala",
+   "ar": "سالا",
+   "tr": "sāla",
+   "nl": "klaar zijn, afronden",
+   "groep": "Op een klinker",
+   "wortel": [
+    "س",
+    "ل",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "سالي",
+      "sāli"
+     ],
+     "hij": [
+      "سالا",
+      "sāla"
+     ],
+     "zij": [
+      "سالات",
+      "sālāt"
+     ],
+     "zij_mv": [
+      "سالاو",
+      "sālāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "سالي",
+      "sāli"
+     ],
+     "jij_v": [
+      "سالي",
+      "sāli"
+     ],
+     "mv": [
+      "ساليو",
+      "sāliw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tfahem",
+   "ar": "تفاهم",
+   "tr": "tfāhəm",
+   "nl": "het eens worden, met elkaar opschieten",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ف",
+    "ه",
+    "م"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "تفاهم",
+      "tfāhəm"
+     ],
+     "hij": [
+      "تفاهم",
+      "tfāhəm"
+     ],
+     "zij": [
+      "تفاهمات",
+      "tfāhmat"
+     ],
+     "zij_mv": [
+      "تفاهمو",
+      "tfāhmu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "تفاهم",
+      "tfāhəm"
+     ],
+     "jij_v": [
+      "تفاهمي",
+      "tfāhmi"
+     ],
+     "mv": [
+      "تفاهمو",
+      "tfāhmu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tkhasem",
+   "ar": "تخاصم",
+   "tr": "txāṣəm",
+   "nl": "ruziemaken",
+   "groep": "Regelmatig",
+   "wortel": [
+    "خ",
+    "ص",
+    "م"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "تخاصم",
+      "txāṣəm"
+     ],
+     "hij": [
+      "تخاصم",
+      "txāṣəm"
+     ],
+     "zij": [
+      "تخاصمات",
+      "txāṣmat"
+     ],
+     "zij_mv": [
+      "تخاصمو",
+      "txāṣmu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "تخاصم",
+      "txāṣəm"
+     ],
+     "jij_v": [
+      "تخاصمي",
+      "txāṣmi"
+     ],
+     "mv": [
+      "تخاصمو",
+      "txāṣmu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "therres",
+   "ar": "تهرس",
+   "tr": "thərrəs",
+   "nl": "breken, stukgaan",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ه",
+    "ر",
+    "س"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "تهرس",
+      "thərrəs"
+     ],
+     "hij": [
+      "تهرس",
+      "thərrəs"
+     ],
+     "zij": [
+      "تهرسات",
+      "thərrsat"
+     ],
+     "zij_mv": [
+      "تهرسو",
+      "thərrsu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "تهرس",
+      "thərrəs"
+     ],
+     "jij_v": [
+      "تهرسي",
+      "thərrsi"
+     ],
+     "mv": [
+      "تهرسو",
+      "thərrsu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sebbegh",
+   "ar": "صبغ",
+   "tr": "ṣəbbəġ",
+   "nl": "verven",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ص",
+    "ب",
+    "غ"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "صبغ",
+      "ṣəbbəġ"
+     ],
+     "hij": [
+      "صبغ",
+      "ṣəbbəġ"
+     ],
+     "zij": [
+      "صبغات",
+      "ṣəbbġat"
+     ],
+     "zij_mv": [
+      "صبغو",
+      "ṣəbbġu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "صبغ",
+      "ṣəbbəġ"
+     ],
+     "jij_v": [
+      "صبغي",
+      "ṣəbbġi"
+     ],
+     "mv": [
+      "صبغو",
+      "ṣəbbġu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "denn",
+   "ar": "ضن",
+   "tr": "ḍənn",
+   "nl": "denken, vermoeden",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ظ",
+    "ن",
+    "ن"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "ضني",
+      "ḍənni"
+     ],
+     "hij": [
+      "ضن",
+      "ḍənn"
+     ],
+     "zij": [
+      "ضنات",
+      "ḍənnat"
+     ],
+     "zij_mv": [
+      "ضنو",
+      "ḍənnu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "ضن",
+      "ḍənn"
+     ],
+     "jij_v": [
+      "ضني",
+      "ḍənni"
+     ],
+     "mv": [
+      "ضنو",
+      "ḍənnu"
+     ]
+    }
+   },
+   "notitie": "Ook gespeld als «ظن»."
+  },
+  {
+   "id": "ban",
+   "ar": "بان",
+   "tr": "bān",
+   "nl": "lijken, zichtbaar zijn",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ب",
+    "ي",
+    "ن"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "بن",
+      "bən"
+     ],
+     "hij": [
+      "بان",
+      "bān"
+     ],
+     "zij": [
+      "بانت",
+      "bānət"
+     ],
+     "zij_mv": [
+      "بانو",
+      "bānu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "بان",
+      "bān"
+     ],
+     "jij_v": [
+      "باني",
+      "bāni"
+     ],
+     "mv": [
+      "بانو",
+      "bānu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fekker",
+   "ar": "فكر",
+   "tr": "fəkkər",
+   "nl": "nadenken",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ف",
+    "ك",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "فكر",
+      "fəkkər"
+     ],
+     "hij": [
+      "فكر",
+      "fəkkər"
+     ],
+     "zij": [
+      "فكرات",
+      "fəkkrat"
+     ],
+     "zij_mv": [
+      "فكرو",
+      "fəkkru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "فكر",
+      "fəkkər"
+     ],
+     "jij_v": [
+      "فكري",
+      "fəkkri"
+     ],
+     "mv": [
+      "فكرو",
+      "fəkkru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nseh",
+   "ar": "نصح",
+   "tr": "nṣəḥ",
+   "nl": "aanraden, advies geven",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ن",
+    "ص",
+    "ح"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "نصح",
+      "nṣəḥ"
+     ],
+     "hij": [
+      "نصح",
+      "nṣəḥ"
+     ],
+     "zij": [
+      "نصحات",
+      "nəṣḥat"
+     ],
+     "zij_mv": [
+      "نصحو",
+      "nəṣḥu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "نصح",
+      "nṣəḥ"
+     ],
+     "jij_v": [
+      "نصحي",
+      "nəṣḥi"
+     ],
+     "mv": [
+      "نصحو",
+      "nəṣḥu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "khtar",
+   "ar": "ختار",
+   "tr": "xtār",
+   "nl": "kiezen",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "خ",
+    "ي",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "ختر",
+      "xtər"
+     ],
+     "hij": [
+      "ختار",
+      "xtār"
+     ],
+     "zij": [
+      "ختارت",
+      "xtārət"
+     ],
+     "zij_mv": [
+      "ختارو",
+      "xtāru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "ختار",
+      "xtār"
+     ],
+     "jij_v": [
+      "ختاري",
+      "xtāri"
+     ],
+     "mv": [
+      "ختارو",
+      "xtāru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "eemmer",
+   "ar": "عمر",
+   "tr": "ʿəmmər",
+   "nl": "vullen, invullen",
+   "groep": "Verdubbeld",
+   "wortel": [
+    "ع",
+    "م",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "عمر",
+      "ʿəmmər"
+     ],
+     "hij": [
+      "عمر",
+      "ʿəmmər"
+     ],
+     "zij": [
+      "عمرات",
+      "ʿəmmrat"
+     ],
+     "zij_mv": [
+      "عمرو",
+      "ʿəmmru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "عمر",
+      "ʿəmmər"
+     ],
+     "jij_v": [
+      "عمري",
+      "ʿəmmri"
+     ],
+     "mv": [
+      "عمرو",
+      "ʿəmmru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "wafeq",
+   "ar": "وافق",
+   "tr": "wāfəq",
+   "nl": "akkoord gaan",
+   "groep": "Regelmatig",
+   "wortel": [
+    "و",
+    "ف",
+    "ق"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "وافق",
+      "wāfəq"
+     ],
+     "hij": [
+      "وافق",
+      "wāfəq"
+     ],
+     "zij": [
+      "وافقات",
+      "wāfqat"
+     ],
+     "zij_mv": [
+      "وافقو",
+      "wāfqu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "وافق",
+      "wāfəq"
+     ],
+     "jij_v": [
+      "وافقي",
+      "wāfqi"
+     ],
+     "mv": [
+      "وافقو",
+      "wāfqu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nqes",
+   "ar": "نقص",
+   "tr": "nqəṣ",
+   "nl": "verminderen, minderen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ن",
+    "ق",
+    "ص"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "نقص",
+      "nqəṣ"
+     ],
+     "hij": [
+      "نقص",
+      "nqəṣ"
+     ],
+     "zij": [
+      "نقصات",
+      "nəqṣat"
+     ],
+     "zij_mv": [
+      "نقصو",
+      "nəqṣu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "نقص",
+      "nqəṣ"
+     ],
+     "jij_v": [
+      "نقصي",
+      "nəqṣi"
+     ],
+     "mv": [
+      "نقصو",
+      "nəqṣu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sam",
+   "ar": "صام",
+   "tr": "ṣām",
+   "nl": "vasten",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ص",
+    "و",
+    "م"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "صم",
+      "ṣəm"
+     ],
+     "hij": [
+      "صام",
+      "ṣām"
+     ],
+     "zij": [
+      "صامت",
+      "ṣāmət"
+     ],
+     "zij_mv": [
+      "صامو",
+      "ṣāmu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "صوم",
+      "ṣūm"
+     ],
+     "jij_v": [
+      "صومي",
+      "ṣūmi"
+     ],
+     "mv": [
+      "صومو",
+      "ṣūmu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sella",
+   "ar": "صلى",
+   "tr": "ṣəlla",
+   "nl": "bidden",
+   "groep": "Op een klinker",
+   "wortel": [
+    "ص",
+    "ل",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "صلي",
+      "ṣəlli"
+     ],
+     "hij": [
+      "صلى",
+      "ṣəlla"
+     ],
+     "zij": [
+      "صلات",
+      "ṣəllāt"
+     ],
+     "zij_mv": [
+      "صلاو",
+      "ṣəllāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "صلي",
+      "ṣəlli"
+     ],
+     "jij_v": [
+      "صلي",
+      "ṣəlli"
+     ],
+     "mv": [
+      "صليو",
+      "ṣəlliw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "shteh",
+   "ar": "شطح",
+   "tr": "šṭəḥ",
+   "nl": "dansen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ش",
+    "ط",
+    "ح"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "شطح",
+      "šṭəḥ"
+     ],
+     "hij": [
+      "شطح",
+      "šṭəḥ"
+     ],
+     "zij": [
+      "شطحات",
+      "šəṭḥat"
+     ],
+     "zij_mv": [
+      "شطحو",
+      "šəṭḥu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "شطح",
+      "šṭəḥ"
+     ],
+     "jij_v": [
+      "شطحي",
+      "šəṭḥi"
+     ],
+     "mv": [
+      "شطحو",
+      "šəṭḥu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ghenna",
+   "ar": "غنى",
+   "tr": "ġənna",
+   "nl": "zingen",
+   "groep": "Op een klinker",
+   "wortel": [
+    "غ",
+    "ن",
+    "ي"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "غني",
+      "ġənni"
+     ],
+     "hij": [
+      "غنى",
+      "ġənna"
+     ],
+     "zij": [
+      "غنات",
+      "ġənnāt"
+     ],
+     "zij_mv": [
+      "غناو",
+      "ġənnāw"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "غني",
+      "ġənni"
+     ],
+     "jij_v": [
+      "غني",
+      "ġənni"
+     ],
+     "mv": [
+      "غنيو",
+      "ġənniw"
+     ]
+    }
+   }
+  },
+  {
+   "id": "rbeh",
+   "ar": "ربح",
+   "tr": "rbəḥ",
+   "nl": "winnen, verdienen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ر",
+    "ب",
+    "ح"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "ربح",
+      "rbəḥ"
+     ],
+     "hij": [
+      "ربح",
+      "rbəḥ"
+     ],
+     "zij": [
+      "ربحات",
+      "rəbḥat"
+     ],
+     "zij_mv": [
+      "ربحو",
+      "rəbḥu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "ربح",
+      "rbəḥ"
+     ],
+     "jij_v": [
+      "ربحي",
+      "rəbḥi"
+     ],
+     "mv": [
+      "ربحو",
+      "rəbḥu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "khser",
+   "ar": "خسر",
+   "tr": "xsər",
+   "nl": "verliezen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "خ",
+    "س",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "خسر",
+      "xsər"
+     ],
+     "hij": [
+      "خسر",
+      "xsər"
+     ],
+     "zij": [
+      "خسرات",
+      "xəsrat"
+     ],
+     "zij_mv": [
+      "خسرو",
+      "xəsru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "خسر",
+      "xsər"
+     ],
+     "jij_v": [
+      "خسري",
+      "xəsri"
+     ],
+     "mv": [
+      "خسرو",
+      "xəsru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "am",
+   "ar": "عام",
+   "tr": "ʿām",
+   "nl": "zwemmen",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ع",
+    "و",
+    "م"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "عم",
+      "ʿəm"
+     ],
+     "hij": [
+      "عام",
+      "ʿām"
+     ],
+     "zij": [
+      "عامت",
+      "ʿāmət"
+     ],
+     "zij_mv": [
+      "عامو",
+      "ʿāmu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "عوم",
+      "ʿūm"
+     ],
+     "jij_v": [
+      "عومي",
+      "ʿūmi"
+     ],
+     "mv": [
+      "عومو",
+      "ʿūmu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hajer",
+   "ar": "هاجر",
+   "tr": "hājər",
+   "nl": "emigreren",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ه",
+    "ج",
+    "ر"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "هاجر",
+      "hājər"
+     ],
+     "hij": [
+      "هاجر",
+      "hājər"
+     ],
+     "zij": [
+      "هاجرات",
+      "hājrat"
+     ],
+     "zij_mv": [
+      "هاجرو",
+      "hājru"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "هاجر",
+      "hājər"
+     ],
+     "jij_v": [
+      "هاجري",
+      "hājri"
+     ],
+     "mv": [
+      "هاجرو",
+      "hājru"
+     ]
+    }
+   }
+  },
+  {
+   "id": "sameh",
+   "ar": "سامح",
+   "tr": "sāməḥ",
+   "nl": "vergeven",
+   "groep": "Regelmatig",
+   "wortel": [
+    "س",
+    "م",
+    "ح"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "سامح",
+      "sāməḥ"
+     ],
+     "hij": [
+      "سامح",
+      "sāməḥ"
+     ],
+     "zij": [
+      "سامحات",
+      "sāmḥat"
+     ],
+     "zij_mv": [
+      "سامحو",
+      "sāmḥu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "سامح",
+      "sāməḥ"
+     ],
+     "jij_v": [
+      "سامحي",
+      "sāmḥi"
+     ],
+     "mv": [
+      "سامحو",
+      "sāmḥu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "hafed",
+   "ar": "حافظ",
+   "tr": "ḥāfəḍ",
+   "nl": "beschermen, bewaren",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ح",
+    "ف",
+    "ظ"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "حافظ",
+      "ḥāfəḍ"
+     ],
+     "hij": [
+      "حافظ",
+      "ḥāfəḍ"
+     ],
+     "zij": [
+      "حافظات",
+      "ḥāfḍat"
+     ],
+     "zij_mv": [
+      "حافظو",
+      "ḥāfḍu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "حافظ",
+      "ḥāfəḍ"
+     ],
+     "jij_v": [
+      "حافظي",
+      "ḥāfḍi"
+     ],
+     "mv": [
+      "حافظو",
+      "ḥāfḍu"
+     ]
+    }
+   },
+   "notitie": "Met «على»: «كانحافظ على»."
+  },
+  {
+   "id": "hreb",
+   "ar": "هرب",
+   "tr": "hrəb",
+   "nl": "vluchten, weglopen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ه",
+    "ر",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "هرب",
+      "hrəb"
+     ],
+     "hij": [
+      "هرب",
+      "hrəb"
+     ],
+     "zij": [
+      "هربات",
+      "hərbat"
+     ],
+     "zij_mv": [
+      "هربو",
+      "hərbu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "هرب",
+      "hrəb"
+     ],
+     "jij_v": [
+      "هربي",
+      "hərbi"
+     ],
+     "mv": [
+      "هربو",
+      "hərbu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "kdeb",
+   "ar": "كدب",
+   "tr": "kdəb",
+   "nl": "liegen",
+   "groep": "Regelmatig",
+   "wortel": [
+    "ك",
+    "د",
+    "ب"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "كدب",
+      "kdəb"
+     ],
+     "hij": [
+      "كدب",
+      "kdəb"
+     ],
+     "zij": [
+      "كدبات",
+      "kədbat"
+     ],
+     "zij_mv": [
+      "كدبو",
+      "kədbu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "كدب",
+      "kdəb"
+     ],
+     "jij_v": [
+      "كدبي",
+      "kədbi"
+     ],
+     "mv": [
+      "كدبو",
+      "kədbu"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ash",
+   "ar": "عاش",
+   "tr": "ʿāš",
+   "nl": "leven",
+   "groep": "Hol (ā in het midden)",
+   "wortel": [
+    "ع",
+    "ي",
+    "ش"
+   ],
+   "stammen": {
+    "verleden": {
+     "ik": [
+      "عش",
+      "ʿəš"
+     ],
+     "hij": [
+      "عاش",
+      "ʿāš"
+     ],
+     "zij": [
+      "عاشت",
+      "ʿāšət"
+     ],
+     "zij_mv": [
+      "عاشو",
+      "ʿāšu"
+     ]
+    },
+    "heden": {
+     "enk": [
+      "عيش",
+      "ʿīš"
+     ],
+     "jij_v": [
+      "عيشي",
+      "ʿīši"
+     ],
+     "mv": [
+      "عيشو",
+      "ʿīšu"
+     ]
+    }
+   }
+  }
+ ]
+}

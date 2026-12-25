@@ -1,0 +1,1054 @@
+{
+  "id": "da-j2-p7-l78",
+  "code": "L78",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Stad en platteland",
+  "thema": "Twee manieren van leven vergelijken",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "twee plekken uitgebreid vergelijken.",
+    "*meer, minder* en *steeds meer* gebruiken.",
+    "twee kanten van een zaak laten zien."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p7-l78-w01",
+      "ar": "بدوي",
+      "tr": "bədwi",
+      "nl": [
+        "plattelander",
+        "landelijk"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w02",
+      "ar": "مديني",
+      "tr": "mdīni",
+      "nl": [
+        "stadsmens",
+        "stads"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w03",
+      "ar": "قل",
+      "tr": "qəll",
+      "nl": [
+        "minder"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w04",
+      "ar": "كتر وكتر",
+      "tr": "ktər u ktər",
+      "nl": [
+        "steeds meer"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "كثر وكثر"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l78-w05",
+      "ar": "مواصلات",
+      "tr": "muwāṣalāt",
+      "nl": [
+        "openbaar vervoer"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l78-w06",
+      "ar": "هدوء",
+      "tr": "hudūʾ",
+      "nl": [
+        "rust, stilte"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "هدو"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l78-w07",
+      "ar": "بقرة",
+      "tr": "bəgra",
+      "nl": [
+        "koe"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "بگرة"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l78-w08",
+      "ar": "معزة",
+      "tr": "məʿza",
+      "nl": [
+        "geit"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w09",
+      "ar": "حصادة",
+      "tr": "ḥṣāda",
+      "nl": [
+        "oogst"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w10",
+      "ar": "زرع",
+      "tr": "zrəʿ",
+      "nl": [
+        "graan"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w11",
+      "ar": "كانزرع",
+      "tr": "kanzrəʿ",
+      "nl": [
+        "ik zaai, ik plant"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w12",
+      "ar": "تراكتور",
+      "tr": "trāktūr",
+      "nl": [
+        "tractor"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans."
+    },
+    {
+      "id": "da-j2-p7-l78-w13",
+      "ar": "غيس",
+      "tr": "ġīs",
+      "nl": [
+        "modder"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w14",
+      "ar": "جفاف",
+      "tr": "jafāf",
+      "nl": [
+        "droogte"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w15",
+      "ar": "غلا",
+      "tr": "ġla",
+      "nl": [
+        "de hoge prijzen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w16",
+      "ar": "بطالة",
+      "tr": "biṭāla",
+      "nl": [
+        "werkloosheid"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l78-w17",
+      "ar": "مرافق",
+      "tr": "marāfiq",
+      "nl": [
+        "voorzieningen"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l78-w18",
+      "ar": "بحال بحال",
+      "tr": "bḥāl bḥāl",
+      "nl": [
+        "precies hetzelfde"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l78-w19",
+      "ar": "من جهة",
+      "tr": "mən jiha",
+      "nl": [
+        "aan de ene kant"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l78-w20",
+      "ar": "ومن جهة أخرى",
+      "tr": "u mən jiha uxra",
+      "nl": [
+        "en aan de andere kant"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l78-w21",
+      "ar": "كانرتاح كتر",
+      "tr": "kanrtāḥ ktər",
+      "nl": [
+        "ik voel me er prettiger"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l78-w22",
+      "ar": "فرق كبير",
+      "tr": "fərq kbīr",
+      "nl": [
+        "een groot verschil"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Meer en minder: ktər en qəll",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ف البادية كاين الهدوء كتر من المدينة.",
+              "tr": "f l-bādya kāyn l-hudūʾ ktər mən l-mdīna.",
+              "nl": "Op het platteland is er meer rust dan in de stad."
+            },
+            {
+              "ar": "الناس كايخلصو ف الكرا قل من هنا.",
+              "tr": "n-nās kayxəlləṣu f l-kra qəll mən hna.",
+              "nl": "De mensen betalen er minder huur dan hier."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Je vergelijkt…",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "een ding",
+              "كتر د الخدمة|ktər d l-xədma",
+              "meer werk"
+            ],
+            [
+              "een ding",
+              "قل د الناس|qəll d n-nās",
+              "minder mensen"
+            ],
+            [
+              "een handeling",
+              "كانمشي كتر|kanmši ktər",
+              "ik loop meer"
+            ],
+            [
+              "steeds",
+              "كتر وكتر|ktər u ktər",
+              "steeds meer"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|كتر} en {ar|قل} staan **achter** een werkwoord (*ik loop meer*) en met {ar|د} **voor** een ding (*meer van werk*). Dat {ar|د} kende je al van {ar|بزاف د} en {ar|شوية د}: elke hoeveelheid hangt met {ar|د} aan haar ding."
+        }
+      ]
+    },
+    {
+      "titel": "Lange vergelijkingen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "العيشة ف المدينة أصعب ملي تكون ما عندكش الخدمة.",
+              "tr": "l-ʿīša f l-mdīna ʾaṣʿəb məlli tkūn ma ʿəndəkš l-xədma.",
+              "nl": "Het leven in de stad is moeilijker als je geen werk hebt."
+            },
+            {
+              "ar": "كانرتاح هنا كتر من فين كنت ساكن.",
+              "tr": "kanrtāḥ hna ktər mən fīn kunt sākən.",
+              "nl": "Ik voel me hier prettiger dan waar ik woonde."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Na {ar|من} mag ook een halve zin komen: *dan **waar ik woonde***."
+        },
+        {
+          "type": "waarom",
+          "md": "Veel woorden hebben een korte vergelijkende vorm (*kbər, ṣġər, ṣʿəb*), maar bij twijfel is {ar|كتر} altijd goed: {ar|صعيب كتر}. Beter een lange vorm die klopt dan een korte die je moet gokken."
+        }
+      ]
+    },
+    {
+      "titel": "Twee kanten laten zien",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "من جهة، المدينة فيها المرافق. ومن جهة أخرى، فيها الزحام والغلا.",
+              "tr": "mən jiha, l-mdīna fīha l-marāfiq. u mən jiha uxra, fīha z-zḥām u l-ġla.",
+              "nl": "Aan de ene kant heeft de stad voorzieningen. Aan de andere kant is er drukte en is het duur."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Wie twee kanten noemt, klinkt eerlijk en is moeilijk tegen te spreken. Het is ook een handige truc bij een examen: je hebt meteen twee dingen om over te praten."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|بدوي} kan een compliment zijn (*echt, van het land*) of een belediging (*boers*). Over eten is het altijd lof: {ar|الدجاج البلدي}."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: stadsmus en veldmuis",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كيفاش كاتعيش ف داك الصداع؟",
+              "tr": "kīfāš katʿīš f dāk ṣ-ṣdāʿ?",
+              "nl": "Hoe kun je in die herrie leven?"
+            },
+            {
+              "ar": "والفت! ف الدوار ما كاين والو من بعد المغرب.",
+              "tr": "wālft! f d-duwwār ma kāyn wālu mən bəʿd l-məġrib.",
+              "nl": "Ik ben het gewend! In het dorp is er niks te doen na zonsondergang."
+            },
+            {
+              "ar": "كاينين النجوم! والحليب من البقرة نيشان.",
+              "tr": "kāynīn n-njūm! u l-ḥlīb mən l-bəgra nīšān.",
+              "nl": "Er zijn sterren! En melk rechtstreeks van de koe."
+            },
+            {
+              "ar": "وإلا مرضتي؟ السبيطار بعيد بساعتين.",
+              "tr": "u īla mrəḍti? s-sbīṭār bʿīd b-sāʿtayn.",
+              "nl": "En als je ziek wordt? Het ziekenhuis is twee uur rijden."
+            },
+            {
+              "ar": "عندك الحق ف هادي. ولكن الناس عندنا كايعاونو بعضياتهم كتر.",
+              "tr": "ʿəndək l-ḥəqq f hadi. walākin n-nās ʿəndna kayʿāwnu bəʿḍiyyāthum ktər.",
+              "nl": "Daar heb je gelijk in. Maar bij ons helpen de mensen elkaar meer."
+            },
+            {
+              "ar": "إيوا، خلينا نتبادلو سيمانة!",
+              "tr": "īwa, xəllīna ntbādlu sīmāna!",
+              "nl": "Nou, laten we een week ruilen!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|بعيد بساعتين}: *twee uur ver*. Afstand in tijd geef je met {ar|ب}."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-platteland",
+          "paren": [
+            {
+              "ar": "بقرة",
+              "nl": "koe",
+              "woord": "da-j2-p7-l78-w07"
+            },
+            {
+              "ar": "معزة",
+              "nl": "geit",
+              "woord": "da-j2-p7-l78-w08"
+            },
+            {
+              "ar": "زرع",
+              "nl": "graan",
+              "woord": "da-j2-p7-l78-w10"
+            },
+            {
+              "ar": "غيس",
+              "nl": "modder",
+              "woord": "da-j2-p7-l78-w13"
+            },
+            {
+              "ar": "جفاف",
+              "nl": "droogte",
+              "woord": "da-j2-p7-l78-w14"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-platteland",
+          "paren": [
+            {
+              "ar": "مواصلات",
+              "nl": "openbaar vervoer",
+              "woord": "da-j2-p7-l78-w05"
+            },
+            {
+              "ar": "هدوء",
+              "nl": "rust, stilte",
+              "woord": "da-j2-p7-l78-w06"
+            },
+            {
+              "ar": "بطالة",
+              "nl": "werkloosheid",
+              "woord": "da-j2-p7-l78-w16"
+            },
+            {
+              "ar": "غلا",
+              "nl": "de hoge prijzen",
+              "woord": "da-j2-p7-l78-w15"
+            },
+            {
+              "ar": "مرافق",
+              "nl": "voorzieningen",
+              "woord": "da-j2-p7-l78-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-platteland",
+          "tekst": "بحال بحال",
+          "vraag": "Wat betekent dit?",
+          "opties": [
+            "precies hetzelfde",
+            "heel anders",
+            "steeds meer"
+          ],
+          "juist": 0,
+          "uitleg": "Twee keer {ar|بحال}."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-platteland",
+          "vraag": "Wat doet een boer in de herfst?",
+          "opties": [
+            "كايزرع",
+            "كايشطح",
+            "كايوقع"
+          ],
+          "juist": 0,
+          "uitleg": "Hij zaait.",
+          "woord": "da-j2-p7-l78-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Meer of minder",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-platteland",
+          "zin": "ف القرية كاينين الناس ___ من المدينة.",
+          "nl": "In het dorp zijn er minder mensen dan in de stad.",
+          "antwoord": [
+            "قل"
+          ],
+          "uitleg": "Minder: {ar|قل}.",
+          "woordbank": [
+            "قل",
+            "كتر",
+            "قد"
+          ],
+          "woord": "da-j2-p7-l78-w03"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-platteland",
+          "zin": "دابا كانخدم ___ من شحال هادي.",
+          "nl": "Ik werk nu meer dan vroeger.",
+          "antwoord": [
+            "كتر"
+          ],
+          "uitleg": "Meer, achter het werkwoord.",
+          "woordbank": [
+            "كتر",
+            "قل",
+            "قد"
+          ],
+          "woord": "da-j2-p7-l78-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-platteland",
+          "zin": "بغيت شوية ___ الهدوء.",
+          "nl": "Ik wil een beetje rust.",
+          "antwoord": [
+            "د"
+          ],
+          "uitleg": "Hoeveelheid + {ar|د}.",
+          "woordbank": [
+            "د",
+            "من",
+            "ف"
+          ],
+          "woord": "da-j2-p7-l78-w06"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-platteland",
+          "vraag": "Hoe zeg je \"minder drukte\"?",
+          "opties": [
+            "قل د الزحام",
+            "قل الزحام د",
+            "الزحام قل د"
+          ],
+          "juist": 0,
+          "uitleg": "Met {ar|د}.",
+          "woord": "da-j2-p7-l78-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-platteland",
+          "vraag": "Waarmee laat je twee kanten zien?",
+          "opties": [
+            "من جهة… ومن جهة أخرى",
+            "بحال بحال",
+            "كتر وكتر"
+          ],
+          "juist": 0,
+          "uitleg": "Aan de ene en de andere kant.",
+          "woord": "da-j2-p7-l78-w19"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-platteland",
+          "tekst": "الما ولا قليل كتر وكتر",
+          "vraag": "Wat gebeurt er?",
+          "opties": [
+            "Er is steeds minder water.",
+            "Er is steeds meer water.",
+            "Het water is op."
+          ],
+          "juist": 0,
+          "uitleg": "*qlīl ktər u ktər*: steeds schaarser."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-platteland",
+          "nl": "De huren in de stad zijn duurder dan op het platteland.",
+          "woorden": [
+            "الكرا",
+            "ف",
+            "المدينة",
+            "غالي",
+            "كتر",
+            "من",
+            "البادية."
+          ],
+          "uitleg": "{ar|غالي كتر من}."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-platteland",
+          "nl": "Mijn grootouders woonden in een dorp zonder elektriciteit.",
+          "woorden": [
+            "جدي",
+            "وجداتي",
+            "كانو",
+            "ساكنين",
+            "ف",
+            "دوار",
+            "بلا",
+            "ضو."
+          ],
+          "uitleg": "{ar|بلا} + ding.",
+          "ook": [
+            [
+              "جداتي",
+              "وجدي",
+              "كانو",
+              "ساكنين",
+              "ف",
+              "دوار",
+              "بلا",
+              "ضو."
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-platteland",
+          "tekst": "هاد العام الحصادة قليلة على ود الجفاف",
+          "vraag": "Waarom is de oogst klein?",
+          "opties": [
+            "door de droogte",
+            "door de regen",
+            "door de prijzen"
+          ],
+          "juist": 0,
+          "uitleg": "*ʿla wədd j-jafāf*: vanwege."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-platteland",
+          "bron": "ولاد المدينة ما كايعرفوش منين كايجي الحليب!",
+          "antwoorden": [
+            "stadskinderen weten niet waar de melk vandaan komt",
+            "stadskinderen weten niet waar melk vandaan komt",
+            "kinderen uit de stad weten niet waar de melk vandaan komt",
+            "kinderen uit de stad weten niet waar melk vandaan komt",
+            "de kinderen uit de stad weten niet waar de melk vandaan komt",
+            "de kinderen uit de stad weten niet waar melk vandaan komt",
+            "kinderen van de stad weten niet waar de melk vandaan komt",
+            "kinderen van de stad weten niet waar melk vandaan komt",
+            "stadskinderen weten niet waar melk vandaan komt",
+            "kinderen uit de stad weten niet waar melk vandaan komt"
+          ],
+          "uitleg": "{ar|منين}: waarvandaan.",
+          "tr": "wlād l-mdīna ma kayʿərfūš mnīn kayji l-ḥlīb!",
+          "woord": "da-j2-p7-l78-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-platteland",
+          "bron": "من جهة رخيص، ومن جهة أخرى بعيد.",
+          "antwoorden": [
+            "aan de ene kant is het goedkoop, en aan de andere kant is het ver",
+            "aan de ene kant is het goedkoop, en aan de andere kant is het ver weg",
+            "aan de ene kant is het goedkoop, en aan de andere kant ver",
+            "aan de ene kant is het goedkoop, en aan de andere kant ver weg",
+            "aan de ene kant is het goedkoop, maar aan de andere kant is het ver",
+            "aan de ene kant is het goedkoop, maar aan de andere kant is het ver weg",
+            "aan de ene kant is het goedkoop, maar aan de andere kant ver",
+            "aan de ene kant is het goedkoop, maar aan de andere kant ver weg",
+            "aan de ene kant is het goedkoop, aan de andere kant is het ver",
+            "aan de ene kant is het goedkoop, aan de andere kant is het ver weg",
+            "aan de ene kant is het goedkoop, aan de andere kant ver",
+            "aan de ene kant is het goedkoop, aan de andere kant ver weg",
+            "aan de ene kant is het goedkoop en aan de andere kant is het ver",
+            "aan de ene kant is het goedkoop en aan de andere kant is het ver weg",
+            "aan de ene kant is het goedkoop en aan de andere kant ver",
+            "aan de ene kant is het goedkoop en aan de andere kant ver weg",
+            "aan de ene kant is het goedkoop maar aan de andere kant is het ver",
+            "aan de ene kant is het goedkoop maar aan de andere kant is het ver weg",
+            "aan de ene kant is het goedkoop maar aan de andere kant ver",
+            "aan de ene kant is het goedkoop maar aan de andere kant ver weg",
+            "aan de ene kant is het goedkoop aan de andere kant is het ver",
+            "aan de ene kant is het goedkoop aan de andere kant is het ver weg",
+            "aan de ene kant is het goedkoop aan de andere kant ver",
+            "aan de ene kant is het goedkoop aan de andere kant ver weg",
+            "aan de ene kant goedkoop, en aan de andere kant is het ver",
+            "aan de ene kant goedkoop, en aan de andere kant is het ver weg",
+            "aan de ene kant goedkoop, en aan de andere kant ver",
+            "aan de ene kant goedkoop, en aan de andere kant ver weg",
+            "aan de ene kant goedkoop, maar aan de andere kant is het ver",
+            "aan de ene kant goedkoop, maar aan de andere kant is het ver weg",
+            "aan de ene kant goedkoop, maar aan de andere kant ver",
+            "aan de ene kant goedkoop, maar aan de andere kant ver weg",
+            "aan de ene kant goedkoop, aan de andere kant is het ver",
+            "aan de ene kant goedkoop, aan de andere kant is het ver weg",
+            "aan de ene kant goedkoop, aan de andere kant ver",
+            "aan de ene kant goedkoop, aan de andere kant ver weg",
+            "aan de ene kant goedkoop en aan de andere kant is het ver",
+            "aan de ene kant goedkoop en aan de andere kant is het ver weg",
+            "aan de ene kant goedkoop en aan de andere kant ver",
+            "aan de ene kant goedkoop en aan de andere kant ver weg",
+            "aan de ene kant goedkoop maar aan de andere kant is het ver",
+            "aan de ene kant goedkoop maar aan de andere kant is het ver weg",
+            "aan de ene kant goedkoop maar aan de andere kant ver",
+            "aan de ene kant goedkoop maar aan de andere kant ver weg",
+            "aan de ene kant goedkoop aan de andere kant is het ver",
+            "aan de ene kant goedkoop aan de andere kant is het ver weg",
+            "aan de ene kant goedkoop aan de andere kant ver",
+            "aan de ene kant goedkoop aan de andere kant ver weg"
+          ],
+          "uitleg": "Twee kanten.",
+          "tr": "mən jiha rxīṣ, u mən jiha uxra bʿīd.",
+          "woord": "da-j2-p7-l78-w20"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-platteland",
+          "bron": "Hier is minder werk.",
+          "antwoorden": [
+            "هنا كاينة قل د الخدمة",
+            "هنا كاينة قل ديال الخدمة",
+            "هنا كاين قل د الخدمة",
+            "هنا كاين قل ديال الخدمة"
+          ],
+          "uitleg": "*hna kāyna qəll d l-xədma*.",
+          "woord": "da-j2-p7-l78-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-platteland",
+          "bron": "Er is een groot verschil.",
+          "antwoorden": [
+            "كاين فرق كبير",
+            "كاين واحد الفرق كبير"
+          ],
+          "uitleg": "*kāyn fərq kbīr*.",
+          "woord": "da-j2-p7-l78-w22"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-platteland",
+          "bron": "Ik houd meer van het platteland.",
+          "antwoorden": [
+            "كانبغي البادية كتر",
+            "أنا كانبغي البادية كتر"
+          ],
+          "uitleg": "*kanbġi l-bādya ktər*.",
+          "woord": "da-j1-p3-l28-w14"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-platteland",
+          "opdracht": "Vergelijk hardop twee plekken die je goed kent, bijvoorbeeld je eigen stad en een dorp in Marokko: werk, rust, vervoer, prijzen, mensen. Eindig met waar jij zou willen wonen en waarom.",
+          "model": [
+            {
+              "ar": "المواصلات ف مدينتي مزيانين، ولكن الدوار فيه الهوا نقي كتر.",
+              "tr": "l-muwāṣalāt f mdīnti məzyānīn, walākin d-duwwār fīh l-hwa nqi ktər.",
+              "nl": "Het openbaar vervoer in mijn stad is goed, maar in het dorp is de lucht schoner."
+            },
+            {
+              "ar": "كون كان عليا، نسكن ف البادية ونخدم من الدار.",
+              "tr": "kūn kān ʿliya, nəskun f l-bādya u nəxdəm mən d-dār.",
+              "nl": "Als het aan mij lag, zou ik op het platteland wonen en thuis werken."
+            }
+          ],
+          "checklist": [
+            "Ik vergeleek op minstens vijf punten.",
+            "Ik gebruikte *ktər* en *qəll*.",
+            "Ik gebruikte *mən jiha… u mən jiha uxra*.",
+            "Ik eindigde met een wens met *kūn*."
+          ],
+          "uitleg": "Laat iemand anders de tegenpartij spelen. Wie overtuigt wie?"
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-platteland",
+        "paren": [
+          {
+            "ar": "بدوي",
+            "nl": "plattelander",
+            "woord": "da-j2-p7-l78-w01"
+          },
+          {
+            "ar": "مديني",
+            "nl": "stadsmens",
+            "woord": "da-j2-p7-l78-w02"
+          },
+          {
+            "ar": "تراكتور",
+            "nl": "tractor",
+            "woord": "da-j2-p7-l78-w12"
+          },
+          {
+            "ar": "حصادة",
+            "nl": "oogst",
+            "woord": "da-j2-p7-l78-w09"
+          },
+          {
+            "ar": "فرق كبير",
+            "nl": "een groot verschil",
+            "woord": "da-j2-p7-l78-w22"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-platteland",
+        "vraag": "Waar staat {ar|كتر} bij een werkwoord?",
+        "opties": [
+          "achter het werkwoord",
+          "voor het werkwoord",
+          "aan het begin van de zin"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|كانمشي كتر}.",
+        "woord": "da-j2-p7-l78-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-platteland",
+        "vraag": "Welke is goed?",
+        "opties": [
+          "كتر د المرافق",
+          "كتر المرافق د",
+          "كتر ف المرافق"
+        ],
+        "juist": 0,
+        "uitleg": "Hoeveelheid + {ar|د}.",
+        "woord": "da-j2-p7-l78-w17"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-platteland",
+        "vraag": "Wat betekent {ar|بعيد بنص ساعة}?",
+        "opties": [
+          "een half uur ver",
+          "over een half uur",
+          "sinds een half uur"
+        ],
+        "juist": 0,
+        "uitleg": "Afstand in tijd met {ar|ب}."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-platteland",
+        "vraag": "{ar|جوج ديور بحال بحال}. Hoe zijn de huizen?",
+        "opties": [
+          "precies hetzelfde",
+          "heel verschillend",
+          "even duur en even oud"
+        ],
+        "juist": 0,
+        "uitleg": "*bḥāl bḥāl*.",
+        "woord": "da-j2-p7-l78-w18"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-platteland",
+        "tekst": "الشباب كايمشيو للمدن حيت ما كايناش الخدمة",
+        "vraag": "Waarom trekken jongeren naar de stad?",
+        "opties": [
+          "Er is geen werk.",
+          "Er is geen water.",
+          "Er is geen school."
+        ],
+        "juist": 0,
+        "uitleg": "*ma kāynāš l-xədma*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-platteland",
+        "tekst": "طاحت الشتا والطريق ولات كلها غيس",
+        "vraag": "Hoe is de weg nu?",
+        "opties": [
+          "vol modder",
+          "afgesloten",
+          "schoon"
+        ],
+        "juist": 0,
+        "uitleg": "*ġīs*: modder."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-platteland",
+        "zin": "العيشة ولات غالية ___.",
+        "nl": "Het leven wordt steeds duurder.",
+        "antwoord": [
+          "كتر وكتر"
+        ],
+        "uitleg": "Steeds meer.",
+        "woordbank": [
+          "كتر وكتر",
+          "بحال بحال",
+          "قل د"
+        ],
+        "woord": "da-j2-p7-l78-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-platteland",
+        "zin": "عندهم خمسة د ___ وكايبيعو الحليب.",
+        "nl": "Ze hebben vijf koeien en verkopen melk.",
+        "antwoord": [
+          "البقرات"
+        ],
+        "uitleg": "Meervoud van {ar|بقرة}: *bəgrāt*.",
+        "woordbank": [
+          "البقرات",
+          "الزرع",
+          "التراكتور"
+        ],
+        "woord": "da-j2-p7-l78-w07"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-platteland",
+        "nl": "Ik slaap hier beter dan waar ik woonde.",
+        "woorden": [
+          "كاننعس",
+          "هنا",
+          "أحسن",
+          "من",
+          "فين",
+          "كنت",
+          "ساكن."
+        ],
+        "uitleg": "Na {ar|من} een halve zin.",
+        "ook": [
+          [
+            "كاننعس",
+            "أحسن",
+            "هنا",
+            "من",
+            "فين",
+            "كنت",
+            "ساكن."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-platteland",
+        "bron": "كون كانت المواصلات، كاع ما نمشيو من الدوار.",
+        "antwoorden": [
+          "als er openbaar vervoer was, zouden we helemaal niet uit het dorp weggaan",
+          "als er openbaar vervoer was, zouden we helemaal niet uit het dorp vertrekken",
+          "als er openbaar vervoer was, zouden we nooit uit het dorp weggaan",
+          "als er openbaar vervoer was, zouden we nooit uit het dorp vertrekken",
+          "als er openbaar vervoer was, zouden we echt niet uit het dorp weggaan",
+          "als er openbaar vervoer was, zouden we echt niet uit het dorp vertrekken",
+          "als er openbaar vervoer was, zouden wij helemaal niet uit het dorp weggaan",
+          "als er openbaar vervoer was, zouden wij helemaal niet uit het dorp vertrekken",
+          "als er openbaar vervoer was, zouden wij nooit uit het dorp weggaan",
+          "als er openbaar vervoer was, zouden wij nooit uit het dorp vertrekken",
+          "als er openbaar vervoer was, zouden wij echt niet uit het dorp weggaan",
+          "als er openbaar vervoer was, zouden wij echt niet uit het dorp vertrekken",
+          "als er openbaar vervoer was zouden we helemaal niet uit het dorp weggaan",
+          "als er openbaar vervoer was zouden we helemaal niet uit het dorp vertrekken",
+          "als er openbaar vervoer was zouden we nooit uit het dorp weggaan",
+          "als er openbaar vervoer was zouden we nooit uit het dorp vertrekken",
+          "als er openbaar vervoer was zouden we echt niet uit het dorp weggaan",
+          "als er openbaar vervoer was zouden we echt niet uit het dorp vertrekken",
+          "als er openbaar vervoer was zouden wij helemaal niet uit het dorp weggaan",
+          "als er openbaar vervoer was zouden wij helemaal niet uit het dorp vertrekken",
+          "als er openbaar vervoer was zouden wij nooit uit het dorp weggaan",
+          "als er openbaar vervoer was zouden wij nooit uit het dorp vertrekken",
+          "als er openbaar vervoer was zouden wij echt niet uit het dorp weggaan",
+          "als er openbaar vervoer was zouden wij echt niet uit het dorp vertrekken",
+          "als er vervoer was, zouden we helemaal niet uit het dorp weggaan",
+          "als er vervoer was, zouden we helemaal niet uit het dorp vertrekken",
+          "als er vervoer was, zouden we nooit uit het dorp weggaan",
+          "als er vervoer was, zouden we nooit uit het dorp vertrekken",
+          "als er vervoer was, zouden we echt niet uit het dorp weggaan",
+          "als er vervoer was, zouden we echt niet uit het dorp vertrekken",
+          "als er vervoer was, zouden wij helemaal niet uit het dorp weggaan",
+          "als er vervoer was, zouden wij helemaal niet uit het dorp vertrekken",
+          "als er vervoer was, zouden wij nooit uit het dorp weggaan",
+          "als er vervoer was, zouden wij nooit uit het dorp vertrekken",
+          "als er vervoer was, zouden wij echt niet uit het dorp weggaan",
+          "als er vervoer was, zouden wij echt niet uit het dorp vertrekken",
+          "als er vervoer was zouden we helemaal niet uit het dorp weggaan",
+          "als er vervoer was zouden we helemaal niet uit het dorp vertrekken",
+          "als er vervoer was zouden we nooit uit het dorp weggaan",
+          "als er vervoer was zouden we nooit uit het dorp vertrekken",
+          "als er vervoer was zouden we echt niet uit het dorp weggaan",
+          "als er vervoer was zouden we echt niet uit het dorp vertrekken",
+          "als er vervoer was zouden wij helemaal niet uit het dorp weggaan",
+          "als er vervoer was zouden wij helemaal niet uit het dorp vertrekken",
+          "als er vervoer was zouden wij nooit uit het dorp weggaan",
+          "als er vervoer was zouden wij nooit uit het dorp vertrekken",
+          "als er vervoer was zouden wij echt niet uit het dorp weggaan",
+          "als er vervoer was zouden wij echt niet uit het dorp vertrekken",
+          "als er openbaar vervoer was, gingen we helemaal niet uit het dorp weg",
+          "als er openbaar vervoer was, gingen we nooit uit het dorp weg",
+          "als er openbaar vervoer was, gingen wij helemaal niet uit het dorp weg",
+          "als er openbaar vervoer was, gingen wij nooit uit het dorp weg",
+          "als er openbaar vervoer was gingen we helemaal niet uit het dorp weg",
+          "als er openbaar vervoer was gingen we nooit uit het dorp weg",
+          "als er openbaar vervoer was gingen wij helemaal niet uit het dorp weg",
+          "als er openbaar vervoer was gingen wij nooit uit het dorp weg",
+          "als er vervoer was, gingen we helemaal niet uit het dorp weg",
+          "als er vervoer was, gingen we nooit uit het dorp weg",
+          "als er vervoer was, gingen wij helemaal niet uit het dorp weg",
+          "als er vervoer was, gingen wij nooit uit het dorp weg",
+          "als er vervoer was gingen we helemaal niet uit het dorp weg",
+          "als er vervoer was gingen we nooit uit het dorp weg",
+          "als er vervoer was gingen wij helemaal niet uit het dorp weg",
+          "als er vervoer was gingen wij nooit uit het dorp weg"
+        ],
+        "uitleg": "{ar|كاع ما}: helemaal niet.",
+        "tr": "kūn kānət l-muwāṣalāt, gāʿ ma nmšīw mən d-duwwār.",
+        "woord": "da-j2-p7-l78-w05"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-platteland",
+        "bron": "De stad is duurder.",
+        "antwoorden": [
+          "المدينة غالية كتر",
+          "المدينة أغلى",
+          "المدينة غلى"
+        ],
+        "uitleg": "*l-mdīna ġālya ktər*.",
+        "woord": "da-j2-p7-l78-w15"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-platteland",
+        "bron": "Op het platteland is er meer rust.",
+        "antwoorden": [
+          "ف البادية كاين الهدوء كتر"
+        ],
+        "uitleg": "*f l-bādya kāyn l-hudūʾ ktər*.",
+        "woord": "da-j2-p7-l78-w06"
+      }
+    ]
+  }
+}

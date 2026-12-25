@@ -1,4 +1,5 @@
-// Genereert content/curriculum.json uit leerplan.md (de bron van waarheid voor de opbouw).
+// Genereert per cursus curriculum.json uit het leerplan (de bron van waarheid voor de opbouw):
+//   leerplan.md → content/curriculum.json (Fusha), leerplan-darija.md → content/darija/curriculum.json
 // Gebruik:  node tools/build-curriculum.mjs
 // - Elke tabelrij met een code (**L01**, **H03**, **D02**, **PT1**, **NE2**, **L129–L132**) wordt een eenheid.
 // - Een eenheid krijgt "bestand" als content/jaar-<j>/periode-<p>/<code>.json bestaat.
@@ -7,12 +8,20 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { COURSES } from '../js/core/course.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const md = readFileSync(join(root, 'leerplan.md'), 'utf8');
-const tags = JSON.parse(readFileSync(join(root, 'content', 'tags.json'), 'utf8'));
 
+const ABOUT = {
+  fusha: 'Fusha als hoofdspoor, met vanaf jaar 1 periode 3 een Marokkaans Darija-spoor. Alleen uitgewerkte lessen zijn te openen; de rest volgt in fase 4.',
+  darija: 'Marokkaans Darija van nul tot B1, in 2 jaar. Alleen uitgewerkte lessen zijn te openen; de rest volgt blok voor blok.',
+};
 const TYPES = { L: 'les', H: 'herhaling', D: 'darija', PT: 'periodetoets', NE: 'evaluatie' };
+
+for (const course of Object.values(COURSES)) {
+const dir = join(root, course.base);
+const md = readFileSync(join(root, course.plan), 'utf8');
+const tags = JSON.parse(readFileSync(join(dir, 'tags.json'), 'utf8'));
 const jaren = [];
 let jaar = null;
 let periode = null;
@@ -55,13 +64,13 @@ for (const line of md.split(/\r?\n/)) {
 
   const add = (prefix, num, over = {}) => {
     const code = prefix + (prefix === 'L' || prefix === 'H' || prefix === 'D' ? String(num).padStart(2, '0') : num);
-    const id = `j${jaar.nr}-p${periode.nr}-${code.toLowerCase()}`;
+    const id = `${course.prefix}j${jaar.nr}-p${periode.nr}-${code.toLowerCase()}`;
     const file = `jaar-${jaar.nr}/periode-${periode.nr}/${code.toLowerCase()}.json`;
     const unit = { id, code, type: TYPES[prefix], ...base, ...over };
     if (prefix === 'PT') unit.titel = `Periodetoets ${num}`;
     if (prefix === 'NE') unit.titel = `Niveau-evaluatie${over.niveau ? ' ' + over.niveau : ''}`;
     if (prefix === 'H' && !unit.titel.startsWith('Herhaling')) unit.titel = 'Herhaling';
-    if (existsSync(join(root, 'content', file))) unit.bestand = file;
+    if (existsSync(join(dir, file))) unit.bestand = file;
     for (const k of Object.keys(unit)) if (unit[k] === '' || unit[k] === null) delete unit[k];
     periode.eenheden.push(unit);
   };
@@ -83,13 +92,14 @@ for (const line of md.split(/\r?\n/)) {
 }
 
 const out = {
-  titel: 'Darb · Arabisch',
-  beschrijving: 'Fusha als hoofdspoor, met vanaf jaar 1 periode 3 een Marokkaans Darija-spoor. Alleen uitgewerkte lessen zijn te openen; de rest volgt in fase 4.',
-  gegenereerd: 'Niet met de hand bewerken: gegenereerd door tools/build-curriculum.mjs uit leerplan.md.',
+  titel: `Darb · ${course.voluit}`,
+  beschrijving: ABOUT[course.id],
+  gegenereerd: 'Niet met de hand bewerken: gegenereerd door tools/build-curriculum.mjs uit ' + course.plan + '.',
   tags,
   jaren,
 };
-writeFileSync(join(root, 'content', 'curriculum.json'), JSON.stringify(out, null, 2) + '\n');
+writeFileSync(join(dir, 'curriculum.json'), JSON.stringify(out, null, 2) + '\n');
 const units = jaren.flatMap((j) => j.periodes.flatMap((p) => p.eenheden));
 const count = (t) => units.filter((u) => u.type === t).length;
-console.log(`curriculum.json: ${units.length} eenheden (${count('les')} lessen, ${count('herhaling')} herhaling, ${count('darija')} Darija, ${count('periodetoets')} periodetoetsen, ${count('evaluatie')} evaluaties); uitgewerkt: ${units.filter((u) => u.bestand).length}`);
+console.log(`${course.base}curriculum.json: ${units.length} eenheden (${count('les')} lessen, ${count('herhaling')} herhaling, ${count('darija')} Darija, ${count('periodetoets')} periodetoetsen, ${count('evaluatie')} evaluaties); uitgewerkt: ${units.filter((u) => u.bestand).length}`);
+}

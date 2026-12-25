@@ -1,0 +1,701 @@
+{
+  "id": "da-j1-p2-pt2",
+  "code": "PT2",
+  "type": "periodetoets",
+  "dialect": "darija",
+  "titel": "Periodetoets 2",
+  "thema": "Alle leerdoelen van periode 2 (les 13 tot en met 24)",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Getoetst:** bezit, het huis, plaats en kleur (L13–L16).",
+    "**Getoetst:** getallen tot honderd en prijzen (L17).",
+    "**Getoetst:** de tegenwoordige tijd en de ontkenning (L18–L20).",
+    "**Getoetst:** eten, bestellen, tijd en vragen (L21–L24).",
+    "Geslaagd vanaf 70%. Maak eerst H06 en herhaal je flashcards."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "صالون",
+            "nl": "woonkamer",
+            "woord": "da-j1-p2-l14-w06"
+          },
+          {
+            "ar": "دروج",
+            "nl": "trap",
+            "woord": "da-j1-p2-l14-w12"
+          },
+          {
+            "ar": "مخدة",
+            "nl": "kussen",
+            "woord": "da-j1-p2-l14-w21"
+          },
+          {
+            "ar": "سطح",
+            "nl": "dakterras",
+            "woord": "da-j1-p2-l14-w10"
+          },
+          {
+            "ar": "جردة",
+            "nl": "tuin",
+            "woord": "da-j1-p2-l14-w09"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "بطاطا",
+            "nl": "aardappelen",
+            "woord": "da-j1-p2-l21-w08"
+          },
+          {
+            "ar": "بيضة",
+            "nl": "ei",
+            "woord": "da-j1-p2-l21-w17"
+          },
+          {
+            "ar": "حوت",
+            "nl": "vis",
+            "woord": "da-j1-p2-l20-w02"
+          },
+          {
+            "ar": "عسل",
+            "nl": "honing",
+            "woord": "da-j1-p2-l21-w15"
+          },
+          {
+            "ar": "تفاح",
+            "nl": "appels",
+            "woord": "da-j1-p2-l21-w18"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-tijd",
+        "paren": [
+          {
+            "ar": "الاتنين",
+            "nl": "maandag",
+            "woord": "da-j1-p2-l23-w07"
+          },
+          {
+            "ar": "الاربع",
+            "nl": "woensdag",
+            "woord": "da-j1-p2-l23-w09"
+          },
+          {
+            "ar": "السبت",
+            "nl": "zaterdag",
+            "woord": "da-j1-p2-l23-w12"
+          },
+          {
+            "ar": "غدا",
+            "nl": "morgen",
+            "woord": "da-j1-p2-l23-w14"
+          },
+          {
+            "ar": "البارح",
+            "nl": "gisteren",
+            "woord": "da-j1-p2-l23-w15"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat is het tegenovergestelde van {ar|داخل}?",
+        "opties": [
+          "برا",
+          "تحت",
+          "بعيد"
+        ],
+        "juist": 0,
+        "uitleg": "*dāxəl* binnen, *bərra* buiten.",
+        "woord": "da-j1-p2-l15-w10"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|ديما}?",
+        "opties": [
+          "altijd",
+          "nooit",
+          "af en toe"
+        ],
+        "juist": 0,
+        "uitleg": "*dīma*.",
+        "woord": "da-j1-p2-l19-w09"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dyal",
+        "vraag": "Hoe zeg je \"haar telefoon\"?",
+        "opties": [
+          "التيليفون ديالها",
+          "تيليفون ديالو",
+          "التيليفون ديالهم"
+        ],
+        "juist": 0,
+        "uitleg": "*-ha* is *haar*.",
+        "woord": "da-j1-p2-l13-w05"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-dyal",
+        "zin": "هاد السوارت ___ الجيران.",
+        "nl": "Deze sleutels zijn van de buren.",
+        "antwoord": [
+          "ديال"
+        ],
+        "uitleg": "Vóór een persoon: {ar|ديال}.",
+        "woordbank": [
+          "ديال",
+          "ديالهم",
+          "عند"
+        ],
+        "woord": "da-j1-p2-l13-w13"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-dyal",
+        "bron": "Van wie is dit?",
+        "antwoorden": [
+          "ديالمن هادا",
+          "ديالمن هدا",
+          "ديالمن هادي",
+          "ديال من هادا",
+          "ديال من هدا",
+          "ديال من هادي",
+          "ديال شكون هادا",
+          "ديال شكون هدا",
+          "ديال شكون هادي"
+        ],
+        "uitleg": "*dyālmən hāda?*",
+        "woord": "da-j1-p2-l13-w09"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-kayn",
+        "zin": "___ تلاجة ف الكوزينة.",
+        "nl": "Er is een koelkast in de keuken.",
+        "antwoord": [
+          "كاينة"
+        ],
+        "uitleg": "{ar|تلاجة} is vrouwelijk.",
+        "woordbank": [
+          "كاينة",
+          "كاين",
+          "كاينين"
+        ],
+        "woord": "da-j1-p2-l14-w15"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kayn",
+        "vraag": "Hoe zeg je \"Er is geen water\"?",
+        "opties": [
+          "ما كاينش الما",
+          "ماشي الما",
+          "ما عنديش الما"
+        ],
+        "juist": 0,
+        "uitleg": "*Er is geen*: *ma kāynš*.",
+        "woord": "da-j1-p2-l14-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-plaats",
+        "tekst": "المحطة حدا البنكة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Het station is naast de bank.",
+          "Het station is achter de bank.",
+          "Het station is ver van de bank."
+        ],
+        "juist": 0,
+        "uitleg": "*ḥda* is *naast*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-plaats",
+        "nl": "De bril ligt onder het boek.",
+        "woorden": [
+          "النضاضر",
+          "تحت",
+          "الكتاب."
+        ],
+        "uitleg": "Ding + voorzetsel + plaats."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-kleuren",
+        "instructie": "Geef de vrouwelijke vorm:",
+        "rijen": [
+          {
+            "label": "حمر",
+            "antwoord": "حمرة",
+            "tr": "ḥəmra"
+          },
+          {
+            "label": "كحل",
+            "antwoord": "كحلة",
+            "tr": "kəḥla"
+          },
+          {
+            "label": "بيض",
+            "antwoord": "بيضة",
+            "tr": "bīḍa"
+          }
+        ],
+        "uitleg": "De ə springt; *wit* krijgt een lange ī."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-kleuren",
+        "bron": "الباب الزرق ديال دارنا.",
+        "antwoorden": [
+          "de blauwe deur is van ons huis",
+          "de blauwe deur van ons huis"
+        ],
+        "uitleg": "Twee keer het lidwoord: *de blauwe deur*.",
+        "tr": "l-bāb z-zrəq dyāl dārna.",
+        "woord": "da-j1-p2-l16-w03"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-getallen",
+        "tekst": "تمنية وربعين",
+        "vraag": "Welk getal hoor je?",
+        "opties": [
+          "48",
+          "84",
+          "40"
+        ],
+        "juist": 0,
+        "uitleg": "*Acht-en-veertig*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-getallen",
+        "instructie": "Schrijf voluit:",
+        "rijen": [
+          {
+            "label": "11",
+            "antwoord": "حضاش",
+            "tr": "ḥḍāš"
+          },
+          {
+            "label": "20",
+            "antwoord": "عشرين",
+            "tr": "ʿəšrīn"
+          },
+          {
+            "label": "70",
+            "antwoord": "سبعين",
+            "tr": "səbʿīn"
+          }
+        ],
+        "uitleg": "Uit les 17."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-getallen",
+        "vraag": "Hoe zeg je 32?",
+        "opties": [
+          "تنين وتلاتين",
+          "جوج وتلاتين",
+          "تلاتة وعشرين"
+        ],
+        "juist": 0,
+        "uitleg": "In samenstellingen is twee *tnīn*.",
+        "woord": "da-j1-p2-l17-w11"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-prijzen",
+        "bron": "Hoeveel kost dit?",
+        "antwoorden": [
+          "بشحال هادا",
+          "بشحال هادي",
+          "بشحال هدا",
+          "شحال هادا",
+          "شحال هادي",
+          "شحال هدا"
+        ],
+        "uitleg": "*bəšḥāl hāda?*",
+        "woord": "da-j1-p2-l17-w19"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-heden",
+        "instructie": "Vervoeg {ar|كتب} (schrijven):",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كانكتب",
+            "tr": "kanktəb"
+          },
+          {
+            "label": "jij (vrouw)",
+            "antwoord": "كاتكتبي",
+            "tr": "katkətbi"
+          },
+          {
+            "label": "hij",
+            "antwoord": "كايكتب",
+            "tr": "kayktəb"
+          }
+        ],
+        "uitleg": "*kanktəb, katkətbi, kayktəb*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-heden",
+        "instructie": "Vervoeg {ar|خرج} (de deur uitgaan):",
+        "rijen": [
+          {
+            "label": "wij",
+            "antwoord": "كانخرجو",
+            "tr": "kanxərju"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "كاتخرجو",
+            "tr": "katxərju"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كايخرجو",
+            "tr": "kayxərju"
+          }
+        ],
+        "uitleg": "*-u* voor een groep."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-heden",
+        "zin": "با ___ الجورنال كل نهار.",
+        "nl": "Mijn vader leest elke dag de krant.",
+        "antwoord": [
+          "كايقرا"
+        ],
+        "uitleg": "Hij: *kay-*.",
+        "woordbank": [
+          "كايقرا",
+          "كاتقرا",
+          "كانقرا"
+        ],
+        "woord": "da-j1-p2-l18-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-heden",
+        "vraag": "Wat betekent {ar|كانشريو}?",
+        "opties": [
+          "wij kopen",
+          "ik koop",
+          "zij kopen"
+        ],
+        "juist": 0,
+        "uitleg": "*kan…w* is *wij*.",
+        "woord": "da-j1-p2-l19-w05"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-dagelijks",
+        "nl": "'s Ochtends drink ik koffie en daarna ga ik naar mijn werk.",
+        "woorden": [
+          "ف",
+          "الصباح",
+          "كانشرب",
+          "القهوة",
+          "ومن",
+          "بعد",
+          "كانمشي",
+          "للخدمة."
+        ],
+        "uitleg": "Dagdeel, werkwoord, *mən bəʿd*, werkwoord."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-dagelijks",
+        "bron": "مرة مرة كانعاونو جدي ف الجردة.",
+        "antwoorden": [
+          "af en toe helpen we mijn opa in de tuin",
+          "af en toe helpen we opa in de tuin",
+          "af en toe helpen wij mijn opa in de tuin",
+          "af en toe helpen wij opa in de tuin",
+          "we helpen mijn opa af en toe in de tuin",
+          "we helpen opa af en toe in de tuin",
+          "wij helpen mijn opa af en toe in de tuin",
+          "wij helpen opa af en toe in de tuin",
+          "we helpen af en toe mijn opa in de tuin",
+          "we helpen af en toe opa in de tuin",
+          "wij helpen af en toe mijn opa in de tuin",
+          "wij helpen af en toe opa in de tuin"
+        ],
+        "uitleg": "*kan…u*: wij.",
+        "tr": "mərra mərra kanʿāwnu jəddi f j-jərda.",
+        "woord": "da-j1-p2-l19-w06"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-niet-heden",
+        "zin": "ختي ___ اللحم.",
+        "nl": "Mijn zus eet geen vlees.",
+        "antwoord": [
+          "ما كاتاكلش"
+        ],
+        "uitleg": "Zij: *ma kat…š*.",
+        "woordbank": [
+          "ما كاتاكلش",
+          "ما كاياكلش",
+          "ماشي كاتاكل"
+        ],
+        "woord": "da-j1-p2-l20-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-niet-heden",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "ما كانشوف حتى واحد",
+          "ما كانشوفش حتى واحد",
+          "كانشوف حتى واحد"
+        ],
+        "juist": 0,
+        "uitleg": "Bij *niemand* geen {ar|ش}, maar wel {ar|ما}.",
+        "woord": "da-j1-p2-l20-w14"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-niet-heden",
+        "bron": "Ik begrijp het niet.",
+        "antwoorden": [
+          "ما فهمتش",
+          "مافهمتش",
+          "ما كانفهمش",
+          "ماكانفهمش"
+        ],
+        "uitleg": "*ma fhəmtš* of *ma kanfhəmš*.",
+        "woord": "da-j1-p2-l20-w10"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-niet-heden",
+        "tekst": "عمري ما كانشرب الحليب",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Ik drink nooit melk.",
+          "Ik drink altijd melk.",
+          "Ik drink vandaag geen melk."
+        ],
+        "juist": 0,
+        "uitleg": "*ʿəmmri ma* is *nooit*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-willen",
+        "instructie": "Vervoeg \"willen\":",
+        "rijen": [
+          {
+            "label": "jij",
+            "antwoord": "بغيتي",
+            "tr": "bġīti"
+          },
+          {
+            "label": "hij",
+            "antwoord": "بغا",
+            "tr": "bġa"
+          },
+          {
+            "label": "wij",
+            "antwoord": "بغينا",
+            "tr": "bġīna"
+          }
+        ],
+        "uitleg": "*-ti, -a, -na*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-willen",
+        "zin": "___ القهوة بزاف.",
+        "nl": "Ik vind koffie heel lekker.",
+        "antwoord": [
+          "كاتعجبني"
+        ],
+        "uitleg": "{ar|قهوة} is vrouwelijk.",
+        "woordbank": [
+          "كاتعجبني",
+          "كايعجبني",
+          "كانعجب"
+        ],
+        "woord": "da-j1-p2-l21-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bestellen",
+        "vraag": "Je geeft iemand zijn thee. Wat zeg je?",
+        "opties": [
+          "هاك",
+          "عافاك",
+          "الحساب"
+        ],
+        "juist": 0,
+        "uitleg": "Bij geven: {ar|هاك}.",
+        "woord": "da-j1-p2-l22-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bestellen",
+        "vraag": "Wat antwoord je op {ar|بصحتك}?",
+        "opties": [
+          "الله يعطيك الصحة",
+          "بلا جميل",
+          "تصبح على خير"
+        ],
+        "juist": 0,
+        "uitleg": "Het vaste paar aan tafel.",
+        "woord": "da-j1-p2-l22-w07"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bestellen",
+        "bron": "Geef me de rekening, alsjeblieft.",
+        "antwoorden": [
+          "عطيني الحساب عافاك",
+          "عطيني الحساب الله يخليك",
+          "جيب ليا الحساب عافاك",
+          "جيب ليا الحساب الله يخليك"
+        ],
+        "uitleg": "*ʿṭīni l-ḥsāb, ʿāfāk*.",
+        "woord": "da-j1-p2-l22-w10"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-tijd",
+        "vraag": "Hoe laat is het: {ar|التلاتة ونص}?",
+        "opties": [
+          "half vier",
+          "half drie",
+          "kwart over drie"
+        ],
+        "juist": 0,
+        "uitleg": "*Drie en een half*.",
+        "woord": "da-j1-p2-l23-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-tijd",
+        "tekst": "عندي موعد نهار التلات مع الحضاش",
+        "vraag": "Wanneer is de afspraak?",
+        "opties": [
+          "dinsdag om elf uur",
+          "donderdag om elf uur",
+          "dinsdag om twaalf uur"
+        ],
+        "juist": 0,
+        "uitleg": "*t-tlāt … l-ḥḍāš*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-tijd",
+        "bron": "Hoe laat is het?",
+        "antwoorden": [
+          "شحال هادي ف الساعة",
+          "شحال الساعة",
+          "شحال هادي فالساعة",
+          "شحال ف الساعة"
+        ],
+        "uitleg": "*šḥāl hādi f s-sāʿa?*",
+        "woord": "da-j1-p2-l23-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vragen",
+        "zin": "___ كاتعلم الدارجة؟ حيت مراتي مغربية.",
+        "nl": "Waarom leer je Darija? Omdat mijn vrouw Marokkaanse is.",
+        "antwoord": [
+          "علاش"
+        ],
+        "uitleg": "*Omdat* hoort bij *waarom*.",
+        "woordbank": [
+          "علاش",
+          "فوقاش",
+          "كيفاش"
+        ],
+        "woord": "da-j1-p2-l24-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vragen",
+        "vraag": "Iemand antwoordt: {ar|ف طنجة}. Wat was de vraag?",
+        "opties": [
+          "فين ساكن؟",
+          "منين نتا؟",
+          "فوقاش؟"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ف} hoort bij *waar*, {ar|من} bij *waarvandaan*.",
+        "woord": "da-j1-p2-l15-w01"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vragen",
+        "nl": "Wanneer eten jullie op zondag?",
+        "woorden": [
+          "فوقاش",
+          "كاتاكلو",
+          "نهار",
+          "الحد؟"
+        ],
+        "uitleg": "Vraagwoord vooraan, geen omkering."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-gesprek",
+        "bron": "بشوية عافاك، كانتعلم الدارجة.",
+        "antwoorden": [
+          "langzaam, alsjeblieft, ik leer darija",
+          "langzaam, alsjeblieft ik leer darija",
+          "langzaam, alstublieft, ik leer darija",
+          "langzaam, alstublieft ik leer darija",
+          "langzaam alsjeblieft, ik leer darija",
+          "langzaam alsjeblieft ik leer darija",
+          "langzaam alstublieft, ik leer darija",
+          "langzaam alstublieft ik leer darija",
+          "rustig aan, alsjeblieft, ik leer darija",
+          "rustig aan, alsjeblieft ik leer darija",
+          "rustig aan alsjeblieft, ik leer darija",
+          "rustig aan alsjeblieft ik leer darija"
+        ],
+        "uitleg": "Je redt er elk gesprek mee.",
+        "tr": "b-šwiyya ʿāfāk, kantʿəlləm d-dārija.",
+        "woord": "da-j1-p2-l24-w07"
+      }
+    ]
+  }
+}

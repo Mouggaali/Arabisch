@@ -1,0 +1,1132 @@
+{
+  "id": "da-j2-p6-l61",
+  "code": "L61",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Als het lukt",
+  "thema": "Plannen maken met voorwaarden",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "plannen maken met *als*.",
+    "zeggen wat er gebeurt als iets niet lukt.",
+    "voorwaarden stellen en waarschuwen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p6-l61-w01",
+      "ar": "إلا",
+      "tr": "īla",
+      "nl": [
+        "als, indien"
+      ],
+      "soort": "voegwoord",
+      "alt": [
+        "يلا",
+        "الى",
+        "ايلا"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l61-w02",
+      "ar": "إلا كان",
+      "tr": "īla kān",
+      "nl": [
+        "als … is"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l61-w03",
+      "ar": "إلا ما",
+      "tr": "īla ma",
+      "nl": [
+        "als niet"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l61-w04",
+      "ar": "إلا بغيتي",
+      "tr": "īla bġīti",
+      "nl": [
+        "als je wilt"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l61-w05",
+      "ar": "ف هاد الحالة",
+      "tr": "f had l-ḥāla",
+      "nl": [
+        "in dat geval"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l61-w06",
+      "ar": "وإلا",
+      "tr": "u īla",
+      "nl": [
+        "en zo niet, anders"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j2-p6-l61-w07",
+      "ar": "على حساب",
+      "tr": "ʿla ḥsāb",
+      "nl": [
+        "dat hangt af van"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l61-w08",
+      "ar": "شرط",
+      "tr": "šəṛṭ",
+      "nl": [
+        "voorwaarde"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l61-w09",
+      "ar": "بشرط",
+      "tr": "b-šəṛṭ",
+      "nl": [
+        "op voorwaarde dat"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j2-p6-l61-w10",
+      "ar": "خطة",
+      "tr": "xəṭṭa",
+      "nl": [
+        "plan"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l61-w11",
+      "ar": "احتياط",
+      "tr": "iḥtiyāṭ",
+      "nl": [
+        "reserve, voorzorg"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l61-w12",
+      "ar": "لقينا الوقت",
+      "tr": "lqīna l-wəqt",
+      "nl": [
+        "we hebben tijd gevonden"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l61-w13",
+      "ar": "ظروف",
+      "tr": "ḍurūf",
+      "nl": [
+        "omstandigheden"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p6-l61-w14",
+      "ar": "شاطئ",
+      "tr": "šāṭiʾ",
+      "nl": [
+        "strand"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "بلاج"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l61-w15",
+      "ar": "نزهة",
+      "tr": "nzāha",
+      "nl": [
+        "uitstapje, picknick"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "نزاهة"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l61-w16",
+      "ar": "خيمة",
+      "tr": "xīma",
+      "nl": [
+        "tent"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l61-w17",
+      "ar": "شواية",
+      "tr": "šəwwāya",
+      "nl": [
+        "barbecue, grill"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l61-w18",
+      "ar": "مظلة",
+      "tr": "mḍəlla",
+      "nl": [
+        "paraplu, parasol"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "مضلة"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l61-w19",
+      "ar": "منبه",
+      "tr": "munəbbih",
+      "nl": [
+        "wekker"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "ريفاي"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l61-w20",
+      "ar": "مضمون",
+      "tr": "məḍmūn",
+      "nl": [
+        "zeker, gegarandeerd"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Als het straks zo is: īla + verleden tijd",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "إلا جيتي بكري، نمشيو للبحر.",
+              "tr": "īla jīti bəkri, nəmšiw l-l-bḥər.",
+              "nl": "Als je vroeg komt, gaan we naar het strand."
+            },
+            {
+              "ar": "إلا لقيت الوقت، غادي نعيط ليك.",
+              "tr": "īla lqīt l-wəqt, ġādi nʿəyyəṭ līk.",
+              "nl": "Als ik tijd heb, bel ik je."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Achter **{ar|إلا}** staat de **verleden tijd**, ook al gaat het over morgen. In het tweede deel komt wat er dan gebeurt: kale vorm, toekomst of een opdracht."
+        },
+        {
+          "type": "waarom",
+          "md": "Dat voelt vreemd: *als je kwam*. Maar denk zo: je zet de film even vooruit tot het moment waarop de voorwaarde **al gelukt is**. *Stel: je bent gekomen. Dan gaan we.* Eerst moet het ene klaar zijn, dan pas volgt het andere."
+        },
+        {
+          "type": "letop",
+          "md": "Verwar {ar|إلا} niet met *behalve*: dat woord zeg je in het Darija meestal met {ar|غير} of {ar|من غير}."
+        }
+      ]
+    },
+    {
+      "titel": "Als er iets is: īla kān",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "إلا كان الجو زوين، نخرجو.",
+              "tr": "īla kān j-jəww zwīn, nxərju.",
+              "nl": "Als het mooi weer is, gaan we naar buiten."
+            },
+            {
+              "ar": "إلا كنتي عيان، رتاح.",
+              "tr": "īla kunti ʿəyyān, rtāḥ.",
+              "nl": "Als je moe bent, rust dan uit."
+            },
+            {
+              "ar": "إلا كان عندك شي سؤال، سولني.",
+              "tr": "īla kān ʿəndək ši suʾāl, səwwəlni.",
+              "nl": "Als je een vraag hebt, stel hem dan."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Zonder als",
+            "Met als",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "نتا عيان|nta ʿəyyān",
+              "إلا كنتي عيان|īla kunti ʿəyyān",
+              "als je moe bent"
+            ],
+            [
+              "عندي الوقت|ʿəndi l-wəqt",
+              "إلا كان عندي الوقت|īla kān ʿəndi l-wəqt",
+              "als ik tijd heb"
+            ],
+            [
+              "كاين الزحام|kāyn z-zḥām",
+              "إلا كان الزحام|īla kān z-zḥām",
+              "als het druk is"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Zinnen zonder werkwoord (*jij moe*) hebben niets om in de verleden tijd te zetten. Dus leen je *kān*. Dezelfde truc als bij *ik was moe*."
+        }
+      ]
+    },
+    {
+      "titel": "Als niet, en anders",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "إلا ما جيتيش، غادي نمشي بوحدي.",
+              "tr": "īla ma jītīš, ġādi nəmši b-wəḥdi.",
+              "nl": "Als je niet komt, ga ik alleen."
+            },
+            {
+              "ar": "سربي راسك، وإلا غادي نتعطلو!",
+              "tr": "sərbi rāsək, u īla ġādi ntʿəṭṭlu!",
+              "nl": "Schiet op, anders komen we te laat!"
+            },
+            {
+              "ar": "واش غادي تجي؟ — على حساب الجو.",
+              "tr": "wāš ġādi tji? — ʿla ḥsāb j-jəww.",
+              "nl": "Kom je? — Dat hangt van het weer af."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|وإلا} is letterlijk *en als*. De rest slik je in: *en als (je het niet doet)…* Zo'n halve zin klinkt meteen als een kleine waarschuwing."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|سربي راسك} (*sərbi rāsək*) is *schiet op*, letterlijk *bedien je hoofd*."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: plannen maken voor zaterdag",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو غادي نديرو السبت؟",
+              "tr": "šnu ġādi ndīru s-səbt?",
+              "nl": "Wat gaan we zaterdag doen?"
+            },
+            {
+              "ar": "إلا كان الجو سخون، نمشيو للشاطئ.",
+              "tr": "īla kān j-jəww sxūn, nəmšiw l-š-šāṭiʾ.",
+              "nl": "Als het warm is, gaan we naar het strand."
+            },
+            {
+              "ar": "وإلا صبات الشتا؟",
+              "tr": "u īla ṣəbbat š-šta?",
+              "nl": "En als het regent?"
+            },
+            {
+              "ar": "ف هاد الحالة، نبقاو ف الدار ونتفرجو ف شي فيلم.",
+              "tr": "f had l-ḥāla, nəbqāw f d-dār u ntfərrju f ši film.",
+              "nl": "In dat geval blijven we thuis en kijken we een film."
+            },
+            {
+              "ar": "واخا، بشرط نتا اللي تطيب!",
+              "tr": "wāxxa, b-šəṛṭ nta lli ṭṭəyyəb!",
+              "nl": "Goed, op voorwaarde dat jij kookt!"
+            },
+            {
+              "ar": "إلا شريتي اللحم، أنا نجيب الشواية.",
+              "tr": "īla šrīti l-lḥəm, āna njīb š-šəwwāya.",
+              "nl": "Als jij het vlees koopt, neem ik de barbecue mee."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|نتا اللي تطيب} is *jij bent degene die kookt*. Met {ar|اللي} leg je de nadruk op **wie** het doet."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "خطة",
+              "nl": "plan",
+              "woord": "da-j2-p6-l61-w10"
+            },
+            {
+              "ar": "شرط",
+              "nl": "voorwaarde",
+              "woord": "da-j2-p6-l61-w08"
+            },
+            {
+              "ar": "نزهة",
+              "nl": "uitstapje",
+              "woord": "da-j2-p6-l61-w15"
+            },
+            {
+              "ar": "خيمة",
+              "nl": "tent",
+              "woord": "da-j2-p6-l61-w16"
+            },
+            {
+              "ar": "شاطئ",
+              "nl": "strand",
+              "woord": "da-j2-p6-l61-w14"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "شواية",
+              "nl": "barbecue",
+              "woord": "da-j2-p6-l61-w17"
+            },
+            {
+              "ar": "مظلة",
+              "nl": "paraplu",
+              "woord": "da-j2-p6-l61-w18"
+            },
+            {
+              "ar": "منبه",
+              "nl": "wekker",
+              "woord": "da-j2-p6-l61-w19"
+            },
+            {
+              "ar": "ظروف",
+              "nl": "omstandigheden",
+              "woord": "da-j2-p6-l61-w13"
+            },
+            {
+              "ar": "مضمون",
+              "nl": "zeker",
+              "woord": "da-j2-p6-l61-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-als",
+          "tekst": "على حساب الجو",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Dat hangt van het weer af.",
+            "Het weer is mooi.",
+            "Als het weer goed is."
+          ],
+          "juist": 0,
+          "uitleg": "*ʿla ḥsāb*: het hangt af van."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-als",
+          "vraag": "Je wilt een klein dreigement geven. Welk woord gebruik je?",
+          "opties": [
+            "وإلا",
+            "بشرط",
+            "إلا كان"
+          ],
+          "juist": 0,
+          "uitleg": "*Anders…*",
+          "woord": "da-j2-p6-l61-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen met als",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-als",
+          "zin": "إلا ___ لفاس، زور المدينة القديمة.",
+          "nl": "Als je naar Fes gaat, bezoek dan de oude stad.",
+          "antwoord": [
+            "مشيتي"
+          ],
+          "uitleg": "Na {ar|إلا}: verleden tijd.",
+          "woordbank": [
+            "مشيتي",
+            "تمشي",
+            "غادي تمشي"
+          ],
+          "woord": "da-j2-p6-l61-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-als",
+          "zin": "إلا ___ عندكم الوقت، دوزو عندنا.",
+          "nl": "Als jullie tijd hebben, kom dan langs.",
+          "antwoord": [
+            "كان"
+          ],
+          "uitleg": "Geen werkwoord? Dan *kān*.",
+          "woordbank": [
+            "كان",
+            "كاين",
+            "يكون"
+          ],
+          "woord": "da-j2-p6-l61-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-als",
+          "zin": "إلا ما ___، غادي تسقط.",
+          "nl": "Als je niet leert, zak je.",
+          "antwoord": [
+            "قريتيش"
+          ],
+          "uitleg": "Ook met {ar|ما}: verleden tijd.",
+          "woordbank": [
+            "قريتيش",
+            "تقراش",
+            "كاتقراش"
+          ],
+          "woord": "da-j2-p6-l61-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-als",
+          "vraag": "Waarom staat er na {ar|إلا} een verleden tijd?",
+          "opties": [
+            "omdat de voorwaarde eerst gelukt moet zijn",
+            "omdat het gisteren was",
+            "omdat het niet echt kan"
+          ],
+          "juist": 0,
+          "uitleg": "Je kijkt vooruit naar het moment dat het klaar is.",
+          "woord": "da-j2-p6-l61-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-als",
+          "vraag": "Wat betekent {ar|إلا بغيتي، نعاونك}?",
+          "opties": [
+            "Als je wilt, help ik je.",
+            "Ik wilde je helpen.",
+            "Je moet me helpen."
+          ],
+          "juist": 0,
+          "uitleg": "{ar|إلا بغيتي}: als je wilt.",
+          "woord": "da-j2-p6-l61-w04"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-als",
+          "tekst": "إلا لقيتي شي طاكسي، عيط ليا",
+          "vraag": "Wat moet je doen als je een taxi vindt?",
+          "opties": [
+            "bellen",
+            "instappen",
+            "wachten"
+          ],
+          "juist": 0,
+          "uitleg": "*ʿəyyəṭ liya*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-als",
+          "nl": "Als het regent, neem dan de paraplu mee.",
+          "woorden": [
+            "إلا",
+            "صبات",
+            "الشتا،",
+            "جيب",
+            "معاك",
+            "المظلة."
+          ],
+          "uitleg": "Voorwaarde, dan de opdracht.",
+          "ook": [
+            [
+              "جيب",
+              "معاك",
+              "المظلة.",
+              "إلا",
+              "صبات",
+              "الشتا،"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-als",
+          "nl": "Als de trein te laat is, neem ik de bus.",
+          "woorden": [
+            "إلا",
+            "تعطل",
+            "التران،",
+            "غادي",
+            "ناخد",
+            "الطوبيس."
+          ],
+          "uitleg": "Verleden tijd, dan toekomst.",
+          "ook": [
+            [
+              "غادي",
+              "ناخد",
+              "الطوبيس.",
+              "إلا",
+              "تعطل",
+              "التران،"
+            ],
+            [
+              "إلا",
+              "التران",
+              "تعطل،",
+              "غادي",
+              "ناخد",
+              "الطوبيس."
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-als",
+          "tekst": "نمشي معاك بشرط نرجعو قبل العشا",
+          "vraag": "Wat is de voorwaarde?",
+          "opties": [
+            "voor het avondeten terug zijn",
+            "samen avondeten",
+            "voor de middag vertrekken"
+          ],
+          "juist": 0,
+          "uitleg": "*b-šəṛṭ nrəjʿu qbəl l-ʿša*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-als",
+          "bron": "إلا كان ممكن، بغيت نهضر مع المدير.",
+          "antwoorden": [
+            "als het kan, wil ik graag met de directeur praten",
+            "als het kan, wil ik graag met de directeur spreken",
+            "als het kan, wil ik met de directeur praten",
+            "als het kan, wil ik met de directeur spreken",
+            "als het kan wil ik graag met de directeur praten",
+            "als het kan wil ik graag met de directeur spreken",
+            "als het kan wil ik met de directeur praten",
+            "als het kan wil ik met de directeur spreken",
+            "als het mogelijk is, wil ik graag met de directeur praten",
+            "als het mogelijk is, wil ik graag met de directeur spreken",
+            "als het mogelijk is, wil ik met de directeur praten",
+            "als het mogelijk is, wil ik met de directeur spreken",
+            "als het mogelijk is wil ik graag met de directeur praten",
+            "als het mogelijk is wil ik graag met de directeur spreken",
+            "als het mogelijk is wil ik met de directeur praten",
+            "als het mogelijk is wil ik met de directeur spreken",
+            "als het kan, zou ik graag met de directeur willen praten",
+            "als het kan, zou ik graag met de directeur willen spreken",
+            "als het kan, zou ik met de directeur willen praten",
+            "als het kan, zou ik met de directeur willen spreken",
+            "als het kan zou ik graag met de directeur willen praten",
+            "als het kan zou ik graag met de directeur willen spreken",
+            "als het kan zou ik met de directeur willen praten",
+            "als het kan zou ik met de directeur willen spreken",
+            "als het mogelijk is, zou ik graag met de directeur willen praten",
+            "als het mogelijk is, zou ik graag met de directeur willen spreken",
+            "als het mogelijk is, zou ik met de directeur willen praten",
+            "als het mogelijk is, zou ik met de directeur willen spreken",
+            "als het mogelijk is zou ik graag met de directeur willen praten",
+            "als het mogelijk is zou ik graag met de directeur willen spreken",
+            "als het mogelijk is zou ik met de directeur willen praten",
+            "als het mogelijk is zou ik met de directeur willen spreken"
+          ],
+          "uitleg": "Beleefd openen.",
+          "tr": "īla kān mumkin, bġīt nəhḍər mʿa l-mudīr.",
+          "woord": "da-j2-p6-l61-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-als",
+          "bron": "نوض دابا وإلا غادي يمشي عليك التران.",
+          "antwoorden": [
+            "sta nu op, anders mis je de trein",
+            "sta nu op, anders vertrekt de trein zonder jou",
+            "sta nu op, anders ga je de trein missen",
+            "sta nu op, anders vertrekt de trein zonder je",
+            "sta nu op anders mis je de trein",
+            "sta nu op anders vertrekt de trein zonder jou",
+            "sta nu op anders ga je de trein missen",
+            "sta nu op anders vertrekt de trein zonder je"
+          ],
+          "uitleg": "{ar|يمشي عليك}: hij vertrekt voor je neus.",
+          "tr": "nūḍ dāba u īla ġādi yəmši ʿlīk t-trān.",
+          "woord": "da-j2-p6-l61-w06"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-als",
+          "bron": "Als je wilt, kom ik. (tegen een man)",
+          "antwoorden": [
+            "إلا بغيتي، نجي",
+            "إلا بغيتي، غادي نجي",
+            "إلا بغيتي، أنا نجي",
+            "إلا بغيتي، أنا غادي نجي",
+            "إلا بغيتي نجي",
+            "إلا بغيتي غادي نجي",
+            "إلا بغيتي أنا نجي",
+            "إلا بغيتي أنا غادي نجي"
+          ],
+          "uitleg": "*īla bġīti, nji*.",
+          "woord": "da-j2-p6-l61-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-als",
+          "bron": "Als ik tijd heb, bel ik je. (tegen een man)",
+          "antwoorden": [
+            "إلا كان عندي الوقت، نعيط ليك",
+            "إلا كان عندي الوقت، نعيط لك",
+            "إلا كان عندي الوقت، غادي نعيط ليك",
+            "إلا كان عندي الوقت، غادي نعيط لك",
+            "إلا كان عندي الوقت نعيط ليك",
+            "إلا كان عندي الوقت نعيط لك",
+            "إلا كان عندي الوقت غادي نعيط ليك",
+            "إلا كان عندي الوقت غادي نعيط لك",
+            "إلا لقيت الوقت، نعيط ليك",
+            "إلا لقيت الوقت، نعيط لك",
+            "إلا لقيت الوقت، غادي نعيط ليك",
+            "إلا لقيت الوقت، غادي نعيط لك",
+            "إلا لقيت الوقت نعيط ليك",
+            "إلا لقيت الوقت نعيط لك",
+            "إلا لقيت الوقت غادي نعيط ليك",
+            "إلا لقيت الوقت غادي نعيط لك"
+          ],
+          "uitleg": "*īla kān ʿəndi l-wəqt, nʿəyyəṭ līk*.",
+          "woord": "da-j2-p6-l61-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-als",
+          "bron": "Als je moe bent, rust uit. (tegen een man)",
+          "antwoorden": [
+            "إلا كنتي عيان، رتاح",
+            "إلا كنتي عيان، ارتاح",
+            "إلا كنتي عيان رتاح",
+            "إلا كنتي عيان ارتاح"
+          ],
+          "uitleg": "*īla kunti ʿəyyān, rtāḥ*.",
+          "woord": "da-j1-p1-l05-w07"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-als",
+          "opdracht": "Maak hardop een plan voor een weekend met drie scenario's: mooi weer, slecht weer, en als er onverwacht gasten komen. Zeg bij elk scenario wat jullie doen en wat iedereen meeneemt.",
+          "model": [
+            {
+              "ar": "إلا كان الجو زوين، نمشيو للجبل. إلا بغيتي، جيب الخيمة.",
+              "tr": "īla kān j-jəww zwīn, nəmšiw l-j-jbəl. īla bġīti, jīb l-xīma.",
+              "nl": "Als het mooi weer is, gaan we naar de bergen. Als je wilt, neem de tent mee."
+            },
+            {
+              "ar": "إلا جاو الضياف، نطيبو ف الدار. وإلا ما جاوش، نخرجو نتعشاو برا.",
+              "tr": "īla jāw ḍ-ḍyāf, nṭəyybu f d-dār. u īla ma jāwš, nxərju ntʿəššāw bərra.",
+              "nl": "Als er gasten komen, koken we thuis. En als ze niet komen, gaan we buiten de deur eten."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte minstens zes keer *īla*.",
+            "Na *īla* gebruikte ik de verleden tijd.",
+            "Ik gebruikte *īla kān* en *īla ma … š*.",
+            "Ik gebruikte *f had l-ḥāla* of *b-šəṛṭ*."
+          ],
+          "uitleg": "Goed trucje: maak kettingen. *Als het regent, blijven we thuis. Als we thuisblijven, …* Wie het langst volhoudt, wint."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "بشرط",
+            "nl": "op voorwaarde dat",
+            "woord": "da-j2-p6-l61-w09"
+          },
+          {
+            "ar": "ف هاد الحالة",
+            "nl": "in dat geval",
+            "woord": "da-j2-p6-l61-w05"
+          },
+          {
+            "ar": "على حساب",
+            "nl": "dat hangt af van",
+            "woord": "da-j2-p6-l61-w07"
+          },
+          {
+            "ar": "احتياط",
+            "nl": "reserve",
+            "woord": "da-j2-p6-l61-w11"
+          },
+          {
+            "ar": "خطة",
+            "nl": "plan",
+            "woord": "da-j2-p6-l61-w10"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-als",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "إلا وصلتي، عيط ليا",
+          "إلا كاتوصل، عيط ليا",
+          "إلا غادي توصل، عيط ليا"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|إلا} + verleden tijd.",
+        "woord": "da-j2-p6-l61-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-als",
+        "vraag": "Hoe zeg je \"als hij ziek is\"?",
+        "opties": [
+          "إلا كان مريض",
+          "إلا مرض هو",
+          "إلا هو مريضة"
+        ],
+        "juist": 0,
+        "uitleg": "Zonder werkwoord: *kān*.",
+        "woord": "da-j2-p6-l61-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-als",
+        "vraag": "Wat betekent {ar|كول وإلا ما كاينش الحلوة}?",
+        "opties": [
+          "Eet, anders is er geen toetje.",
+          "Eet als er een toetje is.",
+          "Eet geen toetje."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|وإلا}: anders.",
+        "woord": "da-j2-p6-l61-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-als",
+        "vraag": "Wat vraag je iemand die {ar|على حساب} antwoordt?",
+        "opties": [
+          "على حساب شنو؟",
+          "شحال الحساب؟",
+          "شكون خلص؟"
+        ],
+        "juist": 0,
+        "uitleg": "*Dat hangt waarvan af?*",
+        "woord": "da-j2-p6-l61-w07"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-als",
+        "tekst": "إلا ما لقيتيش الدار، سول مول الحانوت",
+        "vraag": "Wat doe je als je het huis niet vindt?",
+        "opties": [
+          "het de winkelier vragen",
+          "bellen",
+          "teruggaan"
+        ],
+        "juist": 0,
+        "uitleg": "*səwwəl mūl l-ḥānūt*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-als",
+        "tekst": "إلا كان التمن مزيان، غادي نشريها",
+        "vraag": "Wanneer koopt deze persoon het?",
+        "opties": [
+          "als de prijs goed is",
+          "als de kleur mooi is",
+          "als er tijd is"
+        ],
+        "juist": 0,
+        "uitleg": "*īla kān t-tmən məzyān*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-als",
+        "zin": "إلا ___ مشغولة، نجي غدا.",
+        "nl": "Als je het druk hebt, kom ik morgen. (tegen een vrouw)",
+        "antwoord": [
+          "كنتي"
+        ],
+        "uitleg": "Jij: *kunti*.",
+        "woordbank": [
+          "كنتي",
+          "كان",
+          "تكوني"
+        ],
+        "woord": "da-j1-p1-l04-w14"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-als",
+        "zin": "إلا ___ التيليفون، قول ليهم ما كاينش.",
+        "nl": "Als de telefoon gaat, zeg dan dat ik er niet ben.",
+        "antwoord": [
+          "صونا"
+        ],
+        "uitleg": "*Ṣūna*: hij ging over.",
+        "woordbank": [
+          "صونا",
+          "كايصوني",
+          "يصوني"
+        ],
+        "woord": "da-j1-p1-l06-w13"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-als",
+        "nl": "Als we vroeg vertrekken, komen we op tijd aan.",
+        "woorden": [
+          "إلا",
+          "خرجنا",
+          "بكري،",
+          "غادي",
+          "نوصلو",
+          "ف",
+          "الوقت."
+        ],
+        "uitleg": "{ar|إلا} + verleden.",
+        "ook": [
+          [
+            "غادي",
+            "نوصلو",
+            "ف",
+            "الوقت.",
+            "إلا",
+            "خرجنا",
+            "بكري،"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-als",
+        "bron": "إلا نسيتي السوارت، راه الجارة عندها نسخة.",
+        "antwoorden": [
+          "als je de sleutels vergeet, de buurvrouw heeft een kopie",
+          "als je de sleutels vergeet, de buurvrouw heeft een reservesleutel",
+          "als je de sleutels vergeet, de buurvrouw heeft een exemplaar",
+          "als je de sleutels vergeet, onze buurvrouw heeft een kopie",
+          "als je de sleutels vergeet, onze buurvrouw heeft een reservesleutel",
+          "als je de sleutels vergeet, onze buurvrouw heeft een exemplaar",
+          "als je de sleutels vergeet de buurvrouw heeft een kopie",
+          "als je de sleutels vergeet de buurvrouw heeft een reservesleutel",
+          "als je de sleutels vergeet de buurvrouw heeft een exemplaar",
+          "als je de sleutels vergeet onze buurvrouw heeft een kopie",
+          "als je de sleutels vergeet onze buurvrouw heeft een reservesleutel",
+          "als je de sleutels vergeet onze buurvrouw heeft een exemplaar",
+          "als je de sleutels bent vergeten, de buurvrouw heeft een kopie",
+          "als je de sleutels bent vergeten, de buurvrouw heeft een reservesleutel",
+          "als je de sleutels bent vergeten, de buurvrouw heeft een exemplaar",
+          "als je de sleutels bent vergeten, onze buurvrouw heeft een kopie",
+          "als je de sleutels bent vergeten, onze buurvrouw heeft een reservesleutel",
+          "als je de sleutels bent vergeten, onze buurvrouw heeft een exemplaar",
+          "als je de sleutels bent vergeten de buurvrouw heeft een kopie",
+          "als je de sleutels bent vergeten de buurvrouw heeft een reservesleutel",
+          "als je de sleutels bent vergeten de buurvrouw heeft een exemplaar",
+          "als je de sleutels bent vergeten onze buurvrouw heeft een kopie",
+          "als je de sleutels bent vergeten onze buurvrouw heeft een reservesleutel",
+          "als je de sleutels bent vergeten onze buurvrouw heeft een exemplaar",
+          "als je de sleutels vergeten bent, de buurvrouw heeft een kopie",
+          "als je de sleutels vergeten bent, de buurvrouw heeft een reservesleutel",
+          "als je de sleutels vergeten bent, de buurvrouw heeft een exemplaar",
+          "als je de sleutels vergeten bent, onze buurvrouw heeft een kopie",
+          "als je de sleutels vergeten bent, onze buurvrouw heeft een reservesleutel",
+          "als je de sleutels vergeten bent, onze buurvrouw heeft een exemplaar",
+          "als je de sleutels vergeten bent de buurvrouw heeft een kopie",
+          "als je de sleutels vergeten bent de buurvrouw heeft een reservesleutel",
+          "als je de sleutels vergeten bent de buurvrouw heeft een exemplaar",
+          "als je de sleutels vergeten bent onze buurvrouw heeft een kopie",
+          "als je de sleutels vergeten bent onze buurvrouw heeft een reservesleutel",
+          "als je de sleutels vergeten bent onze buurvrouw heeft een exemplaar",
+          "als je de sleutels vergeet, heeft de buurvrouw een kopie",
+          "als je de sleutels vergeet, heeft de buurvrouw een reservesleutel",
+          "als je de sleutels vergeet, heeft de buurvrouw een exemplaar",
+          "als je de sleutels vergeet, heeft onze buurvrouw een kopie",
+          "als je de sleutels vergeet, heeft onze buurvrouw een reservesleutel",
+          "als je de sleutels vergeet, heeft onze buurvrouw een exemplaar",
+          "als je de sleutels vergeet heeft de buurvrouw een kopie",
+          "als je de sleutels vergeet heeft de buurvrouw een reservesleutel",
+          "als je de sleutels vergeet heeft de buurvrouw een exemplaar",
+          "als je de sleutels vergeet heeft onze buurvrouw een kopie",
+          "als je de sleutels vergeet heeft onze buurvrouw een reservesleutel",
+          "als je de sleutels vergeet heeft onze buurvrouw een exemplaar",
+          "als je de sleutels bent vergeten, heeft de buurvrouw een kopie",
+          "als je de sleutels bent vergeten, heeft de buurvrouw een reservesleutel",
+          "als je de sleutels bent vergeten, heeft de buurvrouw een exemplaar",
+          "als je de sleutels bent vergeten, heeft onze buurvrouw een kopie",
+          "als je de sleutels bent vergeten, heeft onze buurvrouw een reservesleutel",
+          "als je de sleutels bent vergeten, heeft onze buurvrouw een exemplaar",
+          "als je de sleutels bent vergeten heeft de buurvrouw een kopie",
+          "als je de sleutels bent vergeten heeft de buurvrouw een reservesleutel",
+          "als je de sleutels bent vergeten heeft de buurvrouw een exemplaar",
+          "als je de sleutels bent vergeten heeft onze buurvrouw een kopie",
+          "als je de sleutels bent vergeten heeft onze buurvrouw een reservesleutel",
+          "als je de sleutels bent vergeten heeft onze buurvrouw een exemplaar",
+          "als je de sleutels vergeten bent, heeft de buurvrouw een kopie",
+          "als je de sleutels vergeten bent, heeft de buurvrouw een reservesleutel",
+          "als je de sleutels vergeten bent, heeft de buurvrouw een exemplaar",
+          "als je de sleutels vergeten bent, heeft onze buurvrouw een kopie",
+          "als je de sleutels vergeten bent, heeft onze buurvrouw een reservesleutel",
+          "als je de sleutels vergeten bent, heeft onze buurvrouw een exemplaar",
+          "als je de sleutels vergeten bent heeft de buurvrouw een kopie",
+          "als je de sleutels vergeten bent heeft de buurvrouw een reservesleutel",
+          "als je de sleutels vergeten bent heeft de buurvrouw een exemplaar",
+          "als je de sleutels vergeten bent heeft onze buurvrouw een kopie",
+          "als je de sleutels vergeten bent heeft onze buurvrouw een reservesleutel",
+          "als je de sleutels vergeten bent heeft onze buurvrouw een exemplaar"
+        ],
+        "uitleg": "{ar|نسخة}: kopie.",
+        "tr": "īla nsīti s-swārət, rāh j-jāra ʿəndha nusxa.",
+        "woord": "da-j1-p2-l13-w13"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-als",
+        "bron": "Als het koud is, blijf ik thuis.",
+        "antwoorden": [
+          "إلا كان البرد، نبقى ف الدار",
+          "إلا كان البرد، غادي نبقى ف الدار",
+          "إلا كان البرد، نگلس ف الدار",
+          "إلا كان البرد، غادي نگلس ف الدار",
+          "إلا كان البرد، أنا نبقى ف الدار",
+          "إلا كان البرد، أنا غادي نبقى ف الدار",
+          "إلا كان البرد، أنا نگلس ف الدار",
+          "إلا كان البرد، أنا غادي نگلس ف الدار",
+          "إلا كان البرد نبقى ف الدار",
+          "إلا كان البرد غادي نبقى ف الدار",
+          "إلا كان البرد نگلس ف الدار",
+          "إلا كان البرد غادي نگلس ف الدار",
+          "إلا كان البرد أنا نبقى ف الدار",
+          "إلا كان البرد أنا غادي نبقى ف الدار",
+          "إلا كان البرد أنا نگلس ف الدار",
+          "إلا كان البرد أنا غادي نگلس ف الدار",
+          "إلا كان الجو بارد، نبقى ف الدار",
+          "إلا كان الجو بارد، غادي نبقى ف الدار",
+          "إلا كان الجو بارد، نگلس ف الدار",
+          "إلا كان الجو بارد، غادي نگلس ف الدار",
+          "إلا كان الجو بارد، أنا نبقى ف الدار",
+          "إلا كان الجو بارد، أنا غادي نبقى ف الدار",
+          "إلا كان الجو بارد، أنا نگلس ف الدار",
+          "إلا كان الجو بارد، أنا غادي نگلس ف الدار",
+          "إلا كان الجو بارد نبقى ف الدار",
+          "إلا كان الجو بارد غادي نبقى ف الدار",
+          "إلا كان الجو بارد نگلس ف الدار",
+          "إلا كان الجو بارد غادي نگلس ف الدار",
+          "إلا كان الجو بارد أنا نبقى ف الدار",
+          "إلا كان الجو بارد أنا غادي نبقى ف الدار",
+          "إلا كان الجو بارد أنا نگلس ف الدار",
+          "إلا كان الجو بارد أنا غادي نگلس ف الدار"
+        ],
+        "uitleg": "*īla kān l-bərd, nəbqa f d-dār*.",
+        "woord": "da-j2-p6-l61-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-als",
+        "bron": "Als hij niet komt, gaan we.",
+        "antwoorden": [
+          "إلا ما جاش، نمشيو",
+          "إلا ما جاش، غادي نمشيو",
+          "إلا ما جاش، غاديين نمشيو",
+          "إلا ما جاش، حنا نمشيو",
+          "إلا ما جاش، حنا غادي نمشيو",
+          "إلا ما جاش، حنا غاديين نمشيو",
+          "إلا ما جاش نمشيو",
+          "إلا ما جاش غادي نمشيو",
+          "إلا ما جاش غاديين نمشيو",
+          "إلا ما جاش حنا نمشيو",
+          "إلا ما جاش حنا غادي نمشيو",
+          "إلا ما جاش حنا غاديين نمشيو",
+          "إلا ما جا، نمشيو",
+          "إلا ما جا، غادي نمشيو",
+          "إلا ما جا، غاديين نمشيو",
+          "إلا ما جا، حنا نمشيو",
+          "إلا ما جا، حنا غادي نمشيو",
+          "إلا ما جا، حنا غاديين نمشيو",
+          "إلا ما جا نمشيو",
+          "إلا ما جا غادي نمشيو",
+          "إلا ما جا غاديين نمشيو",
+          "إلا ما جا حنا نمشيو",
+          "إلا ما جا حنا غادي نمشيو",
+          "إلا ما جا حنا غاديين نمشيو"
+        ],
+        "uitleg": "*īla ma jāš, nəmšiw*.",
+        "woord": "da-j2-p6-l61-w03"
+      }
+    ]
+  }
+}

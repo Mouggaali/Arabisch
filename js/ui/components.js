@@ -2,14 +2,16 @@
 
 import { h, ar, tr, icon, rich } from '../core/util.js';
 import { speech } from '../core/speech.js';
+import { course } from '../core/store.js';
 import { keyboard } from './keyboard.js';
 
 /** Afspeelknop voor Arabische tekst. Uitgeschakeld (met uitleg) als er geen Arabische stem is. */
-export function playButton(text, { dialect = 'fusha', label = 'Beluister' } = {}) {
+export function playButton(text, { dialect = course.dialect, label = 'Beluister' } = {}) {
   const btn = h('button.play', { type: 'button', 'aria-label': label, title: label }, icon('sound'));
   const sync = () => {
-    btn.disabled = !speech.available;
-    btn.title = speech.available ? label : 'Geen Arabische stem gevonden in deze browser (zie Instellingen)';
+    const ok = speech.canSpeak(text, dialect);
+    btn.disabled = !ok;
+    btn.title = ok ? label : 'Geen opname en geen Arabische stem in deze browser (zie Instellingen)';
   };
   sync();
   speech.onVoices(sync);

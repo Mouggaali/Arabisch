@@ -1,0 +1,1225 @@
+{
+  "id": "da-j2-p7-l75",
+  "code": "L75",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Geboorte en rouw",
+  "thema": "De goede woorden op grote momenten",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "feliciteren met een geboorte.",
+    "condoleren en troosten.",
+    "formules aanpassen aan *hem, haar* en *hen*."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p7-l75-w01",
+      "ar": "حاملة",
+      "tr": "ḥāmla",
+      "nl": [
+        "zwanger"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "alt": [
+        "بالكرش"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l75-w02",
+      "ar": "ولدات",
+      "tr": "wəldat",
+      "nl": [
+        "ze is bevallen"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "ولدت"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l75-w03",
+      "ar": "تزاد عندهم",
+      "tr": "tzād ʿəndhum",
+      "nl": [
+        "er is bij hen geboren"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l75-w04",
+      "ar": "بيبي",
+      "tr": "bibi",
+      "nl": [
+        "baby"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "تربية"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l75-w05",
+      "ar": "السبوع",
+      "tr": "s-sbūʿ",
+      "nl": [
+        "het geboortefeest op de zevende dag"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l75-w06",
+      "ar": "سماو",
+      "tr": "səmmāw",
+      "nl": [
+        "ze noemden"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l75-w07",
+      "ar": "توام",
+      "tr": "twām",
+      "nl": [
+        "tweeling"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "توأم"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l75-w08",
+      "ar": "مبروك ما زاد عندكم",
+      "tr": "məbrūk ma zād ʿəndkum",
+      "nl": [
+        "gefeliciteerd met de geboorte"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l75-w09",
+      "ar": "الله يصلحو",
+      "tr": "ḷḷāh yṣəlḥu",
+      "nl": [
+        "moge hij goed opgroeien"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Voor een meisje: {ar|الله يصلحها}."
+    },
+    {
+      "id": "da-j2-p7-l75-w10",
+      "ar": "مات",
+      "tr": "māt",
+      "nl": [
+        "hij stierf"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l75-w11",
+      "ar": "توفى",
+      "tr": "twəffa",
+      "nl": [
+        "hij is overleden"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Netter dan {ar|مات}."
+    },
+    {
+      "id": "da-j2-p7-l75-w12",
+      "ar": "الموت",
+      "tr": "l-mūt",
+      "nl": [
+        "de dood"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l75-w13",
+      "ar": "جنازة",
+      "tr": "gnāza",
+      "nl": [
+        "begrafenis"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "گنازة"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l75-w14",
+      "ar": "قبر",
+      "tr": "qbər",
+      "nl": [
+        "graf"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l75-w15",
+      "ar": "مقبرة",
+      "tr": "məqbara",
+      "nl": [
+        "begraafplaats"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "روضة"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l75-w16",
+      "ar": "العزا",
+      "tr": "l-ʿza",
+      "nl": [
+        "het condoleancebezoek"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l75-w17",
+      "ar": "البركة ف راسك",
+      "tr": "l-baraka f rāsək",
+      "nl": [
+        "gecondoleerd"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l75-w18",
+      "ar": "الله يرحمو",
+      "tr": "ḷḷāh yrəḥmu",
+      "nl": [
+        "moge God hem genadig zijn"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Over een vrouw: {ar|الله يرحمها}."
+    },
+    {
+      "id": "da-j2-p7-l75-w19",
+      "ar": "مرحوم",
+      "tr": "mərḥūm",
+      "nl": [
+        "wijlen, overleden"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l75-w20",
+      "ar": "صبر",
+      "tr": "ṣbər",
+      "nl": [
+        "geduld, kracht"
+      ],
+      "soort": "zelfstandig naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Een kind is geboren",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ختي ولدات بنت البارح.",
+              "tr": "xti wəldat bənt l-bārəḥ.",
+              "nl": "Mijn zus is gisteren bevallen van een meisje."
+            },
+            {
+              "ar": "تزاد عندهم ولد وسماوه آدم.",
+              "tr": "tzād ʿəndhum wəld u səmmāwəh ʾĀdam.",
+              "nl": "Ze hebben een zoon gekregen en noemden hem Adam."
+            },
+            {
+              "ar": "مبروك ما زاد عندكم! الله يصلحو.",
+              "tr": "məbrūk ma zād ʿəndkum! ḷḷāh yṣəlḥu.",
+              "nl": "Gefeliciteerd met de geboorte! Moge hij goed opgroeien."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Op de **zevende dag** is {ar|السبوع}: het kind krijgt officieel zijn naam, er wordt geslacht en de familie komt eten."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|ما زاد عندكم} is *wat er bij jullie bij is gekomen*. Bijna elke formule noemt het kind indirect. Men kijkt uit met te veel bewondering in één keer; zeg daarom bij een baby altijd {ar|تبارك الله} erbij, dan is je compliment veilig."
+        }
+      ]
+    },
+    {
+      "titel": "Iemand is overleden",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "با ديالو توفى، الله يرحمو.",
+              "tr": "bba dyālu twəffa, ḷḷāh yrəḥmu.",
+              "nl": "Zijn vader is overleden, moge God hem genadig zijn."
+            },
+            {
+              "ar": "البركة ف راسك. — ما مشا معاك باس.",
+              "tr": "l-baraka f rāsək. — ma mša mʿāk bās.",
+              "nl": "Gecondoleerd. — Moge jou geen kwaad treffen."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Situatie",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "condoleren",
+              "البركة ف راسك|l-baraka f rāsək",
+              "gecondoleerd"
+            ],
+            [
+              "antwoord",
+              "ما مشا معاك باس|ma mša mʿāk bās",
+              "dank je"
+            ],
+            [
+              "over een dode",
+              "الله يرحمو، يرحمها|ḷḷāh yrəḥmu, yrəḥmha",
+              "hij/zij ruste in vrede"
+            ],
+            [
+              "troosten",
+              "الله يصبركم|ḷḷāh yṣəbbərkum",
+              "moge God jullie kracht geven"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In verdriet zijn eigen woorden moeilijk, voor jou en voor de ander. Een vaste formule is dan geen koude gewoonte maar een **leuning**: je hoeft niets te bedenken en de ander weet precies wat je bedoelt."
+        },
+        {
+          "type": "letop",
+          "md": "Noem je iemand die overleden is, zeg dan **elke keer** {ar|الله يرحمو} of {ar|الله يرحمها} erachteraan. Vergeet je het, dan valt dat op."
+        }
+      ]
+    },
+    {
+      "titel": "Formules begrijpen: hem, haar of hen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Over wie?",
+            "Moge God … genadig zijn",
+            "Moge God … genezen"
+          ],
+          "rijen": [
+            [
+              "hem",
+              "الله يرحمو|ḷḷāh yrəḥmu",
+              "الله يشافيه|ḷḷāh yšāfīh"
+            ],
+            [
+              "haar",
+              "الله يرحمها|ḷḷāh yrəḥmha",
+              "الله يشافيها|ḷḷāh yšāfīha"
+            ],
+            [
+              "hen",
+              "الله يرحمهم|ḷḷāh yrəḥmhum",
+              "الله يشافيهم|ḷḷāh yšāfīhum"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Het zijn vaste formules, maar geen versteende: de uitgang past zich aan, precies zoals bij {ar|شفتو, شفتها, شفتهم}. Zo kun je met drie formules negen dingen zeggen."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: twee berichten op één dag",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سمعتي؟ فاطمة ولدات توام!",
+              "tr": "sməʿti? Faṭima wəldat twām!",
+              "nl": "Heb je het gehoord? Fatima heeft een tweeling gekregen!"
+            },
+            {
+              "ar": "تبارك الله! وكي دايرة هي؟",
+              "tr": "tbārk ḷḷāh! u ki dāyra hiya?",
+              "nl": "Wat mooi! En hoe is het met haar?"
+            },
+            {
+              "ar": "بخير الحمد لله. السبوع نهار الجمعة، وراك معروضة.",
+              "tr": "b-xīr l-ḥəmdu li-llāh. s-sbūʿ nhār j-jəmʿa, u rāk məʿrūḍa.",
+              "nl": "Goed, gelukkig. Het geboortefeest is vrijdag en je bent uitgenodigd."
+            },
+            {
+              "ar": "إن شاء الله. ولكن عندي حتى خبار خايب. عمي حمد توفى.",
+              "tr": "in šāʾ ḷḷāh. walākin ʿəndi ḥtta xbār xāyb. ʿəmmi Ḥməd twəffa.",
+              "nl": "Graag. Maar ik heb ook slecht nieuws. Oom Ahmed is overleden."
+            },
+            {
+              "ar": "لا حول ولا قوة إلا بالله! البركة ف راسك. الله يرحمو.",
+              "tr": "la ḥawla wa la quwwata illa bi-llāh! l-baraka f rāsək. ḷḷāh yrəḥmu.",
+              "nl": "Ach, wat erg! Gecondoleerd. Moge God hem genadig zijn."
+            },
+            {
+              "ar": "آمين. ما مشا معاك باس. هاكدا هي الدنيا.",
+              "tr": "āmīn. ma mša mʿāk bās. hākda hiya d-dənya.",
+              "nl": "Amen. Dank je. Zo is het leven."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|لا حول ولا قوة إلا بالله} (*er is geen macht dan bij God*) is de uitroep bij slecht nieuws. Je hoeft hem alleen te herkennen."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-geboorte-rouw",
+          "paren": [
+            {
+              "ar": "حاملة",
+              "nl": "zwanger",
+              "woord": "da-j2-p7-l75-w01"
+            },
+            {
+              "ar": "بيبي",
+              "nl": "baby",
+              "woord": "da-j2-p7-l75-w04"
+            },
+            {
+              "ar": "توام",
+              "nl": "tweeling",
+              "woord": "da-j2-p7-l75-w07"
+            },
+            {
+              "ar": "السبوع",
+              "nl": "het geboortefeest op de zevende dag",
+              "woord": "da-j2-p7-l75-w05"
+            },
+            {
+              "ar": "ولدات",
+              "nl": "ze is bevallen",
+              "woord": "da-j2-p7-l75-w02"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-geboorte-rouw",
+          "paren": [
+            {
+              "ar": "توفى",
+              "nl": "hij is overleden",
+              "woord": "da-j2-p7-l75-w11"
+            },
+            {
+              "ar": "جنازة",
+              "nl": "begrafenis",
+              "woord": "da-j2-p7-l75-w13"
+            },
+            {
+              "ar": "قبر",
+              "nl": "graf",
+              "woord": "da-j2-p7-l75-w14"
+            },
+            {
+              "ar": "العزا",
+              "nl": "het condoleancebezoek",
+              "woord": "da-j2-p7-l75-w16"
+            },
+            {
+              "ar": "صبر",
+              "nl": "geduld, kracht",
+              "woord": "da-j2-p7-l75-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-geboorte-rouw",
+          "tekst": "البركة ف راسك",
+          "vraag": "Bij welke gelegenheid hoor je dit?",
+          "opties": [
+            "bij een sterfgeval",
+            "bij een geboorte",
+            "bij een bruiloft"
+          ],
+          "juist": 0,
+          "uitleg": "*Gecondoleerd.*"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-geboorte-rouw",
+          "vraag": "Een vriend kreeg een dochter. Wat zeg je?",
+          "opties": [
+            "مبروك ما زاد عندكم",
+            "البركة ف راسك",
+            "الله يرحمها"
+          ],
+          "juist": 0,
+          "uitleg": "Gefeliciteerd met de geboorte.",
+          "woord": "da-j2-p7-l75-w08"
+        }
+      ]
+    },
+    {
+      "titel": "De goede formule",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-geboorte-rouw",
+          "zin": "جداتي، الله ___، كانت كاتطيب مزيان.",
+          "nl": "Mijn oma, moge God haar genadig zijn, kookte goed.",
+          "antwoord": [
+            "يرحمها"
+          ],
+          "uitleg": "Haar: *-ha*.",
+          "woordbank": [
+            "يرحمها",
+            "يرحمو",
+            "يرحمهم"
+          ],
+          "woord": "da-j2-p7-l75-w18"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-geboorte-rouw",
+          "zin": "بنتك زوينة، تبارك الله! الله ___.",
+          "nl": "Je dochter is prachtig! Moge ze goed opgroeien.",
+          "antwoord": [
+            "يصلحها"
+          ],
+          "uitleg": "Een meisje: *-ha*.",
+          "woordbank": [
+            "يصلحها",
+            "يصلحو",
+            "يرحمها"
+          ],
+          "woord": "da-j2-p7-l75-w09"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-geboorte-rouw",
+          "vraag": "Wat antwoord je op {ar|البركة ف راسك}?",
+          "opties": [
+            "ما مشا معاك باس",
+            "الله يبارك فيك",
+            "بصحتك"
+          ],
+          "juist": 0,
+          "uitleg": "*Moge jou geen kwaad treffen.*",
+          "woord": "da-j2-p7-l75-w17"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-geboorte-rouw",
+          "vraag": "Waarom zeg je {ar|تبارك الله} bij een baby?",
+          "opties": [
+            "zodat je compliment veilig is",
+            "omdat het kind ziek is",
+            "omdat het feest voorbij is"
+          ],
+          "juist": 0,
+          "uitleg": "Bewondering zonder het boze oog.",
+          "woord": "da-j1-p4-l47-w12"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-geboorte-rouw",
+          "vraag": "Welk woord is netter dan {ar|مات}?",
+          "opties": [
+            "توفى",
+            "ولدات",
+            "مرحوم"
+          ],
+          "juist": 0,
+          "uitleg": "*Hij is overleden.*",
+          "woord": "da-j2-p7-l75-w11"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-geboorte-rouw",
+          "tekst": "سماوها إيمان على جداتها",
+          "vraag": "Naar wie is het meisje genoemd?",
+          "opties": [
+            "naar haar oma",
+            "naar haar tante",
+            "naar haar moeder"
+          ],
+          "juist": 0,
+          "uitleg": "*ʿla jəddātha*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-geboorte-rouw",
+          "nl": "Ze is zeven maanden zwanger.",
+          "woorden": [
+            "هي",
+            "حاملة",
+            "ف",
+            "الشهر",
+            "السابع."
+          ],
+          "uitleg": "*In de zevende maand.*",
+          "ook": [
+            [
+              "هي",
+              "ف",
+              "الشهر",
+              "السابع",
+              "حاملة."
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-geboorte-rouw",
+          "nl": "Na de begrafenis gingen we naar hun huis.",
+          "woorden": [
+            "من",
+            "بعد",
+            "الجنازة",
+            "مشينا",
+            "لدارهم."
+          ],
+          "uitleg": "Condoleren doe je thuis.",
+          "ook": [
+            [
+              "مشينا",
+              "لدارهم",
+              "من",
+              "بعد",
+              "الجنازة."
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-geboorte-rouw",
+          "tekst": "ما قدرتش نمشي للجنازة حيت كنت ف هولندا",
+          "vraag": "Waarom was deze persoon niet op de begrafenis?",
+          "opties": [
+            "Hij was in Nederland.",
+            "Hij was ziek.",
+            "Hij wist het niet."
+          ],
+          "juist": 0,
+          "uitleg": "*ḥīt kunt f hulanda*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-geboorte-rouw",
+          "bron": "الله يصبركم، المرحوم كان راجل مزيان.",
+          "antwoorden": [
+            "moge God jullie kracht geven, de overledene was een goede man",
+            "moge God jullie kracht geven, de overledene was een goede mens",
+            "moge God jullie kracht geven, de overledene was een goed man",
+            "moge God jullie kracht geven, de overledene was een goed mens",
+            "moge God jullie kracht geven, hij was een goede man",
+            "moge God jullie kracht geven, hij was een goede mens",
+            "moge God jullie kracht geven, hij was een goed man",
+            "moge God jullie kracht geven, hij was een goed mens",
+            "moge God jullie kracht geven de overledene was een goede man",
+            "moge God jullie kracht geven de overledene was een goede mens",
+            "moge God jullie kracht geven de overledene was een goed man",
+            "moge God jullie kracht geven de overledene was een goed mens",
+            "moge God jullie kracht geven hij was een goede man",
+            "moge God jullie kracht geven hij was een goede mens",
+            "moge God jullie kracht geven hij was een goed man",
+            "moge God jullie kracht geven hij was een goed mens",
+            "God geve jullie kracht, de overledene was een goede man",
+            "God geve jullie kracht, de overledene was een goede mens",
+            "God geve jullie kracht, de overledene was een goed man",
+            "God geve jullie kracht, de overledene was een goed mens",
+            "God geve jullie kracht, hij was een goede man",
+            "God geve jullie kracht, hij was een goede mens",
+            "God geve jullie kracht, hij was een goed man",
+            "God geve jullie kracht, hij was een goed mens",
+            "God geve jullie kracht de overledene was een goede man",
+            "God geve jullie kracht de overledene was een goede mens",
+            "God geve jullie kracht de overledene was een goed man",
+            "God geve jullie kracht de overledene was een goed mens",
+            "God geve jullie kracht hij was een goede man",
+            "God geve jullie kracht hij was een goede mens",
+            "God geve jullie kracht hij was een goed man",
+            "God geve jullie kracht hij was een goed mens",
+            "sterkte, de overledene was een goede man",
+            "sterkte, de overledene was een goede mens",
+            "sterkte, de overledene was een goed man",
+            "sterkte, de overledene was een goed mens",
+            "sterkte, hij was een goede man",
+            "sterkte, hij was een goede mens",
+            "sterkte, hij was een goed man",
+            "sterkte, hij was een goed mens",
+            "sterkte de overledene was een goede man",
+            "sterkte de overledene was een goede mens",
+            "sterkte de overledene was een goed man",
+            "sterkte de overledene was een goed mens",
+            "sterkte hij was een goede man",
+            "sterkte hij was een goede mens",
+            "sterkte hij was een goed man",
+            "sterkte hij was een goed mens",
+            "moge God jullie kracht geven, de overledene was een goede man",
+            "moge God jullie kracht geven, de overledene was een goede mens",
+            "moge God jullie kracht geven, de overledene was een goed man",
+            "moge God jullie kracht geven, de overledene was een goed mens",
+            "moge God jullie kracht geven, hij was een goede man",
+            "moge God jullie kracht geven, hij was een goede mens",
+            "moge God jullie kracht geven, hij was een goed man",
+            "moge God jullie kracht geven, hij was een goed mens",
+            "moge God jullie kracht geven de overledene was een goede man",
+            "moge God jullie kracht geven de overledene was een goede mens",
+            "moge God jullie kracht geven de overledene was een goed man",
+            "moge God jullie kracht geven de overledene was een goed mens",
+            "moge God jullie kracht geven hij was een goede man",
+            "moge God jullie kracht geven hij was een goede mens",
+            "moge God jullie kracht geven hij was een goed man",
+            "moge God jullie kracht geven hij was een goed mens",
+            "God geve jullie kracht, de overledene was een goede man",
+            "God geve jullie kracht, de overledene was een goede mens",
+            "God geve jullie kracht, de overledene was een goed man",
+            "God geve jullie kracht, de overledene was een goed mens",
+            "God geve jullie kracht, hij was een goede man",
+            "God geve jullie kracht, hij was een goede mens",
+            "God geve jullie kracht, hij was een goed man",
+            "God geve jullie kracht, hij was een goed mens",
+            "God geve jullie kracht de overledene was een goede man",
+            "God geve jullie kracht de overledene was een goede mens",
+            "God geve jullie kracht de overledene was een goed man",
+            "God geve jullie kracht de overledene was een goed mens",
+            "God geve jullie kracht hij was een goede man",
+            "God geve jullie kracht hij was een goede mens",
+            "God geve jullie kracht hij was een goed man",
+            "God geve jullie kracht hij was een goed mens",
+            "veel sterkte, de overledene was een goede man",
+            "veel sterkte, de overledene was een goede mens",
+            "veel sterkte, de overledene was een goed man",
+            "veel sterkte, de overledene was een goed mens",
+            "veel sterkte, hij was een goede man",
+            "veel sterkte, hij was een goede mens",
+            "veel sterkte, hij was een goed man",
+            "veel sterkte, hij was een goed mens",
+            "veel sterkte de overledene was een goede man",
+            "veel sterkte de overledene was een goede mens",
+            "veel sterkte de overledene was een goed man",
+            "veel sterkte de overledene was een goed mens",
+            "veel sterkte hij was een goede man",
+            "veel sterkte hij was een goede mens",
+            "veel sterkte hij was een goed man",
+            "veel sterkte hij was een goed mens"
+          ],
+          "uitleg": "{ar|المرحوم}: de overledene.",
+          "tr": "ḷḷāh yṣəbbərkum, l-mərḥūm kān rājəl məzyān.",
+          "woord": "da-j2-p7-l75-w19"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-geboorte-rouw",
+          "bron": "تزادت ف الليل اللي تزوجات فيه خالتها.",
+          "antwoorden": [
+            "ze is geboren in de nacht dat haar tante trouwde",
+            "ze is geboren in de nacht waarin haar tante trouwde",
+            "ze is geboren in de nacht waarop haar tante trouwde",
+            "ze is geboren op de nacht dat haar tante trouwde",
+            "ze is geboren op de nacht waarin haar tante trouwde",
+            "ze is geboren op de nacht waarop haar tante trouwde",
+            "ze werd geboren in de nacht dat haar tante trouwde",
+            "ze werd geboren in de nacht waarin haar tante trouwde",
+            "ze werd geboren in de nacht waarop haar tante trouwde",
+            "ze werd geboren op de nacht dat haar tante trouwde",
+            "ze werd geboren op de nacht waarin haar tante trouwde",
+            "ze werd geboren op de nacht waarop haar tante trouwde",
+            "zij is geboren in de nacht dat haar tante trouwde",
+            "zij is geboren in de nacht waarin haar tante trouwde",
+            "zij is geboren in de nacht waarop haar tante trouwde",
+            "zij is geboren op de nacht dat haar tante trouwde",
+            "zij is geboren op de nacht waarin haar tante trouwde",
+            "zij is geboren op de nacht waarop haar tante trouwde",
+            "zij werd geboren in de nacht dat haar tante trouwde",
+            "zij werd geboren in de nacht waarin haar tante trouwde",
+            "zij werd geboren in de nacht waarop haar tante trouwde",
+            "zij werd geboren op de nacht dat haar tante trouwde",
+            "zij werd geboren op de nacht waarin haar tante trouwde",
+            "zij werd geboren op de nacht waarop haar tante trouwde",
+            "ze is geboren in de avond dat haar tante trouwde",
+            "ze is geboren in de avond waarin haar tante trouwde",
+            "ze is geboren in de avond waarop haar tante trouwde",
+            "ze is geboren op de avond dat haar tante trouwde",
+            "ze is geboren op de avond waarin haar tante trouwde",
+            "ze is geboren op de avond waarop haar tante trouwde",
+            "ze werd geboren in de avond dat haar tante trouwde",
+            "ze werd geboren in de avond waarin haar tante trouwde",
+            "ze werd geboren in de avond waarop haar tante trouwde",
+            "ze werd geboren op de avond dat haar tante trouwde",
+            "ze werd geboren op de avond waarin haar tante trouwde",
+            "ze werd geboren op de avond waarop haar tante trouwde",
+            "zij is geboren in de avond dat haar tante trouwde",
+            "zij is geboren in de avond waarin haar tante trouwde",
+            "zij is geboren in de avond waarop haar tante trouwde",
+            "zij is geboren op de avond dat haar tante trouwde",
+            "zij is geboren op de avond waarin haar tante trouwde",
+            "zij is geboren op de avond waarop haar tante trouwde",
+            "zij werd geboren in de avond dat haar tante trouwde",
+            "zij werd geboren in de avond waarin haar tante trouwde",
+            "zij werd geboren in de avond waarop haar tante trouwde",
+            "zij werd geboren op de avond dat haar tante trouwde",
+            "zij werd geboren op de avond waarin haar tante trouwde",
+            "zij werd geboren op de avond waarop haar tante trouwde"
+          ],
+          "uitleg": "Bijzin met {ar|فيه}.",
+          "tr": "tzādət f l-līl lli tzəwwjat fīh xālətha.",
+          "woord": "da-j2-p7-l75-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-geboorte-rouw",
+          "bron": "Mijn zus is bevallen.",
+          "antwoorden": [
+            "ختي ولدات",
+            "ختي ولدت"
+          ],
+          "uitleg": "*xti wəldat*.",
+          "woord": "da-j2-p7-l75-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-geboorte-rouw",
+          "bron": "Gecondoleerd. (tegen een man)",
+          "antwoorden": [
+            "البركة ف راسك"
+          ],
+          "uitleg": "*l-baraka f rāsək*.",
+          "woord": "da-j2-p7-l75-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-geboorte-rouw",
+          "bron": "Zijn opa is overleden.",
+          "antwoorden": [
+            "جدو توفى",
+            "جدو مات",
+            "جداه توفى",
+            "جداه مات",
+            "باه الكبير توفى",
+            "باه الكبير مات"
+          ],
+          "uitleg": "*jəddu twəffa*.",
+          "woord": "da-j2-p7-l75-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-geboorte-rouw",
+          "opdracht": "Speel hardop twee telefoongesprekken: in het eerste feliciteer je iemand met een baby en stel je vier vragen, in het tweede condoleer je iemand en vertel je iets moois over de overledene.",
+          "model": [
+            {
+              "ar": "مبروك ما زاد عندكم! شنو سميتوه؟ وكي دايرة مو؟",
+              "tr": "məbrūk ma zād ʿəndkum! šnu səmmītūh? u ki dāyra mmu?",
+              "nl": "Gefeliciteerd met de geboorte! Hoe hebben jullie hem genoemd? En hoe is het met zijn moeder?"
+            },
+            {
+              "ar": "البركة ف راسك. الله يرحمها، كانت حنينة معانا ملي كنا صغار.",
+              "tr": "l-baraka f rāsək. ḷḷāh yrəḥmha, kānət ḥnīna mʿāna məlli kunna ṣġār.",
+              "nl": "Gecondoleerd. Moge God haar genadig zijn, ze was lief voor ons toen we klein waren."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *məbrūk ma zād ʿəndkum* en *ḷḷāh yṣəlḥu / yṣəlḥha*.",
+            "Ik zei *tbārk ḷḷāh*.",
+            "Ik condoleerde met de goede formule.",
+            "Ik zei steeds *ḷḷāh yrəḥmu / yrəḥmha* na de naam."
+          ],
+          "uitleg": "Bij rouw hoef je niet veel te zeggen. De formule, je naam en er zijn: dat is genoeg."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-geboorte-rouw",
+        "paren": [
+          {
+            "ar": "سماو",
+            "nl": "ze noemden",
+            "woord": "da-j2-p7-l75-w06"
+          },
+          {
+            "ar": "مقبرة",
+            "nl": "begraafplaats",
+            "woord": "da-j2-p7-l75-w15"
+          },
+          {
+            "ar": "مرحوم",
+            "nl": "wijlen",
+            "woord": "da-j2-p7-l75-w19"
+          },
+          {
+            "ar": "الموت",
+            "nl": "de dood",
+            "woord": "da-j2-p7-l75-w12"
+          },
+          {
+            "ar": "مات",
+            "nl": "hij stierf",
+            "woord": "da-j2-p7-l75-w10"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geboorte-rouw",
+        "vraag": "Wat is {ar|السبوع}?",
+        "opties": [
+          "het geboortefeest op de zevende dag",
+          "een week vakantie",
+          "de zevende maand"
+        ],
+        "juist": 0,
+        "uitleg": "Van {ar|سبعة}.",
+        "woord": "da-j2-p7-l75-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geboorte-rouw",
+        "vraag": "Je vertelt over je overleden opa. Wat voeg je toe?",
+        "opties": [
+          "الله يرحمو",
+          "الله يصلحو",
+          "الله يشافيه"
+        ],
+        "juist": 0,
+        "uitleg": "*Moge God hem genadig zijn.*",
+        "woord": "da-j2-p7-l75-w18"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geboorte-rouw",
+        "vraag": "Voor wie is {ar|الله يشافيها}?",
+        "opties": [
+          "voor een zieke vrouw",
+          "voor een overleden vrouw",
+          "voor een pasgeboren meisje"
+        ],
+        "juist": 0,
+        "uitleg": "*Moge God haar genezen.*",
+        "woord": "da-j1-p1-l12-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geboorte-rouw",
+        "vraag": "Wat betekent {ar|تزاد عندهم ولد}?",
+        "opties": [
+          "Ze hebben een zoon gekregen.",
+          "Hun zoon is groot geworden.",
+          "Ze hebben één zoon."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|تزاد}: geboren worden.",
+        "woord": "da-j2-p7-l75-w03"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-geboorte-rouw",
+        "tekst": "ولدات ف السبيطار ورجعات للدار اليوم",
+        "vraag": "Waar is de moeder nu?",
+        "opties": [
+          "thuis",
+          "in het ziekenhuis",
+          "bij haar moeder"
+        ],
+        "juist": 0,
+        "uitleg": "*rəjʿat l-d-dār*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-geboorte-rouw",
+        "tekst": "العزا ف دار خوها من بعد المغرب",
+        "vraag": "Waar en wanneer kun je condoleren?",
+        "opties": [
+          "bij haar broer, na zonsondergang",
+          "bij haar zus, na zonsondergang",
+          "bij haar broer, 's middags"
+        ],
+        "juist": 0,
+        "uitleg": "*f dār xūha*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-geboorte-rouw",
+        "zin": "مبروك عليكم البنت، الله ___!",
+        "nl": "Gefeliciteerd met jullie dochter, moge ze goed opgroeien!",
+        "antwoord": [
+          "يصلحها"
+        ],
+        "uitleg": "*-ha*.",
+        "woordbank": [
+          "يصلحها",
+          "يصلحهم",
+          "يصلحو"
+        ],
+        "woord": "da-j2-p7-l75-w09"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-geboorte-rouw",
+        "zin": "كانت ___ ملي سافرنا، ودابا عندها ولد.",
+        "nl": "Ze was zwanger toen we op reis gingen, en nu heeft ze een zoon.",
+        "antwoord": [
+          "حاملة"
+        ],
+        "uitleg": "Zwanger.",
+        "woordbank": [
+          "حاملة",
+          "ولدات",
+          "مرحومة"
+        ],
+        "woord": "da-j2-p7-l75-w01"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-geboorte-rouw",
+        "nl": "Ze noemden hem naar zijn opa, die vorig jaar overleed.",
+        "woorden": [
+          "سماوه",
+          "على",
+          "جدو",
+          "اللي",
+          "توفى",
+          "العام",
+          "اللي",
+          "فات."
+        ],
+        "uitleg": "Bijzin met {ar|اللي}."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-geboorte-rouw",
+        "bron": "الموت حق، ولكن الفراق صعيب.",
+        "antwoorden": [
+          "de dood is zeker, maar het afscheid is moeilijk",
+          "de dood is zeker, maar het afscheid is zwaar",
+          "de dood is zeker, maar afscheid is moeilijk",
+          "de dood is zeker, maar afscheid is zwaar",
+          "de dood is zeker, maar het gemis is moeilijk",
+          "de dood is zeker, maar het gemis is zwaar",
+          "de dood is zeker, maar afscheid nemen is moeilijk",
+          "de dood is zeker, maar afscheid nemen is zwaar",
+          "de dood is zeker, maar uit elkaar gaan is moeilijk",
+          "de dood is zeker, maar uit elkaar gaan is zwaar",
+          "de dood is zeker, maar de scheiding is moeilijk",
+          "de dood is zeker, maar de scheiding is zwaar",
+          "de dood is zeker maar het afscheid is moeilijk",
+          "de dood is zeker maar het afscheid is zwaar",
+          "de dood is zeker maar afscheid is moeilijk",
+          "de dood is zeker maar afscheid is zwaar",
+          "de dood is zeker maar het gemis is moeilijk",
+          "de dood is zeker maar het gemis is zwaar",
+          "de dood is zeker maar afscheid nemen is moeilijk",
+          "de dood is zeker maar afscheid nemen is zwaar",
+          "de dood is zeker maar uit elkaar gaan is moeilijk",
+          "de dood is zeker maar uit elkaar gaan is zwaar",
+          "de dood is zeker maar de scheiding is moeilijk",
+          "de dood is zeker maar de scheiding is zwaar",
+          "de dood is een zekerheid, maar het afscheid is moeilijk",
+          "de dood is een zekerheid, maar het afscheid is zwaar",
+          "de dood is een zekerheid, maar afscheid is moeilijk",
+          "de dood is een zekerheid, maar afscheid is zwaar",
+          "de dood is een zekerheid, maar het gemis is moeilijk",
+          "de dood is een zekerheid, maar het gemis is zwaar",
+          "de dood is een zekerheid, maar afscheid nemen is moeilijk",
+          "de dood is een zekerheid, maar afscheid nemen is zwaar",
+          "de dood is een zekerheid, maar uit elkaar gaan is moeilijk",
+          "de dood is een zekerheid, maar uit elkaar gaan is zwaar",
+          "de dood is een zekerheid, maar de scheiding is moeilijk",
+          "de dood is een zekerheid, maar de scheiding is zwaar",
+          "de dood is een zekerheid maar het afscheid is moeilijk",
+          "de dood is een zekerheid maar het afscheid is zwaar",
+          "de dood is een zekerheid maar afscheid is moeilijk",
+          "de dood is een zekerheid maar afscheid is zwaar",
+          "de dood is een zekerheid maar het gemis is moeilijk",
+          "de dood is een zekerheid maar het gemis is zwaar",
+          "de dood is een zekerheid maar afscheid nemen is moeilijk",
+          "de dood is een zekerheid maar afscheid nemen is zwaar",
+          "de dood is een zekerheid maar uit elkaar gaan is moeilijk",
+          "de dood is een zekerheid maar uit elkaar gaan is zwaar",
+          "de dood is een zekerheid maar de scheiding is moeilijk",
+          "de dood is een zekerheid maar de scheiding is zwaar",
+          "de dood hoort erbij, maar het afscheid is moeilijk",
+          "de dood hoort erbij, maar het afscheid is zwaar",
+          "de dood hoort erbij, maar afscheid is moeilijk",
+          "de dood hoort erbij, maar afscheid is zwaar",
+          "de dood hoort erbij, maar het gemis is moeilijk",
+          "de dood hoort erbij, maar het gemis is zwaar",
+          "de dood hoort erbij, maar afscheid nemen is moeilijk",
+          "de dood hoort erbij, maar afscheid nemen is zwaar",
+          "de dood hoort erbij, maar uit elkaar gaan is moeilijk",
+          "de dood hoort erbij, maar uit elkaar gaan is zwaar",
+          "de dood hoort erbij, maar de scheiding is moeilijk",
+          "de dood hoort erbij, maar de scheiding is zwaar",
+          "de dood hoort erbij maar het afscheid is moeilijk",
+          "de dood hoort erbij maar het afscheid is zwaar",
+          "de dood hoort erbij maar afscheid is moeilijk",
+          "de dood hoort erbij maar afscheid is zwaar",
+          "de dood hoort erbij maar het gemis is moeilijk",
+          "de dood hoort erbij maar het gemis is zwaar",
+          "de dood hoort erbij maar afscheid nemen is moeilijk",
+          "de dood hoort erbij maar afscheid nemen is zwaar",
+          "de dood hoort erbij maar uit elkaar gaan is moeilijk",
+          "de dood hoort erbij maar uit elkaar gaan is zwaar",
+          "de dood hoort erbij maar de scheiding is moeilijk",
+          "de dood hoort erbij maar de scheiding is zwaar",
+          "de dood is onvermijdelijk, maar het afscheid is moeilijk",
+          "de dood is onvermijdelijk, maar het afscheid is zwaar",
+          "de dood is onvermijdelijk, maar afscheid is moeilijk",
+          "de dood is onvermijdelijk, maar afscheid is zwaar",
+          "de dood is onvermijdelijk, maar het gemis is moeilijk",
+          "de dood is onvermijdelijk, maar het gemis is zwaar",
+          "de dood is onvermijdelijk, maar afscheid nemen is moeilijk",
+          "de dood is onvermijdelijk, maar afscheid nemen is zwaar",
+          "de dood is onvermijdelijk, maar uit elkaar gaan is moeilijk",
+          "de dood is onvermijdelijk, maar uit elkaar gaan is zwaar",
+          "de dood is onvermijdelijk, maar de scheiding is moeilijk",
+          "de dood is onvermijdelijk, maar de scheiding is zwaar",
+          "de dood is onvermijdelijk maar het afscheid is moeilijk",
+          "de dood is onvermijdelijk maar het afscheid is zwaar",
+          "de dood is onvermijdelijk maar afscheid is moeilijk",
+          "de dood is onvermijdelijk maar afscheid is zwaar",
+          "de dood is onvermijdelijk maar het gemis is moeilijk",
+          "de dood is onvermijdelijk maar het gemis is zwaar",
+          "de dood is onvermijdelijk maar afscheid nemen is moeilijk",
+          "de dood is onvermijdelijk maar afscheid nemen is zwaar",
+          "de dood is onvermijdelijk maar uit elkaar gaan is moeilijk",
+          "de dood is onvermijdelijk maar uit elkaar gaan is zwaar",
+          "de dood is onvermijdelijk maar de scheiding is moeilijk",
+          "de dood is onvermijdelijk maar de scheiding is zwaar",
+          "de dood is waar, maar het afscheid is moeilijk",
+          "de dood is waar, maar het afscheid is zwaar",
+          "de dood is waar, maar afscheid is moeilijk",
+          "de dood is waar, maar afscheid is zwaar",
+          "de dood is waar, maar het gemis is moeilijk",
+          "de dood is waar, maar het gemis is zwaar",
+          "de dood is waar, maar afscheid nemen is moeilijk",
+          "de dood is waar, maar afscheid nemen is zwaar",
+          "de dood is waar, maar uit elkaar gaan is moeilijk",
+          "de dood is waar, maar uit elkaar gaan is zwaar",
+          "de dood is waar, maar de scheiding is moeilijk",
+          "de dood is waar, maar de scheiding is zwaar",
+          "de dood is waar maar het afscheid is moeilijk",
+          "de dood is waar maar het afscheid is zwaar",
+          "de dood is waar maar afscheid is moeilijk",
+          "de dood is waar maar afscheid is zwaar",
+          "de dood is waar maar het gemis is moeilijk",
+          "de dood is waar maar het gemis is zwaar",
+          "de dood is waar maar afscheid nemen is moeilijk",
+          "de dood is waar maar afscheid nemen is zwaar",
+          "de dood is waar maar uit elkaar gaan is moeilijk",
+          "de dood is waar maar uit elkaar gaan is zwaar",
+          "de dood is waar maar de scheiding is moeilijk",
+          "de dood is waar maar de scheiding is zwaar",
+          "de dood is een waarheid, maar het afscheid is moeilijk",
+          "de dood is een waarheid, maar het afscheid is zwaar",
+          "de dood is een waarheid, maar afscheid is moeilijk",
+          "de dood is een waarheid, maar afscheid is zwaar",
+          "de dood is een waarheid, maar het gemis is moeilijk",
+          "de dood is een waarheid, maar het gemis is zwaar",
+          "de dood is een waarheid, maar afscheid nemen is moeilijk",
+          "de dood is een waarheid, maar afscheid nemen is zwaar",
+          "de dood is een waarheid, maar uit elkaar gaan is moeilijk",
+          "de dood is een waarheid, maar uit elkaar gaan is zwaar",
+          "de dood is een waarheid, maar de scheiding is moeilijk",
+          "de dood is een waarheid, maar de scheiding is zwaar",
+          "de dood is een waarheid maar het afscheid is moeilijk",
+          "de dood is een waarheid maar het afscheid is zwaar",
+          "de dood is een waarheid maar afscheid is moeilijk",
+          "de dood is een waarheid maar afscheid is zwaar",
+          "de dood is een waarheid maar het gemis is moeilijk",
+          "de dood is een waarheid maar het gemis is zwaar",
+          "de dood is een waarheid maar afscheid nemen is moeilijk",
+          "de dood is een waarheid maar afscheid nemen is zwaar",
+          "de dood is een waarheid maar uit elkaar gaan is moeilijk",
+          "de dood is een waarheid maar uit elkaar gaan is zwaar",
+          "de dood is een waarheid maar de scheiding is moeilijk",
+          "de dood is een waarheid maar de scheiding is zwaar"
+        ],
+        "uitleg": "{ar|الفراق}: het gescheiden zijn, van {ar|تفارقنا}.",
+        "tr": "l-mūt ḥəqq, walākin l-firāq ṣʿīb.",
+        "woord": "da-j2-p7-l75-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-geboorte-rouw",
+        "bron": "Hoe hebben jullie haar genoemd?",
+        "antwoorden": [
+          "شنو سميتوها",
+          "كيفاش سميتوها",
+          "آش سميتوها"
+        ],
+        "uitleg": "*šnu səmmītūha?*",
+        "woord": "da-j2-p7-l75-w06"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-geboorte-rouw",
+        "bron": "Moge God haar genadig zijn.",
+        "antwoorden": [
+          "الله يرحمها"
+        ],
+        "uitleg": "*ḷḷāh yrəḥmha*.",
+        "woord": "da-j2-p7-l75-w18"
+      }
+    ]
+  }
+}

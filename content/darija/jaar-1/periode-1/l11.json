@@ -1,0 +1,1145 @@
+{
+  "id": "da-j1-p1-l11",
+  "code": "L11",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Familie",
+  "thema": "Mijn familie voorstellen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "mijn familie voorstellen.",
+    "*mijn*, *jouw*, *zijn* en *haar* aan een familiewoord plakken.",
+    "vragen stellen over iemands familie."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l11-w01",
+      "ar": "با",
+      "tr": "bba",
+      "nl": [
+        "mijn vader"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Kinderen zeggen {ar|بابا} (*bāba*).",
+      "alt": [
+        "بابا",
+        "بّا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l11-w02",
+      "ar": "باك",
+      "tr": "bbāk",
+      "nl": [
+        "jouw vader"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "بّاك"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l11-w03",
+      "ar": "مي",
+      "tr": "mmi",
+      "nl": [
+        "mijn moeder"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Je hoort ook {ar|يما} (*yəmma*).",
+      "alt": [
+        "يما",
+        "مّي",
+        "أمي",
+        "ماما"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l11-w04",
+      "ar": "مك",
+      "tr": "mmək",
+      "nl": [
+        "jouw moeder"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "مّك",
+        "أمك",
+        "يماك"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l11-w05",
+      "ar": "خويا",
+      "tr": "xūya",
+      "nl": [
+        "mijn broer"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Ook vriendelijk tegen een onbekende man."
+    },
+    {
+      "id": "da-j1-p1-l11-w06",
+      "ar": "خوك",
+      "tr": "xūk",
+      "nl": [
+        "jouw broer"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w07",
+      "ar": "ختي",
+      "tr": "xti",
+      "nl": [
+        "mijn zus"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Ook vriendelijk tegen een onbekende vrouw.",
+      "alt": [
+        "أختي"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l11-w08",
+      "ar": "ختك",
+      "tr": "xtək",
+      "nl": [
+        "jouw zus"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "أختك"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l11-w09",
+      "ar": "خوتي",
+      "tr": "xūti",
+      "nl": [
+        "mijn broers en zussen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w10",
+      "ar": "الواليدين",
+      "tr": "l-wālidīn",
+      "nl": [
+        "de ouders"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "الوالدين"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l11-w11",
+      "ar": "عائلة",
+      "tr": "ʿāʾila",
+      "nl": [
+        "familie"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "عايلة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l11-w12",
+      "ar": "جدي",
+      "tr": "jəddi",
+      "nl": [
+        "mijn opa"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w13",
+      "ar": "جداتي",
+      "tr": "jəddāti",
+      "nl": [
+        "mijn oma"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Veel families zeggen {ar|حنا} of {ar|لالة}.",
+      "alt": [
+        "جدتي"
+      ],
+      "review": {
+        "status": "onzeker",
+        "note": "Regionale variatie: jəddāti, jədda, ḥənna, mmi lalla. Welke vorm is in Casablanca/Rabat het gewoonst?"
+      }
+    },
+    {
+      "id": "da-j1-p1-l11-w14",
+      "ar": "عمي",
+      "tr": "ʿəmmi",
+      "nl": [
+        "mijn oom (broer van je vader)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w15",
+      "ar": "عمتي",
+      "tr": "ʿəmmti",
+      "nl": [
+        "mijn tante (zus van je vader)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w16",
+      "ar": "خالي",
+      "tr": "xāli",
+      "nl": [
+        "mijn oom (broer van je moeder)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w17",
+      "ar": "خالتي",
+      "tr": "xālti",
+      "nl": [
+        "mijn tante (zus van je moeder)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w18",
+      "ar": "ولدي",
+      "tr": "wəldi",
+      "nl": [
+        "mijn zoon"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w19",
+      "ar": "بنتي",
+      "tr": "bənti",
+      "nl": [
+        "mijn dochter"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w20",
+      "ar": "ولادي",
+      "tr": "wlādi",
+      "nl": [
+        "mijn kinderen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w21",
+      "ar": "راجلي",
+      "tr": "rājli",
+      "nl": [
+        "mijn man, echtgenoot"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w22",
+      "ar": "مراتي",
+      "tr": "mrāti",
+      "nl": [
+        "mijn vrouw, echtgenote"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l11-w23",
+      "ar": "مزوج",
+      "tr": "mzəwwəj",
+      "nl": [
+        "getrouwd"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|مزوجة} (*mzəwwja*)."
+    },
+    {
+      "id": "da-j1-p1-l11-w24",
+      "ar": "عازب",
+      "tr": "ʿāzəb",
+      "nl": [
+        "ongetrouwd, vrijgezel"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|عازبة} (*ʿāzba*)."
+    },
+    {
+      "id": "da-j1-p1-l11-w25",
+      "ar": "دارنا",
+      "tr": "dārna",
+      "nl": [
+        "ons huis",
+        "bij ons thuis"
+      ],
+      "soort": "zelfstandig naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Mijn, jouw, zijn: de uitgang aan de familie",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هادي ختي.",
+              "tr": "hādi xti.",
+              "nl": "Dit is mijn zus."
+            },
+            {
+              "ar": "واش هداك ولدك؟",
+              "tr": "wāš hadāk wəldək?",
+              "nl": "Is dat jouw zoon?"
+            },
+            {
+              "ar": "بنتها ذكية بزاف.",
+              "tr": "bəntha dkiyya bəzzāf.",
+              "nl": "Haar dochter is heel slim."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Bij familie plak je de uitgang van {ar|عندي} direct aan het woord. Je hebt dus niets nieuws nodig:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "",
+            "dochter",
+            "zus"
+          ],
+          "rijen": [
+            [
+              "mijn",
+              "بنتي|bənti",
+              "ختي|xti"
+            ],
+            [
+              "jouw",
+              "بنتك|bəntək",
+              "ختك|xtək"
+            ],
+            [
+              "zijn",
+              "بنتو|bəntu",
+              "ختو|xtu"
+            ],
+            [
+              "haar",
+              "بنتها|bəntha",
+              "ختها|xətha"
+            ],
+            [
+              "ons / onze",
+              "بنتنا|bəntna",
+              "ختنا|xətna"
+            ],
+            [
+              "jullie",
+              "بنتكم|bəntkum",
+              "ختكم|xətkum"
+            ],
+            [
+              "hun",
+              "بنتهم|bənthum",
+              "ختهم|xəthum"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Familie, je huis en je naam horen zo dicht bij je dat ze de uitgang aan het lijf dragen. Voor andere dingen (*mijn auto, mijn telefoon*) gebruikt het Darija meestal een los woord. Dat leer je in les 13."
+        },
+        {
+          "type": "letop",
+          "md": "Er komt **geen lidwoord** bij: {ar|ختي} is al *mijn zus*. {ar|الختي} bestaat niet."
+        }
+      ]
+    },
+    {
+      "titel": "Vader en broer: de lange klinker",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "با أستاذ وخويا طالب.",
+              "tr": "bba ustād u xūya ṭālib.",
+              "nl": "Mijn vader is leraar en mijn broer is student."
+            },
+            {
+              "ar": "باك هنا؟",
+              "tr": "bbāk hna?",
+              "nl": "Is je vader hier?"
+            },
+            {
+              "ar": "خوها مزوج.",
+              "tr": "xūha mzəwwəj.",
+              "nl": "Haar broer is getrouwd."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Vader* en *broer* zijn kort en eindigen op een klinker. Daardoor zien de uitgangen er een beetje anders uit:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "",
+            "vader",
+            "broer"
+          ],
+          "rijen": [
+            [
+              "mijn",
+              "با|bba",
+              "خويا|xūya"
+            ],
+            [
+              "jouw",
+              "باك|bbāk",
+              "خوك|xūk"
+            ],
+            [
+              "zijn",
+              "باه|bbāh",
+              "خوه|xūh"
+            ],
+            [
+              "haar",
+              "باها|bbāha",
+              "خوها|xūha"
+            ],
+            [
+              "ons / onze",
+              "بانا|bbāna",
+              "خونا|xūna"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Twee klinkers achter elkaar zijn lastig uit te spreken. Na *xū-* zou *‑i* botsen, dus er schuift een *y* tussen: *xūya*. En *‑ək* verliest zijn ə: *xū + ək → xūk*. Bij \"mijn vader\" is er zelfs helemaal geen uitgang."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|خويا} en {ar|ختي} hoor je de hele dag op straat, ook tussen onbekenden. Het is een warme manier om iemand aan te spreken: {ar|شكرا خويا}."
+        }
+      ]
+    },
+    {
+      "titel": "Je familie voorstellen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عندي جوج خوت وخت وحدة.",
+              "tr": "ʿəndi jūj xūt u xt wəḥda.",
+              "nl": "Ik heb twee broers en één zus."
+            },
+            {
+              "ar": "عمي ساكن ف طنجة وخالتي ف فاس.",
+              "tr": "ʿəmmi sākən f ṭanja u xālti f fās.",
+              "nl": "Mijn oom woont in Tanger en mijn tante in Fes."
+            },
+            {
+              "ar": "دارنا صغيرة.",
+              "tr": "dārna ṣġīra.",
+              "nl": "Ons huis is klein."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Oom* en *tante* bestaan niet als één woord. Je zegt of het familie van je **vader** is ({ar|عمي}, {ar|عمتي}) of van je **moeder** ({ar|خالي}, {ar|خالتي})."
+        },
+        {
+          "type": "waarom",
+          "md": "In een grote familie is het handig om meteen te horen aan welke kant iemand hoort. Een ezelsbruggetje: *xāli* en *xālti* horen bij mama; de *ʿ* van *ʿəmmi* bij papa."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|عمي} en {ar|خالتي} zeg je ook beleefd tegen oudere mensen die geen familie zijn."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: een familiefoto",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شكون هادو؟",
+              "tr": "škūn hādu?",
+              "nl": "Wie zijn dit?"
+            },
+            {
+              "ar": "هادي عائلتي. هادا با وهادي مي.",
+              "tr": "hādi ʿāʾilti. hāda bba u hādi mmi.",
+              "nl": "Dit is mijn familie. Dit is mijn vader en dit is mijn moeder."
+            },
+            {
+              "ar": "وهديك ختك؟",
+              "tr": "u hadīk xtək?",
+              "nl": "En is dat je zus?"
+            },
+            {
+              "ar": "لا، هديك خالتي. ختي ماشي هنا.",
+              "tr": "la, hadīk xālti. xti māši hna.",
+              "nl": "Nee, dat is mijn tante. Mijn zus is er niet bij."
+            },
+            {
+              "ar": "واش خوك مزوج؟",
+              "tr": "wāš xūk mzəwwəj?",
+              "nl": "Is je broer getrouwd?"
+            },
+            {
+              "ar": "إييه، وعندو بنت صغيرة.",
+              "tr": "iyyəh, u ʿəndu bənt ṣġīra.",
+              "nl": "Ja, en hij heeft een dochtertje."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|ماشي} betekent *niet*. Daar gaat de volgende les over."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-familie",
+          "paren": [
+            {
+              "ar": "با",
+              "nl": "mijn vader",
+              "woord": "da-j1-p1-l11-w01"
+            },
+            {
+              "ar": "مي",
+              "nl": "mijn moeder",
+              "woord": "da-j1-p1-l11-w03"
+            },
+            {
+              "ar": "خويا",
+              "nl": "mijn broer",
+              "woord": "da-j1-p1-l11-w05"
+            },
+            {
+              "ar": "ختي",
+              "nl": "mijn zus",
+              "woord": "da-j1-p1-l11-w07"
+            },
+            {
+              "ar": "جدي",
+              "nl": "mijn opa",
+              "woord": "da-j1-p1-l11-w12"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-familie",
+          "paren": [
+            {
+              "ar": "ولدي",
+              "nl": "mijn zoon",
+              "woord": "da-j1-p1-l11-w18"
+            },
+            {
+              "ar": "بنتي",
+              "nl": "mijn dochter",
+              "woord": "da-j1-p1-l11-w19"
+            },
+            {
+              "ar": "راجلي",
+              "nl": "mijn man",
+              "woord": "da-j1-p1-l11-w21"
+            },
+            {
+              "ar": "مراتي",
+              "nl": "mijn vrouw",
+              "woord": "da-j1-p1-l11-w22"
+            },
+            {
+              "ar": "ولادي",
+              "nl": "mijn kinderen",
+              "woord": "da-j1-p1-l11-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-familie",
+          "vraag": "Wie is {ar|خالتي}?",
+          "opties": [
+            "de zus van je moeder",
+            "de zus van je vader",
+            "de moeder van je vader"
+          ],
+          "juist": 0,
+          "uitleg": "*xāli* en *xālti* horen bij je moeder.",
+          "woord": "da-j1-p1-l11-w17"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-familie",
+          "vraag": "Wie is {ar|عمي}?",
+          "opties": [
+            "de broer van je vader",
+            "de broer van je moeder",
+            "je eigen broer"
+          ],
+          "juist": 0,
+          "uitleg": "*ʿəmmi* hoort bij je vader.",
+          "woord": "da-j1-p1-l11-w14"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-familie",
+          "tekst": "خوتي",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "mijn broers en zussen",
+            "mijn broer",
+            "mijn zus"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|خوتي} (*xūti*)."
+        }
+      ]
+    },
+    {
+      "titel": "De juiste uitgang",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-familie",
+          "instructie": "Vul in met \"dochter\":",
+          "rijen": [
+            {
+              "label": "mijn",
+              "antwoord": "بنتي",
+              "tr": "bənti"
+            },
+            {
+              "label": "jouw",
+              "antwoord": "بنتك",
+              "tr": "bəntək"
+            },
+            {
+              "label": "zijn",
+              "antwoord": "بنتو",
+              "tr": "bəntu"
+            },
+            {
+              "label": "haar",
+              "antwoord": "بنتها",
+              "tr": "bəntha"
+            }
+          ],
+          "uitleg": "Dezelfde uitgangen als bij *ʿəndi*."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-familie",
+          "instructie": "Vul in met \"broer\":",
+          "rijen": [
+            {
+              "label": "mijn",
+              "antwoord": "خويا",
+              "tr": "xūya"
+            },
+            {
+              "label": "jouw",
+              "antwoord": "خوك",
+              "tr": "xūk"
+            },
+            {
+              "label": "haar",
+              "antwoord": "خوها",
+              "tr": "xūha"
+            }
+          ],
+          "uitleg": "Na de lange *ū* verandert de uitgang een beetje."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-familie",
+          "zin": "واش ___ هنا؟",
+          "nl": "Is je vader hier?",
+          "antwoord": [
+            "باك"
+          ],
+          "uitleg": "*Jouw* vader: *-k*.",
+          "woordbank": [
+            "باك",
+            "با",
+            "باها"
+          ],
+          "woord": "da-j1-p1-l11-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-familie",
+          "zin": "كريم و___ ساكنين ف كازا.",
+          "nl": "Karim en zijn zus wonen in Casablanca.",
+          "antwoord": [
+            "ختو"
+          ],
+          "uitleg": "*Zijn* zus: *-u*.",
+          "woordbank": [
+            "ختو",
+            "ختها",
+            "ختي"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-familie",
+          "vraag": "Welke vorm bestaat **niet**?",
+          "opties": [
+            "الختي",
+            "ختي",
+            "ختك"
+          ],
+          "juist": 0,
+          "uitleg": "Met een uitgang komt er geen lidwoord bij.",
+          "woord": "da-j1-p1-l11-w07"
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-familie",
+          "nl": "Mijn broer is getrouwd en heeft een zoon.",
+          "woorden": [
+            "خويا",
+            "مزوج",
+            "وعندو",
+            "ولد."
+          ],
+          "uitleg": "Eerst hoe hij is, dan wat hij heeft."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-familie",
+          "nl": "Dit is mijn moeder en dat is mijn tante.",
+          "woorden": [
+            "هادي",
+            "مي",
+            "وهديك",
+            "خالتي."
+          ],
+          "uitleg": "*hādi* dichtbij, *hadīk* verder weg.",
+          "ook": [
+            [
+              "وهديك",
+              "خالتي.",
+              "هادي",
+              "مي"
+            ]
+          ]
+        },
+        {
+          "type": "invullen",
+          "tag": "da-familie",
+          "zin": "جدي وجداتي ___ ف دارنا.",
+          "nl": "Mijn opa en oma wonen bij ons thuis.",
+          "antwoord": [
+            "ساكنين"
+          ],
+          "uitleg": "Twee personen: *-īn*.",
+          "woordbank": [
+            "ساكنين",
+            "ساكن",
+            "ساكنة"
+          ],
+          "woord": "da-j1-p1-l11-w25"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-familie",
+          "tekst": "بنتها طبيبة",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Haar dochter is dokter.",
+            "Mijn dochter is dokter.",
+            "Zijn dochter is dokter."
+          ],
+          "juist": 0,
+          "uitleg": "*-ha* is *haar*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-familie",
+          "bron": "ختي عازبة وخدامة ف هولندا.",
+          "antwoorden": [
+            "mijn zus is ongetrouwd en ze werkt in nederland",
+            "mijn zus is ongetrouwd en werkt in nederland",
+            "mijn zus is vrijgezel en ze werkt in nederland",
+            "mijn zus is vrijgezel en werkt in nederland",
+            "mijn zus is niet getrouwd en ze werkt in nederland",
+            "mijn zus is niet getrouwd en werkt in nederland",
+            "mijn zusje is ongetrouwd en ze werkt in nederland",
+            "mijn zusje is ongetrouwd en werkt in nederland",
+            "mijn zusje is vrijgezel en ze werkt in nederland",
+            "mijn zusje is vrijgezel en werkt in nederland",
+            "mijn zusje is niet getrouwd en ze werkt in nederland",
+            "mijn zusje is niet getrouwd en werkt in nederland"
+          ],
+          "uitleg": "*ʿāzba* en *xəddāma*: allebei vrouwelijk.",
+          "tr": "xti ʿāzba u xəddāma f hulanda.",
+          "woord": "da-j1-p1-l11-w24"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-familie",
+          "bron": "واش هادو ولادك؟",
+          "antwoorden": [
+            "zijn dit jouw kinderen?",
+            "zijn dit je kinderen?",
+            "zijn deze jouw kinderen?",
+            "zijn deze je kinderen?",
+            "zijn dat jouw kinderen?",
+            "zijn dat je kinderen?"
+          ],
+          "uitleg": "*-ək* is *jouw*.",
+          "tr": "wāš hādu wlādək?",
+          "woord": "da-j1-p1-l11-w20"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-familie",
+          "bron": "Mijn vader is leraar.",
+          "antwoorden": [
+            "با هو أستاذ",
+            "با أستاذ",
+            "بابا هو أستاذ",
+            "بابا أستاذ",
+            "بّا هو أستاذ",
+            "بّا أستاذ"
+          ],
+          "uitleg": "*bba ustād*.",
+          "woord": "da-j1-p1-l11-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-familie",
+          "bron": "Dit is mijn broer.",
+          "antwoorden": [
+            "هادا خويا",
+            "هدا خويا"
+          ],
+          "uitleg": "*hāda xūya*.",
+          "woord": "da-j1-p1-l11-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-familie",
+          "bron": "Ons huis is groot.",
+          "antwoorden": [
+            "دارنا كبيرة"
+          ],
+          "uitleg": "*dārna kbīra*. {ar|دار} is vrouwelijk.",
+          "woord": "da-j1-p1-l11-w25"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-familie",
+          "opdracht": "Pak een familiefoto (of denk aan je familie) en stel hardop minstens vier mensen voor: wie het is, waar die persoon woont en hoe hij of zij is.",
+          "model": [
+            {
+              "ar": "هادي مي. هي ظريفة بزاف.",
+              "tr": "hādi mmi. hiya ḍrīfa bəzzāf.",
+              "nl": "Dit is mijn moeder. Ze is heel lief."
+            },
+            {
+              "ar": "هداك خويا، سميتو سامي. ساكن ف بلجيكا وعندو جوج ولاد.",
+              "tr": "hadāk xūya, smiytu Sāmi. sākən f bəljīka u ʿəndu jūj wlād.",
+              "nl": "Dat is mijn broer, hij heet Sami. Hij woont in België en heeft twee kinderen."
+            }
+          ],
+          "checklist": [
+            "Ik stelde vier mensen voor.",
+            "Ik plakte de uitgang aan het familiewoord, zonder lidwoord.",
+            "Ik vertelde waar minstens twee mensen wonen.",
+            "Ik gebruikte *ʿəndu* of *ʿəndha*.",
+            "Bij vrouwen gebruikte ik *-a*."
+          ],
+          "uitleg": "Heb je Marokkaanse familie? Vraag hoe zij hun oma noemen; dat verschilt per streek."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-familie",
+        "paren": [
+          {
+            "ar": "الواليدين",
+            "nl": "de ouders",
+            "woord": "da-j1-p1-l11-w10"
+          },
+          {
+            "ar": "عمتي",
+            "nl": "mijn tante (kant van vader)",
+            "woord": "da-j1-p1-l11-w15"
+          },
+          {
+            "ar": "مزوج",
+            "nl": "getrouwd",
+            "woord": "da-j1-p1-l11-w23"
+          },
+          {
+            "ar": "عائلة",
+            "nl": "familie",
+            "woord": "da-j1-p1-l11-w11"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-familie",
+        "vraag": "Wat betekent {ar|مك}?",
+        "opties": [
+          "jouw moeder",
+          "mijn moeder",
+          "haar moeder"
+        ],
+        "juist": 0,
+        "uitleg": "*-ək* is *jouw*.",
+        "woord": "da-j1-p1-l11-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-familie",
+        "vraag": "Hoe zeg je \"mijn broer\"?",
+        "opties": [
+          "خويا",
+          "خوك",
+          "خوتي"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|خوتي} zijn al je broers en zussen.",
+        "woord": "da-j1-p1-l11-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-familie",
+        "vraag": "Je wilt het over de broer van je **moeder** hebben. Welk woord kies je?",
+        "opties": [
+          "خالي",
+          "عمي",
+          "جدي"
+        ],
+        "juist": 0,
+        "uitleg": "*xāli* hoort bij je moeder.",
+        "woord": "da-j1-p1-l11-w16"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-familie",
+        "vraag": "Wat betekent {ar|دارهم}?",
+        "opties": [
+          "hun huis",
+          "ons huis",
+          "jullie huis"
+        ],
+        "juist": 0,
+        "uitleg": "*-hum* is *hun*.",
+        "woord": "da-j1-p1-l11-w25"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-familie",
+        "tekst": "ولدي عندو تمن سنين",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Mijn zoon is acht jaar.",
+          "Mijn dochter is acht jaar.",
+          "Mijn zoon is drie jaar."
+        ],
+        "juist": 0,
+        "uitleg": "*wəldi*: mijn zoon; *tmən snīn*: acht jaar."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-familie",
+        "tekst": "هديك مراتي",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Dat is mijn vrouw.",
+          "Dit is mijn moeder.",
+          "Dat is mijn zus."
+        ],
+        "juist": 0,
+        "uitleg": "Je hoorde *mrāti*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-familie",
+        "zin": "سلمى و___ ف الدار.",
+        "nl": "Salma en haar vader zijn thuis.",
+        "antwoord": [
+          "باها"
+        ],
+        "uitleg": "*Haar* vader: *bbāha*.",
+        "woordbank": [
+          "باها",
+          "باك",
+          "با"
+        ]
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-familie",
+        "instructie": "Vul in met \"zus\":",
+        "rijen": [
+          {
+            "label": "mijn",
+            "antwoord": "ختي",
+            "tr": "xti"
+          },
+          {
+            "label": "jouw",
+            "antwoord": "ختك",
+            "tr": "xtək"
+          },
+          {
+            "label": "zijn",
+            "antwoord": "ختو",
+            "tr": "xtu"
+          }
+        ],
+        "uitleg": "*-i, -ək, -u*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-familie",
+        "nl": "Mijn ouders wonen in Marokko.",
+        "woorden": [
+          "الواليدين",
+          "ساكنين",
+          "ف",
+          "المغرب."
+        ],
+        "uitleg": "Bij {ar|الواليدين} is *mijn* vanzelf duidelijk."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-familie",
+        "bron": "خويا ماشي هنا، هو ف دارنا.",
+        "antwoorden": [
+          "mijn broer is niet hier, hij is thuis",
+          "mijn broer is niet hier, hij is in ons huis",
+          "mijn broer is niet hier, hij is bij ons thuis",
+          "mijn broer is niet hier hij is thuis",
+          "mijn broer is niet hier hij is in ons huis",
+          "mijn broer is niet hier hij is bij ons thuis",
+          "mijn broer is hier niet, hij is thuis",
+          "mijn broer is hier niet, hij is in ons huis",
+          "mijn broer is hier niet, hij is bij ons thuis",
+          "mijn broer is hier niet hij is thuis",
+          "mijn broer is hier niet hij is in ons huis",
+          "mijn broer is hier niet hij is bij ons thuis",
+          "mijn broertje is niet hier, hij is thuis",
+          "mijn broertje is niet hier, hij is in ons huis",
+          "mijn broertje is niet hier, hij is bij ons thuis",
+          "mijn broertje is niet hier hij is thuis",
+          "mijn broertje is niet hier hij is in ons huis",
+          "mijn broertje is niet hier hij is bij ons thuis",
+          "mijn broertje is hier niet, hij is thuis",
+          "mijn broertje is hier niet, hij is in ons huis",
+          "mijn broertje is hier niet, hij is bij ons thuis",
+          "mijn broertje is hier niet hij is thuis",
+          "mijn broertje is hier niet hij is in ons huis",
+          "mijn broertje is hier niet hij is bij ons thuis"
+        ],
+        "uitleg": "{ar|دارنا} is *ons huis* of *bij ons thuis*.",
+        "tr": "xūya māši hna, huwa f dārna.",
+        "woord": "da-j1-p1-l11-w05"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-familie",
+        "bron": "Dit is mijn moeder.",
+        "antwoorden": [
+          "هادي مي",
+          "هادي يما",
+          "هادي أمي",
+          "هادي ماما"
+        ],
+        "uitleg": "*hādi mmi*.",
+        "woord": "da-j1-p1-l11-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-familie",
+        "bron": "Is je zus getrouwd?",
+        "antwoorden": [
+          "واش ختك مزوجة",
+          "واش أختك مزوجة",
+          "ختك مزوجة",
+          "أختك مزوجة"
+        ],
+        "uitleg": "*wāš xtək mzəwwja?*",
+        "woord": "da-j1-p1-l11-w23"
+      }
+    ]
+  }
+}

@@ -1,0 +1,990 @@
+{
+  "id": "da-j2-p6-l63",
+  "code": "L63",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Misschien wel",
+  "thema": "Zeggen hoe zeker je bent",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen hoe zeker of onzeker ik ben.",
+    "gissen en om bewijs vragen.",
+    "zeggen dat ik me vergiste."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p6-l63-w01",
+      "ar": "واقيلا",
+      "tr": "wāqīla",
+      "nl": [
+        "waarschijnlijk, geloof ik"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w02",
+      "ar": "يقدر يكون",
+      "tr": "yəqdər ykūn",
+      "nl": [
+        "het zou kunnen"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l63-w03",
+      "ar": "أكيد",
+      "tr": "ʾakīd",
+      "nl": [
+        "zeker, vast en zeker"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "اكيد"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l63-w04",
+      "ar": "باينة",
+      "tr": "bāyna",
+      "nl": [
+        "dat is duidelijk"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l63-w05",
+      "ar": "مؤكد",
+      "tr": "muʾəkkəd",
+      "nl": [
+        "bevestigd, vaststaand"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "alt": [
+        "مأكد"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l63-w06",
+      "ar": "متأكد",
+      "tr": "mətʾəkkəd",
+      "nl": [
+        "zeker van iets"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Over een persoon: {ar|أنا متأكد}."
+    },
+    {
+      "id": "da-j2-p6-l63-w07",
+      "ar": "شاك",
+      "tr": "šākk",
+      "nl": [
+        "twijfelend"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w08",
+      "ar": "شك",
+      "tr": "šəkk",
+      "nl": [
+        "twijfel"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w09",
+      "ar": "بلا شك",
+      "tr": "bla šəkk",
+      "nl": [
+        "zonder twijfel"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l63-w10",
+      "ar": "الله أعلم",
+      "tr": "ḷḷāhu ʾaʿlam",
+      "nl": [
+        "God weet het, geen idee"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l63-w11",
+      "ar": "مستحيل",
+      "tr": "mustaḥīl",
+      "nl": [
+        "onmogelijk"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w12",
+      "ar": "لابد",
+      "tr": "lābudda",
+      "nl": [
+        "het moet wel, beslist"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w13",
+      "ar": "إشاعة",
+      "tr": "ʾišāʿa",
+      "nl": [
+        "gerucht"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w14",
+      "ar": "دليل",
+      "tr": "dalīl",
+      "nl": [
+        "bewijs"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w15",
+      "ar": "توقعت",
+      "tr": "twəqqəʿt",
+      "nl": [
+        "ik verwachtte"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w16",
+      "ar": "خمن",
+      "tr": "xəmmən",
+      "nl": [
+        "raad eens"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l63-w17",
+      "ar": "على ما كانعرف",
+      "tr": "ʿla ma kanʿrəf",
+      "nl": [
+        "voor zover ik weet"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l63-w18",
+      "ar": "يحساب ليا",
+      "tr": "yəḥsāb liya",
+      "nl": [
+        "ik dacht (ten onrechte) dat"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "سحاب ليا",
+        "كايسحاب ليا"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Een ladder van zeker naar onzeker",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Hoe zeker?",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "100%",
+              "أكيد، بلا شك|ʾakīd, bla šəkk",
+              "zeker, zonder twijfel"
+            ],
+            [
+              "90%",
+              "باينة|bāyna",
+              "dat zie je zo"
+            ],
+            [
+              "70%",
+              "واقيلا|wāqīla",
+              "waarschijnlijk, geloof ik"
+            ],
+            [
+              "50%",
+              "يمكن، يقدر يكون|yəmkən, yəqdər ykūn",
+              "misschien, zou kunnen"
+            ],
+            [
+              "10%",
+              "ما كانضنش|ma kanḍənnš",
+              "ik denk het niet"
+            ],
+            [
+              "0%",
+              "مستحيل|mustaḥīl",
+              "onmogelijk"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In een gesprek weegt elke uitspraak. Zeg je te snel *zeker*, dan sta je later voor schut. Marokkanen zetten er graag een {ar|واقيلا} voor: je helpt, maar je bent niet verantwoordelijk als het anders blijkt."
+        }
+      ]
+    },
+    {
+      "titel": "Waar zet je het neer?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "واقيلا مشا للدار.",
+              "tr": "wāqīla mša l-d-dār.",
+              "nl": "Hij is waarschijnlijk naar huis."
+            },
+            {
+              "ar": "يمكن يجي، ويمكن ما يجيش.",
+              "tr": "yəmkən yji, u yəmkən ma yjīš.",
+              "nl": "Misschien komt hij, misschien ook niet."
+            },
+            {
+              "ar": "باينة عيانة.",
+              "tr": "bāyna ʿəyyāna.",
+              "nl": "Je ziet dat ze moe is."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Het woord staat **vooraan** en de rest van de zin verandert niet. Alleen {ar|يمكن} over de toekomst krijgt de kale vorm: *yəmkən yji*."
+        },
+        {
+          "type": "waarom",
+          "md": "*Yəmkən* is zelf een werkwoord: *het is mogelijk (dat)*. Daarna volgt iets wat nog moet gebeuren, dus kaal. *Wāqīla* is een los woordje en trekt zich nergens iets van aan."
+        }
+      ]
+    },
+    {
+      "titel": "Ik dacht dat het zo was",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "يحساب ليا اليوم الجمعة!",
+              "tr": "yəḥsāb liya l-yūm j-jəmʿa!",
+              "nl": "Ik dacht dat het vandaag vrijdag was!"
+            },
+            {
+              "ar": "يحساب ليها راجلها ف الدار.",
+              "tr": "yəḥsāb līha rājəlha f d-dār.",
+              "nl": "Ze dacht dat haar man thuis was."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|يحساب ليا} gebruik je als je je **vergiste**. De persoon zit in *liya, līk, līha…*"
+        },
+        {
+          "type": "waarom",
+          "md": "Letterlijk: *het rekent zich voor mij*. Je hoofd maakte een rekensom en die klopte niet. Wil je zeggen dat je iets echt vindt, dan gebruik je een ander woord; dat komt in les 64."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: waar is de baas?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "المدير ما جاش اليوم. واش مريض؟",
+              "tr": "l-mudīr ma jāš l-yūm. wāš mrīḍ?",
+              "nl": "De directeur is er vandaag niet. Is hij ziek?"
+            },
+            {
+              "ar": "الله أعلم. واقيلا عندو شي اجتماع.",
+              "tr": "ḷḷāhu ʾaʿlam. wāqīla ʿəndu ši jtimāʿ.",
+              "nl": "Geen idee. Hij heeft waarschijnlijk een vergadering."
+            },
+            {
+              "ar": "سمعت بلي غادي يسد الشركة!",
+              "tr": "sməʿt bəlli ġādi ysədd š-šarika!",
+              "nl": "Ik heb gehoord dat hij het bedrijf gaat sluiten!"
+            },
+            {
+              "ar": "مستحيل! هادي غير إشاعة. واش عندك شي دليل؟",
+              "tr": "mustaḥīl! hādi ġīr ʾišāʿa. wāš ʿəndək ši dalīl?",
+              "nl": "Onmogelijk! Dat is maar een gerucht. Heb je bewijs?"
+            },
+            {
+              "ar": "لا، ولكن باينة شي حاجة ماشي هي هاديك.",
+              "tr": "la, walākin bāyna ši ḥāja māši hiya hādīk.",
+              "nl": "Nee, maar je ziet dat er iets niet klopt."
+            },
+            {
+              "ar": "ها هو جا! يحساب ليا مسافر!",
+              "tr": "hā huwa ja! yəḥsāb liya msāfər!",
+              "nl": "Daar is hij! Ik dacht dat hij op reis was!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|ماشي هي هاديك} (*māši hiya hādīk*) is *niet zoals het hoort*. {ar|بلي} (*dat*) leer je in de volgende les precies."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-misschien",
+          "paren": [
+            {
+              "ar": "أكيد",
+              "nl": "zeker",
+              "woord": "da-j2-p6-l63-w03"
+            },
+            {
+              "ar": "واقيلا",
+              "nl": "waarschijnlijk",
+              "woord": "da-j2-p6-l63-w01"
+            },
+            {
+              "ar": "مستحيل",
+              "nl": "onmogelijk",
+              "woord": "da-j2-p6-l63-w11"
+            },
+            {
+              "ar": "باينة",
+              "nl": "dat is duidelijk",
+              "woord": "da-j2-p6-l63-w04"
+            },
+            {
+              "ar": "بلا شك",
+              "nl": "zonder twijfel",
+              "woord": "da-j2-p6-l63-w09"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "إشاعة",
+              "nl": "gerucht",
+              "woord": "da-j2-p6-l63-w13"
+            },
+            {
+              "ar": "دليل",
+              "nl": "bewijs",
+              "woord": "da-j2-p6-l63-w14"
+            },
+            {
+              "ar": "شك",
+              "nl": "twijfel",
+              "woord": "da-j2-p6-l63-w08"
+            },
+            {
+              "ar": "متأكد",
+              "nl": "zeker van iets",
+              "woord": "da-j2-p6-l63-w06"
+            },
+            {
+              "ar": "توقعت",
+              "nl": "ik verwachtte",
+              "woord": "da-j2-p6-l63-w15"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-misschien",
+          "tekst": "الله أعلم",
+          "vraag": "Wat bedoelt deze persoon?",
+          "opties": [
+            "geen idee",
+            "zeker weten",
+            "dat mag niet"
+          ],
+          "juist": 0,
+          "uitleg": "*God weet het.*"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-misschien",
+          "vraag": "Welk woord is het **zekerst**?",
+          "opties": [
+            "بلا شك",
+            "واقيلا",
+            "يمكن"
+          ],
+          "juist": 0,
+          "uitleg": "Zonder twijfel.",
+          "woord": "da-j2-p6-l63-w09"
+        }
+      ]
+    },
+    {
+      "titel": "Hoe zeker?",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-misschien",
+          "zin": "___ نسا الموعد، ماشي من عادتو يتعطل.",
+          "nl": "Hij is de afspraak waarschijnlijk vergeten, hij is nooit te laat.",
+          "antwoord": [
+            "واقيلا"
+          ],
+          "uitleg": "Waarschijnlijk.",
+          "woordbank": [
+            "واقيلا",
+            "مستحيل",
+            "خمن"
+          ],
+          "woord": "da-j2-p6-l63-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-misschien",
+          "zin": "يمكن ___ غدا الشتا.",
+          "nl": "Misschien regent het morgen.",
+          "antwoord": [
+            "تصب"
+          ],
+          "uitleg": "Na {ar|يمكن}: kale vorm.",
+          "woordbank": [
+            "تصب",
+            "صبات",
+            "كانت"
+          ],
+          "woord": "da-j1-p2-l24-w16"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-misschien",
+          "zin": "أنا ___ باللي شفتو ف السوق.",
+          "nl": "Ik weet zeker dat ik hem op de markt heb gezien. (een man)",
+          "antwoord": [
+            "متأكد"
+          ],
+          "uitleg": "Een persoon is {ar|متأكد}.",
+          "woordbank": [
+            "متأكد",
+            "مؤكد",
+            "مستحيل"
+          ],
+          "woord": "da-j2-p6-l63-w06"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-misschien",
+          "vraag": "Wat betekent {ar|يحساب ليا نتا هولندي}?",
+          "opties": [
+            "Ik dacht dat je Nederlander was.",
+            "Ik weet dat je Nederlander bent.",
+            "Jij denkt dat ik Nederlander ben."
+          ],
+          "juist": 0,
+          "uitleg": "Een vergissing.",
+          "woord": "da-j2-p6-l63-w18"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-misschien",
+          "vraag": "Je collega is altijd vrolijk, maar vandaag zegt hij niets. Wat zeg je?",
+          "opties": [
+            "باينة وقعات ليه شي حاجة",
+            "أكيد هو فرحان",
+            "مستحيل يكون مقلق"
+          ],
+          "juist": 0,
+          "uitleg": "Je ziet dat er iets is.",
+          "woord": "da-j2-p6-l63-w04"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-misschien",
+          "tekst": "ما كانضنش غادي يجي",
+          "vraag": "Hoe groot is de kans dat hij komt?",
+          "opties": [
+            "klein",
+            "groot",
+            "honderd procent"
+          ],
+          "juist": 0,
+          "uitleg": "*ma kanḍənnš*: ik denk het niet."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-misschien",
+          "nl": "Ik dacht dat de winkel nog open was.",
+          "woorden": [
+            "يحساب",
+            "ليا",
+            "الحانوت",
+            "مازال",
+            "محلول."
+          ],
+          "uitleg": "{ar|يحساب ليا} vooraan."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-misschien",
+          "nl": "Voor zover ik weet, wonen ze nog in Tanger.",
+          "woorden": [
+            "على",
+            "ما",
+            "كانعرف،",
+            "مازال",
+            "ساكنين",
+            "ف",
+            "طنجة."
+          ],
+          "uitleg": "{ar|على ما كانعرف} vooraan.",
+          "ook": [
+            [
+              "مازال",
+              "ساكنين",
+              "ف",
+              "طنجة.",
+              "على",
+              "ما",
+              "كانعرف،"
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-misschien",
+          "tekst": "لابد يكون شي واحد شاف الشفار",
+          "vraag": "Wat denkt deze persoon?",
+          "opties": [
+            "Iemand moet de dief gezien hebben.",
+            "Niemand heeft de dief gezien.",
+            "De dief heeft iemand gezien."
+          ],
+          "juist": 0,
+          "uitleg": "*lābudda ykūn*: het moet wel."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-misschien",
+          "bron": "خمن شكون جا البارح!",
+          "antwoorden": [
+            "raad eens wie er gisteren kwam",
+            "raad eens wie er gisteren is gekomen",
+            "raad eens wie er gisteren gekomen is",
+            "raad eens wie er gisteren langskwam",
+            "raad eens wie gisteren kwam",
+            "raad eens wie gisteren is gekomen",
+            "raad eens wie gisteren gekomen is",
+            "raad eens wie gisteren langskwam",
+            "raad eens wie er gisteren was",
+            "raad eens wie er gisteren langs is gekomen",
+            "raad eens wie gisteren was",
+            "raad eens wie gisteren langs is gekomen"
+          ],
+          "uitleg": "{ar|خمن}: raad eens.",
+          "tr": "xəmmən škun ja l-bārəḥ!",
+          "woord": "da-j2-p6-l63-w16"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-misschien",
+          "bron": "ما تيقش ف كلشي، يقدر يكون غير إشاعة.",
+          "antwoorden": [
+            "geloof niet alles, het kan maar een gerucht zijn",
+            "geloof niet alles, het kan maar een gerucht kunnen zijn",
+            "geloof niet alles, het kan gewoon een gerucht zijn",
+            "geloof niet alles, het kan gewoon een gerucht kunnen zijn",
+            "geloof niet alles, het kan alleen maar een gerucht zijn",
+            "geloof niet alles, het kan alleen maar een gerucht kunnen zijn",
+            "geloof niet alles, het kan een gerucht zijn",
+            "geloof niet alles, het kan een gerucht kunnen zijn",
+            "geloof niet alles, het zou maar een gerucht zijn",
+            "geloof niet alles, het zou maar een gerucht kunnen zijn",
+            "geloof niet alles, het zou gewoon een gerucht zijn",
+            "geloof niet alles, het zou gewoon een gerucht kunnen zijn",
+            "geloof niet alles, het zou alleen maar een gerucht zijn",
+            "geloof niet alles, het zou alleen maar een gerucht kunnen zijn",
+            "geloof niet alles, het zou een gerucht zijn",
+            "geloof niet alles, het zou een gerucht kunnen zijn",
+            "geloof niet alles het kan maar een gerucht zijn",
+            "geloof niet alles het kan maar een gerucht kunnen zijn",
+            "geloof niet alles het kan gewoon een gerucht zijn",
+            "geloof niet alles het kan gewoon een gerucht kunnen zijn",
+            "geloof niet alles het kan alleen maar een gerucht zijn",
+            "geloof niet alles het kan alleen maar een gerucht kunnen zijn",
+            "geloof niet alles het kan een gerucht zijn",
+            "geloof niet alles het kan een gerucht kunnen zijn",
+            "geloof niet alles het zou maar een gerucht zijn",
+            "geloof niet alles het zou maar een gerucht kunnen zijn",
+            "geloof niet alles het zou gewoon een gerucht zijn",
+            "geloof niet alles het zou gewoon een gerucht kunnen zijn",
+            "geloof niet alles het zou alleen maar een gerucht zijn",
+            "geloof niet alles het zou alleen maar een gerucht kunnen zijn",
+            "geloof niet alles het zou een gerucht zijn",
+            "geloof niet alles het zou een gerucht kunnen zijn",
+            "vertrouw niet alles, het kan maar een gerucht zijn",
+            "vertrouw niet alles, het kan maar een gerucht kunnen zijn",
+            "vertrouw niet alles, het kan gewoon een gerucht zijn",
+            "vertrouw niet alles, het kan gewoon een gerucht kunnen zijn",
+            "vertrouw niet alles, het kan alleen maar een gerucht zijn",
+            "vertrouw niet alles, het kan alleen maar een gerucht kunnen zijn",
+            "vertrouw niet alles, het kan een gerucht zijn",
+            "vertrouw niet alles, het kan een gerucht kunnen zijn",
+            "vertrouw niet alles, het zou maar een gerucht zijn",
+            "vertrouw niet alles, het zou maar een gerucht kunnen zijn",
+            "vertrouw niet alles, het zou gewoon een gerucht zijn",
+            "vertrouw niet alles, het zou gewoon een gerucht kunnen zijn",
+            "vertrouw niet alles, het zou alleen maar een gerucht zijn",
+            "vertrouw niet alles, het zou alleen maar een gerucht kunnen zijn",
+            "vertrouw niet alles, het zou een gerucht zijn",
+            "vertrouw niet alles, het zou een gerucht kunnen zijn",
+            "vertrouw niet alles het kan maar een gerucht zijn",
+            "vertrouw niet alles het kan maar een gerucht kunnen zijn",
+            "vertrouw niet alles het kan gewoon een gerucht zijn",
+            "vertrouw niet alles het kan gewoon een gerucht kunnen zijn",
+            "vertrouw niet alles het kan alleen maar een gerucht zijn",
+            "vertrouw niet alles het kan alleen maar een gerucht kunnen zijn",
+            "vertrouw niet alles het kan een gerucht zijn",
+            "vertrouw niet alles het kan een gerucht kunnen zijn",
+            "vertrouw niet alles het zou maar een gerucht zijn",
+            "vertrouw niet alles het zou maar een gerucht kunnen zijn",
+            "vertrouw niet alles het zou gewoon een gerucht zijn",
+            "vertrouw niet alles het zou gewoon een gerucht kunnen zijn",
+            "vertrouw niet alles het zou alleen maar een gerucht zijn",
+            "vertrouw niet alles het zou alleen maar een gerucht kunnen zijn",
+            "vertrouw niet alles het zou een gerucht zijn",
+            "vertrouw niet alles het zou een gerucht kunnen zijn"
+          ],
+          "uitleg": "{ar|غير}: maar, slechts.",
+          "tr": "ma tīqš f kulši, yəqdər ykūn ġīr ʾišāʿa.",
+          "woord": "da-j2-p6-l63-w13"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-misschien",
+          "bron": "Misschien komt hij morgen.",
+          "antwoorden": [
+            "يمكن يجي غدا",
+            "يمكن هو يجي غدا",
+            "يقدر يجي غدا",
+            "يقدر هو يجي غدا",
+            "واقيلا غادي يجي غدا",
+            "يمكن غادي يجي غدا",
+            "يمكن غدا يجي"
+          ],
+          "uitleg": "*yəmkən yji ġədda*.",
+          "woord": "da-j1-p2-l24-w16"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-misschien",
+          "bron": "Ik weet het niet zeker. (een man)",
+          "antwoorden": [
+            "ماشي متأكد",
+            "ما متأكدش",
+            "ما متأكد",
+            "أنا ماشي متأكد",
+            "أنا ما متأكدش",
+            "أنا ما متأكد"
+          ],
+          "uitleg": "*māši mətʾəkkəd*.",
+          "woord": "da-j2-p6-l63-w06"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-misschien",
+          "bron": "Ik dacht dat hij ziek was.",
+          "antwoorden": [
+            "يحساب ليا مريض",
+            "يحساب ليا هو مريض",
+            "سحاب ليا مريض",
+            "سحاب ليا هو مريض",
+            "كايسحاب ليا مريض",
+            "كايسحاب ليا هو مريض"
+          ],
+          "uitleg": "*yəḥsāb liya mrīḍ*.",
+          "woord": "da-j2-p6-l63-w18"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-misschien",
+          "opdracht": "Je buurman is al drie dagen niet gezien. Bedenk hardop zes verklaringen, van heel waarschijnlijk tot onmogelijk, en zeg bij elke hoe zeker je bent. Eindig met een vergissing.",
+          "model": [
+            {
+              "ar": "واقيلا مشا عند خوه لفاس. يقدر يكون مريض، ولكن ما كانضنش.",
+              "tr": "wāqīla mša ʿənd xūh l-Fās. yəqdər ykūn mrīḍ, walākin ma kanḍənnš.",
+              "nl": "Hij is waarschijnlijk naar zijn broer in Fes. Hij zou ziek kunnen zijn, maar ik denk het niet."
+            },
+            {
+              "ar": "يحساب ليا مسافر، وهو كان غير ناعس!",
+              "tr": "yəḥsāb liya msāfər, u huwa kān ġīr nāʿəs!",
+              "nl": "Ik dacht dat hij op reis was, en hij sliep gewoon!"
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte minstens vijf treden van de ladder.",
+            "Na *yəmkən* gebruikte ik de kale vorm.",
+            "Ik gebruikte *yəḥsāb liya*.",
+            "Ik gaf bij één verklaring een bewijs."
+          ],
+          "uitleg": "Kijk een spannende film en zet hem halverwege stil. Wie heeft het gedaan? {ar|واقيلا…}"
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-misschien",
+        "paren": [
+          {
+            "ar": "يقدر يكون",
+            "nl": "het zou kunnen",
+            "woord": "da-j2-p6-l63-w02"
+          },
+          {
+            "ar": "لابد",
+            "nl": "het moet wel",
+            "woord": "da-j2-p6-l63-w12"
+          },
+          {
+            "ar": "الله أعلم",
+            "nl": "geen idee",
+            "woord": "da-j2-p6-l63-w10"
+          },
+          {
+            "ar": "مؤكد",
+            "nl": "bevestigd",
+            "woord": "da-j2-p6-l63-w05"
+          },
+          {
+            "ar": "شاك",
+            "nl": "twijfelend",
+            "woord": "da-j2-p6-l63-w07"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-misschien",
+        "vraag": "Zet van zeker naar onzeker:",
+        "opties": [
+          "أكيد – واقيلا – يمكن",
+          "يمكن – أكيد – واقيلا",
+          "واقيلا – يمكن – أكيد"
+        ],
+        "juist": 0,
+        "uitleg": "Zeker, waarschijnlijk, misschien.",
+        "woord": "da-j2-p6-l63-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-misschien",
+        "vraag": "Welke vorm volgt op {ar|يمكن} over morgen?",
+        "opties": [
+          "de kale vorm",
+          "de verleden tijd",
+          "*ka-*"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|يمكن يجي}.",
+        "woord": "da-j1-p2-l24-w16"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-misschien",
+        "vraag": "Wanneer zeg je {ar|يحساب ليا}?",
+        "opties": [
+          "als je je vergiste",
+          "als je iets zeker weet",
+          "als je iets hoopt"
+        ],
+        "juist": 0,
+        "uitleg": "De rekensom klopte niet.",
+        "woord": "da-j2-p6-l63-w18"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-misschien",
+        "vraag": "Iemand vertelt een vreemd verhaal. Hoe vraag je om bewijs?",
+        "opties": [
+          "واش عندك شي دليل؟",
+          "واش عندك شي شك؟",
+          "واش عندك شي إشاعة؟"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|دليل}: bewijs.",
+        "woord": "da-j2-p6-l63-w14"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-misschien",
+        "tekst": "الخبار مؤكد، العرس تأجل",
+        "vraag": "Wat is er zeker?",
+        "opties": [
+          "De bruiloft is uitgesteld.",
+          "De bruiloft gaat door.",
+          "Er komt geen bruiloft."
+        ],
+        "juist": 0,
+        "uitleg": "*tʾəjjəl*: uitgesteld."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-misschien",
+        "tekst": "ما توقعتش يكون التمن غالي هاكدا",
+        "vraag": "Wat had deze persoon niet verwacht?",
+        "opties": [
+          "dat het zo duur zou zijn",
+          "dat het zo goedkoop zou zijn",
+          "dat het zo ver zou zijn"
+        ],
+        "juist": 0,
+        "uitleg": "*ma twəqqəʿtš*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-misschien",
+        "zin": "___ البنت ديالو، كايشبهو لبعضياتهم.",
+        "nl": "Je ziet dat het zijn dochter is, ze lijken op elkaar.",
+        "antwoord": [
+          "باينة"
+        ],
+        "uitleg": "Je ziet het zo.",
+        "woordbank": [
+          "باينة",
+          "مستحيل",
+          "خمن"
+        ],
+        "woord": "da-j2-p6-l63-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-misschien",
+        "zin": "يحساب ___ نتا ف الدار.",
+        "nl": "Ze dacht dat je thuis was.",
+        "antwoord": [
+          "ليها"
+        ],
+        "uitleg": "Zij: *līha*.",
+        "woordbank": [
+          "ليها",
+          "ليا",
+          "ليك"
+        ],
+        "woord": "da-j2-p6-l63-w18"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-misschien",
+        "nl": "Hij heeft waarschijnlijk de bus gemist.",
+        "woorden": [
+          "واقيلا",
+          "مشا",
+          "عليه",
+          "الطوبيس."
+        ],
+        "uitleg": "{ar|مشا عليه}: voor zijn neus vertrokken."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-misschien",
+        "bron": "بلا شك، هادي أحسن قهوة ف المدينة.",
+        "antwoorden": [
+          "zonder twijfel, is dit het beste café van de stad",
+          "zonder twijfel, is dit het beste café in de stad",
+          "zonder twijfel, is dit de beste koffie van de stad",
+          "zonder twijfel, is dit de beste koffie in de stad",
+          "zonder twijfel, dit is het beste café van de stad",
+          "zonder twijfel, dit is het beste café in de stad",
+          "zonder twijfel, dit is de beste koffie van de stad",
+          "zonder twijfel, dit is de beste koffie in de stad",
+          "zonder twijfel is dit het beste café van de stad",
+          "zonder twijfel is dit het beste café in de stad",
+          "zonder twijfel is dit de beste koffie van de stad",
+          "zonder twijfel is dit de beste koffie in de stad",
+          "zonder twijfel dit is het beste café van de stad",
+          "zonder twijfel dit is het beste café in de stad",
+          "zonder twijfel dit is de beste koffie van de stad",
+          "zonder twijfel dit is de beste koffie in de stad"
+        ],
+        "uitleg": "{ar|قهوة}: koffie of café.",
+        "tr": "bla šəkk, hādi ʾaḥsən qəhwa f l-mdīna.",
+        "woord": "da-j2-p6-l63-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-misschien",
+        "bron": "Onmogelijk!",
+        "antwoorden": [
+          "مستحيل",
+          "ما يمكنش",
+          "مايمكنش",
+          "هادشي مستحيل",
+          "هادشي ما يمكنش",
+          "هادشي مايمكنش"
+        ],
+        "uitleg": "*mustaḥīl!*",
+        "woord": "da-j2-p6-l63-w11"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-misschien",
+        "bron": "Ze is waarschijnlijk op het werk.",
+        "antwoorden": [
+          "واقيلا ف الخدمة",
+          "واقيلا هي ف الخدمة"
+        ],
+        "uitleg": "*wāqīla f l-xədma*.",
+        "woord": "da-j2-p6-l63-w01"
+      }
+    ]
+  }
+}

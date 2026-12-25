@@ -1,0 +1,689 @@
+{
+  "id": "da-j1-p1-h01",
+  "code": "H01",
+  "type": "herhaling",
+  "dialect": "darija",
+  "titel": "Herhaling blok 1",
+  "thema": "Begroeten, kennismaken, herkomst en zinnen zonder \"zijn\"",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een kort kennismakingsgesprek voeren.",
+    "mannelijke en vrouwelijke vormen kiezen.",
+    "zinnen maken zonder een woord voor *zijn*."
+  ],
+  "woorden": [],
+  "woordenUitleg": "Een herhalingsles heeft geen nieuwe woorden. Herhaal eerst de woorden van les 1 tot en met 4 in je flashcards; hieronder komen ze door elkaar terug.",
+  "grammatica": [
+    {
+      "titel": "Overzicht: wat je nu kunt",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Je wilt…",
+            "Darija",
+            "Les"
+          ],
+          "rijen": [
+            [
+              "vragen hoe het gaat (man / vrouw / groep)",
+              "كي داير؟ / كي دايرة؟ / كي دايرين؟|ki dāyr? / ki dāyra? / ki dāyrīn?",
+              "L01"
+            ],
+            [
+              "een naam vragen",
+              "شنو سميتك؟|šnu smiytək?",
+              "L02"
+            ],
+            [
+              "je naam zeggen",
+              "سميتي …|smiyti …",
+              "L02"
+            ],
+            [
+              "herkomst vragen",
+              "منين نتا؟ / منين نتي؟|mnīn nta? / mnīn nti?",
+              "L03"
+            ],
+            [
+              "zeggen waar je woont",
+              "ساكن ف … / ساكنة ف …|sākən f … / sākna f …",
+              "L03"
+            ],
+            [
+              "zeggen wat iemand is",
+              "هي طبيبة.|hiya ṭbība.",
+              "L04"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In alle vier de lessen zat één regel verstopt: **vrouwelijk klinkt als ‑a**. *dāyr → dāyra*, *sākən → sākna*, *məġribi → məġribiyya*, *ṭbīb → ṭbība*. Als je die ‑a hoort en zelf gebruikt, heb je de rode draad van dit blok te pakken."
+        }
+      ]
+    },
+    {
+      "titel": "Een volledig gesprek",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم. سمح ليا، نتا هولندي؟",
+              "tr": "s-salāmu ʿlīkum. sməḥ liya, nta hulandi?",
+              "nl": "Goedendag. Sorry, ben je Nederlander?"
+            },
+            {
+              "ar": "وعليكم السلام. إييه، أنا من هولندا. ونتي، منين نتي؟",
+              "tr": "u ʿlīkum s-salām. iyyəh, āna mən hulanda. u nti, mnīn nti?",
+              "nl": "Goedendag. Ja, ik kom uit Nederland. En jij, waar kom jij vandaan?"
+            },
+            {
+              "ar": "أنا من فاس، ولكن ساكنة ف كازا. شنو سميتك؟",
+              "tr": "āna mən fās, walākin sākna f kāza. šnu smiytək?",
+              "nl": "Ik kom uit Fes, maar ik woon in Casablanca. Hoe heet je?"
+            },
+            {
+              "ar": "سميتي توم. أنا طالب.",
+              "tr": "smiyti Tom. āna ṭālib.",
+              "nl": "Ik heet Tom. Ik ben student."
+            },
+            {
+              "ar": "متشرفين. أنا نادية، أستاذة.",
+              "tr": "mətšərrfīn. āna Nādya, ustāda.",
+              "nl": "Aangenaam. Ik ben Nadia, lerares."
+            },
+            {
+              "ar": "متشرفين. بسلامة!",
+              "tr": "mətšərrfīn. b-slāma!",
+              "nl": "Aangenaam. Tot ziens!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Gemengde woordenschat",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "بسلامة",
+              "nl": "tot ziens",
+              "woord": "da-j1-p1-l01-w17"
+            },
+            {
+              "ar": "شكون",
+              "nl": "wie",
+              "woord": "da-j1-p1-l02-w07"
+            },
+            {
+              "ar": "مدينة",
+              "nl": "stad",
+              "woord": "da-j1-p1-l03-w14"
+            },
+            {
+              "ar": "دابا",
+              "nl": "nu",
+              "woord": "da-j1-p1-l04-w19"
+            },
+            {
+              "ar": "جارة",
+              "nl": "buurvrouw",
+              "woord": "da-j1-p1-l04-w16"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "لاباس؟",
+              "nl": "alles goed?",
+              "woord": "da-j1-p1-l01-w06"
+            },
+            {
+              "ar": "عافاك",
+              "nl": "alsjeblieft",
+              "woord": "da-j1-p1-l02-w16"
+            },
+            {
+              "ar": "ولكن",
+              "nl": "maar",
+              "woord": "da-j1-p1-l03-w20"
+            },
+            {
+              "ar": "مزيان",
+              "nl": "goed, mooi",
+              "woord": "da-j1-p1-l04-w21"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Welk woord is **geen** vraagwoord?",
+          "opties": [
+            "تما",
+            "منين",
+            "شكون"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|تما} is *daar*.",
+          "woord": "da-j1-p1-l04-w18"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "صباح الخير",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "goedemorgen",
+            "goedenavond",
+            "welkom"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *ṣbāḥ l-xīr*."
+        }
+      ]
+    },
+    {
+      "titel": "Man of vrouw?",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-geslacht",
+          "instructie": "Geef de vorm voor een vrouw:",
+          "rijen": [
+            {
+              "label": "كي داير؟",
+              "antwoord": "كي دايرة",
+              "tr": "ki dāyra"
+            },
+            {
+              "label": "ساكن",
+              "antwoord": "ساكنة",
+              "tr": "sākna"
+            },
+            {
+              "label": "مغربي",
+              "antwoord": "مغربية",
+              "tr": "məġribiyya"
+            },
+            {
+              "label": "خدام",
+              "antwoord": "خدامة",
+              "tr": "xəddāma"
+            }
+          ],
+          "uitleg": "Overal komt er *-a* achter."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-herkomst",
+          "zin": "سميتها ليلى. هي ___.",
+          "nl": "Ze heet Layla. Ze is Nederlandse.",
+          "antwoord": [
+            "هولندية"
+          ],
+          "uitleg": "Vrouw: *-iyya*. {ar|هولندا} is het land zelf.",
+          "woordbank": [
+            "هولندية",
+            "هولندي",
+            "هولندا"
+          ],
+          "woord": "da-j1-p1-l03-w09"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-aanspreken",
+          "zin": "سلام كريم! ___",
+          "nl": "Hoi Karim! Hoe gaat het?",
+          "antwoord": [
+            "كي داير؟"
+          ],
+          "uitleg": "Karim is één man.",
+          "woordbank": [
+            "كي داير؟",
+            "كي دايرة؟",
+            "كي دايرين؟"
+          ],
+          "woord": "da-j1-p1-l01-w07"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-voornaamwoorden",
+          "vraag": "Je stelt je vriendin voor. Hoe begin je?",
+          "opties": [
+            "هي صاحبتي",
+            "نتي صاحبتي",
+            "هو صاحبتي"
+          ],
+          "juist": 0,
+          "uitleg": "Je praat **over** een vrouw: {ar|هي}.",
+          "woord": "da-j1-p1-l02-w19"
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-gesprek",
+          "nl": "Ik heet Tom en ik kom uit Nederland.",
+          "woorden": [
+            "سميتي",
+            "توم",
+            "وأنا",
+            "من",
+            "هولندا."
+          ],
+          "uitleg": "Twee korte zinnen met {ar|و} ertussen.",
+          "ook": [
+            [
+              "وأنا",
+              "من",
+              "هولندا.",
+              "سميتي",
+              "توم"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-herkomst",
+          "nl": "Hij komt uit Rabat, maar hij woont in Fes.",
+          "woorden": [
+            "هو",
+            "من",
+            "الرباط،",
+            "ولكن",
+            "ساكن",
+            "ف",
+            "فاس."
+          ],
+          "uitleg": "*mən* voor herkomst, *f* voor woonplaats."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-herkomst",
+          "zin": "منين نتي؟ أنا ___ طنجة.",
+          "nl": "Waar kom je vandaan? Ik kom uit Tanger.",
+          "antwoord": [
+            "من"
+          ],
+          "uitleg": "Herkomst: {ar|من}.",
+          "woordbank": [
+            "من",
+            "ف",
+            "منين"
+          ],
+          "woord": "da-j1-p1-l03-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-naam",
+          "zin": "هو جار سلمى، ___ يوسف.",
+          "nl": "Hij is de buurman van Salma, hij heet Youssef.",
+          "antwoord": [
+            "سميتو"
+          ],
+          "uitleg": "*Zijn* naam: *-u*.",
+          "woordbank": [
+            "سميتو",
+            "سميتي",
+            "سميتها"
+          ],
+          "woord": "da-j1-p1-l02-w10"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-gesprek",
+          "bron": "شكون هو؟ هو صاحبي كريم.",
+          "antwoorden": [
+            "wie is hij? hij is mijn vriend karim",
+            "wie is hij? dat is mijn vriend karim",
+            "wie is dat? hij is mijn vriend karim",
+            "wie is dat? dat is mijn vriend karim"
+          ],
+          "uitleg": "Geen woord voor *is*.",
+          "tr": "škūn huwa? huwa ṣāḥbi Karīm."
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-zijn",
+          "bron": "أنا أستاذة ف الرباط.",
+          "antwoorden": [
+            "ik ben lerares in rabat",
+            "ik ben een lerares in rabat"
+          ],
+          "uitleg": "Een vrouw spreekt: *ustāda*.",
+          "tr": "āna ustāda f r-rbāṭ.",
+          "woord": "da-j1-p1-l04-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-gesprek",
+          "bron": "Hoe heet je? — Ik heet Salma.",
+          "antwoorden": [
+            "شنو سميتك أنا سميتي سلمى",
+            "شنو سميتك سميتي سلمى",
+            "آشنو سميتك أنا سميتي سلمى",
+            "آشنو سميتك سميتي سلمى"
+          ],
+          "uitleg": "*šnu smiytək? — smiyti Salma.*"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-herkomst",
+          "bron": "Ik woon in Nederland. (vrouw)",
+          "antwoorden": [
+            "أنا ساكنة ف هولندا",
+            "أنا ساكنة في هولندا",
+            "أنا ساكنة فهولندا"
+          ],
+          "uitleg": "*āna sākna f hulanda*.",
+          "woord": "da-j1-p1-l03-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-groeten",
+          "bron": "Alles goed, godzijdank.",
+          "antwoorden": [
+            "لاباس الحمد لله",
+            "بخير الحمد لله"
+          ],
+          "uitleg": "*lābās, l-ḥəmdu li-llāh*.",
+          "woord": "da-j1-p1-l01-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Voer hardop een kennismakingsgesprek van minstens acht zinnen. Speel beide rollen: een man en een vrouw.",
+          "model": [
+            {
+              "ar": "السلام عليكم. شنو سميتك؟",
+              "tr": "s-salāmu ʿlīkum. šnu smiytək?",
+              "nl": "Goedendag. Hoe heet je?"
+            },
+            {
+              "ar": "سميتي نور. أنا طالبة، من بلجيكا. ونتا؟",
+              "tr": "smiyti Nūr. āna ṭāliba, mən bəljīka. u nta?",
+              "nl": "Ik heet Nour. Ik ben studente, uit België. En jij?"
+            },
+            {
+              "ar": "أنا يوسف، من كازا. خدام هنا.",
+              "tr": "āna Yūsəf, mən kāza. xəddām hna.",
+              "nl": "Ik ben Youssef, uit Casablanca. Ik werk hier."
+            }
+          ],
+          "checklist": [
+            "Ik groette en nam afscheid.",
+            "Beide personen noemden naam, herkomst en beroep.",
+            "De vrouw gebruikte vormen op *-a*.",
+            "Ik vroeg minstens twee dingen terug."
+          ],
+          "uitleg": "Neem het eventueel op met je telefoon en luister terug."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "بلا جميل",
+            "nl": "graag gedaan",
+            "woord": "da-j1-p1-l01-w15"
+          },
+          {
+            "ar": "متشرفين",
+            "nl": "aangenaam",
+            "woord": "da-j1-p1-l02-w12"
+          },
+          {
+            "ar": "بلاد",
+            "nl": "land",
+            "woord": "da-j1-p1-l03-w15"
+          },
+          {
+            "ar": "مرا",
+            "nl": "vrouw",
+            "woord": "da-j1-p1-l04-w10"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-groeten",
+        "vraag": "Wat antwoord je op {ar|شكرا}?",
+        "opties": [
+          "بلا جميل",
+          "متشرفين",
+          "وعليكم السلام"
+        ],
+        "juist": 0,
+        "uitleg": "Bij bedanken hoort {ar|بلا جميل}.",
+        "woord": "da-j1-p1-l01-w15"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-naam",
+        "vraag": "Wat betekent {ar|سميتها}?",
+        "opties": [
+          "haar naam",
+          "zijn naam",
+          "jouw naam"
+        ],
+        "juist": 0,
+        "uitleg": "*-ha* is *haar*.",
+        "woord": "da-j1-p1-l02-w11"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-herkomst",
+        "vraag": "Een man uit Marokko zegt:",
+        "opties": [
+          "أنا مغربي",
+          "أنا مغربية",
+          "أنا المغرب"
+        ],
+        "juist": 0,
+        "uitleg": "Man: *-i*.",
+        "woord": "da-j1-p1-l03-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-zijn",
+        "vraag": "Wat is de juiste vertaling van \"Zij is hier\"?",
+        "opties": [
+          "هي هنا",
+          "هي من هنا",
+          "هي هو هنا"
+        ],
+        "juist": 0,
+        "uitleg": "Geen woord voor *is*. {ar|هي من هنا} is *zij komt hiervandaan*.",
+        "woord": "da-j1-p1-l04-w17"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-aanspreken",
+        "tekst": "كي دايرين؟",
+        "vraag": "Tegen wie praat deze persoon?",
+        "opties": [
+          "een groep",
+          "een vrouw",
+          "een man"
+        ],
+        "juist": 0,
+        "uitleg": "*-īn* is een groep."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-herkomst",
+        "tekst": "أنا ساكنة ف كازا",
+        "vraag": "Wie spreekt hier?",
+        "opties": [
+          "een vrouw die in Casablanca woont",
+          "een man die in Casablanca woont",
+          "een vrouw die uit Casablanca komt"
+        ],
+        "juist": 0,
+        "uitleg": "*sākna* is vrouwelijk, *f* is *in*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-voornaamwoorden",
+        "zin": "سلام سلمى! منين ___؟",
+        "nl": "Hoi Salma! Waar kom je vandaan?",
+        "antwoord": [
+          "نتي"
+        ],
+        "uitleg": "Tegen een vrouw: {ar|نتي}.",
+        "woordbank": [
+          "نتي",
+          "نتا",
+          "هي"
+        ],
+        "woord": "da-j1-p1-l02-w03"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-geslacht",
+        "zin": "جارتي ___.",
+        "nl": "Mijn buurvrouw is dokter.",
+        "antwoord": [
+          "طبيبة"
+        ],
+        "uitleg": "Een vrouw: *ṭbība*.",
+        "woordbank": [
+          "طبيبة",
+          "طبيب",
+          "أستاذ"
+        ],
+        "woord": "da-j1-p1-l04-w06"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-naam",
+        "instructie": "Maak af: \"… naam\"",
+        "rijen": [
+          {
+            "label": "mijn",
+            "antwoord": "سميتي",
+            "tr": "smiyti"
+          },
+          {
+            "label": "zijn",
+            "antwoord": "سميتو",
+            "tr": "smiytu"
+          },
+          {
+            "label": "haar",
+            "antwoord": "سميتها",
+            "tr": "smiytha"
+          }
+        ],
+        "uitleg": "*-i*, *-u*, *-ha*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-gesprek",
+        "nl": "Hij is mijn vriend, hij is student.",
+        "woorden": [
+          "هو",
+          "صاحبي،",
+          "هو",
+          "طالب."
+        ],
+        "uitleg": "Twee zinnen zonder *zijn*.",
+        "ook": [
+          [
+            "هو",
+            "طالب.",
+            "هو",
+            "صاحبي،"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-herkomst",
+        "bron": "أنا مغربية، ولكن ساكنة ف هولندا.",
+        "antwoorden": [
+          "ik ben marokkaanse, maar ik woon in nederland",
+          "ik ben marokkaanse maar ik woon in nederland",
+          "ik ben marokkaans, maar ik woon in nederland",
+          "ik ben marokkaans maar ik woon in nederland",
+          "ik ben een marokkaanse, maar ik woon in nederland",
+          "ik ben een marokkaanse maar ik woon in nederland",
+          "ik ben marokkaanse, maar woon in nederland",
+          "ik ben marokkaanse maar woon in nederland",
+          "ik ben marokkaans, maar woon in nederland",
+          "ik ben marokkaans maar woon in nederland"
+        ],
+        "uitleg": "{ar|ولكن} is *maar*.",
+        "tr": "āna məġribiyya, walākin sākna f hulanda."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-gesprek",
+        "bron": "Hoe heet je?",
+        "antwoorden": [
+          "شنو سميتك",
+          "آشنو سميتك"
+        ],
+        "uitleg": "*šnu smiytək?*",
+        "woord": "da-j1-p1-l02-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-zijn",
+        "bron": "Hij is dokter in Tanger.",
+        "antwoorden": [
+          "هو طبيب ف طنجة",
+          "هو طبيب في طنجة",
+          "هو طبيب فطنجة"
+        ],
+        "uitleg": "*huwa ṭbīb f ṭanja*.",
+        "woord": "da-j1-p1-l04-w05"
+      }
+    ]
+  }
+}

@@ -1,0 +1,979 @@
+{
+  "id": "da-j2-p6-l69",
+  "code": "L69",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "School en opvoeding",
+  "thema": "Wat mag en wat niet mag",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen wat van iemand mag en niet mag.",
+    "vertellen over school vroeger en nu.",
+    "over opvoeding praten en een mening geven."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p6-l69-w01",
+      "ar": "تربية",
+      "tr": "tərbiya",
+      "nl": [
+        "opvoeding"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w02",
+      "ar": "كانربي",
+      "tr": "kanrəbbi",
+      "nl": [
+        "ik voed op"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w03",
+      "ar": "خلاني",
+      "tr": "xəllāni",
+      "nl": [
+        "hij liet me, ik mocht van hem"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w04",
+      "ar": "ما خلانيش",
+      "tr": "ma xəllānīš",
+      "nl": [
+        "ik mocht niet van hem"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w05",
+      "ar": "منعني",
+      "tr": "mnəʿni",
+      "nl": [
+        "hij verbood het me"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w06",
+      "ar": "مسموح",
+      "tr": "məsmūḥ",
+      "nl": [
+        "toegestaan"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w07",
+      "ar": "كانعاقب",
+      "tr": "kanʿāqəb",
+      "nl": [
+        "ik straf"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w08",
+      "ar": "عقوبة",
+      "tr": "ʿuqūba",
+      "nl": [
+        "straf"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "لعقوبة"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l69-w09",
+      "ar": "قواعد",
+      "tr": "qawāʿid",
+      "nl": [
+        "regels"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p6-l69-w10",
+      "ar": "واجبات",
+      "tr": "wājibāt",
+      "nl": [
+        "huiswerk",
+        "plichten"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)",
+      "alt": [
+        "دوڤوار"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l69-w11",
+      "ar": "حفظ",
+      "tr": "ḥfəḍ",
+      "nl": [
+        "leer uit je hoofd"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "حفض"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l69-w12",
+      "ar": "سبورة",
+      "tr": "səbbūra",
+      "nl": [
+        "schoolbord"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w13",
+      "ar": "كرطابل",
+      "tr": "kərṭābl",
+      "nl": [
+        "schooltas"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*cartable*).",
+      "alt": [
+        "شكارة"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l69-w14",
+      "ar": "مقلمة",
+      "tr": "məqləma",
+      "nl": [
+        "etui"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w15",
+      "ar": "ابتدائي",
+      "tr": "ibtidāʾi",
+      "nl": [
+        "basisschool"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w16",
+      "ar": "إعدادي",
+      "tr": "iʿdādi",
+      "nl": [
+        "onderbouw"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w17",
+      "ar": "ثانوية",
+      "tr": "tānawiyya",
+      "nl": [
+        "middelbare school"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "ليسي"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l69-w18",
+      "ar": "الباك",
+      "tr": "l-bāk",
+      "nl": [
+        "het eindexamen, het diploma"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*bac*)."
+    },
+    {
+      "id": "da-j2-p6-l69-w19",
+      "ar": "نقطة",
+      "tr": "nuqṭa",
+      "nl": [
+        "cijfer, punt"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w20",
+      "ar": "السوايع",
+      "tr": "s-swāyəʿ",
+      "nl": [
+        "bijles"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Letterlijk: *de uurtjes*."
+    },
+    {
+      "id": "da-j2-p6-l69-w21",
+      "ar": "مراهق",
+      "tr": "murāhiq",
+      "nl": [
+        "puber"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l69-w22",
+      "ar": "مسؤولين على",
+      "tr": "məsʾūlīn ʿla",
+      "nl": [
+        "verantwoordelijk voor (meervoud)"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Laten en mogen: xəlla + kale vorm",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "با خلاني نسافر بوحدي.",
+              "tr": "bba xəllāni nsāfər b-wəḥdi.",
+              "nl": "Ik mocht van mijn vader alleen reizen."
+            },
+            {
+              "ar": "مي ما كاتخلينيش نسهر.",
+              "tr": "mmi ma katxəllīnīš nəshər.",
+              "nl": "Ik mag van mijn moeder niet laat opblijven."
+            },
+            {
+              "ar": "خليه يلعب شوية!",
+              "tr": "xəllīh yəlʿəb šwiyya!",
+              "nl": "Laat hem even spelen!"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|خلى} + persoon + **kale vorm**: *hij liet mij ik-reis*. Allebei de werkwoorden krijgen dus een eigen persoon."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie laat wie?",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "hij – mij",
+              "خلاني نخرج|xəllāni nxrəj",
+              "ik mocht weg van hem"
+            ],
+            [
+              "zij – hem",
+              "خلاتو يخرج|xəllātu yxrəj",
+              "hij mocht weg van haar"
+            ],
+            [
+              "zij – ons",
+              "خلاونا نخرجو|xəllāwna nxərju",
+              "we mochten weg van hen"
+            ],
+            [
+              "ik – haar",
+              "خليتها تخرج|xəllītha txrəj",
+              "zij mocht weg van mij"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Het Nederlands heeft twee woorden: *laten* (wie de baas is) en *mogen* (wie het vraagt). Het Darija kijkt altijd vanaf de baas. *Ik mocht niet* wordt dus *hij liet me niet*. Bedenk eerst: van **wie** mocht het niet?"
+        }
+      ]
+    },
+    {
+      "titel": "Verboden en toegestaan",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "منعني من التيليفون سيمانة.",
+              "tr": "mnəʿni mən t-tilifūn sīmāna.",
+              "nl": "Hij verbood me een week mijn telefoon."
+            },
+            {
+              "ar": "واش مسموح نتصورو هنا؟",
+              "tr": "wāš məsmūḥ ntṣəwwru hna?",
+              "nl": "Mogen we hier foto's maken?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|منع … من} + een ding of naamwoord. {ar|مسموح} en {ar|ممنوع} zeg je als er **geen baas** in beeld is, alleen een regel."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|مسموح} en {ar|ممنوع} hebben allebei het patroon *mə-CC-ū-C* uit les 59: *toegestaan, verboden*. Ze horen bij {ar|سمح} (toestaan, vergeven) en {ar|منع} (tegenhouden). Je kende er al één van {ar|سمح ليا}."
+        }
+      ]
+    },
+    {
+      "titel": "Vroeger en nu opvoeden",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Vroeger",
+            "Nu"
+          ],
+          "rijen": [
+            [
+              "ما كانوش كايخليونا نهضرو|ma kānūš kayxəlliwna nhəḍru",
+              "كايخليوهم يقولو رأيهم|kayxəlliwhum yqūlu raʾyhum"
+            ],
+            [
+              "المعلم كان كايضرب|l-mʿəlləm kān kayḍrəb",
+              "الضرب ممنوع|ḍ-ḍrəb məmnūʿ"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Over opvoeding praten is de snelste weg naar een echt gesprek met Marokkaanse ouders. Iedereen heeft er een mening over en iedereen heeft verhalen. Je gebruikt er alles bij: *kunt kan-…*, {ar|ف نظري} en {ar|خلى}."
+        },
+        {
+          "type": "letop",
+          "md": "Kritiek op iemands kinderen is gevaarlijk terrein. Zeg liever iets over jezelf: {ar|أنا كانخليهم…}."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: ouders op het schoolplein",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ولدي جاب نقطة خايبة. ما كايديرش الواجبات.",
+              "tr": "wəldi jāb nuqṭa xāyba. ma kaydīrš l-wājibāt.",
+              "nl": "Mijn zoon haalde een slecht cijfer. Hij maakt zijn huiswerk niet."
+            },
+            {
+              "ar": "وشنو درتي معاه؟",
+              "tr": "u šnu dərti mʿāh?",
+              "nl": "En wat heb je gedaan?"
+            },
+            {
+              "ar": "منعتو من البلاي. ما غاديش نخليه يلعب حتى يكمل.",
+              "tr": "mnəʿtu mən l-plāy. ma ġādīš nxəllīh yəlʿəb ḥtta ykəmməl.",
+              "nl": "Ik heb hem de PlayStation verboden. Hij mag niet spelen tot hij klaar is."
+            },
+            {
+              "ar": "مزيان، ولكن ما تكونش قاصح. راه غير مراهق.",
+              "tr": "məzyān, walākin ma tkūnš qāṣəḥ. rāh ġīr murāhiq.",
+              "nl": "Goed, maar wees niet te streng. Hij is maar een puber."
+            },
+            {
+              "ar": "حنا، المعلم كان كايعاقبنا على والو!",
+              "tr": "ḥna, l-mʿəlləm kān kayʿāqəbna ʿla wālu!",
+              "nl": "Wij werden door de meester om niets gestraft!"
+            },
+            {
+              "ar": "الوقت تبدل. دابا خاصك تهضر معاهم.",
+              "tr": "l-wəqt tbəddəl. dāba xəṣṣək thḍər mʿāhum.",
+              "nl": "De tijden zijn veranderd. Nu moet je met ze praten."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|جاب نقطة} is letterlijk *hij bracht een cijfer mee*. Cijfers gaan in Marokko van 0 tot 10 op de basisschool en tot 20 daarna."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-toelaten",
+          "paren": [
+            {
+              "ar": "تربية",
+              "nl": "opvoeding",
+              "woord": "da-j2-p6-l69-w01"
+            },
+            {
+              "ar": "عقوبة",
+              "nl": "straf",
+              "woord": "da-j2-p6-l69-w08"
+            },
+            {
+              "ar": "قواعد",
+              "nl": "regels",
+              "woord": "da-j2-p6-l69-w09"
+            },
+            {
+              "ar": "واجبات",
+              "nl": "huiswerk",
+              "woord": "da-j2-p6-l69-w10"
+            },
+            {
+              "ar": "مسموح",
+              "nl": "toegestaan",
+              "woord": "da-j2-p6-l69-w06"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "سبورة",
+              "nl": "schoolbord",
+              "woord": "da-j2-p6-l69-w12"
+            },
+            {
+              "ar": "كرطابل",
+              "nl": "schooltas",
+              "woord": "da-j2-p6-l69-w13"
+            },
+            {
+              "ar": "ثانوية",
+              "nl": "middelbare school",
+              "woord": "da-j2-p6-l69-w17"
+            },
+            {
+              "ar": "الباك",
+              "nl": "het eindexamen",
+              "woord": "da-j2-p6-l69-w18"
+            },
+            {
+              "ar": "نقطة",
+              "nl": "cijfer, punt",
+              "woord": "da-j2-p6-l69-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-toelaten",
+          "tekst": "ما خلاونيش نخرج",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Ik mocht niet van hen naar buiten.",
+            "Ze gingen niet naar buiten.",
+            "Ik liet hen niet naar buiten."
+          ],
+          "juist": 0,
+          "uitleg": "*ma xəllāwnīš*: ze lieten me niet."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Een kind heeft extra hulp nodig met wiskunde. Wat krijgt het?",
+          "opties": [
+            "السوايع",
+            "عقوبة",
+            "سبورة"
+          ],
+          "juist": 0,
+          "uitleg": "Bijles.",
+          "woord": "da-j2-p6-l69-w20"
+        }
+      ]
+    },
+    {
+      "titel": "Mogen en laten",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-toelaten",
+          "zin": "مي ما خلاتنيش ___ للحفلة.",
+          "nl": "Ik mocht van mijn moeder niet naar het feest.",
+          "antwoord": [
+            "نمشي"
+          ],
+          "uitleg": "Na {ar|خلى}: kale vorm, *ik*.",
+          "woordbank": [
+            "نمشي",
+            "مشيت",
+            "كانمشي"
+          ],
+          "woord": "da-j2-p6-l69-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-toelaten",
+          "zin": "واش كاتخلي ولادك ___ بالليل؟",
+          "nl": "Mogen jouw kinderen 's avonds naar buiten?",
+          "antwoord": [
+            "يخرجو"
+          ],
+          "uitleg": "*Zij-vorm*: de kinderen.",
+          "woordbank": [
+            "يخرجو",
+            "خرجو",
+            "تخرج"
+          ],
+          "woord": "da-j1-p4-l37-w17"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-toelaten",
+          "zin": "المدير ___ من الدخول حيت كنت معطل.",
+          "nl": "Ik mocht van de directeur niet naar binnen omdat ik te laat was.",
+          "antwoord": [
+            "منعني"
+          ],
+          "uitleg": "{ar|منع … من}: verbieden.",
+          "woordbank": [
+            "منعني",
+            "خلاني",
+            "ساعدني"
+          ],
+          "woord": "da-j2-p6-l69-w05"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-toelaten",
+          "vraag": "Hoe zeg je \"Hij mag van haar spelen\"?",
+          "opties": [
+            "كاتخليه يلعب",
+            "كايخليها تلعب",
+            "كاتخليها يلعب"
+          ],
+          "juist": 0,
+          "uitleg": "Zij laat hem: *katxəllīh*, hij speelt: *yəlʿəb*.",
+          "woord": "da-j2-p6-l69-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-toelaten",
+          "vraag": "Er staat een bordje, er is geen baas. Wat vraag je?",
+          "opties": [
+            "واش مسموح؟",
+            "واش خليتيني؟",
+            "واش منعتيني؟"
+          ],
+          "juist": 0,
+          "uitleg": "Een regel: {ar|مسموح}.",
+          "woord": "da-j2-p6-l69-w06"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-toelaten",
+          "instructie": "Zet {ar|خلى} (laten) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "خليت",
+              "tr": "xəllīt"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "خلات",
+              "tr": "xəllāt"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "خلاو",
+              "tr": "xəllāw"
+            }
+          ],
+          "uitleg": "*xəllīt, xəllāt, xəllāw*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-toelaten",
+          "nl": "Laat de kinderen eten wat ze willen.",
+          "woorden": [
+            "خلي",
+            "الدراري",
+            "ياكلو",
+            "اللي",
+            "بغاو."
+          ],
+          "uitleg": "{ar|اللي بغاو}: wat ze willen."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-toelaten",
+          "nl": "Vroeger mochten we aan tafel niet praten.",
+          "woorden": [
+            "شحال",
+            "هادي",
+            "ما",
+            "كانوش",
+            "كايخليونا",
+            "نهضرو",
+            "على",
+            "الطبلة."
+          ],
+          "uitleg": "Gewoonte met {ar|ما كانوش}."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-toelaten",
+          "tekst": "إلا جبتي الباك، غادي نخليك تسافر",
+          "vraag": "Wanneer mag deze persoon reizen?",
+          "opties": [
+            "na het eindexamen",
+            "na het huiswerk",
+            "volgend jaar"
+          ],
+          "juist": 0,
+          "uitleg": "*īla jəbti l-bāk*: als je je diploma haalt."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-toelaten",
+          "bron": "ما نقدرش نخلي بنتي ترجع بوحدها.",
+          "antwoorden": [
+            "ik kan mijn dochter niet alleen terug laten gaan",
+            "ik kan mijn dochter niet alleen laten teruggaan",
+            "ik kan mijn dochter niet alleen terug laten komen",
+            "ik kan mijn dochter niet alleen laten terugkomen",
+            "ik kan mijn dochter niet alleen naar huis laten gaan",
+            "ik kan mijn dochter niet in haar eentje terug laten gaan",
+            "ik kan mijn dochter niet in haar eentje laten teruggaan",
+            "ik kan mijn dochter niet in haar eentje terug laten komen",
+            "ik kan mijn dochter niet in haar eentje laten terugkomen",
+            "ik kan mijn dochter niet in haar eentje naar huis laten gaan"
+          ],
+          "uitleg": "Drie werkwoorden achter elkaar, alle kaal.",
+          "tr": "ma nəqdərš nxəlli bənti tərjəʿ b-wəḥdha.",
+          "woord": "da-j1-p4-l37-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-toelaten",
+          "bron": "التربية مسؤولية ديال جوج.",
+          "antwoorden": [
+            "opvoeding is een verantwoordelijkheid van twee",
+            "opvoeding is een verantwoordelijkheid van beiden",
+            "opvoeding is een verantwoordelijkheid van beide ouders",
+            "opvoeding is een verantwoordelijkheid van twee mensen",
+            "opvoeding is een verantwoordelijkheid van twee personen",
+            "opvoeden is een verantwoordelijkheid van twee",
+            "opvoeden is een verantwoordelijkheid van beiden",
+            "opvoeden is een verantwoordelijkheid van beide ouders",
+            "opvoeden is een verantwoordelijkheid van twee mensen",
+            "opvoeden is een verantwoordelijkheid van twee personen",
+            "de opvoeding is een verantwoordelijkheid van twee",
+            "de opvoeding is een verantwoordelijkheid van beiden",
+            "de opvoeding is een verantwoordelijkheid van beide ouders",
+            "de opvoeding is een verantwoordelijkheid van twee mensen"
+          ],
+          "uitleg": "{ar|ديال جوج}: van twee.",
+          "tr": "t-tərbiya masʾūliyya dyāl jūj.",
+          "woord": "da-j2-p6-l69-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-toelaten",
+          "bron": "Laat hem slapen. (tegen een man)",
+          "antwoorden": [
+            "خليه ينعس"
+          ],
+          "uitleg": "*xəllīh ynʿəs*.",
+          "woord": "da-j1-p4-l37-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-toelaten",
+          "bron": "Ik mocht niet van mijn vader.",
+          "antwoorden": [
+            "با ما خلانيش",
+            "با ما خلاني",
+            "الوالد ما خلانيش",
+            "الوالد ما خلاني"
+          ],
+          "uitleg": "*bba ma xəllānīš*.",
+          "woord": "da-j2-p6-l69-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-toelaten",
+          "bron": "Mogen we hier zitten?",
+          "antwoorden": [
+            "واش مسموح نگلسو هنا",
+            "واش مسموح نجلسو هنا",
+            "واش ممكن نگلسو هنا",
+            "واش ممكن نجلسو هنا",
+            "واش يمكن لينا نگلسو هنا",
+            "واش يمكن لينا نجلسو هنا",
+            "واش نقدرو نگلسو هنا",
+            "واش نقدرو نجلسو هنا"
+          ],
+          "uitleg": "*wāš məsmūḥ ngəlsu hna?*",
+          "woord": "da-j2-p6-l69-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-toelaten",
+          "opdracht": "Vertel hardop wat je als kind wel en niet mocht en van wie, welke straffen er waren, en wat jouw kinderen (later) wel en niet mogen. Geef ook je mening over streng opvoeden.",
+          "model": [
+            {
+              "ar": "مي ما كانتش كاتخليني ناكل الحلوة قبل العشا.",
+              "tr": "mmi ma kānətš katxəllīni nākul l-ḥəlwa qbəl l-ʿša.",
+              "nl": "Ik mocht van mijn moeder geen snoep eten voor het avondeten."
+            },
+            {
+              "ar": "ف نظري، القواعد مهمة، ولكن خاصك تشرح ليهم علاش.",
+              "tr": "f naḍari, l-qawāʿid muhimma, walākin xəṣṣək təšrəḥ līhum ʿlāš.",
+              "nl": "Volgens mij zijn regels belangrijk, maar je moet uitleggen waarom."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *xəlla* minstens zes keer.",
+            "Beide werkwoorden hadden de goede persoon.",
+            "Ik gebruikte *mnəʿ* of *məmnūʿ*.",
+            "Ik gaf mijn mening met *f naḍari*."
+          ],
+          "uitleg": "Vraag een oudere Marokkaan hoe streng de meester vroeger was. Zet je schrap."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-toelaten",
+        "paren": [
+          {
+            "ar": "مراهق",
+            "nl": "puber",
+            "woord": "da-j2-p6-l69-w21"
+          },
+          {
+            "ar": "ابتدائي",
+            "nl": "basisschool",
+            "woord": "da-j2-p6-l69-w15"
+          },
+          {
+            "ar": "مقلمة",
+            "nl": "etui",
+            "woord": "da-j2-p6-l69-w14"
+          },
+          {
+            "ar": "كانربي",
+            "nl": "ik voed op",
+            "woord": "da-j2-p6-l69-w02"
+          },
+          {
+            "ar": "منعني",
+            "nl": "hij verbood het me",
+            "woord": "da-j2-p6-l69-w05"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-toelaten",
+        "vraag": "Hoe denkt het Darija bij *mogen*?",
+        "opties": [
+          "vanaf degene die het toestaat",
+          "vanaf degene die het vraagt",
+          "zonder persoon"
+        ],
+        "juist": 0,
+        "uitleg": "*Hij liet me.*",
+        "woord": "da-j2-p6-l69-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-toelaten",
+        "vraag": "Wat betekent {ar|خلاتهم يسهرو}?",
+        "opties": [
+          "Ze mochten van haar laat opblijven.",
+          "Ze liet hen vroeg slapen.",
+          "Zij mocht van hen laat opblijven."
+        ],
+        "juist": 0,
+        "uitleg": "Zij liet hen.",
+        "woord": "da-j2-p6-l69-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-toelaten",
+        "vraag": "Welke vorm is goed?",
+        "opties": [
+          "خليني نشوف",
+          "خليني شفت",
+          "خليني كانشوف"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|خلى} + kale vorm.",
+        "woord": "da-j1-p4-l37-w17"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat haal je met {ar|الباك}?",
+        "opties": [
+          "je middelbareschooldiploma",
+          "je rijbewijs",
+          "je paspoort"
+        ],
+        "juist": 0,
+        "uitleg": "Van het Franse *bac*.",
+        "woord": "da-j2-p6-l69-w18"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-toelaten",
+        "tekst": "المعلمة عاقباتو حيت ما حفظش الدرس",
+        "vraag": "Waarom kreeg hij straf?",
+        "opties": [
+          "Hij had de les niet geleerd.",
+          "Hij was te laat.",
+          "Hij praatte te veel."
+        ],
+        "juist": 0,
+        "uitleg": "*ma ḥfəḍš d-dərs*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-toelaten",
+        "tekst": "ممنوع التيليفون ف القسم",
+        "vraag": "Wat mag niet?",
+        "opties": [
+          "een telefoon in de klas",
+          "eten in de klas",
+          "een telefoon op straat"
+        ],
+        "juist": 0,
+        "uitleg": "*f l-qism*: in de klas."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-toelaten",
+        "zin": "جداتي كانت ديما ___ ناكلو الحلوة.",
+        "nl": "Van oma mochten we altijd snoepen.",
+        "antwoord": [
+          "كاتخلينا"
+        ],
+        "uitleg": "Gewoonte: *kat-*; ons: *-na*.",
+        "woordbank": [
+          "كاتخلينا",
+          "خلاتنا",
+          "كاتخليهم"
+        ],
+        "woord": "da-j1-p4-l37-w17"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-toelaten",
+        "zin": "ما تخليش الدري ___ حدا الطريق!",
+        "nl": "Laat het kind niet bij de weg spelen!",
+        "antwoord": [
+          "يلعب"
+        ],
+        "uitleg": "Hij: *yəlʿəb*.",
+        "woordbank": [
+          "يلعب",
+          "لعب",
+          "تلعب"
+        ],
+        "woord": "da-j2-p5-l54-w20"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-toelaten",
+        "nl": "Mijn ouders lieten me kiezen wat ik wilde studeren.",
+        "woorden": [
+          "الواليدين",
+          "خلاوني",
+          "نختار",
+          "شنو",
+          "نقرا."
+        ],
+        "uitleg": "Twee kale vormen."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-toelaten",
+        "bron": "ولدي كايدير السوايع ف الماط.",
+        "antwoorden": [
+          "mijn zoon krijgt bijles in wiskunde",
+          "mijn zoon krijgt bijles voor wiskunde",
+          "mijn zoon heeft bijles in wiskunde",
+          "mijn zoon heeft bijles voor wiskunde",
+          "mijn zoon volgt bijles in wiskunde",
+          "mijn zoon volgt bijles voor wiskunde",
+          "mijn zoon doet bijles in wiskunde",
+          "mijn zoon doet bijles voor wiskunde"
+        ],
+        "uitleg": "{ar|الماط}: van het Franse *maths*.",
+        "tr": "wəldi kaydīr s-swāyəʿ f l-maṭ.",
+        "woord": "da-j2-p6-l69-w20"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-toelaten",
+        "bron": "Laat me praten! (tegen een man)",
+        "antwoorden": [
+          "خليني نهضر"
+        ],
+        "uitleg": "*xəllīni nəhḍər*.",
+        "woord": "da-j1-p4-l37-w17"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-toelaten",
+        "bron": "Ik laat mijn kinderen buiten spelen.",
+        "antwoorden": [
+          "كانخلي ولادي يلعبو برا",
+          "أنا كانخلي ولادي يلعبو برا"
+        ],
+        "uitleg": "*kanxəlli wlādi yləʿbu bərra*.",
+        "woord": "da-j1-p1-l11-w20"
+      }
+    ]
+  }
+}

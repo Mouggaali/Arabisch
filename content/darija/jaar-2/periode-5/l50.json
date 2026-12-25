@@ -1,0 +1,1032 @@
+{
+  "id": "da-j2-p5-l50",
+  "code": "L50",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Toen ik klein was",
+  "thema": "Over gewoontes van vroeger vertellen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "vertellen wat ik vroeger altijd deed.",
+    "een gewoonte onderscheiden van één gebeurtenis.",
+    "zeggen dat iets niet meer zo is."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p5-l50-w01",
+      "ar": "طفولة",
+      "tr": "ṭufūla",
+      "nl": [
+        "jeugd, kindertijd"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w02",
+      "ar": "عادة",
+      "tr": "ʿāda",
+      "nl": [
+        "gewoonte"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w03",
+      "ar": "موالف",
+      "tr": "mwāləf",
+      "nl": [
+        "gewend"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "{ar|موالف ب} of {ar|موالف ك…}: gewend aan, gewend om.",
+      "alt": [
+        "مولف"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l50-w04",
+      "ar": "كل مرة",
+      "tr": "kul mərra",
+      "nl": [
+        "elke keer"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w05",
+      "ar": "ديك الساعة",
+      "tr": "dīk s-sāʿa",
+      "nl": [
+        "toen, in die tijd"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w06",
+      "ar": "درب",
+      "tr": "dərb",
+      "nl": [
+        "steegje, buurt"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w07",
+      "ar": "غميضة",
+      "tr": "ġəmmīḍa",
+      "nl": [
+        "verstoppertje"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w08",
+      "ar": "بي",
+      "tr": "bi",
+      "nl": [
+        "knikkers"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*billes*).",
+      "alt": [
+        "البي"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l50-w09",
+      "ar": "حبل",
+      "tr": "ḥbəl",
+      "nl": [
+        "touw"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w10",
+      "ar": "عروسة",
+      "tr": "ʿrūsa",
+      "nl": [
+        "bruid",
+        "pop"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w11",
+      "ar": "كانجري",
+      "tr": "kanjri",
+      "nl": [
+        "ik ren"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w12",
+      "ar": "كانبكي",
+      "tr": "kanbki",
+      "nl": [
+        "ik huil"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w13",
+      "ar": "كانخاف",
+      "tr": "kanxāf",
+      "nl": [
+        "ik ben bang"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w14",
+      "ar": "كانحشم",
+      "tr": "kanḥšəm",
+      "nl": [
+        "ik schaam me, ik ben verlegen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w15",
+      "ar": "كانغوت",
+      "tr": "kanġəwwət",
+      "nl": [
+        "ik schreeuw"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w16",
+      "ar": "كانتخاصم",
+      "tr": "kantxāṣəm",
+      "nl": [
+        "ik maak ruzie"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w17",
+      "ar": "كانسرق",
+      "tr": "kansrəq",
+      "nl": [
+        "ik steel"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w18",
+      "ar": "معلمة",
+      "tr": "mʿəllma",
+      "nl": [
+        "juf, lerares"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w19",
+      "ar": "عصا",
+      "tr": "ʿṣa",
+      "nl": [
+        "stok"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l50-w20",
+      "ar": "شيطان",
+      "tr": "šīṭān",
+      "nl": [
+        "ondeugend kind",
+        "duivel"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Over een kind is het bijna een koosnaam."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Vroeger deed ik altijd: kunt + ka-",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كنت كانلعب ف الدرب كل نهار.",
+              "tr": "kunt kanlʿəb f d-dərb kul nhār.",
+              "nl": "Ik speelde elke dag in de buurt."
+            },
+            {
+              "ar": "جداتي كانت كاتحكي لينا القصص.",
+              "tr": "jəddāti kānət katḥki līna l-qiṣaṣ.",
+              "nl": "Mijn oma vertelde ons altijd verhalen."
+            },
+            {
+              "ar": "كنا كانخافو من الضلام.",
+              "tr": "kunna kanxāfu mən ḍ-ḍlām.",
+              "nl": "We waren bang in het donker."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Je kent dit uit les 28. Nu ga je het in alle personen vlot gebruiken. **Allebei** de werkwoorden krijgen de persoon:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "كنت كانلعب|kunt kanlʿəb",
+              "ik speelde altijd"
+            ],
+            [
+              "jij",
+              "كنتي كاتلعب|kunti katlʿəb",
+              "jij speelde altijd"
+            ],
+            [
+              "hij",
+              "كان كايلعب|kān kaylʿəb",
+              "hij speelde altijd"
+            ],
+            [
+              "zij",
+              "كانت كاتلعب|kānət katlʿəb",
+              "zij speelde altijd"
+            ],
+            [
+              "wij",
+              "كنا كانلعبو|kunna kanləʿbu",
+              "wij speelden altijd"
+            ],
+            [
+              "jullie",
+              "كنتو كاتلعبو|kuntu katləʿbu",
+              "jullie speelden altijd"
+            ],
+            [
+              "zij (groep)",
+              "كانو كايلعبو|kānu kayləʿbu",
+              "zij speelden altijd"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "*Kunt* zet de klok terug, *ka-* zegt dat het steeds weer gebeurde. Het Nederlands heeft maar één vorm (*ik speelde*) en moet er *altijd, vaak* of *vroeger* bij zeggen. In het Darija hoor je het aan het werkwoord zelf."
+        }
+      ]
+    },
+    {
+      "titel": "Gewoonte of één keer?",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Steeds weer",
+            "Eén keer"
+          ],
+          "rijen": [
+            [
+              "كنت كانجري|kunt kanjri",
+              "جريت|jrīt"
+            ],
+            [
+              "كانت كاتبكي|kānət katbki",
+              "بكات|bkāt"
+            ],
+            [
+              "كنا كانتخاصمو|kunna kantxāṣmu",
+              "تخاصمنا|txāṣəmna"
+            ],
+            [
+              "كانو كايزورونا|kānu kayzūrūna",
+              "زارونا|zārūna"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Hoor je *kul nhār, dīma, kul mərra*? Dan *kunt* + *ka-*. Hoor je *wāḥəd n-nhār, l-bārəḥ, mərra wəḥda*? Dan de gewone verleden tijd."
+        },
+        {
+          "type": "waarom",
+          "md": "Met de verkeerde vorm vertel je een ander verhaal: {ar|سرقت التفاح} (*ik heb één keer appels gestolen*) of {ar|كنت كانسرق التفاح} (*ik was een appeldief*)."
+        },
+        {
+          "type": "letop",
+          "md": "Ontkennen doe je bij het eerste werkwoord: {ar|ما كنتش كانخاف} (*ik was nooit bang*)."
+        }
+      ]
+    },
+    {
+      "titel": "Gewend zijn, en nu niet meer",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أنا موالف كانفيق بكري.",
+              "tr": "āna mwāləf kanfīq bəkri.",
+              "nl": "Ik ben gewend om vroeg op te staan."
+            },
+            {
+              "ar": "ما بقيتش كانلعب الكورة.",
+              "tr": "ma bqītš kanlʿəb l-kūra.",
+              "nl": "Ik voetbal niet meer."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|موالف} (vrouw {ar|موالفة}, groep {ar|موالفين}) + *ka-* is *gewend om*. *Niet meer* is **{ar|ما بقيتش}** + *ka-*, letterlijk *ik bleef niet ik speel*."
+        },
+        {
+          "type": "waarom",
+          "md": "Met deze twee maak je de brug van vroeger naar nu: *kunt kan-…, dāba ma bqītš kan-…* Precies wat je nodig hebt om over veranderingen te praten."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: twee broers halen herinneringen op",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عقلتي على الدرب القديم؟",
+              "tr": "ʿqəlti ʿla d-dərb l-qdīm?",
+              "nl": "Weet je de oude buurt nog?"
+            },
+            {
+              "ar": "كيفاش ننسى! كنا كانلعبو الغميضة حتى لليل.",
+              "tr": "kīfāš nənsa! kunna kanləʿbu l-ġəmmīḍa ḥtta l-l-līl.",
+              "nl": "Hoe zou ik dat vergeten! We speelden verstoppertje tot het donker was."
+            },
+            {
+              "ar": "نتا كنتي شيطان! كنتي كاتسرق التفاح ديال الجيران.",
+              "tr": "nta kunti šīṭān! kunti katsrəq t-təffāḥ dyāl j-jīrān.",
+              "nl": "Jij was een ondeugd! Je stal altijd de appels van de buren."
+            },
+            {
+              "ar": "ونتا كنتي كاتبكي ملي مي كاتغوت!",
+              "tr": "u nta kunti katbki məlli mmi katġəwwət!",
+              "nl": "En jij huilde altijd als mama schreeuwde!"
+            },
+            {
+              "ar": "ديك الساعة ما كانش التيليفون، وكنا فرحانين.",
+              "tr": "dīk s-sāʿa ma kānš t-tilifūn, u kunna fərḥānīn.",
+              "nl": "Toen was er geen telefoon, en we waren gelukkig."
+            },
+            {
+              "ar": "دابا ما بقاوش الولاد كايلعبو برا.",
+              "tr": "dāba ma bqāwš l-wlād kayləʿbu bərra.",
+              "nl": "Nu spelen de kinderen niet meer buiten."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|كيفاش ننسى!} is een retorische vraag: *hoe zou ik dat vergeten!* Met de kale vorm klinkt *hoe* als *hoe zou*."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "طفولة",
+              "nl": "jeugd",
+              "woord": "da-j2-p5-l50-w01"
+            },
+            {
+              "ar": "عادة",
+              "nl": "gewoonte",
+              "woord": "da-j2-p5-l50-w02"
+            },
+            {
+              "ar": "غميضة",
+              "nl": "verstoppertje",
+              "woord": "da-j2-p5-l50-w07"
+            },
+            {
+              "ar": "حبل",
+              "nl": "touw",
+              "woord": "da-j2-p5-l50-w09"
+            },
+            {
+              "ar": "عصا",
+              "nl": "stok",
+              "woord": "da-j2-p5-l50-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "كانجري",
+              "nl": "ik ren",
+              "woord": "da-j2-p5-l50-w11"
+            },
+            {
+              "ar": "كانبكي",
+              "nl": "ik huil",
+              "woord": "da-j2-p5-l50-w12"
+            },
+            {
+              "ar": "كانخاف",
+              "nl": "ik ben bang",
+              "woord": "da-j2-p5-l50-w13"
+            },
+            {
+              "ar": "كانغوت",
+              "nl": "ik schreeuw",
+              "woord": "da-j2-p5-l50-w15"
+            },
+            {
+              "ar": "كانسرق",
+              "nl": "ik steel",
+              "woord": "da-j2-p5-l50-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "ديك الساعة",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "toen, in die tijd",
+            "elke keer",
+            "nu meteen"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *dīk s-sāʿa*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Een kind haalt steeds kattenkwaad uit. Hoe noem je het?",
+          "opties": [
+            "شيطان",
+            "عروسة",
+            "معلمة"
+          ],
+          "juist": 0,
+          "uitleg": "Ondeugend.",
+          "woord": "da-j2-p5-l50-w20"
+        }
+      ]
+    },
+    {
+      "titel": "Kunt + ka-",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-vroeger",
+          "instructie": "Zet \"altijd spelen\" in de goede persoon:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "كنت كانلعب",
+              "tr": "kunt kanlʿəb"
+            },
+            {
+              "label": "hij",
+              "antwoord": "كان كايلعب",
+              "tr": "kān kaylʿəb"
+            },
+            {
+              "label": "wij",
+              "antwoord": "كنا كانلعبو",
+              "tr": "kunna kanləʿbu"
+            }
+          ],
+          "uitleg": "Allebei de werkwoorden veranderen."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vroeger",
+          "zin": "ملي كانت صغيرة، ختي ___ كاتخاف من الكلاب.",
+          "nl": "Toen ze klein was, was mijn zus bang voor honden.",
+          "antwoord": [
+            "كانت"
+          ],
+          "uitleg": "Zij: *kānət kat-*.",
+          "woordbank": [
+            "كانت",
+            "كان",
+            "غادي"
+          ],
+          "woord": "da-j2-p5-l50-w13"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vroeger",
+          "zin": "البارح ولدي ___ حيت طاح.",
+          "nl": "Gisteren huilde mijn zoon omdat hij viel.",
+          "antwoord": [
+            "بكا"
+          ],
+          "uitleg": "Eén keer: gewone verleden tijd.",
+          "woordbank": [
+            "بكا",
+            "كان كايبكي",
+            "كايبكي"
+          ],
+          "woord": "da-j2-p5-l50-w12"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-vroeger",
+          "vraag": "Welke zin is een **gewoonte**?",
+          "opties": [
+            "كنا كانجريو ف الجردة",
+            "جرينا ف الجردة",
+            "غادي نجريو ف الجردة"
+          ],
+          "juist": 0,
+          "uitleg": "*Kunna* + *kan-*.",
+          "woord": "da-j2-p5-l50-w11"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-vroeger",
+          "vraag": "Hoe zeg je \"Ik rook niet meer\"?",
+          "opties": [
+            "ما بقيتش كانكمي",
+            "ما كنتش كانكمي",
+            "ما كميتش"
+          ],
+          "juist": 0,
+          "uitleg": "*Niet meer*: {ar|ما بقيتش}.",
+          "woord": "da-j1-p2-l20-w08"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-vroeger",
+          "tekst": "با كان كايدينا للبحر كل جمعة",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Papa nam ons elke vrijdag mee naar het strand.",
+            "Papa nam ons vrijdag mee naar het strand.",
+            "Papa gaat ons vrijdag meenemen naar het strand."
+          ],
+          "juist": 0,
+          "uitleg": "*Kān kay-*: steeds weer."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-vroeger",
+          "nl": "Mijn opa vertelde ons elke avond een verhaal.",
+          "woorden": [
+            "جدي",
+            "كان",
+            "كايحكي",
+            "لينا",
+            "حكاية",
+            "كل",
+            "ليلة."
+          ],
+          "uitleg": "Persoon, *kān*, *kay-*.",
+          "ook": [
+            [
+              "كل",
+              "ليلة.",
+              "جدي",
+              "كان",
+              "كايحكي",
+              "لينا",
+              "حكاية"
+            ],
+            [
+              "كان",
+              "جدي",
+              "كايحكي",
+              "لينا",
+              "حكاية",
+              "كل",
+              "ليلة."
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vroeger",
+          "nl": "We waren niet gewend aan de kou.",
+          "woorden": [
+            "ما",
+            "كناش",
+            "موالفين",
+            "بالبرد."
+          ],
+          "uitleg": "*Aan*: {ar|ب}."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vroeger",
+          "zin": "أنا ___ كانشرب القهوة بلا سكر.",
+          "nl": "Ik ben gewend koffie zonder suiker te drinken. (een man)",
+          "antwoord": [
+            "موالف"
+          ],
+          "uitleg": "{ar|موالف} + *ka-*.",
+          "woordbank": [
+            "موالف",
+            "موالفين",
+            "عادة"
+          ],
+          "woord": "da-j2-p5-l50-w03"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-vroeger",
+          "bron": "كنت كانحشم نهضر مع المعلمة.",
+          "antwoorden": [
+            "ik durfde niet met de juf te praten",
+            "ik durfde niet met de lerares te praten",
+            "ik schaamde me om met de juf te praten",
+            "ik schaamde me om met de lerares te praten",
+            "ik was te verlegen om met de juf te praten",
+            "ik was te verlegen om met de lerares te praten",
+            "ik was verlegen om met de juf te praten",
+            "ik was verlegen om met de lerares te praten"
+          ],
+          "uitleg": "Na *zich schamen* de kale vorm.",
+          "tr": "kunt kanḥšəm nəhḍər mʿa l-mʿəllma.",
+          "woord": "da-j2-p5-l50-w14"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-vroeger",
+          "bron": "ف الطفولة ديالي ما كانش عندنا أنترنيت.",
+          "antwoorden": [
+            "in mijn jeugd hadden we geen internet",
+            "in mijn jeugd hadden wij geen internet",
+            "in mijn kindertijd hadden we geen internet",
+            "in mijn kindertijd hadden wij geen internet"
+          ],
+          "uitleg": "{ar|ما كانش عندنا}: we hadden niet.",
+          "tr": "f ṭ-ṭufūla dyāli ma kānš ʿəndna ʾanṭirnit.",
+          "woord": "da-j2-p5-l50-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-vroeger",
+          "bron": "Ik speelde altijd met mijn broer.",
+          "antwoorden": [
+            "كنت كانلعب مع خويا",
+            "كنت كانلعب ديما مع خويا",
+            "كنت ديما كانلعب مع خويا",
+            "كنت ديما كانلعب ديما مع خويا",
+            "أنا كنت كانلعب مع خويا",
+            "أنا كنت كانلعب ديما مع خويا",
+            "أنا كنت ديما كانلعب مع خويا",
+            "أنا كنت ديما كانلعب ديما مع خويا"
+          ],
+          "uitleg": "*kunt kanlʿəb mʿa xūya*.",
+          "woord": "da-j1-p3-l28-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-vroeger",
+          "bron": "Zij (één vrouw) werkte in een fabriek.",
+          "antwoorden": [
+            "كانت كاتخدم ف معمل",
+            "كانت كاتخدم ف واحد المعمل",
+            "كانت كاتخدم ف شي معمل",
+            "كانت خدامة ف معمل",
+            "كانت خدامة ف واحد المعمل",
+            "كانت خدامة ف شي معمل",
+            "هي كانت كاتخدم ف معمل",
+            "هي كانت كاتخدم ف واحد المعمل",
+            "هي كانت كاتخدم ف شي معمل",
+            "هي كانت خدامة ف معمل",
+            "هي كانت خدامة ف واحد المعمل",
+            "هي كانت خدامة ف شي معمل"
+          ],
+          "uitleg": "*kānət katxdəm f məʿməl*.",
+          "woord": "da-j1-p4-l46-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-vroeger",
+          "bron": "Ik was altijd bang.",
+          "antwoorden": [
+            "كنت كانخاف",
+            "كنت كانخاف ديما",
+            "كنت خايف",
+            "كنت خايف ديما",
+            "كنت خايفة",
+            "كنت خايفة ديما",
+            "كنت ديما كانخاف",
+            "كنت ديما كانخاف ديما",
+            "كنت ديما خايف",
+            "كنت ديما خايف ديما",
+            "كنت ديما خايفة",
+            "كنت ديما خايفة ديما",
+            "أنا كنت كانخاف",
+            "أنا كنت كانخاف ديما",
+            "أنا كنت خايف",
+            "أنا كنت خايف ديما",
+            "أنا كنت خايفة",
+            "أنا كنت خايفة ديما",
+            "أنا كنت ديما كانخاف",
+            "أنا كنت ديما كانخاف ديما",
+            "أنا كنت ديما خايف",
+            "أنا كنت ديما خايف ديما",
+            "أنا كنت ديما خايفة",
+            "أنا كنت ديما خايفة ديما"
+          ],
+          "uitleg": "*kunt dīma kanxāf*.",
+          "woord": "da-j2-p5-l50-w13"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-vroeger",
+          "opdracht": "Vertel hardop twee minuten over je jeugd: waar je woonde, wat je elke dag deed, wat je leuk vond, waar je bang voor was en wat nu anders is.",
+          "model": [
+            {
+              "ar": "ملي كنت صغير، كنا ساكنين حدا البحر. كنت كانعوم كل نهار ف الصيف.",
+              "tr": "məlli kunt ṣġīr, kunna sāknīn ḥda l-bḥər. kunt kanʿūm kul nhār f ṣ-ṣīf.",
+              "nl": "Toen ik klein was, woonden we bij de zee. In de zomer zwom ik elke dag."
+            },
+            {
+              "ar": "كنت كانخاف من الضلام. دابا ما بقيتش كانخاف!",
+              "tr": "kunt kanxāf mən ḍ-ḍlām. dāba ma bqītš kanxāf!",
+              "nl": "Ik was bang in het donker. Nu ben ik niet bang meer!"
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *kunt / kunna* + *ka-* minstens acht keer.",
+            "Ik vertelde ook één gebeurtenis in de gewone verleden tijd.",
+            "Ik gebruikte *ma bqītš*.",
+            "Ik gebruikte *dīk s-sāʿa* of *kul mərra*."
+          ],
+          "uitleg": "Vraag dit ook aan een oudere Marokkaanse buurman of oma. Je krijgt prachtige verhalen en hoort deze vorm honderd keer."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "معلمة",
+            "nl": "juf",
+            "woord": "da-j2-p5-l50-w18"
+          },
+          {
+            "ar": "عروسة",
+            "nl": "bruid",
+            "woord": "da-j2-p5-l50-w10"
+          },
+          {
+            "ar": "درب",
+            "nl": "steegje",
+            "woord": "da-j2-p5-l50-w06"
+          },
+          {
+            "ar": "كانحشم",
+            "nl": "ik schaam me",
+            "woord": "da-j2-p5-l50-w14"
+          },
+          {
+            "ar": "كانتخاصم",
+            "nl": "ik maak ruzie",
+            "woord": "da-j2-p5-l50-w16"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vroeger",
+        "vraag": "Welk woord hoort bij een gewoonte?",
+        "opties": [
+          "كل نهار",
+          "واحد النهار",
+          "البارح"
+        ],
+        "juist": 0,
+        "uitleg": "*Elke dag.*",
+        "woord": "da-j1-p2-l18-w16"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vroeger",
+        "vraag": "Wat betekent {ar|كانت كاتغوت بزاف}?",
+        "opties": [
+          "Zij schreeuwde altijd veel.",
+          "Zij schreeuwde één keer.",
+          "Zij gaat veel schreeuwen."
+        ],
+        "juist": 0,
+        "uitleg": "*Kānət kat-*: gewoonte.",
+        "woord": "da-j2-p5-l50-w15"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vroeger",
+        "vraag": "Waar komt de {ar|ش} in \"wij speelden nooit buiten\"?",
+        "opties": [
+          "aan {ar|كنا}",
+          "aan {ar|كانلعبو}",
+          "nergens"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ما كناش كانلعبو برا}.",
+        "woord": "da-j1-p3-l28-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vroeger",
+        "vraag": "Wat betekent {ar|ما بقيتش كاناكل اللحم}?",
+        "opties": [
+          "Ik eet geen vlees meer.",
+          "Ik at nooit vlees.",
+          "Ik heb nog geen vlees gegeten."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ما بقيتش}: niet meer.",
+        "woord": "da-j1-p3-l29-w08"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-vroeger",
+        "tekst": "كنا كانتخاصمو على البي",
+        "vraag": "Waarover maakten ze ruzie?",
+        "opties": [
+          "knikkers",
+          "de pop",
+          "het touw"
+        ],
+        "juist": 0,
+        "uitleg": "*l-bi*: knikkers."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-vroeger",
+        "tekst": "ما كنتش كانقرا مزيان",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Ik leerde vroeger niet goed.",
+          "Ik leer niet meer goed.",
+          "Hij leerde vroeger niet goed."
+        ],
+        "juist": 0,
+        "uitleg": "*ma kuntš kan-*: ik, vroeger."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vroeger",
+        "zin": "الواليدين ديالي كانو ___ بزاف.",
+        "nl": "Mijn ouders werkten altijd veel.",
+        "antwoord": [
+          "كايخدمو"
+        ],
+        "uitleg": "*Kānu* + *kay-…-u*.",
+        "woordbank": [
+          "كايخدمو",
+          "خدمو",
+          "كايخدم"
+        ],
+        "woord": "da-j1-p1-l11-w10"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-vroeger",
+        "instructie": "Zet \"altijd huilen\" in de goede persoon:",
+        "rijen": [
+          {
+            "label": "jij",
+            "antwoord": "كنتي كاتبكي",
+            "tr": "kunti katbki"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "كانت كاتبكي",
+            "tr": "kānət katbki"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كانو كايبكيو",
+            "tr": "kānu kaybkiw"
+          }
+        ],
+        "uitleg": "Allebei de werkwoorden."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vroeger",
+        "nl": "In die tijd ging iedereen te voet naar school.",
+        "woorden": [
+          "ديك",
+          "الساعة",
+          "كلشي",
+          "كان",
+          "كايمشي",
+          "للمدرسة",
+          "على",
+          "رجليه."
+        ],
+        "uitleg": "{ar|كلشي} is hier *iedereen*, enkelvoud."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-vroeger",
+        "bron": "كل مرة كنت كاننسى الساروت.",
+        "antwoorden": [
+          "elke keer vergat ik de sleutel",
+          "iedere keer vergat ik de sleutel",
+          "ik vergat elke keer de sleutel",
+          "ik vergat iedere keer de sleutel"
+        ],
+        "uitleg": "{ar|كل مرة} + gewoonte.",
+        "tr": "kul mərra kunt kannsa s-sārūt.",
+        "woord": "da-j2-p5-l50-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-vroeger",
+        "bron": "Wij woonden in een dorp.",
+        "antwoorden": [
+          "كنا ساكنين ف دوار",
+          "كنا ساكنين ف واحد الدوار",
+          "كنا ساكنين ف شي دوار",
+          "كنا ساكنين ف قرية",
+          "كنا ساكنين ف واحد القرية",
+          "حنا كنا ساكنين ف دوار",
+          "حنا كنا ساكنين ف واحد الدوار",
+          "حنا كنا ساكنين ف شي دوار",
+          "حنا كنا ساكنين ف قرية",
+          "حنا كنا ساكنين ف واحد القرية"
+        ],
+        "uitleg": "*kunna sāknīn f duwwār*.",
+        "woord": "da-j1-p3-l28-w13"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-vroeger",
+        "bron": "Mijn moeder kookte elke dag.",
+        "antwoorden": [
+          "مي كانت كاتطيب كل نهار",
+          "الواليدة كانت كاتطيب كل نهار"
+        ],
+        "uitleg": "*mmi kānət kaṭṭəyyəb kul nhār*.",
+        "woord": "da-j1-p2-l18-w16"
+      }
+    ]
+  }
+}

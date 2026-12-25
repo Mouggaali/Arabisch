@@ -1,0 +1,1072 @@
+{
+  "id": "da-j1-p3-l34",
+  "code": "L34",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Willen, kunnen, moeten",
+  "thema": "Een wens en een verplichting uitdrukken",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen wat ik wil, kan en moet doen.",
+    "het werkwoord zonder *ka-* gebruiken na een hulpwerkwoord.",
+    "beleefd iets vragen met *mumkin*."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p3-l34-w01",
+      "ar": "نقدر",
+      "tr": "nəqdər",
+      "nl": [
+        "ik kan"
+      ],
+      "soort": "werkwoord",
+      "notitie": "*Kunnen* staat meestal zonder *ka-*: {ar|نقدر نجي} (*ik kan komen*)."
+    },
+    {
+      "id": "da-j1-p3-l34-w02",
+      "ar": "تقدر",
+      "tr": "təqdər",
+      "nl": [
+        "jij kunt (tegen een man)",
+        "zij kan"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Tegen een vrouw: {ar|تقدري} (*tqədri*)."
+    },
+    {
+      "id": "da-j1-p3-l34-w03",
+      "ar": "ما نقدرش",
+      "tr": "ma nəqdərš",
+      "nl": [
+        "ik kan niet"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "مانقدرش"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l34-w04",
+      "ar": "خاصو",
+      "tr": "xəṣṣu",
+      "nl": [
+        "hij moet",
+        "hij heeft nodig"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w05",
+      "ar": "خاصها",
+      "tr": "xəṣṣha",
+      "nl": [
+        "zij moet",
+        "zij heeft nodig"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w06",
+      "ar": "خاصنا",
+      "tr": "xəṣṣna",
+      "nl": [
+        "wij moeten",
+        "wij hebben nodig"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w07",
+      "ar": "ما خاصنيش",
+      "tr": "ma xəṣṣnīš",
+      "nl": [
+        "ik moet niet, ik hoef niet"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "ماخاصنيش"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l34-w08",
+      "ar": "ضروري",
+      "tr": "ḍarūri",
+      "nl": [
+        "noodzakelijk, echt nodig"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w09",
+      "ar": "ممكن",
+      "tr": "mumkin",
+      "nl": [
+        "mogelijk",
+        "mag ik?"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "{ar|ممكن ندخل؟} (*mumkin nədxəl?*): mag ik binnenkomen?"
+    },
+    {
+      "id": "da-j1-p3-l34-w10",
+      "ar": "باش",
+      "tr": "bāš",
+      "nl": [
+        "om te, zodat"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w11",
+      "ar": "نعاونك",
+      "tr": "nʿāwnək",
+      "nl": [
+        "(dat) ik je help"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w12",
+      "ar": "نجي",
+      "tr": "nji",
+      "nl": [
+        "(dat) ik kom"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w13",
+      "ar": "نمشي",
+      "tr": "nəmši",
+      "nl": [
+        "(dat) ik ga"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w14",
+      "ar": "ناكل",
+      "tr": "nākul",
+      "nl": [
+        "(dat) ik eet"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w15",
+      "ar": "نشوف",
+      "tr": "nšūf",
+      "nl": [
+        "(dat) ik zie"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w16",
+      "ar": "نسوق",
+      "tr": "nsūq",
+      "nl": [
+        "(dat) ik autorijd"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w17",
+      "ar": "كانتمنى",
+      "tr": "kantmənna",
+      "nl": [
+        "ik hoop, ik wens"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w18",
+      "ar": "حلم",
+      "tr": "ḥəlm",
+      "nl": [
+        "droom"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "حلمة"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l34-w19",
+      "ar": "فرصة",
+      "tr": "furṣa",
+      "nl": [
+        "kans"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l34-w20",
+      "ar": "رخصة",
+      "tr": "rəxṣa",
+      "nl": [
+        "rijbewijs, vergunning"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Je hoort ook {ar|پيرمي} (*pīrmi*).",
+      "alt": [
+        "بيرمي",
+        "پيرمي"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Willen + werkwoord",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بغيت نشوف الدار.",
+              "tr": "bġīt nšūf d-dār.",
+              "nl": "Ik wil het huis zien."
+            },
+            {
+              "ar": "واش بغيتي تاكلي معانا؟",
+              "tr": "wāš bġīti tākli mʿāna?",
+              "nl": "Wil je met ons eten? (tegen een vrouw)"
+            },
+            {
+              "ar": "خويا بغا يشري بيسكليت.",
+              "tr": "xūya bġa yəšri bisklīt.",
+              "nl": "Mijn broer wil een fiets kopen."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Wil je iets **doen**, dan komt er een tweede werkwoord achter, **zonder ka-**. Dat tweede werkwoord krijgt ook een persoon:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Nederlands",
+            "Willen",
+            "+ gaan"
+          ],
+          "rijen": [
+            [
+              "ik wil gaan",
+              "بغيت|bġīt",
+              "نمشي|nəmši"
+            ],
+            [
+              "jij wilt gaan",
+              "بغيتي|bġīti",
+              "تمشي|təmši"
+            ],
+            [
+              "hij wil gaan",
+              "بغا|bġa",
+              "يمشي|yəmši"
+            ],
+            [
+              "zij wil gaan",
+              "بغات|bġāt",
+              "تمشي|təmši"
+            ],
+            [
+              "wij willen gaan",
+              "بغينا|bġīna",
+              "نمشيو|nəmšiw"
+            ],
+            [
+              "zij willen gaan",
+              "بغاو|bġāw",
+              "يمشيو|yəmšiw"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Het Nederlands heeft een heel werkwoord dat niet verandert: *ik wil gaan, hij wil gaan*. Zo'n vorm bestaat in het Darija niet. Je zegt letterlijk *ik wil ik-ga, hij wil hij-gaat*. *Ka-* valt weg omdat het gaan nog niet gebeurt: het is pas een wens."
+        },
+        {
+          "type": "letop",
+          "md": "Zo kun je ook iets van een **ander** willen: {ar|بغيتك تجي} (*bġītək tji*), *ik wil dat je komt*. Alleen de persoon van het tweede werkwoord verandert."
+        }
+      ]
+    },
+    {
+      "titel": "Kunnen en moeten",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ما نقدرش نجي غدا.",
+              "tr": "ma nəqdərš nji ġədda.",
+              "nl": "Ik kan morgen niet komen."
+            },
+            {
+              "ar": "واش تقدر تعاوني؟",
+              "tr": "wāš təqdər tʿāwənni?",
+              "nl": "Kun je me helpen?"
+            },
+            {
+              "ar": "خاصها تخدم بزاف.",
+              "tr": "xəṣṣha təxdəm bəzzāf.",
+              "nl": "Zij moet veel werken."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Kunnen",
+            "Moeten"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "نقدر|nəqdər",
+              "خاصني|xəṣṣni"
+            ],
+            [
+              "jij (man)",
+              "تقدر|təqdər",
+              "خاصك|xəṣṣək"
+            ],
+            [
+              "jij (vrouw)",
+              "تقدري|tqədri",
+              "خاصك|xəṣṣək"
+            ],
+            [
+              "hij",
+              "يقدر|yəqdər",
+              "خاصو|xəṣṣu"
+            ],
+            [
+              "zij",
+              "تقدر|təqdər",
+              "خاصها|xəṣṣha"
+            ],
+            [
+              "wij",
+              "نقدرو|nqədru",
+              "خاصنا|xəṣṣna"
+            ],
+            [
+              "jullie",
+              "تقدرو|tqədru",
+              "خاصكم|xəṣṣkum"
+            ],
+            [
+              "zij (groep)",
+              "يقدرو|yqədru",
+              "خاصهم|xəṣṣhum"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Drie hulpwerkwoorden, drie manieren om de persoon te tonen. *Willen* achteraan (*bġī-t*), *kunnen* vooraan (*n-qdər*), *moeten* met de bezitsuitgang (*xəṣṣ-ni*). Maar wat erna komt, is altijd hetzelfde: het kale werkwoord."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|ما خاصنيش} kan *ik hoef niet* en *ik moet niet* zijn. Bij *jij* klinkt het vaak als een verbod: {ar|ما خاصكش تكمي} (*je mag niet roken*)."
+        }
+      ]
+    },
+    {
+      "titel": "Mag ik? en om te",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ممكن نسولك؟",
+              "tr": "mumkin nsəwwlək?",
+              "nl": "Mag ik je iets vragen?"
+            },
+            {
+              "ar": "كانتعلم الدارجة باش نهضر مع العائلة.",
+              "tr": "kantʿəlləm d-dārija bāš nəhḍər mʿa l-ʿāʾila.",
+              "nl": "Ik leer Darija om met de familie te praten."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|ممكن} (*mogelijk*) is de beleefdste manier om iets te vragen. {ar|باش} is *om te* of *zodat*. Na allebei: het kale werkwoord."
+        },
+        {
+          "type": "waarom",
+          "md": "Alles wat nog moet gebeuren, mag, kan of bedoeld is, krijgt het kale werkwoord. Zie het als de vorm voor **nog niet echt**. *Ka-* is de vorm voor **echt nu**."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: helpen met verhuizen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سلام! واش تقدر تجي غدا؟ خاصني نبدل الدار.",
+              "tr": "slām! wāš təqdər tji ġədda? xəṣṣni nbəddəl d-dār.",
+              "nl": "Hoi! Kun je morgen komen? Ik moet verhuizen."
+            },
+            {
+              "ar": "غدا ما نقدرش، خاصني نخدم. ولكن نقدر نجي السبت.",
+              "tr": "ġədda ma nəqdərš, xəṣṣni nəxdəm. walākin nəqdər nji s-səbt.",
+              "nl": "Morgen kan ik niet, ik moet werken. Maar ik kan zaterdag komen."
+            },
+            {
+              "ar": "مزيان! خاصنا طوموبيل كبيرة.",
+              "tr": "məzyān! xəṣṣna ṭumubīl kbīra.",
+              "nl": "Mooi! We hebben een grote auto nodig."
+            },
+            {
+              "ar": "خويا عندو وحدة. بغيتي نعيط ليه؟",
+              "tr": "xūya ʿəndu wəḥda. bġīti nʿəyyəṭ līh?",
+              "nl": "Mijn broer heeft er een. Wil je dat ik hem bel?"
+            },
+            {
+              "ar": "إييه، عافاك. ومن بعد غادي نطيب ليكم الكسكسو!",
+              "tr": "iyyəh, ʿāfāk. u mən bəʿd ġādi nṭəyyəb līkum l-ksəksu!",
+              "nl": "Ja, graag. En daarna ga ik couscous voor jullie koken!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|نبدل الدار} is letterlijk *ik wissel van huis*: verhuizen."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "نقدر",
+              "nl": "ik kan",
+              "woord": "da-j1-p3-l34-w01"
+            },
+            {
+              "ar": "خاصنا",
+              "nl": "wij moeten",
+              "woord": "da-j1-p3-l34-w06"
+            },
+            {
+              "ar": "ممكن",
+              "nl": "mogelijk",
+              "woord": "da-j1-p3-l34-w09"
+            },
+            {
+              "ar": "ضروري",
+              "nl": "noodzakelijk",
+              "woord": "da-j1-p3-l34-w08"
+            },
+            {
+              "ar": "باش",
+              "nl": "om te",
+              "woord": "da-j1-p3-l34-w10"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "حلم",
+              "nl": "droom",
+              "woord": "da-j1-p3-l34-w18"
+            },
+            {
+              "ar": "فرصة",
+              "nl": "kans",
+              "woord": "da-j1-p3-l34-w19"
+            },
+            {
+              "ar": "رخصة",
+              "nl": "rijbewijs",
+              "woord": "da-j1-p3-l34-w20"
+            },
+            {
+              "ar": "نسوق",
+              "nl": "(dat) ik autorijd",
+              "woord": "da-j1-p3-l34-w16"
+            },
+            {
+              "ar": "نشوف",
+              "nl": "(dat) ik zie",
+              "woord": "da-j1-p3-l34-w15"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "ما نقدرش",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "ik kan niet",
+            "ik wil niet",
+            "ik weet niet"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *ma nəqdərš*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Je wilt beleefd iets vragen. Hoe begin je?",
+          "opties": [
+            "ممكن",
+            "ضروري",
+            "باش"
+          ],
+          "juist": 0,
+          "uitleg": "*Mag ik …?*",
+          "woord": "da-j1-p3-l34-w09"
+        }
+      ]
+    },
+    {
+      "titel": "Zonder ka-",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-kaal",
+          "instructie": "Vul aan na {ar|بغيت، بغا…}: het kale werkwoord {ar|شرب} (drinken)",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "نشرب",
+              "tr": "nəšrəb"
+            },
+            {
+              "label": "jij (man)",
+              "antwoord": "تشرب",
+              "tr": "təšrəb"
+            },
+            {
+              "label": "jij (vrouw)",
+              "antwoord": "تشربي",
+              "tr": "tšərbi"
+            },
+            {
+              "label": "hij",
+              "antwoord": "يشرب",
+              "tr": "yəšrəb"
+            }
+          ],
+          "uitleg": "Alleen de persoonsletter en de stam."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-kaal",
+          "zin": "بغيت ___ معاك.",
+          "nl": "Ik wil met je praten.",
+          "antwoord": [
+            "نهضر"
+          ],
+          "uitleg": "Na {ar|بغيت} geen *ka-*.",
+          "woordbank": [
+            "نهضر",
+            "كانهضر",
+            "هضرت"
+          ],
+          "woord": "da-j1-p2-l21-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-kaal",
+          "zin": "ختي بغات ___ طبيبة.",
+          "nl": "Mijn zus wil dokter worden.",
+          "antwoord": [
+            "تكون"
+          ],
+          "uitleg": "Zij: *t-*. *Worden* of *zijn* is hier {ar|تكون} (*tkūn*).",
+          "woordbank": [
+            "تكون",
+            "كاتكون",
+            "يكون"
+          ],
+          "woord": "da-j1-p3-l34-w18"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-kaal",
+          "vraag": "Hoe zeg je \"Hij wil slapen\"?",
+          "opties": [
+            "بغا ينعس",
+            "بغا كاينعس",
+            "بغا ينعسو"
+          ],
+          "juist": 0,
+          "uitleg": "*Hij wil hij-slaapt.*",
+          "woord": "da-j1-p2-l18-w15"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-kaal",
+          "vraag": "Waarom valt *ka-* weg na {ar|بغيت}?",
+          "opties": [
+            "omdat het nog niet gebeurt",
+            "omdat *bġīt* verleden tijd is",
+            "omdat het een vraag is"
+          ],
+          "juist": 0,
+          "uitleg": "*Ka-* is alleen voor wat echt gebeurt."
+        }
+      ]
+    },
+    {
+      "titel": "Kunnen en moeten",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-kaal",
+          "instructie": "Geef de vorm van \"kunnen\" (zonder ka-):",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "نقدر",
+              "tr": "nəqdər"
+            },
+            {
+              "label": "jij (vrouw)",
+              "antwoord": "تقدري",
+              "tr": "tqədri"
+            },
+            {
+              "label": "hij",
+              "antwoord": "يقدر",
+              "tr": "yəqdər"
+            },
+            {
+              "label": "wij",
+              "antwoord": "نقدرو",
+              "tr": "nqədru"
+            }
+          ],
+          "uitleg": "*nəqdər, tqədri, yəqdər, nqədru*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-kaal",
+          "zin": "كريم ___ يمشي عند الطبيب.",
+          "nl": "Karim moet naar de dokter.",
+          "antwoord": [
+            "خاصو"
+          ],
+          "uitleg": "Hij moet: *xəṣṣu*.",
+          "woordbank": [
+            "خاصو",
+            "خاصها",
+            "يقدر"
+          ],
+          "woord": "da-j1-p3-l34-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-kaal",
+          "zin": "كانخدم ___ نشري الدار.",
+          "nl": "Ik werk om een huis te kopen.",
+          "antwoord": [
+            "باش"
+          ],
+          "uitleg": "*Om te*: {ar|باش}.",
+          "woordbank": [
+            "باش",
+            "حيت",
+            "ملي"
+          ],
+          "woord": "da-j1-p3-l34-w10"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-kaal",
+          "nl": "Kun je me morgen helpen?",
+          "woorden": [
+            "واش",
+            "تقدر",
+            "تعاوني",
+            "غدا؟"
+          ],
+          "uitleg": "{ar|تقدر} + kaal werkwoord.",
+          "ook": [
+            [
+              "غدا؟",
+              "واش",
+              "تقدر",
+              "تعاوني"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-kaal",
+          "nl": "We moeten vroeg opstaan om de trein te nemen.",
+          "woorden": [
+            "خاصنا",
+            "ننوضو",
+            "بكري",
+            "باش",
+            "ناخدو",
+            "التران."
+          ],
+          "uitleg": "Twee keer het kale werkwoord."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-kaal",
+          "tekst": "ما خاصكش تسوق",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Je moet niet rijden.",
+            "Je moet rijden.",
+            "Je kunt niet rijden."
+          ],
+          "juist": 0,
+          "uitleg": "*ma xəṣṣəkš*: je moet niet."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-kaal",
+          "bron": "ممكن ندخل؟",
+          "antwoorden": [
+            "mag ik binnenkomen?",
+            "mag ik naar binnen?",
+            "mag ik binnen komen?",
+            "mag ik binnen?",
+            "kan ik binnenkomen?",
+            "kan ik naar binnen?"
+          ],
+          "uitleg": "*nədxəl*: ik kom binnen.",
+          "tr": "mumkin nədxəl?",
+          "woord": "da-j1-p3-l34-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-kaal",
+          "bron": "كانتمنى نشوفك مرة أخرى.",
+          "antwoorden": [
+            "ik hoop je nog een keer te zien",
+            "ik hoop je nog eens te zien",
+            "ik hoop je weer te zien",
+            "ik hoop je een andere keer te zien",
+            "ik hoop jou nog een keer te zien",
+            "ik hoop jou nog eens te zien",
+            "ik hoop jou weer te zien",
+            "ik hoop jou een andere keer te zien",
+            "ik hoop dat ik je nog een keer zie",
+            "ik hoop dat ik je nog eens zie",
+            "ik hoop dat ik je weer zie",
+            "ik hoop dat ik jou nog een keer zie",
+            "ik hoop dat ik jou nog eens zie",
+            "ik hoop dat ik jou weer zie"
+          ],
+          "uitleg": "Na hopen: het kale werkwoord.",
+          "tr": "kantmənna nšūfək mərra xra.",
+          "woord": "da-j1-p3-l34-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-kaal",
+          "bron": "Ik wil eten.",
+          "antwoorden": [
+            "بغيت ناكل",
+            "أنا بغيت ناكل"
+          ],
+          "uitleg": "*bġīt nākul*.",
+          "woord": "da-j1-p3-l34-w14"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-kaal",
+          "bron": "Ik kan niet komen.",
+          "antwoorden": [
+            "ما نقدرش نجي",
+            "مانقدرش نجي",
+            "أنا ما نقدرش نجي",
+            "أنا مانقدرش نجي"
+          ],
+          "uitleg": "*ma nəqdərš nji*.",
+          "woord": "da-j1-p3-l34-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-kaal",
+          "bron": "Wij moeten gaan.",
+          "antwoorden": [
+            "خاصنا نمشيو",
+            "حنا خاصنا نمشيو"
+          ],
+          "uitleg": "*xəṣṣna nəmšiw*.",
+          "woord": "da-j1-p3-l34-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-kaal",
+          "opdracht": "Vertel hardop drie dingen die je wilt, drie die je kunt en drie die je moet doen. Vraag daarna beleefd om hulp bij iets.",
+          "model": [
+            {
+              "ar": "بغيت نتعلم نسوق. نقدر نطيب، ولكن ما نقدرش نشطح!",
+              "tr": "bġīt nətʿəlləm nsūq. nəqdər nṭəyyəb, walākin ma nəqdərš nəšṭəḥ!",
+              "nl": "Ik wil leren autorijden. Ik kan koken, maar ik kan niet dansen!"
+            },
+            {
+              "ar": "خاصني نمشي للسوق. ممكن تعاوني، عافاك؟",
+              "tr": "xəṣṣni nəmši l-s-sūq. mumkin tʿāwənni, ʿāfāk?",
+              "nl": "Ik moet naar de markt. Kun je me misschien helpen, alsjeblieft?"
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *bġīt*, *nəqdər* en *xəṣṣni* elk minstens twee keer.",
+            "Het tweede werkwoord had geen *ka-*.",
+            "Ik zei ook iets over een ander (*bġa y…*, *xəṣṣha t…*).",
+            "Ik gebruikte *mumkin* of *wāš təqdər*."
+          ],
+          "uitleg": "Een vaardigheid die je hebt geleerd, zeg je vaak met {ar|كانعرف}: *kanʿrəf nsūq* (ik kan autorijden)."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "تقدر",
+            "nl": "jij kunt",
+            "woord": "da-j1-p3-l34-w02"
+          },
+          {
+            "ar": "خاصها",
+            "nl": "zij moet",
+            "woord": "da-j1-p3-l34-w05"
+          },
+          {
+            "ar": "نعاونك",
+            "nl": "(dat) ik je help",
+            "woord": "da-j1-p3-l34-w11"
+          },
+          {
+            "ar": "نجي",
+            "nl": "(dat) ik kom",
+            "woord": "da-j1-p3-l34-w12"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|فرصة}?",
+        "opties": [
+          "kans",
+          "droom",
+          "rijbewijs"
+        ],
+        "juist": 0,
+        "uitleg": "*furṣa*.",
+        "woord": "da-j1-p3-l34-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kaal",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "بغيت نشرب القهوة",
+          "بغيت كانشرب القهوة",
+          "بغيت شربت القهوة"
+        ],
+        "juist": 0,
+        "uitleg": "Na {ar|بغيت} het kale werkwoord.",
+        "woord": "da-j1-p2-l21-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kaal",
+        "vraag": "Hoe zeg je \"Zij wil komen\"?",
+        "opties": [
+          "بغات تجي",
+          "بغا يجي",
+          "بغات يجي"
+        ],
+        "juist": 0,
+        "uitleg": "Beide werkwoorden in de *zij*-vorm.",
+        "woord": "da-j1-p3-l34-w12"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kaal",
+        "vraag": "Wat betekent {ar|ما خاصنيش نخدم غدا}?",
+        "opties": [
+          "Ik hoef morgen niet te werken.",
+          "Ik kan morgen niet werken.",
+          "Ik wil morgen niet werken."
+        ],
+        "juist": 0,
+        "uitleg": "*xəṣṣ* is *moeten*.",
+        "woord": "da-j1-p3-l34-w07"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-kaal",
+        "tekst": "خاصنا نشريو الخبز",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "We moeten brood kopen.",
+          "We willen brood kopen.",
+          "We gaan brood kopen."
+        ],
+        "juist": 0,
+        "uitleg": "*xəṣṣna*: wij moeten."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-kaal",
+        "tekst": "واش بغيتي تشوف الفيلم؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Wil je de film zien?",
+          "Kun je de film zien?",
+          "Heb je de film gezien?"
+        ],
+        "juist": 0,
+        "uitleg": "*bġīti tšūf*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-kaal",
+        "zin": "الولاد بغاو ___ الكورة.",
+        "nl": "De kinderen willen voetballen.",
+        "antwoord": [
+          "يلعبو"
+        ],
+        "uitleg": "Zij: *y-…-u*, zonder *ka-*.",
+        "woordbank": [
+          "يلعبو",
+          "كايلعبو",
+          "يلعب"
+        ],
+        "woord": "da-j1-p2-l19-w12"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-kaal",
+        "instructie": "Geef het kale werkwoord van {ar|مشا} (gaan):",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "نمشي",
+            "tr": "nəmši"
+          },
+          {
+            "label": "hij",
+            "antwoord": "يمشي",
+            "tr": "yəmši"
+          },
+          {
+            "label": "wij",
+            "antwoord": "نمشيو",
+            "tr": "nəmšiw"
+          }
+        ],
+        "uitleg": "*nəmši, yəmši, nəmšiw*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-kaal",
+        "nl": "Mijn moeder leert Nederlands om te werken.",
+        "woorden": [
+          "مي",
+          "كاتتعلم",
+          "الهولندية",
+          "باش",
+          "تخدم."
+        ],
+        "uitleg": "{ar|باش} + kaal werkwoord."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-kaal",
+        "bron": "خاصو يرتاح، ما يقدرش يخدم.",
+        "antwoorden": [
+          "hij moet uitrusten, hij kan niet werken",
+          "hij moet uitrusten hij kan niet werken",
+          "hij moet rusten, hij kan niet werken",
+          "hij moet rusten hij kan niet werken"
+        ],
+        "uitleg": "*xəṣṣu*: hij moet.",
+        "tr": "xəṣṣu yərtāḥ, ma yəqdərš yəxdəm.",
+        "woord": "da-j1-p3-l34-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-kaal",
+        "bron": "Ik wil het huis zien.",
+        "antwoorden": [
+          "بغيت نشوف الدار",
+          "أنا بغيت نشوف الدار"
+        ],
+        "uitleg": "*bġīt nšūf d-dār*.",
+        "woord": "da-j1-p3-l34-w15"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-kaal",
+        "bron": "Kun je komen? (tegen een man)",
+        "antwoorden": [
+          "واش تقدر تجي",
+          "واش كاتقدر تجي",
+          "تقدر تجي",
+          "كاتقدر تجي"
+        ],
+        "uitleg": "*wāš təqdər tji?*",
+        "woord": "da-j1-p3-l34-w02"
+      }
+    ]
+  }
+}

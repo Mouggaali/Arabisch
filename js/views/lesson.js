@@ -3,7 +3,7 @@
 
 import { h, icon, rich, bidi, toast, pct, today } from '../core/util.js';
 import { content } from '../core/content.js';
-import { store } from '../core/store.js';
+import { store, course } from '../core/store.js';
 import { newCard } from '../core/srs.js';
 import { speech } from '../core/speech.js';
 import { ar, tr, playButton, reviewFlag, meter, rootChip } from '../ui/components.js';
@@ -41,7 +41,7 @@ export async function renderLesson(main, [id, part = 'woorden', target]) {
         h('h1', { style: { fontSize: 'var(--sc-t-xl)', marginTop: '4px' } }, lesson.titel),
         lesson.thema ? h('p.soft', { style: { margin: '4px 0 0' } }, 'Thema: ' + lesson.thema) : null,
         h('ul.goals', lesson.leerdoelen.map((g) => h('li', { html: rich((TEST_ONLY.includes(lesson.type) ? '' : 'Ik kan ') + g) })))),
-      dialect === 'darija' ? h('span.flag', 'Darija · moedertaalcontrole') : null),
+      dialect === 'darija' && course.id !== 'darija' ? h('span.flag', 'Darija · moedertaalcontrole') : null),
     parts.length > 1 ? tabs : '',
     body);
 

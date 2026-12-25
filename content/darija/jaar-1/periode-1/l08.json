@@ -1,0 +1,969 @@
+{
+  "id": "da-j1-p1-l08",
+  "code": "L08",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Wat is dit?",
+  "thema": "Iets aanwijzen en ernaar vragen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "iets dichtbij en verder weg aanwijzen.",
+    "een ja/nee-vraag stellen met *wāš*.",
+    "vragen wat of wie iets is en wat een woord betekent."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l08-w01",
+      "ar": "هادا",
+      "tr": "hāda",
+      "nl": [
+        "dit, deze (mannelijk)"
+      ],
+      "soort": "aanwijzend voornaamwoord",
+      "alt": [
+        "هدا",
+        "هذا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l08-w02",
+      "ar": "هادي",
+      "tr": "hādi",
+      "nl": [
+        "dit, deze (vrouwelijk)"
+      ],
+      "soort": "aanwijzend voornaamwoord",
+      "alt": [
+        "هدي",
+        "هذه",
+        "هذي"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l08-w03",
+      "ar": "هادو",
+      "tr": "hādu",
+      "nl": [
+        "deze (meer dan één)"
+      ],
+      "soort": "aanwijzend voornaamwoord",
+      "alt": [
+        "هدو",
+        "هذو"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l08-w04",
+      "ar": "هداك",
+      "tr": "hadāk",
+      "nl": [
+        "dat, die (mannelijk)"
+      ],
+      "soort": "aanwijzend voornaamwoord",
+      "alt": [
+        "هاداك"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l08-w05",
+      "ar": "هديك",
+      "tr": "hadīk",
+      "nl": [
+        "dat, die (vrouwelijk)"
+      ],
+      "soort": "aanwijzend voornaamwoord",
+      "alt": [
+        "هاديك"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l08-w06",
+      "ar": "هدوك",
+      "tr": "hadūk",
+      "nl": [
+        "die (meer dan één)"
+      ],
+      "soort": "aanwijzend voornaamwoord",
+      "alt": [
+        "هادوك"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l08-w07",
+      "ar": "واش",
+      "tr": "wāš",
+      "nl": [
+        "(begin van een ja/nee-vraag)"
+      ],
+      "soort": "vraagwoord",
+      "notitie": "Heeft zelf geen vertaling: {ar|واش نتا طالب؟} is *Ben jij student?*"
+    },
+    {
+      "id": "da-j1-p1-l08-w08",
+      "ar": "حاجة",
+      "tr": "ḥāja",
+      "nl": [
+        "ding",
+        "iets"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l08-w09",
+      "ar": "شي واحد",
+      "tr": "ši wāḥəd",
+      "nl": [
+        "iemand"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l08-w10",
+      "ar": "كلمة",
+      "tr": "kəlma",
+      "nl": [
+        "woord"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l08-w11",
+      "ar": "معنى",
+      "tr": "məʿna",
+      "nl": [
+        "betekenis"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "معنا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l08-w12",
+      "ar": "بالدارجة",
+      "tr": "b-d-dārija",
+      "nl": [
+        "in het Darija"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l08-w13",
+      "ar": "بالهولندية",
+      "tr": "b-l-hulandiyya",
+      "nl": [
+        "in het Nederlands"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l08-w14",
+      "ar": "تصويرة",
+      "tr": "təṣwīra",
+      "nl": [
+        "foto"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l08-w15",
+      "ar": "هدية",
+      "tr": "hdiyya",
+      "nl": [
+        "cadeau"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l08-w16",
+      "ar": "حانوت",
+      "tr": "ḥānūt",
+      "nl": [
+        "winkeltje"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "De kleine buurtwinkel."
+    },
+    {
+      "id": "da-j1-p1-l08-w17",
+      "ar": "جامع",
+      "tr": "jāməʿ",
+      "nl": [
+        "moskee"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l08-w18",
+      "ar": "مدرسة",
+      "tr": "mədrāsa",
+      "nl": [
+        "school"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l08-w19",
+      "ar": "أتاي",
+      "tr": "atāy",
+      "nl": [
+        "thee"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "اتاي",
+        "آتاي"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l08-w20",
+      "ar": "صحيح",
+      "tr": "ṣḥīḥ",
+      "nl": [
+        "juist, waar"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Dit en deze: hāda, hādi, hādu",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هادا كتاب.",
+              "tr": "hāda ktāb.",
+              "nl": "Dit is een boek."
+            },
+            {
+              "ar": "هادي سلمى.",
+              "tr": "hādi Salma.",
+              "nl": "Dit is Salma."
+            },
+            {
+              "ar": "هادو صحابي.",
+              "tr": "hādu ṣḥābi.",
+              "nl": "Dit zijn mijn vrienden."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Om iets aan te wijzen kies je tussen drie woorden. Je kijkt daarbij naar het ding of de persoon die je aanwijst:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "",
+            "Dichtbij",
+            "Verder weg",
+            "Voorbeeld"
+          ],
+          "rijen": [
+            [
+              "mannelijk",
+              "هادا|hāda",
+              "هداك|hadāk",
+              "een boek, een man"
+            ],
+            [
+              "vrouwelijk",
+              "هادي|hādi",
+              "هديك|hadīk",
+              "een tafel, een vrouw"
+            ],
+            [
+              "meer dan één",
+              "هادو|hādu",
+              "هدوك|hadūk",
+              "vrienden, boeken"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Je herkent hier oude bekenden: de **‑i** hoorde je al bij {ar|نتي} (vrouw) en de **‑u** hoort bij een groep. Het Darija gebruikt dezelfde klanken steeds voor dezelfde taak. Met **‑k** erachter wijs je verder weg."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|هادا كتاب} is een hele zin: *dit is een boek*. Er staat, net als in les 4, geen woord voor *is*."
+        }
+      ]
+    },
+    {
+      "titel": "Vragen met wāš",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "واش هادا أتاي؟",
+              "tr": "wāš hāda atāy?",
+              "nl": "Is dit thee?"
+            },
+            {
+              "ar": "واش نتي مغربية؟",
+              "tr": "wāš nti məġribiyya?",
+              "nl": "Ben jij Marokkaanse?"
+            },
+            {
+              "ar": "واش هادي مدرسة؟ لا، هادي دار.",
+              "tr": "wāš hādi mədrāsa? la, hādi dār.",
+              "nl": "Is dit een school? Nee, dit is een huis."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|واش} zet je vóór een gewone zin en je hebt een **ja/nee-vraag**. Verder verandert er niets aan de zin."
+        },
+        {
+          "type": "waarom",
+          "md": "In les 4 deed je stem al het werk. {ar|واش} is een waarschuwing vooraf: *let op, er komt een vraag*. Handig aan de telefoon of in een druk café. Beide manieren zijn goed; met {ar|واش} is het duidelijker."
+        },
+        {
+          "type": "letop",
+          "md": "Staat er al een vraagwoord zoals {ar|شنو}, {ar|شكون} of {ar|منين}, dan gebruik je {ar|واش} niet."
+        }
+      ]
+    },
+    {
+      "titel": "Wat of wie?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو هادا؟",
+              "tr": "šnu hāda?",
+              "nl": "Wat is dit?"
+            },
+            {
+              "ar": "شكون هداك؟",
+              "tr": "škūn hadāk?",
+              "nl": "Wie is dat? (een man, verder weg)"
+            },
+            {
+              "ar": "شنو معنى 'حانوت' بالهولندية؟",
+              "tr": "šnu məʿna 'ḥānūt' b-l-hulandiyya?",
+              "nl": "Wat betekent 'ḥānūt' in het Nederlands?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Vraag je naar een **ding**, dan gebruik je {ar|شنو}. Vraag je naar een **persoon**, dan gebruik je {ar|شكون}. De volgorde is altijd vraagwoord + aanwijswoord."
+        },
+        {
+          "type": "waarom",
+          "md": "Weet je nog niet wat iets is, dan kun je ook niet weten of het vrouwelijk is. Daarom vraag je standaard {ar|شنو هادا؟} met de mannelijke vorm. In het antwoord kies je wel de juiste: {ar|هادي تصويرة}."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|شنو معنى…} is de nuttigste vraag van deze les. Hiermee leer je op straat zelf nieuwe woorden."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: foto's kijken",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو هادا؟",
+              "tr": "šnu hāda?",
+              "nl": "Wat is dit?"
+            },
+            {
+              "ar": "هادي تصويرة من طنجة.",
+              "tr": "hādi təṣwīra mən ṭanja.",
+              "nl": "Dit is een foto uit Tanger."
+            },
+            {
+              "ar": "زوينة! وشكون هديك؟",
+              "tr": "zwīna! u škūn hadīk?",
+              "nl": "Mooi! En wie is dat? (die vrouw)"
+            },
+            {
+              "ar": "هديك نادية، جارتي.",
+              "tr": "hadīk Nādya, jārti.",
+              "nl": "Dat is Nadia, mijn buurvrouw."
+            },
+            {
+              "ar": "واش هدوك صحابك؟",
+              "tr": "wāš hadūk ṣḥābək?",
+              "nl": "Zijn dat je vrienden?"
+            },
+            {
+              "ar": "إييه، صحيح.",
+              "tr": "iyyəh, ṣḥīḥ.",
+              "nl": "Ja, dat klopt."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|صحابك} is {ar|صحاب} met *‑ək*, *jouw*. Die uitgang ken je van {ar|سميتك}."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "كلمة",
+              "nl": "woord",
+              "woord": "da-j1-p1-l08-w10"
+            },
+            {
+              "ar": "تصويرة",
+              "nl": "foto",
+              "woord": "da-j1-p1-l08-w14"
+            },
+            {
+              "ar": "هدية",
+              "nl": "cadeau",
+              "woord": "da-j1-p1-l08-w15"
+            },
+            {
+              "ar": "جامع",
+              "nl": "moskee",
+              "woord": "da-j1-p1-l08-w17"
+            },
+            {
+              "ar": "أتاي",
+              "nl": "thee",
+              "woord": "da-j1-p1-l08-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat koop je in een {ar|حانوت}?",
+          "opties": [
+            "brood en water",
+            "een huis",
+            "een foto van een moskee"
+          ],
+          "juist": 0,
+          "uitleg": "Een *ḥānūt* is het winkeltje op de hoek.",
+          "woord": "da-j1-p1-l08-w16"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Iemand vraagt: {ar|شنو معنى \"ساروت\" بالهولندية؟} Wat antwoord je?",
+          "opties": [
+            "sleutel",
+            "tas",
+            "straat"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|معنى} is *betekenis*: *Wat betekent sārūt in het Nederlands?*",
+          "woord": "da-j1-p1-l08-w11"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "شي واحد",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "iemand",
+            "iets",
+            "niemand"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|شي واحد} (*ši wāḥəd*)."
+        }
+      ]
+    },
+    {
+      "titel": "Aanwijzen",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-aanwijzen",
+          "zin": "___ كتاب جديد.",
+          "nl": "Dit is een nieuw boek.",
+          "antwoord": [
+            "هادا"
+          ],
+          "uitleg": "{ar|كتاب} is mannelijk.",
+          "woordbank": [
+            "هادا",
+            "هادي",
+            "هادو"
+          ],
+          "woord": "da-j1-p1-l08-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-aanwijzen",
+          "zin": "___ طبلة قديمة.",
+          "nl": "Dit is een oude tafel.",
+          "antwoord": [
+            "هادي"
+          ],
+          "uitleg": "{ar|طبلة} is vrouwelijk.",
+          "woordbank": [
+            "هادي",
+            "هادا",
+            "هادو"
+          ],
+          "woord": "da-j1-p1-l08-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-aanwijzen",
+          "zin": "___ صحابي من فاس.",
+          "nl": "Dit zijn mijn vrienden uit Fes.",
+          "antwoord": [
+            "هادو"
+          ],
+          "uitleg": "Meer dan één: {ar|هادو}.",
+          "woordbank": [
+            "هادو",
+            "هادا",
+            "هادي"
+          ],
+          "woord": "da-j1-p1-l08-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-aanwijzen",
+          "vraag": "Je wijst naar een man aan de overkant van de straat. Wat zeg je?",
+          "opties": [
+            "هداك",
+            "هادا",
+            "هديك"
+          ],
+          "juist": 0,
+          "uitleg": "Verder weg en mannelijk: *hadāk*.",
+          "woord": "da-j1-p1-l08-w04"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-aanwijzen",
+          "instructie": "Van dichtbij naar verder weg:",
+          "rijen": [
+            {
+              "label": "هادا",
+              "antwoord": "هداك",
+              "tr": "hadāk"
+            },
+            {
+              "label": "هادي",
+              "antwoord": "هديك",
+              "tr": "hadīk"
+            },
+            {
+              "label": "هادو",
+              "antwoord": "هدوك",
+              "tr": "hadūk"
+            }
+          ],
+          "uitleg": "Met *-k* wijs je verder weg."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-aanwijzen",
+          "tekst": "هديك مدرسة",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Dat is een school.",
+            "Dit is een school.",
+            "Dat is een moskee."
+          ],
+          "juist": 0,
+          "uitleg": "*hadīk*: verder weg, vrouwelijk."
+        }
+      ]
+    },
+    {
+      "titel": "Vragen stellen",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-vragen",
+          "vraag": "Je ziet een onbekend ding. Wat vraag je?",
+          "opties": [
+            "شنو هادا؟",
+            "شكون هادا؟",
+            "واش هادا؟"
+          ],
+          "juist": 0,
+          "uitleg": "Naar een ding vraag je met {ar|شنو}.",
+          "woord": "da-j1-p1-l08-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-vragen",
+          "vraag": "Wat doet {ar|واش} in een zin?",
+          "opties": [
+            "Het maakt er een ja/nee-vraag van.",
+            "Het betekent *wat*.",
+            "Het betekent *is*."
+          ],
+          "juist": 0,
+          "uitleg": "{ar|واش} heeft zelf geen vertaling.",
+          "woord": "da-j1-p1-l08-w07"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vragen",
+          "nl": "Ben jij student? (tegen een man)",
+          "woorden": [
+            "واش",
+            "نتا",
+            "طالب؟"
+          ],
+          "uitleg": "{ar|واش} + gewone zin."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vragen",
+          "nl": "Wie is dat? Is het je vriend?",
+          "woorden": [
+            "شكون",
+            "هداك؟",
+            "واش",
+            "صاحبك؟"
+          ],
+          "uitleg": "Eerst het vraagwoord, dan een ja/nee-vraag met {ar|واش}."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vragen",
+          "zin": "___ هادي؟ هادي جارتي.",
+          "nl": "Wie is dit? Dit is mijn buurvrouw.",
+          "antwoord": [
+            "شكون"
+          ],
+          "uitleg": "Het antwoord is een persoon.",
+          "woordbank": [
+            "شكون",
+            "شنو",
+            "واش"
+          ],
+          "woord": "da-j1-p1-l08-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-vragen",
+          "bron": "واش هادي هدية؟",
+          "antwoorden": [
+            "is dit een cadeau?",
+            "is dit een cadeautje?",
+            "is dit het cadeau?",
+            "is dit 'n cadeau?"
+          ],
+          "uitleg": "{ar|واش} vertaal je niet.",
+          "tr": "wāš hādi hdiyya?",
+          "woord": "da-j1-p1-l08-w15"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-aanwijzen",
+          "bron": "هداك جامع كبير.",
+          "antwoorden": [
+            "dat is een grote moskee"
+          ],
+          "uitleg": "{ar|جامع} is in het Darija mannelijk.",
+          "tr": "hadāk jāməʿ kbīr.",
+          "woord": "da-j1-p1-l08-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-vragen",
+          "bron": "Wat is dit?",
+          "antwoorden": [
+            "شنو هادا",
+            "شنو هدا",
+            "آشنو هادا",
+            "آشنو هدا"
+          ],
+          "uitleg": "*šnu hāda?*",
+          "woord": "da-j1-p1-l08-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-vragen",
+          "bron": "Is hij Marokkaan?",
+          "antwoorden": [
+            "واش هو مغربي",
+            "هو مغربي"
+          ],
+          "uitleg": "*wāš huwa məġribi?*",
+          "woord": "da-j1-p1-l08-w07"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-aanwijzen",
+          "bron": "Dit is Salma.",
+          "antwoorden": [
+            "هادي سلمى"
+          ],
+          "uitleg": "*hādi Salma*.",
+          "woord": "da-j1-p1-l08-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Wijs hardop zes dingen aan om je heen: drie dichtbij en drie verder weg. Stel daarna drie vragen met *šnu*, *škūn* en *wāš*.",
+          "model": [
+            {
+              "ar": "هادا تيليفون، هادي ورقة، هادو كتوبة.",
+              "tr": "hāda tilifūn, hādi wərqa, hādu ktūba.",
+              "nl": "Dit is een telefoon, dit is een blad papier, dit zijn boeken."
+            },
+            {
+              "ar": "هداك باب وهديك زنقة. شنو هداك؟ واش هداك حانوت؟",
+              "tr": "hadāk bāb u hadīk zənqa. šnu hadāk? wāš hadāk ḥānūt?",
+              "nl": "Dat is een deur en dat is een straat. Wat is dat? Is dat een winkeltje?"
+            }
+          ],
+          "checklist": [
+            "Ik wees drie dingen dichtbij aan.",
+            "Ik wees drie dingen verder weg aan.",
+            "Ik gebruikte *hādi* of *hadīk* bij vrouwelijke woorden.",
+            "Ik stelde een vraag met *šnu*, *škūn* en *wāš*."
+          ],
+          "uitleg": "{ar|كتوبة} (*ktūba*) is het meervoud van {ar|كتاب}."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "حاجة",
+            "nl": "ding",
+            "woord": "da-j1-p1-l08-w08"
+          },
+          {
+            "ar": "مدرسة",
+            "nl": "school",
+            "woord": "da-j1-p1-l08-w18"
+          },
+          {
+            "ar": "شي واحد",
+            "nl": "iemand",
+            "woord": "da-j1-p1-l08-w09"
+          },
+          {
+            "ar": "صحيح",
+            "nl": "juist, waar",
+            "woord": "da-j1-p1-l08-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|بالدارجة}?",
+        "opties": [
+          "in het Darija",
+          "in het Nederlands",
+          "met Darija-les"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ب} is hier *in* (een taal).",
+        "woord": "da-j1-p1-l08-w12"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aanwijzen",
+        "vraag": "Welk woord past bij {ar|مدينة}?",
+        "opties": [
+          "هادي",
+          "هادا",
+          "هادو"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|مدينة} is vrouwelijk.",
+        "woord": "da-j1-p1-l08-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aanwijzen",
+        "vraag": "Wat is het verschil tussen {ar|هادا} en {ar|هداك}?",
+        "opties": [
+          "*hadāk* is verder weg",
+          "*hadāk* is vrouwelijk",
+          "*hadāk* is meervoud"
+        ],
+        "juist": 0,
+        "uitleg": "De *-k* wijst verder weg.",
+        "woord": "da-j1-p1-l08-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vragen",
+        "vraag": "Welke vraag is **fout**?",
+        "opties": [
+          "واش شكون هو؟",
+          "شكون هو؟",
+          "واش هو هنا؟"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|واش} gebruik je niet samen met een ander vraagwoord.",
+        "woord": "da-j1-p1-l08-w07"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-aanwijzen",
+        "tekst": "هادو طلبة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Dit zijn studenten.",
+          "Dit is een studente.",
+          "Dat zijn studenten."
+        ],
+        "juist": 0,
+        "uitleg": "*hādu*: meer dan één, dichtbij."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-vragen",
+        "tekst": "واش هادا أتاي؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Is dit thee?",
+          "Wat is dit?",
+          "Dit is thee."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|واش} maakt er een ja/nee-vraag van."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vragen",
+        "zin": "___ هداك؟ هداك حانوت.",
+        "nl": "Wat is dat? Dat is een winkeltje.",
+        "antwoord": [
+          "شنو"
+        ],
+        "uitleg": "Een ding: {ar|شنو}.",
+        "woordbank": [
+          "شنو",
+          "شكون",
+          "واش"
+        ],
+        "woord": "da-j1-p1-l08-w16"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-aanwijzen",
+        "instructie": "\"Dit is…\" Kies het aanwijswoord bij:",
+        "rijen": [
+          {
+            "label": "كرسي",
+            "antwoord": "هادا",
+            "tr": "hāda"
+          },
+          {
+            "label": "تصويرة",
+            "antwoord": "هادي",
+            "tr": "hādi"
+          },
+          {
+            "label": "صحاب",
+            "antwoord": "هادو",
+            "tr": "hādu"
+          }
+        ],
+        "uitleg": "Mannelijk, vrouwelijk, meer dan één."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vragen",
+        "nl": "Is dit een nieuwe foto?",
+        "woorden": [
+          "واش",
+          "هادي",
+          "تصويرة",
+          "جديدة؟"
+        ],
+        "uitleg": "{ar|واش} + *dit* + ding + hoe het is."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-vragen",
+        "bron": "شنو معنى هادي؟",
+        "antwoorden": [
+          "wat betekent dit?",
+          "wat betekent deze?",
+          "wat betekent dat?",
+          "wat is de betekenis van dit?",
+          "wat is de betekenis hiervan?",
+          "wat is de betekenis van deze?"
+        ],
+        "uitleg": "{ar|معنى} is *betekenis*.",
+        "tr": "šnu məʿna hādi?",
+        "woord": "da-j1-p1-l08-w11"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-vragen",
+        "bron": "Wie is dit? (een man)",
+        "antwoorden": [
+          "شكون هادا",
+          "شكون هدا"
+        ],
+        "uitleg": "*škūn hāda?*",
+        "woord": "da-j1-p1-l08-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-aanwijzen",
+        "bron": "Dit is een deur.",
+        "antwoorden": [
+          "هادا باب",
+          "هدا باب"
+        ],
+        "uitleg": "*hāda bāb*.",
+        "woord": "da-j1-p1-l08-w01"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "id": "da-j2-p5-l60",
+  "code": "L60",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Een dag om te onthouden",
+  "thema": "Een lang verhaal vertellen met alle verteltijden",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een belangrijke dag uitgebreid vertellen.",
+    "zeggen dat iets al gebeurd was of bijna gebeurde.",
+    "vertellen wat ik voelde."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p5-l60-w01",
+      "ar": "ذكرى",
+      "tr": "dikra",
+      "nl": [
+        "herinnering"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "دكرى"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l60-w02",
+      "ar": "عمري ما ننسى",
+      "tr": "ʿəmmri ma nənsa",
+      "nl": [
+        "ik zal nooit vergeten"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p5-l60-w03",
+      "ar": "بحال إلا",
+      "tr": "bḥāl īla",
+      "nl": [
+        "alsof"
+      ],
+      "soort": "voegwoord",
+      "alt": [
+        "بحال يلا"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l60-w04",
+      "ar": "مفاجأة",
+      "tr": "mufājaʾa",
+      "nl": [
+        "verrassing"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w05",
+      "ar": "تفاجأت",
+      "tr": "tfājəʾt",
+      "nl": [
+        "ik was verrast"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "تفاجئت"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l60-w06",
+      "ar": "حظ",
+      "tr": "ḥəḍḍ",
+      "nl": [
+        "geluk, het lot"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "زهر"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l60-w07",
+      "ar": "محظوظ",
+      "tr": "məḥḍūḍ",
+      "nl": [
+        "iemand die geluk heeft"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w08",
+      "ar": "ميداليا",
+      "tr": "midalya",
+      "nl": [
+        "medaille"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w09",
+      "ar": "سباق",
+      "tr": "sibāq",
+      "nl": [
+        "wedstrijd, race"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w10",
+      "ar": "فريق",
+      "tr": "farīq",
+      "nl": [
+        "team"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w11",
+      "ar": "جمهور",
+      "tr": "jumhūr",
+      "nl": [
+        "publiek"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w12",
+      "ar": "كانصفق",
+      "tr": "kanṣəffəq",
+      "nl": [
+        "ik klap, ik applaudisseer"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w13",
+      "ar": "دموع",
+      "tr": "dmūʿ",
+      "nl": [
+        "tranen"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p5-l60-w14",
+      "ar": "حضن",
+      "tr": "ḥḍən",
+      "nl": [
+        "hij omhelsde"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "عنق"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l60-w15",
+      "ar": "شعور",
+      "tr": "šuʿūr",
+      "nl": [
+        "gevoel"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w16",
+      "ar": "لحظة",
+      "tr": "ləḥḍa",
+      "nl": [
+        "moment"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w17",
+      "ar": "وداع",
+      "tr": "wadāʿ",
+      "nl": [
+        "afscheid"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l60-w18",
+      "ar": "من نهار",
+      "tr": "mən nhār",
+      "nl": [
+        "sinds de dag dat"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Alle verteltijden op een rij",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Wat wil je zeggen?",
+            "Vorm",
+            "Voorbeeld"
+          ],
+          "rijen": [
+            [
+              "het gebeurde",
+              "verleden",
+              "ربحنا|rbəḥna"
+            ],
+            [
+              "het was aan de gang",
+              "kunt + ka-",
+              "كنت كانجري|kunt kanjri"
+            ],
+            [
+              "zo was de toestand",
+              "kunt + deelwoord",
+              "كنت گالس|kunt gāləs"
+            ],
+            [
+              "het was al gebeurd",
+              "kunt + verleden",
+              "كان مشا|kān mša"
+            ],
+            [
+              "het zou gebeuren",
+              "kunt + ġādi",
+              "كنت غادي نمشي|kunt ġādi nəmši"
+            ]
+          ],
+          "arKolommen": [
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Al deze vormen beginnen met *kunt*, behalve de eerste. *Kunt* zet de camera op een moment in het verleden; het tweede woord zegt wat je op dat moment ziet: iets wat bezig is, een houding, iets wat al klaar is of iets wat nog moet komen."
+        }
+      ]
+    },
+    {
+      "titel": "Al gebeurd, en bijna gebeurd",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ملي وصلنا، كان التران مشا.",
+              "tr": "məlli wṣəlna, kān t-trān mša.",
+              "nl": "Toen we aankwamen, was de trein al vertrokken."
+            },
+            {
+              "ar": "كنت غادي نعيط ليك، ولكن نسيت.",
+              "tr": "kunt ġādi nʿəyyəṭ līk, walākin nsīt.",
+              "nl": "Ik zou je bellen, maar ik vergat het."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Kunt* + **verleden** = *had al*. *Kunt* + **ġādi** = *zou, was van plan*."
+        },
+        {
+          "type": "waarom",
+          "md": "Voor *had gedaan* hoef je dus geen nieuwe vorm te leren. Je stapelt twee vormen die je allang kent: *ik was* + *ik vertrok* = *ik was al vertrokken*."
+        },
+        {
+          "type": "letop",
+          "md": "Allebei de werkwoorden krijgen de persoon: *kunna mšīna, kānu mšāw*."
+        }
+      ]
+    },
+    {
+      "titel": "Alsof, en ik zal nooit vergeten",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كانعقل عليه بحال إلا وقع البارح.",
+              "tr": "kanʿqəl ʿlīh bḥāl īla wqəʿ l-bārəḥ.",
+              "nl": "Ik herinner het me alsof het gisteren gebeurde."
+            },
+            {
+              "ar": "عمري ما ننسى هداك النهار.",
+              "tr": "ʿəmmri ma nənsa hadāk n-nhār.",
+              "nl": "Ik zal die dag nooit vergeten."
+            },
+            {
+              "ar": "من نهار تزوجنا، ما تفارقناش.",
+              "tr": "mən nhār tzəwwəjna, ma tfārəqnāš.",
+              "nl": "Sinds de dag dat we trouwden, zijn we niet uit elkaar geweest."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|عمري ما} met verleden tijd is *ik heb nog nooit*; met de kale vorm is het *ik zal nooit*. De tijd van het tweede werkwoord draait de blik om, van achterom naar vooruit."
+        }
+      ]
+    },
+    {
+      "titel": "Een verhaal: de dag van de race",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عمري ما ننسى النهار اللي ربحت فيه السباق.",
+              "tr": "ʿəmmri ma nənsa n-nhār lli rbəḥt fīh s-sibāq.",
+              "nl": "Ik zal de dag dat ik de race won nooit vergeten."
+            },
+            {
+              "ar": "كان عندي سطاش العام. كانت الشمس طالعة والجمهور كايغوت.",
+              "tr": "kān ʿəndi səṭṭāš l-ʿām. kānət š-šəms ṭālʿa u j-jumhūr kayġəwwət.",
+              "nl": "Ik was zestien. De zon scheen en het publiek schreeuwde."
+            },
+            {
+              "ar": "كنت كانجري اللول، وفجأة طحت!",
+              "tr": "kunt kanjri l-luwwəl, u fəjʾa ṭəḥt!",
+              "nl": "Ik liep voorop, en plotseling viel ik!"
+            },
+            {
+              "ar": "كانو كاملين دازو مني. كنت غادي نحبس.",
+              "tr": "kānu kāmlīn dāzu mənni. kunt ġādi nəḥbəs.",
+              "nl": "Iedereen was me al voorbij. Ik wilde ermee stoppen."
+            },
+            {
+              "ar": "ساعتها شفت با كايصفق. نضت وجريت بحال إلا ما وقع والو.",
+              "tr": "sāʿətha šəft bba kayṣəffəq. nəḍt u jrīt bḥāl īla ma wqəʿ wālu.",
+              "nl": "Toen zag ik mijn vader klappen. Ik stond op en rende alsof er niets was gebeurd."
+            },
+            {
+              "ar": "ف التالي وصلت اللول! با حضني والدموع ف عينيه.",
+              "tr": "f t-tāli wṣəlt l-luwwəl! bba ḥḍənni u d-dmūʿ f ʿīnīh.",
+              "nl": "Uiteindelijk kwam ik als eerste aan! Mijn vader omhelsde me met tranen in zijn ogen."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Zoek in dit verhaal alle vijf de vormen uit het eerste punt. Ze staan er bijna allemaal in."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "مفاجأة",
+              "nl": "verrassing",
+              "woord": "da-j2-p5-l60-w04"
+            },
+            {
+              "ar": "حظ",
+              "nl": "geluk",
+              "woord": "da-j2-p5-l60-w06"
+            },
+            {
+              "ar": "فريق",
+              "nl": "team",
+              "woord": "da-j2-p5-l60-w10"
+            },
+            {
+              "ar": "جمهور",
+              "nl": "publiek",
+              "woord": "da-j2-p5-l60-w11"
+            },
+            {
+              "ar": "دموع",
+              "nl": "tranen",
+              "woord": "da-j2-p5-l60-w13"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "ذكرى",
+              "nl": "herinnering",
+              "woord": "da-j2-p5-l60-w01"
+            },
+            {
+              "ar": "سباق",
+              "nl": "race",
+              "woord": "da-j2-p5-l60-w09"
+            },
+            {
+              "ar": "لحظة",
+              "nl": "moment",
+              "woord": "da-j2-p5-l60-w16"
+            },
+            {
+              "ar": "وداع",
+              "nl": "afscheid",
+              "woord": "da-j2-p5-l60-w17"
+            },
+            {
+              "ar": "شعور",
+              "nl": "gevoel",
+              "woord": "da-j2-p5-l60-w15"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-verteltijden",
+          "tekst": "بحال إلا وقع البارح",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "alsof het gisteren gebeurde",
+            "het gebeurde gisteren",
+            "zoals gisteren"
+          ],
+          "juist": 0,
+          "uitleg": "*bḥāl īla*: alsof."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Je team wint. Wat doet het publiek?",
+          "opties": [
+            "كايصفق",
+            "كايبكي بالحزن",
+            "كاينعس"
+          ],
+          "juist": 0,
+          "uitleg": "Klappen.",
+          "woord": "da-j2-p5-l60-w12"
+        }
+      ]
+    },
+    {
+      "titel": "De goede verteltijd",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-verteltijden",
+          "zin": "ملي وصلت، كان الفيلم ___.",
+          "nl": "Toen ik aankwam, was de film al begonnen.",
+          "antwoord": [
+            "بدا"
+          ],
+          "uitleg": "Al gebeurd: *kān* + verleden.",
+          "woordbank": [
+            "بدا",
+            "كايبدا",
+            "يبدا"
+          ],
+          "woord": "da-j1-p3-l28-w08"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-verteltijden",
+          "zin": "كنت ___ نعيط ليك ولكن طفا التيليفون.",
+          "nl": "Ik wilde je bellen, maar mijn telefoon viel uit.",
+          "antwoord": [
+            "غادي"
+          ],
+          "uitleg": "*Kunt ġādi*: ik zou.",
+          "woordbank": [
+            "غادي",
+            "كان",
+            "عاد"
+          ],
+          "woord": "da-j1-p3-l33-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-verteltijden",
+          "vraag": "Wat betekent {ar|كانو خرجو}?",
+          "opties": [
+            "Ze waren al weg.",
+            "Ze gingen altijd weg.",
+            "Ze zouden weggaan."
+          ],
+          "juist": 0,
+          "uitleg": "*Kānu* + verleden.",
+          "woord": "da-j1-p3-l25-w04"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-verteltijden",
+          "vraag": "Wat betekent {ar|عمري ما نرجع ليه}?",
+          "opties": [
+            "Ik ga er nooit meer naartoe terug.",
+            "Ik ben er nog nooit teruggegaan.",
+            "Ik ging er altijd naar terug."
+          ],
+          "juist": 0,
+          "uitleg": "Kale vorm: vooruit.",
+          "woord": "da-j2-p5-l60-w02"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-verteltijden",
+          "instructie": "Zeg het met {ar|مشا} (gaan):",
+          "rijen": [
+            {
+              "label": "ik was al gegaan",
+              "antwoord": "كنت مشيت",
+              "tr": "kunt mšīt"
+            },
+            {
+              "label": "zij (één vrouw) was al gegaan",
+              "antwoord": "كانت مشات",
+              "tr": "kānət mšāt"
+            },
+            {
+              "label": "wij waren al gegaan",
+              "antwoord": "كنا مشينا",
+              "tr": "kunna mšīna"
+            }
+          ],
+          "uitleg": "Allebei de werkwoorden krijgen de persoon."
+        }
+      ]
+    },
+    {
+      "titel": "Een verhaal lezen",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Wat gebeurde er onderweg?",
+          "opties": [
+            "De auto stopte ermee.",
+            "Ze raakten de weg kwijt.",
+            "Ze kregen een ongeluk."
+          ],
+          "juist": 0,
+          "uitleg": "*ṭ-ṭumubīl ḥəbsat*.",
+          "ar": "عمري ما ننسى النهار اللي تزادت فيه بنتي. كانت الربعة د الصباح وكانت كاتصب الشتا. كنا غاديين للسبيطار، والطوموبيل حبسات ف نص الطريق! كنت غادي نبكي. واحد الشيفور د الطاكسي وقف وعاوننا. ملي وصلنا، تزادت البنت من بعد عشرة د الدقايق. سميناها شتا؟ لا، سميناها نور!"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Wie hielp?",
+          "opties": [
+            "een taxichauffeur",
+            "een politieman",
+            "een buurman"
+          ],
+          "juist": 0,
+          "uitleg": "*wāḥəd š-šifūr d ṭ-ṭaksi*.",
+          "ar": "عمري ما ننسى النهار اللي تزادت فيه بنتي. كانت الربعة د الصباح وكانت كاتصب الشتا. كنا غاديين للسبيطار، والطوموبيل حبسات ف نص الطريق! كنت غادي نبكي. واحد الشيفور د الطاكسي وقف وعاوننا. ملي وصلنا، تزادت البنت من بعد عشرة د الدقايق. سميناها شتا؟ لا، سميناها نور!"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Wanneer werd het meisje geboren?",
+          "opties": [
+            "tien minuten na aankomst",
+            "in de auto",
+            "de volgende dag"
+          ],
+          "juist": 0,
+          "uitleg": "*mən bəʿd ʿəšra d d-dqāyəq*.",
+          "ar": "عمري ما ننسى النهار اللي تزادت فيه بنتي. كانت الربعة د الصباح وكانت كاتصب الشتا. كنا غاديين للسبيطار، والطوموبيل حبسات ف نص الطريق! كنت غادي نبكي. واحد الشيفور د الطاكسي وقف وعاوننا. ملي وصلنا، تزادت البنت من بعد عشرة د الدقايق. سميناها شتا؟ لا، سميناها نور!"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-verteltijden",
+          "nl": "Sinds de dag dat ik hem leerde kennen, lach ik elke dag.",
+          "woorden": [
+            "من",
+            "نهار",
+            "عرفتو،",
+            "كانضحك",
+            "كل",
+            "نهار."
+          ],
+          "uitleg": "{ar|من نهار} + verleden.",
+          "ook": [
+            [
+              "كانضحك",
+              "كل",
+              "نهار",
+              "من",
+              "نهار",
+              "عرفتو،"
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-verteltijden",
+          "tekst": "كنا غاديين نتفارقو، ولكن تصالحنا",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Ze zouden uit elkaar gaan, maar maakten het goed.",
+            "Ze gingen uit elkaar en maakten het later goed.",
+            "Ze gaan uit elkaar."
+          ],
+          "juist": 0,
+          "uitleg": "*kunna ġādyīn*: we zouden."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-verteltijden",
+          "bron": "كانت أحسن مفاجأة ف حياتي.",
+          "antwoorden": [
+            "het was de beste verrassing van mijn leven",
+            "het was de beste verrassing in mijn leven",
+            "het was de mooiste verrassing van mijn leven",
+            "het was de mooiste verrassing in mijn leven",
+            "het was de leukste verrassing van mijn leven",
+            "het was de leukste verrassing in mijn leven"
+          ],
+          "uitleg": "{ar|أحسن} + zelfstandig naamwoord: de beste.",
+          "tr": "kānət ʾaḥsən mufājaʾa f ḥyāti.",
+          "woord": "da-j2-p5-l60-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-verteltijden",
+          "bron": "كانعقل على ديك اللحظة بحال إلا كانت اليوم.",
+          "antwoorden": [
+            "ik herinner me dat moment alsof het vandaag was"
+          ],
+          "uitleg": "{ar|بحال إلا}: alsof.",
+          "tr": "kanʿqəl ʿla dīk l-ləḥḍa bḥāl īla kānət l-yūm.",
+          "woord": "da-j2-p5-l60-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verteltijden",
+          "bron": "Ik zal die dag nooit vergeten.",
+          "antwoorden": [
+            "عمري ما ننسى هداك النهار",
+            "عمري ما ننسى داك النهار",
+            "عمري ما غادي ننسى هداك النهار",
+            "عمري ما غادي ننسى داك النهار",
+            "عمرني ما ننسى هداك النهار",
+            "عمرني ما ننسى داك النهار",
+            "عمرني ما غادي ننسى هداك النهار",
+            "عمرني ما غادي ننسى داك النهار"
+          ],
+          "uitleg": "*ʿəmmri ma nənsa hadāk n-nhār*.",
+          "woord": "da-j2-p5-l60-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verteltijden",
+          "bron": "De trein was al vertrokken.",
+          "antwoorden": [
+            "كان التران مشا",
+            "التران كان مشا",
+            "كان مشا التران"
+          ],
+          "uitleg": "*kān t-trān mša*.",
+          "woord": "da-j1-p3-l25-w20"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verteltijden",
+          "bron": "Ik zou komen, maar ik was ziek. (een man)",
+          "antwoorden": [
+            "كنت غادي نجي، ولكن كنت مريض",
+            "كنت غادي نجي ولكن كنت مريض",
+            "أنا كنت غادي نجي، ولكن كنت مريض",
+            "أنا كنت غادي نجي ولكن كنت مريض"
+          ],
+          "uitleg": "*kunt ġādi nji, walākin kunt mrīḍ*.",
+          "woord": "da-j1-p3-l33-w01"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-verteltijden",
+          "opdracht": "Vertel hardop over een dag die je nooit vergeet, minstens twee minuten. Zet eerst de achtergrond neer, laat iets onverwachts gebeuren en vertel wat je voelde. Neem jezelf op en luister terug.",
+          "model": [
+            {
+              "ar": "عمري ما ننسى النهار اللي مشيت فيه للجامعة أول مرة.",
+              "tr": "ʿəmmri ma nənsa n-nhār lli mšīt fīh l-j-jāmiʿa ʾuwwəl mərra.",
+              "nl": "Ik zal de dag dat ik voor het eerst naar de universiteit ging nooit vergeten."
+            },
+            {
+              "ar": "كنت خايف وما كنت كانعرف حتى واحد. كنت غادي نرجع للدار!",
+              "tr": "kunt xāyəf u ma kunt kanʿrəf ḥtta wāḥəd. kunt ġādi nərjəʿ l-d-dār!",
+              "nl": "Ik was bang en kende niemand. Ik stond op het punt naar huis te gaan!"
+            }
+          ],
+          "checklist": [
+            "Ik begon met *ʿəmmri ma nənsa*.",
+            "Ik gebruikte minstens vier verschillende verteltijden.",
+            "Ik vertelde wat ik voelde.",
+            "Ik gebruikte *bḥāl īla* of *mən nhār*.",
+            "Ik luisterde mijn opname terug."
+          ],
+          "uitleg": "Bewaar de opname. Aan het eind van het jaar luister je hem terug en hoor je hoe ver je bent gekomen."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "ميداليا",
+            "nl": "medaille",
+            "woord": "da-j2-p5-l60-w08"
+          },
+          {
+            "ar": "محظوظ",
+            "nl": "iemand die geluk heeft",
+            "woord": "da-j2-p5-l60-w07"
+          },
+          {
+            "ar": "تفاجأت",
+            "nl": "ik was verrast",
+            "woord": "da-j2-p5-l60-w05"
+          },
+          {
+            "ar": "حضن",
+            "nl": "hij omhelsde",
+            "woord": "da-j2-p5-l60-w14"
+          },
+          {
+            "ar": "كانصفق",
+            "nl": "ik klap",
+            "woord": "da-j2-p5-l60-w12"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verteltijden",
+        "vraag": "Welke vorm betekent *had al gedaan*?",
+        "opties": [
+          "*kunt* + verleden tijd",
+          "*kunt* + *ka-*",
+          "*kunt* + *ġādi*"
+        ],
+        "juist": 0,
+        "uitleg": "Twee verleden tijden op elkaar."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verteltijden",
+        "vraag": "Wat betekent {ar|كنت غادي نبكي}?",
+        "opties": [
+          "Ik moest bijna huilen.",
+          "Ik huilde altijd.",
+          "Ik had gehuild."
+        ],
+        "juist": 0,
+        "uitleg": "*Ik zou huilen*, dus bijna.",
+        "woord": "da-j2-p5-l50-w12"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verteltijden",
+        "vraag": "Welke zin is achtergrond?",
+        "opties": [
+          "كان الجمهور كايغوت",
+          "الجمهور غوت",
+          "الجمهور غادي يغوت"
+        ],
+        "juist": 0,
+        "uitleg": "*Kān kay-*: aan de gang.",
+        "woord": "da-j2-p5-l60-w11"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waarom reden ze midden in de nacht?",
+        "opties": [
+          "Ze gingen naar het ziekenhuis.",
+          "Ze gingen naar het vliegveld.",
+          "Ze kwamen van een feest."
+        ],
+        "juist": 0,
+        "uitleg": "*kunna ġādyīn l-s-sbīṭār*.",
+        "ar": "عمري ما ننسى النهار اللي تزادت فيه بنتي. كانت الربعة د الصباح وكانت كاتصب الشتا. كنا غاديين للسبيطار، والطوموبيل حبسات ف نص الطريق! كنت غادي نبكي. واحد الشيفور د الطاكسي وقف وعاوننا. ملي وصلنا، تزادت البنت من بعد عشرة د الدقايق. سميناها شتا؟ لا، سميناها نور!"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-verteltijden",
+        "tekst": "على ما رجعنا، كانو الدراري نعسو",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Tegen de tijd dat we terugkwamen, sliepen de kinderen al.",
+          "Toen we terugkwamen, gingen de kinderen slapen.",
+          "De kinderen sliepen altijd als we terugkwamen."
+        ],
+        "juist": 0,
+        "uitleg": "*kānu nəʿsu*: ze waren al in slaap."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-verteltijden",
+        "tekst": "الفريق ديالنا خسر، ولكن الجمهور صفق ليه",
+        "vraag": "Wat gebeurde er?",
+        "opties": [
+          "Ons team verloor, maar kreeg applaus.",
+          "Ons team won en kreeg applaus.",
+          "Ons team verloor en het publiek was boos."
+        ],
+        "juist": 0,
+        "uitleg": "*xsər … ṣəffəq līh*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verteltijden",
+        "zin": "كانت ___ ملي عيطت ليها.",
+        "nl": "Ze sliep toen ik haar belde.",
+        "antwoord": [
+          "ناعسة"
+        ],
+        "uitleg": "Toestand: *kānət* + deelwoord.",
+        "woordbank": [
+          "ناعسة",
+          "تنعس",
+          "ناعس"
+        ],
+        "woord": "da-j1-p4-l43-w07"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verteltijden",
+        "zin": "كايهضر معايا ___ إلا كايعرفني.",
+        "nl": "Hij praat met me alsof hij me kent.",
+        "antwoord": [
+          "بحال"
+        ],
+        "uitleg": "{ar|بحال إلا}: alsof.",
+        "woordbank": [
+          "بحال",
+          "باش",
+          "حيت"
+        ],
+        "woord": "da-j2-p5-l60-w03"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-verteltijden",
+        "nl": "Toen we aankwamen, was iedereen al vertrokken.",
+        "woorden": [
+          "ملي",
+          "وصلنا،",
+          "كان",
+          "كلشي",
+          "مشا."
+        ],
+        "uitleg": "*Kān* + verleden.",
+        "ook": [
+          [
+            "كان",
+            "كلشي",
+            "مشا.",
+            "ملي",
+            "وصلنا،"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-verteltijden",
+        "bron": "كنت محظوظ حيت لقيت خدمة دغيا.",
+        "antwoorden": [
+          "ik had geluk, omdat ik snel werk vond",
+          "ik had geluk, omdat ik snel werk had gevonden",
+          "ik had geluk, omdat ik snel werk heb gevonden",
+          "ik had geluk, omdat ik vlug werk vond",
+          "ik had geluk, omdat ik vlug werk had gevonden",
+          "ik had geluk, omdat ik vlug werk heb gevonden",
+          "ik had geluk, want ik snel werk vond",
+          "ik had geluk, want ik snel werk had gevonden",
+          "ik had geluk, want ik snel werk heb gevonden",
+          "ik had geluk, want ik vlug werk vond",
+          "ik had geluk, want ik vlug werk had gevonden",
+          "ik had geluk, want ik vlug werk heb gevonden",
+          "ik had geluk omdat ik snel werk vond",
+          "ik had geluk omdat ik snel werk had gevonden",
+          "ik had geluk omdat ik snel werk heb gevonden",
+          "ik had geluk omdat ik vlug werk vond",
+          "ik had geluk omdat ik vlug werk had gevonden",
+          "ik had geluk omdat ik vlug werk heb gevonden",
+          "ik had geluk want ik snel werk vond",
+          "ik had geluk want ik snel werk had gevonden",
+          "ik had geluk want ik snel werk heb gevonden",
+          "ik had geluk want ik vlug werk vond",
+          "ik had geluk want ik vlug werk had gevonden",
+          "ik had geluk want ik vlug werk heb gevonden",
+          "ik was gelukkig, omdat ik snel werk vond",
+          "ik was gelukkig, omdat ik snel werk had gevonden",
+          "ik was gelukkig, omdat ik snel werk heb gevonden",
+          "ik was gelukkig, omdat ik vlug werk vond",
+          "ik was gelukkig, omdat ik vlug werk had gevonden",
+          "ik was gelukkig, omdat ik vlug werk heb gevonden",
+          "ik was gelukkig, want ik snel werk vond",
+          "ik was gelukkig, want ik snel werk had gevonden",
+          "ik was gelukkig, want ik snel werk heb gevonden",
+          "ik was gelukkig, want ik vlug werk vond",
+          "ik was gelukkig, want ik vlug werk had gevonden",
+          "ik was gelukkig, want ik vlug werk heb gevonden",
+          "ik was gelukkig omdat ik snel werk vond",
+          "ik was gelukkig omdat ik snel werk had gevonden",
+          "ik was gelukkig omdat ik snel werk heb gevonden",
+          "ik was gelukkig omdat ik vlug werk vond",
+          "ik was gelukkig omdat ik vlug werk had gevonden",
+          "ik was gelukkig omdat ik vlug werk heb gevonden",
+          "ik was gelukkig want ik snel werk vond",
+          "ik was gelukkig want ik snel werk had gevonden",
+          "ik was gelukkig want ik snel werk heb gevonden",
+          "ik was gelukkig want ik vlug werk vond",
+          "ik was gelukkig want ik vlug werk had gevonden",
+          "ik was gelukkig want ik vlug werk heb gevonden",
+          "ik had mazzel, omdat ik snel werk vond",
+          "ik had mazzel, omdat ik snel werk had gevonden",
+          "ik had mazzel, omdat ik snel werk heb gevonden",
+          "ik had mazzel, omdat ik vlug werk vond",
+          "ik had mazzel, omdat ik vlug werk had gevonden",
+          "ik had mazzel, omdat ik vlug werk heb gevonden",
+          "ik had mazzel, want ik snel werk vond",
+          "ik had mazzel, want ik snel werk had gevonden",
+          "ik had mazzel, want ik snel werk heb gevonden",
+          "ik had mazzel, want ik vlug werk vond",
+          "ik had mazzel, want ik vlug werk had gevonden",
+          "ik had mazzel, want ik vlug werk heb gevonden",
+          "ik had mazzel omdat ik snel werk vond",
+          "ik had mazzel omdat ik snel werk had gevonden",
+          "ik had mazzel omdat ik snel werk heb gevonden",
+          "ik had mazzel omdat ik vlug werk vond",
+          "ik had mazzel omdat ik vlug werk had gevonden",
+          "ik had mazzel omdat ik vlug werk heb gevonden",
+          "ik had mazzel want ik snel werk vond",
+          "ik had mazzel want ik snel werk had gevonden",
+          "ik had mazzel want ik snel werk heb gevonden",
+          "ik had mazzel want ik vlug werk vond",
+          "ik had mazzel want ik vlug werk had gevonden",
+          "ik had mazzel want ik vlug werk heb gevonden",
+          "ik bofte, omdat ik snel werk vond",
+          "ik bofte, omdat ik snel werk had gevonden",
+          "ik bofte, omdat ik snel werk heb gevonden",
+          "ik bofte, omdat ik vlug werk vond",
+          "ik bofte, omdat ik vlug werk had gevonden",
+          "ik bofte, omdat ik vlug werk heb gevonden",
+          "ik bofte, want ik snel werk vond",
+          "ik bofte, want ik snel werk had gevonden",
+          "ik bofte, want ik snel werk heb gevonden",
+          "ik bofte, want ik vlug werk vond",
+          "ik bofte, want ik vlug werk had gevonden",
+          "ik bofte, want ik vlug werk heb gevonden",
+          "ik bofte omdat ik snel werk vond",
+          "ik bofte omdat ik snel werk had gevonden",
+          "ik bofte omdat ik snel werk heb gevonden",
+          "ik bofte omdat ik vlug werk vond",
+          "ik bofte omdat ik vlug werk had gevonden",
+          "ik bofte omdat ik vlug werk heb gevonden",
+          "ik bofte want ik snel werk vond",
+          "ik bofte want ik snel werk had gevonden",
+          "ik bofte want ik snel werk heb gevonden",
+          "ik bofte want ik vlug werk vond",
+          "ik bofte want ik vlug werk had gevonden",
+          "ik bofte want ik vlug werk heb gevonden",
+          "ik had geluk dat ik snel werk vond",
+          "ik had geluk dat ik snel werk had gevonden",
+          "ik had geluk dat ik vlug werk vond",
+          "ik had geluk dat ik vlug werk had gevonden",
+          "ik had geluk omdat ik snel werk vond",
+          "ik had geluk omdat ik snel werk had gevonden",
+          "ik had geluk omdat ik vlug werk vond",
+          "ik had geluk omdat ik vlug werk had gevonden",
+          "ik had mazzel dat ik snel werk vond",
+          "ik had mazzel dat ik snel werk had gevonden",
+          "ik had mazzel dat ik vlug werk vond",
+          "ik had mazzel dat ik vlug werk had gevonden",
+          "ik had mazzel omdat ik snel werk vond",
+          "ik had mazzel omdat ik snel werk had gevonden",
+          "ik had mazzel omdat ik vlug werk vond",
+          "ik had mazzel omdat ik vlug werk had gevonden",
+          "ik bofte dat ik snel werk vond",
+          "ik bofte dat ik snel werk had gevonden",
+          "ik bofte dat ik vlug werk vond",
+          "ik bofte dat ik vlug werk had gevonden",
+          "ik bofte omdat ik snel werk vond",
+          "ik bofte omdat ik snel werk had gevonden",
+          "ik bofte omdat ik vlug werk vond",
+          "ik bofte omdat ik vlug werk had gevonden"
+        ],
+        "uitleg": "{ar|محظوظ}: iemand die geluk heeft.",
+        "tr": "kunt məḥḍūḍ ḥīt lqīt xədma dəġya.",
+        "woord": "da-j2-p5-l60-w07"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verteltijden",
+        "bron": "Ik was al weggegaan.",
+        "antwoorden": [
+          "كنت خرجت",
+          "كنت مشيت",
+          "أنا كنت خرجت",
+          "أنا كنت مشيت"
+        ],
+        "uitleg": "*kunt xrəjt*.",
+        "woord": "da-j1-p3-l25-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verteltijden",
+        "bron": "Het was een mooie verrassing.",
+        "antwoorden": [
+          "كانت مفاجأة زوينة",
+          "كانت واحد المفاجأة زوينة"
+        ],
+        "uitleg": "*kānət mufājaʾa zwīna*.",
+        "woord": "da-j2-p5-l60-w04"
+      }
+    ]
+  }
+}

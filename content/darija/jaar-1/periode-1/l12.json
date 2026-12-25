@@ -1,0 +1,1056 @@
+{
+  "id": "da-j1-p1-l12",
+  "code": "L12",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Hoe voel je je?",
+  "thema": "Gevoelens en \"niet\"",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen hoe ik me voel en ernaar vragen.",
+    "een zin ontkennen met *māši*.",
+    "zeggen wat ik niet heb met *ma ʿəndīš*."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l12-w01",
+      "ar": "ماشي",
+      "tr": "māši",
+      "nl": [
+        "niet",
+        "geen"
+      ],
+      "soort": "partikel",
+      "notitie": "Vóór het woord dat je ontkent.",
+      "alt": [
+        "مشي"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l12-w02",
+      "ar": "ما عنديش",
+      "tr": "ma ʿəndīš",
+      "nl": [
+        "ik heb geen",
+        "ik heb niet"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "ماعنديش",
+        "معنديش"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l12-w03",
+      "ar": "مريض",
+      "tr": "mrīḍ",
+      "nl": [
+        "ziek"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|مريضة} (*mrīḍa*)."
+    },
+    {
+      "id": "da-j1-p1-l12-w04",
+      "ar": "مقلق",
+      "tr": "mqəlləq",
+      "nl": [
+        "bezorgd, van streek"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|مقلقة} (*mqəllqa*)."
+    },
+    {
+      "id": "da-j1-p1-l12-w05",
+      "ar": "معصب",
+      "tr": "mʿəṣṣəb",
+      "nl": [
+        "boos, geïrriteerd"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|معصبة} (*mʿəṣṣba*)."
+    },
+    {
+      "id": "da-j1-p1-l12-w06",
+      "ar": "خايف",
+      "tr": "xāyəf",
+      "nl": [
+        "bang"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|خايفة} (*xāyfa*)."
+    },
+    {
+      "id": "da-j1-p1-l12-w07",
+      "ar": "مرتاح",
+      "tr": "mərtāḥ",
+      "nl": [
+        "ontspannen, op je gemak"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|مرتاحة} (*mərtāḥa*)."
+    },
+    {
+      "id": "da-j1-p1-l12-w08",
+      "ar": "فيا الجوع",
+      "tr": "fiyya j-jūʿ",
+      "nl": [
+        "ik heb honger"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *in mij de honger*."
+    },
+    {
+      "id": "da-j1-p1-l12-w09",
+      "ar": "فيا العطش",
+      "tr": "fiyya l-ʿəṭš",
+      "nl": [
+        "ik heb dorst"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l12-w10",
+      "ar": "فيا النعاس",
+      "tr": "fiyya n-nʿās",
+      "nl": [
+        "ik heb slaap"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l12-w11",
+      "ar": "فيا البرد",
+      "tr": "fiyya l-bərd",
+      "nl": [
+        "ik heb het koud"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l12-w12",
+      "ar": "مالك؟",
+      "tr": "mālək?",
+      "nl": [
+        "wat is er met je?"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Voor een man en een vrouw."
+    },
+    {
+      "id": "da-j1-p1-l12-w13",
+      "ar": "والو",
+      "tr": "wālu",
+      "nl": [
+        "niets"
+      ],
+      "soort": "voornaamwoord"
+    },
+    {
+      "id": "da-j1-p1-l12-w14",
+      "ar": "كلشي",
+      "tr": "kulši",
+      "nl": [
+        "alles"
+      ],
+      "soort": "voornaamwoord",
+      "alt": [
+        "كل شي"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l12-w15",
+      "ar": "غير",
+      "tr": "ġīr",
+      "nl": [
+        "alleen maar",
+        "gewoon"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p1-l12-w16",
+      "ar": "باقي",
+      "tr": "bāqi",
+      "nl": [
+        "nog, nog steeds"
+      ],
+      "soort": "bijwoord",
+      "notitie": "Vrouw: {ar|باقية} (*bāqya*).",
+      "alt": [
+        "باقا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l12-w17",
+      "ar": "وحدي",
+      "tr": "wəḥdi",
+      "nl": [
+        "alleen, in mijn eentje"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Met uitgang: {ar|وحدك} (*wəḥdək*), jij alleen.",
+      "alt": [
+        "بوحدي"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l12-w18",
+      "ar": "ماشي مشكل",
+      "tr": "māši muškil",
+      "nl": [
+        "geen probleem"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "ماشي موشكيل",
+        "ماشي مشكلة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l12-w19",
+      "ar": "الله يشافيك",
+      "tr": "ḷḷāh yšāfīk",
+      "nl": [
+        "beterschap"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *moge God je genezen*."
+    },
+    {
+      "id": "da-j1-p1-l12-w20",
+      "ar": "بصح",
+      "tr": "b-ṣəḥḥ",
+      "nl": [
+        "echt (waar)"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "بالصح",
+        "بصاح"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Niet: māši",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أنا ماشي مريض.",
+              "tr": "āna māši mrīḍ.",
+              "nl": "Ik ben niet ziek."
+            },
+            {
+              "ar": "هي ماشي أستاذة.",
+              "tr": "hiya māši ustāda.",
+              "nl": "Zij is geen lerares."
+            },
+            {
+              "ar": "هادا ماشي مشكل.",
+              "tr": "hāda māši muškil.",
+              "nl": "Dit is geen probleem."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Een zin zonder werkwoord ontken je met {ar|ماشي} (*māši*). Je zet het vlak vóór het woord dat **niet** klopt:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Gewone zin",
+            "Met māši",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "هو هنا|huwa hna",
+              "هو ماشي هنا|huwa māši hna",
+              "Hij is niet hier."
+            ],
+            [
+              "أنا من فاس|āna mən fās",
+              "أنا ماشي من فاس|āna māši mən fās",
+              "Ik kom niet uit Fes."
+            ],
+            [
+              "الدار كبيرة|d-dār kbīra",
+              "الدار ماشي كبيرة|d-dār māši kbīra",
+              "Het huis is niet groot."
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|ماشي} verandert nooit: niet voor een vrouw, niet voor een groep. Het zegt simpelweg *niet dit*. Daarom kan het ook los: {ar|ماشي أنا!} is *ik niet!* of *ik was het niet!*"
+        },
+        {
+          "type": "letop",
+          "md": "*Niet* en *geen* zijn in het Darija hetzelfde woord: {ar|ماشي مريض} (niet ziek), {ar|ماشي أستاذة} (geen lerares)."
+        }
+      ]
+    },
+    {
+      "titel": "Niet hebben: ma … š",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ما عنديش الوقت.",
+              "tr": "ma ʿəndīš l-wəqt.",
+              "nl": "Ik heb geen tijd."
+            },
+            {
+              "ar": "كريم ما عندوش طوموبيل.",
+              "tr": "Karīm ma ʿəndūš ṭumubīl.",
+              "nl": "Karim heeft geen auto."
+            },
+            {
+              "ar": "واش ما عندكش سؤال؟",
+              "tr": "wāš ma ʿəndəkš suʾāl?",
+              "nl": "Heb je geen vraag?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Bij {ar|عندي} gebruik je geen {ar|ماشي}. Je pakt het woord in: **{ar|ما}** ervoor en **{ar|ش}** erachter vast."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wel",
+            "Niet",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "عندي|ʿəndi",
+              "ما عنديش|ma ʿəndīš",
+              "ik heb geen"
+            ],
+            [
+              "عندك|ʿəndək",
+              "ما عندكش|ma ʿəndəkš",
+              "jij hebt geen"
+            ],
+            [
+              "عندو|ʿəndu",
+              "ما عندوش|ma ʿəndūš",
+              "hij heeft geen"
+            ],
+            [
+              "عندها|ʿəndha",
+              "ما عندهاش|ma ʿəndhāš",
+              "zij heeft geen"
+            ],
+            [
+              "عندنا|ʿəndna",
+              "ما عندناش|ma ʿəndnāš",
+              "wij hebben geen"
+            ],
+            [
+              "عندكم|ʿəndkum",
+              "ما عندكمش|ma ʿəndkumš",
+              "jullie hebben geen"
+            ],
+            [
+              "عندهم|ʿəndhum",
+              "ما عندهمش|ma ʿəndhumš",
+              "zij hebben geen"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Die twee helften werken als een sandwich, net als het Franse *ne … pas*. De {ar|ش} komt van {ar|شي} (*ši*, iets): je zegt eigenlijk *ik heb niet iéts*. In periode 2 pak je alle werkwoorden op precies dezelfde manier in."
+        },
+        {
+          "type": "letop",
+          "md": "Hoor je hoe de klinker vóór de *‑š* lang wordt? *ʿəndi* wordt *ʿəndīš*, *ʿəndu* wordt *ʿəndūš*. De klemtoon schuift naar achteren."
+        }
+      ]
+    },
+    {
+      "titel": "Honger zit in je",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "فيا الجوع.",
+              "tr": "fiyya j-jūʿ.",
+              "nl": "Ik heb honger."
+            },
+            {
+              "ar": "واش فيك النعاس؟",
+              "tr": "wāš fīk n-nʿās?",
+              "nl": "Heb je slaap?"
+            },
+            {
+              "ar": "مالك؟ والو، غير عيان.",
+              "tr": "mālək? wālu, ġīr ʿəyyān.",
+              "nl": "Wat is er? Niets, alleen maar moe."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Honger, dorst, slaap en kou **zitten in je**: {ar|فيا} (*fiyya*) is *in mij*. Ook hier komen de uitgangen terug: *fiyya* (in mij), *fīk* (in jou), *fīh* (in hem), *fīha* (in haar), *fīna* (in ons), *fīkum*, *fīhum*."
+        },
+        {
+          "type": "waarom",
+          "md": "Je hebt nu drie manieren om over jezelf te praten, en ze zijn logisch verdeeld. Wat je **bent**: *āna ʿəyyān*. Wat je **bij je hebt**: *ʿəndi flūs*. Wat **in je zit**: *fiyya j-jūʿ*."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|أنا بارد} betekent dus niet *ik heb het koud*, maar *ik ben een kille, sloffe persoon*. Zeg {ar|فيا البرد}."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: wat is er met je?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "مالك؟ واش نتي مريضة؟",
+              "tr": "mālək? wāš nti mrīḍa?",
+              "nl": "Wat is er? Ben je ziek?"
+            },
+            {
+              "ar": "لا، ماشي مريضة. غير عيانة شوية.",
+              "tr": "la, māši mrīḍa. ġīr ʿəyyāna šwiyya.",
+              "nl": "Nee, niet ziek. Alleen een beetje moe."
+            },
+            {
+              "ar": "واش فيك الجوع؟",
+              "tr": "wāš fīk j-jūʿ?",
+              "nl": "Heb je honger?"
+            },
+            {
+              "ar": "إييه، ولكن ما عندناش الخبز.",
+              "tr": "iyyəh, walākin ma ʿəndnāš l-xubz.",
+              "nl": "Ja, maar we hebben geen brood."
+            },
+            {
+              "ar": "ماشي مشكل، الحانوت هنا.",
+              "tr": "māši muškil, l-ḥānūt hna.",
+              "nl": "Geen probleem, het winkeltje is hier vlakbij."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|ماشي مشكل} is de meest bruikbare zin van deze les. Je hoort hem overal."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "مريض",
+              "nl": "ziek",
+              "woord": "da-j1-p1-l12-w03"
+            },
+            {
+              "ar": "معصب",
+              "nl": "boos",
+              "woord": "da-j1-p1-l12-w05"
+            },
+            {
+              "ar": "خايف",
+              "nl": "bang",
+              "woord": "da-j1-p1-l12-w06"
+            },
+            {
+              "ar": "مرتاح",
+              "nl": "ontspannen",
+              "woord": "da-j1-p1-l12-w07"
+            },
+            {
+              "ar": "مقلق",
+              "nl": "bezorgd",
+              "woord": "da-j1-p1-l12-w04"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-gevoel",
+          "paren": [
+            {
+              "ar": "فيا الجوع",
+              "nl": "ik heb honger",
+              "woord": "da-j1-p1-l12-w08"
+            },
+            {
+              "ar": "فيا العطش",
+              "nl": "ik heb dorst",
+              "woord": "da-j1-p1-l12-w09"
+            },
+            {
+              "ar": "فيا النعاس",
+              "nl": "ik heb slaap",
+              "woord": "da-j1-p1-l12-w10"
+            },
+            {
+              "ar": "فيا البرد",
+              "nl": "ik heb het koud",
+              "woord": "da-j1-p1-l12-w11"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Iemand is ziek. Wat zeg je?",
+          "opties": [
+            "الله يشافيك",
+            "ماشي مشكل",
+            "بلا جميل"
+          ],
+          "juist": 0,
+          "uitleg": "Je wenst *beterschap*.",
+          "woord": "da-j1-p1-l12-w19"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "كلشي",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "alles",
+            "niets",
+            "alleen maar"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|كلشي} (*kulši*)."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "مالك؟",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Wat is er met je?",
+            "Hoe heet je?",
+            "Wat heb je bij je?"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|مالك؟} (*mālək?*)."
+        }
+      ]
+    },
+    {
+      "titel": "māši of ma…š?",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-ontkenning",
+          "vraag": "Hoe zeg je \"Ik ben niet moe\" (man)?",
+          "opties": [
+            "أنا ماشي عيان",
+            "أنا ما عيانش عندي",
+            "ما عنديش عيان"
+          ],
+          "juist": 0,
+          "uitleg": "Een zin zonder werkwoord: {ar|ماشي}.",
+          "woord": "da-j1-p1-l12-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-ontkenning",
+          "vraag": "Hoe zeg je \"Ik heb geen geld\"?",
+          "opties": [
+            "ما عنديش الفلوس",
+            "ماشي عندي الفلوس",
+            "أنا ماشي فلوس"
+          ],
+          "juist": 0,
+          "uitleg": "Bij {ar|عندي}: *ma … š*.",
+          "woord": "da-j1-p1-l12-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-ontkenning",
+          "zin": "سلمى ___ هنا، هي ف الدار.",
+          "nl": "Salma is niet hier, ze is thuis.",
+          "antwoord": [
+            "ماشي"
+          ],
+          "uitleg": "Een zin zonder werkwoord: {ar|ماشي}.",
+          "woordbank": [
+            "ماشي",
+            "ما عندهاش",
+            "والو"
+          ],
+          "woord": "da-j1-p1-l12-w01"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-ontkenning",
+          "instructie": "Maak ontkennend:",
+          "rijen": [
+            {
+              "label": "عندي",
+              "antwoord": "ما عنديش",
+              "tr": "ma ʿəndīš"
+            },
+            {
+              "label": "عندك",
+              "antwoord": "ما عندكش",
+              "tr": "ma ʿəndəkš"
+            },
+            {
+              "label": "عندو",
+              "antwoord": "ما عندوش",
+              "tr": "ma ʿəndūš"
+            },
+            {
+              "label": "عندنا",
+              "antwoord": "ما عندناش",
+              "tr": "ma ʿəndnāš"
+            }
+          ],
+          "uitleg": "{ar|ما} ervoor, {ar|ش} erachter vast."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-ontkenning",
+          "zin": "هوما ___ طوموبيل.",
+          "nl": "Zij hebben geen auto.",
+          "antwoord": [
+            "ما عندهمش"
+          ],
+          "uitleg": "Bij {ar|هوما} hoort *-hum*.",
+          "woordbank": [
+            "ما عندهمش",
+            "ما عندناش",
+            "ماشي"
+          ],
+          "woord": "da-j1-p1-l12-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Hoe voel je je?",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-gevoel",
+          "vraag": "Het is laat en je gaapt. Wat zeg je?",
+          "opties": [
+            "فيا النعاس",
+            "فيا العطش",
+            "أنا معصب"
+          ],
+          "juist": 0,
+          "uitleg": "*n-nʿās* is slaap.",
+          "woord": "da-j1-p1-l12-w10"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-gevoel",
+          "zin": "واش ___ الجوع؟ إييه، فيا الجوع.",
+          "nl": "Heb je honger? Ja, ik heb honger.",
+          "antwoord": [
+            "فيك"
+          ],
+          "uitleg": "*In jou*: {ar|فيك}.",
+          "woordbank": [
+            "فيك",
+            "فيا",
+            "عندك"
+          ],
+          "woord": "da-j1-p1-l12-w08"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-gevoel",
+          "tekst": "هي مقلقة شوية",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Zij is een beetje bezorgd.",
+            "Zij is heel boos.",
+            "Hij is een beetje bezorgd."
+          ],
+          "juist": 0,
+          "uitleg": "*mqəllqa* is vrouwelijk, *šwiyya* een beetje."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-gevoel",
+          "nl": "Wat is er? Niets, alleen maar moe.",
+          "woorden": [
+            "مالك؟",
+            "والو،",
+            "غير",
+            "عيان."
+          ],
+          "uitleg": "{ar|غير} staat vóór *moe*."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-ontkenning",
+          "nl": "Mijn broer is niet ziek, hij heeft slaap.",
+          "woorden": [
+            "خويا",
+            "ماشي",
+            "مريض،",
+            "فيه",
+            "النعاس."
+          ],
+          "uitleg": "*niet zijn* met {ar|ماشي}, slaap zit *in hem*: {ar|فيه}.",
+          "ook": [
+            [
+              "فيه",
+              "النعاس.",
+              "خويا",
+              "ماشي",
+              "مريض،"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-ontkenning",
+          "bron": "ما عندناش الوقت دابا.",
+          "antwoorden": [
+            "wij hebben nu geen tijd",
+            "wij hebben geen tijd nu",
+            "we hebben nu geen tijd",
+            "we hebben geen tijd nu"
+          ],
+          "uitleg": "*-na* is *wij*.",
+          "tr": "ma ʿəndnāš l-wəqt dāba.",
+          "woord": "da-j1-p1-l12-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-ontkenning",
+          "bron": "هداك ماشي خويا.",
+          "antwoorden": [
+            "dat is niet mijn broer",
+            "dat is mijn broer niet",
+            "die is niet mijn broer",
+            "die is mijn broer niet"
+          ],
+          "uitleg": "{ar|ماشي} vóór wat niet klopt.",
+          "tr": "hadāk māši xūya.",
+          "woord": "da-j1-p1-l12-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-ontkenning",
+          "bron": "Geen probleem.",
+          "antwoorden": [
+            "ماشي مشكل",
+            "ماشي مشكلة",
+            "ماشي موشكيل"
+          ],
+          "uitleg": "*māši muškil*.",
+          "woord": "da-j1-p1-l12-w18"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-gevoel",
+          "bron": "Ik heb dorst.",
+          "antwoorden": [
+            "فيا العطش",
+            "فيّا العطش"
+          ],
+          "uitleg": "*fiyya l-ʿəṭš*.",
+          "woord": "da-j1-p1-l12-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-ontkenning",
+          "bron": "Zij is niet boos.",
+          "antwoorden": [
+            "هي ماشي معصبة"
+          ],
+          "uitleg": "*hiya māši mʿəṣṣba*.",
+          "woord": "da-j1-p1-l12-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gevoel",
+          "opdracht": "Vertel hardop hoe je je nu voelt. Noem twee dingen die je wél bent of voelt, twee dingen die je níet bent en één ding dat je niet hebt.",
+          "model": [
+            {
+              "ar": "أنا عيانة شوية وفيا الجوع. ماشي مريضة وماشي معصبة.",
+              "tr": "āna ʿəyyāna šwiyya u fiyya j-jūʿ. māši mrīḍa u māši mʿəṣṣba.",
+              "nl": "Ik ben een beetje moe en ik heb honger. Ik ben niet ziek en niet boos."
+            },
+            {
+              "ar": "ما عنديش بزاف د الوقت اليوم.",
+              "tr": "ma ʿəndīš bəzzāf d l-wəqt l-yūm.",
+              "nl": "Ik heb vandaag niet veel tijd."
+            }
+          ],
+          "checklist": [
+            "Ik noemde twee gevoelens.",
+            "Ik gebruikte *māši* twee keer.",
+            "Ik gebruikte *ma ʿəndīš* één keer.",
+            "Ik gebruikte *fiyya* voor honger, dorst, slaap of kou.",
+            "Ik koos de vorm die bij mij past (man of vrouw)."
+          ],
+          "uitleg": "Doe dit een week lang elke avond, dan zit het erin."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "والو",
+            "nl": "niets",
+            "woord": "da-j1-p1-l12-w13"
+          },
+          {
+            "ar": "غير",
+            "nl": "alleen maar",
+            "woord": "da-j1-p1-l12-w15"
+          },
+          {
+            "ar": "وحدي",
+            "nl": "in mijn eentje",
+            "woord": "da-j1-p1-l12-w17"
+          },
+          {
+            "ar": "باقي",
+            "nl": "nog steeds",
+            "woord": "da-j1-p1-l12-w16"
+          },
+          {
+            "ar": "بصح",
+            "nl": "echt waar",
+            "woord": "da-j1-p1-l12-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|مرتاح}?",
+        "opties": [
+          "ontspannen",
+          "bang",
+          "ziek"
+        ],
+        "juist": 0,
+        "uitleg": "*mərtāḥ*: op je gemak.",
+        "woord": "da-j1-p1-l12-w07"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-ontkenning",
+        "vraag": "Welke zin betekent \"Hij is geen dokter\"?",
+        "opties": [
+          "هو ماشي طبيب",
+          "هو ما عندوش طبيب",
+          "هو والو طبيب"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ماشي} is *niet* én *geen*.",
+        "woord": "da-j1-p1-l12-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-ontkenning",
+        "vraag": "Wat betekent {ar|ما عندهاش خدمة}?",
+        "opties": [
+          "Zij heeft geen werk.",
+          "Hij heeft geen werk.",
+          "Zij is niet aan het werk."
+        ],
+        "juist": 0,
+        "uitleg": "*-ha* is *zij*.",
+        "woord": "da-j1-p1-l12-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-gevoel",
+        "vraag": "Hoe zeg je \"Ik heb het koud\"?",
+        "opties": [
+          "فيا البرد",
+          "أنا بارد",
+          "عندي بارد"
+        ],
+        "juist": 0,
+        "uitleg": "De kou zit *in* je.",
+        "woord": "da-j1-p1-l12-w11"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-ontkenning",
+        "tekst": "أنا ماشي من هنا",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Ik kom hier niet vandaan.",
+          "Ik kom hiervandaan.",
+          "Ik ben niet hier."
+        ],
+        "juist": 0,
+        "uitleg": "*māši mən hna*: niet van hier."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-gevoel",
+        "tekst": "فيا العطش",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Ik heb dorst.",
+          "Ik heb honger.",
+          "Ik heb slaap."
+        ],
+        "juist": 0,
+        "uitleg": "Je hoorde *l-ʿəṭš*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-ontkenning",
+        "zin": "المدينة ___ كبيرة، ولكن زوينة.",
+        "nl": "De stad is niet groot, maar mooi.",
+        "antwoord": [
+          "ماشي"
+        ],
+        "uitleg": "Een zin zonder werkwoord.",
+        "woordbank": [
+          "ماشي",
+          "ما عندهاش",
+          "غير"
+        ],
+        "woord": "da-j1-p1-l12-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-ontkenning",
+        "instructie": "Maak ontkennend:",
+        "rijen": [
+          {
+            "label": "عندي",
+            "antwoord": "ما عنديش",
+            "tr": "ma ʿəndīš"
+          },
+          {
+            "label": "عندها",
+            "antwoord": "ما عندهاش",
+            "tr": "ma ʿəndhāš"
+          },
+          {
+            "label": "عندهم",
+            "antwoord": "ما عندهمش",
+            "tr": "ma ʿəndhumš"
+          }
+        ],
+        "uitleg": "{ar|ما} … {ar|ش}."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-ontkenning",
+        "nl": "Karim heeft geen auto, maar hij heeft een fiets.",
+        "woorden": [
+          "كريم",
+          "ما",
+          "عندوش",
+          "طوموبيل،",
+          "ولكن",
+          "عندو",
+          "بيسكليت."
+        ],
+        "uitleg": "Eerst *niet hebben*, dan {ar|ولكن}, dan *wel hebben*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-gevoel",
+        "bron": "مالك؟ واش نتا خايف؟",
+        "antwoorden": [
+          "wat is er? ben je bang?",
+          "wat is er? ben jij bang?",
+          "wat is er met je? ben je bang?",
+          "wat is er met je? ben jij bang?",
+          "wat is er aan de hand? ben je bang?",
+          "wat is er aan de hand? ben jij bang?",
+          "wat heb je? ben je bang?",
+          "wat heb je? ben jij bang?"
+        ],
+        "uitleg": "{ar|مالك} vraagt wat er scheelt.",
+        "tr": "mālək? wāš nta xāyəf?",
+        "woord": "da-j1-p1-l12-w06"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-ontkenning",
+        "bron": "Ik heb geen tijd.",
+        "antwoorden": [
+          "ما عنديش الوقت",
+          "ما عنديش وقت",
+          "ماعنديش الوقت",
+          "ماعنديش وقت"
+        ],
+        "uitleg": "*ma ʿəndīš l-wəqt*.",
+        "woord": "da-j1-p1-l12-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-ontkenning",
+        "bron": "Hij is niet ziek.",
+        "antwoorden": [
+          "هو ماشي مريض"
+        ],
+        "uitleg": "*huwa māši mrīḍ*.",
+        "woord": "da-j1-p1-l12-w03"
+      }
+    ]
+  }
+}

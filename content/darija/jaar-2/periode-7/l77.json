@@ -1,0 +1,977 @@
+{
+  "id": "da-j2-p7-l77",
+  "code": "L77",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "De Marokkaanse keuken",
+  "thema": "Gerechten prijzen en vergelijken",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "gerechten en hun bereiding bespreken.",
+    "zeggen dat iets *even … als* iets anders is.",
+    "*de meeste, de beste* en *hoe … hoe …* gebruiken."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p7-l77-w01",
+      "ar": "قد",
+      "tr": "qədd",
+      "nl": [
+        "zo groot als, even … als"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w02",
+      "ar": "قد ما",
+      "tr": "qədd ma",
+      "nl": [
+        "zoveel als, hoe meer"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w03",
+      "ar": "أغلبية",
+      "tr": "ʾaġlabiyya",
+      "nl": [
+        "de meeste, de meerderheid"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w04",
+      "ar": "بسطيلة",
+      "tr": "bəsṭīla",
+      "nl": [
+        "hartige taart met kip en amandelen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w05",
+      "ar": "رفيسة",
+      "tr": "rfīsa",
+      "nl": [
+        "gescheurd bladerdeeg met kip en linzen"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vaak na een geboorte."
+    },
+    {
+      "id": "da-j2-p7-l77-w06",
+      "ar": "طنجية",
+      "tr": "ṭənjiyya",
+      "nl": [
+        "stoofvlees in een kruik (Marrakech)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w07",
+      "ar": "زعلوك",
+      "tr": "zəʿlūk",
+      "nl": [
+        "auberginesalade"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w08",
+      "ar": "راس الحانوت",
+      "tr": "rās l-ḥānūt",
+      "nl": [
+        "kruidenmengsel"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Letterlijk: *het hoofd van de winkel*, het beste wat hij heeft."
+    },
+    {
+      "id": "da-j2-p7-l77-w09",
+      "ar": "خرقوم",
+      "tr": "xərqūm",
+      "nl": [
+        "kurkuma"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w10",
+      "ar": "تحميرة",
+      "tr": "təḥmīra",
+      "nl": [
+        "paprikapoeder"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w11",
+      "ar": "حامض مصير",
+      "tr": "ḥāməḍ mṣəyyər",
+      "nl": [
+        "ingelegde citroen"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l77-w12",
+      "ar": "سمن",
+      "tr": "smən",
+      "nl": [
+        "gerijpte, zoute boter"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w13",
+      "ar": "مرقة",
+      "tr": "mərqa",
+      "nl": [
+        "saus, jus"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w14",
+      "ar": "برقوق",
+      "tr": "bərqūq",
+      "nl": [
+        "pruimen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w15",
+      "ar": "زبيب",
+      "tr": "zbīb",
+      "nl": [
+        "rozijnen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w16",
+      "ar": "مقلي",
+      "tr": "məqli",
+      "nl": [
+        "gebakken"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w17",
+      "ar": "مشوي",
+      "tr": "məšwi",
+      "nl": [
+        "gegrild"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w18",
+      "ar": "مبخر",
+      "tr": "mbəxxər",
+      "nl": [
+        "gestoomd"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w19",
+      "ar": "كسكاس",
+      "tr": "kəskās",
+      "nl": [
+        "stoompan voor couscous"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w20",
+      "ar": "شهيوات",
+      "tr": "šhīwāt",
+      "nl": [
+        "lekkernijen"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l77-w21",
+      "ar": "على العافية مهيلة",
+      "tr": "ʿla l-ʿāfya mhīla",
+      "nl": [
+        "op zacht vuur"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l77-w22",
+      "ar": "كانمرق",
+      "tr": "kanmərrəq",
+      "nl": [
+        "ik giet er saus over"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l77-w23",
+      "ar": "مكونات",
+      "tr": "mukawwināt",
+      "nl": [
+        "ingrediënten"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l77-w24",
+      "ar": "يدها حلوة",
+      "tr": "yəddha ḥluwa",
+      "nl": [
+        "zij kookt heerlijk"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *haar hand is zoet*."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Zo … als: qədd en bḥāl",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هاد الطاجين كبير قد هداك.",
+              "tr": "had ṭ-ṭājīn kbīr qədd hadāk.",
+              "nl": "Deze tajine is zo groot als die."
+            },
+            {
+              "ar": "الطنجية بنينة بحال الطاجين.",
+              "tr": "ṭ-ṭənjiyya bnīna bḥāl ṭ-ṭājīn.",
+              "nl": "De tanjia is even lekker als de tajine."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Je vergelijkt…",
+            "Woord",
+            "Voorbeeld"
+          ],
+          "rijen": [
+            [
+              "maat, leeftijd, hoeveelheid",
+              "قد|qədd",
+              "كبير قدي|kbīr qəddi"
+            ],
+            [
+              "soort, smaak, uiterlijk",
+              "بحال|bḥāl",
+              "زوين بحالو|zwīn bḥālu"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|قد} betekent eigenlijk *maat*. Je vraagt ook {ar|قداش؟} (*hoeveel?*) en zegt {ar|هاد الصباط قدي} (*deze schoen is mijn maat*). Kun je het meten, gebruik dan {ar|قد}. Kun je het alleen zien of proeven, gebruik dan {ar|بحال}."
+        }
+      ]
+    },
+    {
+      "titel": "Hoe meer, hoe meer: qədd ma",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "زيد الملحة قد ما بغيتي.",
+              "tr": "zīd l-məlḥa qədd ma bġīti.",
+              "nl": "Doe er zoveel zout bij als je wilt."
+            },
+            {
+              "ar": "قد ما طاب اللحم، قد ما ولى رطب.",
+              "tr": "qədd ma ṭāb l-lḥəm, qədd ma wəlla rṭəb.",
+              "nl": "Hoe langer het vlees gaart, hoe zachter het wordt."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Weer dat {ar|ما} dat een werkwoord mogelijk maakt, net als in {ar|قبل ما} en {ar|بلا ما}. Zet je de helft twee keer neer, dan krijg je *hoe … hoe …*: de ene maat groeit mee met de andere."
+        }
+      ]
+    },
+    {
+      "titel": "De meeste en de beste",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Nederlands",
+            "Darija",
+            "Bouw"
+          ],
+          "rijen": [
+            [
+              "de meeste mensen",
+              "أغلبية الناس|ʾaġlabiyyət n-nās",
+              "meerderheid + de groep"
+            ],
+            [
+              "de beste tajine",
+              "أحسن طاجين|ʾaḥsən ṭājīn",
+              "beste + woord zonder lidwoord"
+            ],
+            [
+              "wat ik het lekkerst vind",
+              "كتر حاجة كاتعجبني|ktər ḥāja katʿjəbni",
+              "het meeste ding dat…"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Na {ar|أحسن} komt een woord **zonder** lidwoord: *beste tajine*. Er is er toch maar één de beste, dus aanwijzen hoeft niet."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: welke couscous is de beste?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "الكسكسو ديال مي أحسن كسكسو ف العالم!",
+              "tr": "l-kəsksu dyāl mmi ʾaḥsən kəsksu f l-ʿālam!",
+              "nl": "De couscous van mijn moeder is de beste ter wereld!"
+            },
+            {
+              "ar": "كلشي كايقول هاكا. شنو السر ديالها؟",
+              "tr": "kulši kayqūl hāka. šnu s-sirr dyālha?",
+              "nl": "Dat zegt iedereen. Wat is haar geheim?"
+            },
+            {
+              "ar": "كاتبخرو تلاتة د المرات، ماشي بحال الأغلبية.",
+              "tr": "katbəxxru tlāta d l-mərrāt, māši bḥāl l-ʾaġlabiyya.",
+              "nl": "Ze stoomt hem drie keer, anders dan de meesten."
+            },
+            {
+              "ar": "والمرقة؟",
+              "tr": "u l-mərqa?",
+              "nl": "En de saus?"
+            },
+            {
+              "ar": "سبعة د الخضاري، السمن وراس الحانوت. قد ما طابت، قد ما بنات.",
+              "tr": "səbʿa d l-xḍāri, s-smən u rās l-ḥānūt. qədd ma ṭābət, qədd ma bnāt.",
+              "nl": "Zeven groenten, smen en ras el hanout. Hoe langer hij pruttelt, hoe lekkerder."
+            },
+            {
+              "ar": "يدها حلوة بصح! فوقاش نجي ندوق؟",
+              "tr": "yəddha ḥluwa b-ṣəḥḥ! fuqāš nji ndūq?",
+              "nl": "Ze kookt echt heerlijk! Wanneer kom ik proeven?"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Couscous eet je op **vrijdag**. Je prijst de kok met {ar|يدها حلوة} of {ar|تبارك الله على يديك}."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-keuken",
+          "paren": [
+            {
+              "ar": "لوز",
+              "nl": "amandelen",
+              "woord": "da-j1-p4-l39-w21"
+            },
+            {
+              "ar": "برقوق",
+              "nl": "pruimen",
+              "woord": "da-j2-p7-l77-w14"
+            },
+            {
+              "ar": "خرقوم",
+              "nl": "kurkuma",
+              "woord": "da-j2-p7-l77-w09"
+            },
+            {
+              "ar": "مرقة",
+              "nl": "saus",
+              "woord": "da-j2-p7-l77-w13"
+            },
+            {
+              "ar": "سمن",
+              "nl": "gerijpte, zoute boter",
+              "woord": "da-j2-p7-l77-w12"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-keuken",
+          "paren": [
+            {
+              "ar": "مقلي",
+              "nl": "gebakken",
+              "woord": "da-j2-p7-l77-w16"
+            },
+            {
+              "ar": "مشوي",
+              "nl": "gegrild",
+              "woord": "da-j2-p7-l77-w17"
+            },
+            {
+              "ar": "مبخر",
+              "nl": "gestoomd",
+              "woord": "da-j2-p7-l77-w18"
+            },
+            {
+              "ar": "وصفة",
+              "nl": "recept",
+              "woord": "da-j2-p5-l53-w01"
+            },
+            {
+              "ar": "زعلوك",
+              "nl": "auberginesalade",
+              "woord": "da-j2-p7-l77-w07"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-keuken",
+          "tekst": "يدها حلوة",
+          "vraag": "Wat bedoelt men?",
+          "opties": [
+            "Zij kookt heerlijk.",
+            "Zij heeft suiker aan haar handen.",
+            "Zij eet graag zoet."
+          ],
+          "juist": 0,
+          "uitleg": "Letterlijk: *haar hand is zoet*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-keuken",
+          "vraag": "Waarin stoom je couscous?",
+          "opties": [
+            "الكسكاس",
+            "الطنجية",
+            "البسطيلة"
+          ],
+          "juist": 0,
+          "uitleg": "De stoompan.",
+          "woord": "da-j2-p7-l77-w19"
+        }
+      ]
+    },
+    {
+      "titel": "Zo als, de meeste, de beste",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-keuken",
+          "zin": "ولدي طويل ___ باه.",
+          "nl": "Mijn zoon is zo lang als zijn vader.",
+          "antwoord": [
+            "قد"
+          ],
+          "uitleg": "Maat: {ar|قد}.",
+          "woordbank": [
+            "قد",
+            "كتر",
+            "على"
+          ],
+          "woord": "da-j2-p7-l77-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-keuken",
+          "zin": "كول ___ بغيتي، كاين بزاف!",
+          "nl": "Eet zoveel je wilt, er is genoeg!",
+          "antwoord": [
+            "قد ما"
+          ],
+          "uitleg": "*Zoveel als*.",
+          "woordbank": [
+            "قد ما",
+            "بلا ما",
+            "قبل ما"
+          ],
+          "woord": "da-j2-p7-l77-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-keuken",
+          "zin": "هادي أحسن ___ كليتها ف حياتي.",
+          "nl": "Dit is de beste bastilla die ik ooit gegeten heb.",
+          "antwoord": [
+            "بسطيلة"
+          ],
+          "uitleg": "Na {ar|أحسن}: zonder lidwoord.",
+          "woordbank": [
+            "بسطيلة",
+            "البسطيلة",
+            "بسطيلات"
+          ],
+          "woord": "da-j2-p7-l77-w04"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-keuken",
+          "vraag": "Wat betekent {ar|أغلبية الناس كايبغيو الحلو}?",
+          "opties": [
+            "De meeste mensen houden van zoet.",
+            "Alle mensen houden van zoet.",
+            "Weinig mensen houden van zoet."
+          ],
+          "juist": 0,
+          "uitleg": "{ar|أغلبية}: meerderheid.",
+          "woord": "da-j2-p7-l77-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-keuken",
+          "vraag": "Welke zin past bij *hoe … hoe …*?",
+          "opties": [
+            "قد ما كاتزيد السكر، قد ما كاتولي حلوة",
+            "كاتزيد السكر بحال الحلوة",
+            "أغلبية السكر ف الحلوة"
+          ],
+          "juist": 0,
+          "uitleg": "Twee keer {ar|قد ما}.",
+          "woord": "da-j2-p7-l77-w02"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-keuken",
+          "tekst": "كتر حاجة كاتعجبني هي الرفيسة",
+          "vraag": "Wat vindt deze persoon het lekkerst?",
+          "opties": [
+            "rfissa",
+            "couscous",
+            "bastilla"
+          ],
+          "juist": 0,
+          "uitleg": "*ktər ḥāja katʿjəbni*."
+        }
+      ]
+    },
+    {
+      "titel": "In de keuken",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-keuken",
+          "nl": "Laat de tajine twee uur op zacht vuur staan.",
+          "woorden": [
+            "خلي",
+            "الطاجين",
+            "ساعتين",
+            "على",
+            "العافية",
+            "مهيلة."
+          ],
+          "uitleg": "{ar|خلي}: laat.",
+          "ook": [
+            [
+              "خلي",
+              "الطاجين",
+              "على",
+              "العافية",
+              "مهيلة",
+              "ساعتين."
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-keuken",
+          "nl": "Doe er kurkuma en paprikapoeder bij.",
+          "woorden": [
+            "زيد",
+            "الخرقوم",
+            "والتحميرة."
+          ],
+          "uitleg": "Gebiedend + twee dingen.",
+          "ook": [
+            [
+              "زيد",
+              "التحميرة",
+              "والخرقوم."
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-keuken",
+          "tekst": "اللحم بالبرقوق واللوز، هادي ماكلة د العراسات",
+          "vraag": "Bij welke gelegenheid eet je dit?",
+          "opties": [
+            "op bruiloften",
+            "elke dag",
+            "in ramadan"
+          ],
+          "juist": 0,
+          "uitleg": "*makla d l-ʿrāsāt*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-keuken",
+          "bron": "الحوت المشوي صحي كتر من المقلي.",
+          "antwoorden": [
+            "gegrilde vis is gezonder dan gebakken",
+            "gegrilde vis is gezonder dan gebakken vis",
+            "gegrilde vis is gezonder dan gefrituurde",
+            "gegrilde vis is gezonder dan gefrituurde vis",
+            "geroosterde vis is gezonder dan gebakken",
+            "geroosterde vis is gezonder dan gebakken vis",
+            "geroosterde vis is gezonder dan gefrituurde",
+            "geroosterde vis is gezonder dan gefrituurde vis",
+            "de gegrilde vis is gezonder dan de gebakken",
+            "de gegrilde vis is gezonder dan de gebakken vis",
+            "de gegrilde vis is gezonder dan de gefrituurde"
+          ],
+          "uitleg": "{ar|كتر من}: meer dan.",
+          "tr": "l-ḥūt l-məšwi ṣəḥḥi ktər mən l-məqli.",
+          "woord": "da-j2-p7-l77-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-keuken",
+          "bron": "ما كاينة حتى ماكلة بحال ماكلة الدار.",
+          "antwoorden": [
+            "er is geen eten zoals het eten van thuis",
+            "er is geen eten zoals eten van thuis",
+            "er is geen eten zoals thuis",
+            "er is geen eten zoals het eten thuis",
+            "er is geen eten als het eten van thuis",
+            "er is geen eten als eten van thuis",
+            "er is geen eten als thuis",
+            "er is geen eten als het eten thuis",
+            "niets gaat boven eten van thuis",
+            "niets gaat boven het eten van thuis",
+            "niets gaat boven thuis eten",
+            "geen eten gaat boven eten van thuis",
+            "geen eten gaat boven het eten van thuis",
+            "geen eten gaat boven thuis eten"
+          ],
+          "uitleg": "{ar|حتى} + naamwoord: geen enkel.",
+          "tr": "ma kāyna ḥtta makla bḥāl maklət d-dār.",
+          "woord": "da-j1-p4-l40-w07"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-keuken",
+          "bron": "Zij is even oud als ik. (gebruik *groot*)",
+          "antwoorden": [
+            "كبيرة قدي",
+            "كبيرة بحالي",
+            "هي كبيرة قدي",
+            "هي كبيرة بحالي"
+          ],
+          "uitleg": "*kbīra qəddi*.",
+          "woord": "da-j2-p7-l77-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-keuken",
+          "bron": "de beste tajine",
+          "antwoorden": [
+            "أحسن طاجين",
+            "هادا أحسن طاجين"
+          ],
+          "uitleg": "*ʾaḥsən ṭājīn*.",
+          "woord": "da-j1-p2-l21-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-keuken",
+          "bron": "Geef me het recept. (tegen een vrouw)",
+          "antwoorden": [
+            "عطيني الوصفة",
+            "عطيني لوصفة"
+          ],
+          "uitleg": "*ʿṭīni l-wəṣfa*.",
+          "woord": "da-j2-p5-l53-w01"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-keuken",
+          "opdracht": "Prijs hardop drie Marokkaanse gerechten. Vergelijk ze (groter, zo lekker als, de beste), leg van één gerecht de bereiding uit en vertel wat de meeste mensen erbij doen en jij niet.",
+          "model": [
+            {
+              "ar": "البسطيلة حلوة ومالحة ف نفس الوقت. ما كاينش بحالها!",
+              "tr": "l-bəsṭīla ḥluwa u mālḥa f nəfs l-wəqt. ma kāynš bḥālha!",
+              "nl": "Bastilla is zoet en hartig tegelijk. Er is niets zoals dat!"
+            },
+            {
+              "ar": "أغلبية الناس كايديرو بزاف د الزيت، ولكن أنا كاندير غير شوية.",
+              "tr": "ʾaġlabiyyət n-nās kaydīru bəzzāf d z-zīt, walākin āna kandīr ġīr šwiyya.",
+              "nl": "De meeste mensen gebruiken veel olie, maar ik doe er maar weinig in."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *qədd* en *bḥāl* goed.",
+            "Ik gebruikte *ʾaḥsən* zonder lidwoord.",
+            "Ik gebruikte *ʾaġlabiyya* of *ktər ḥāja*.",
+            "Ik legde de bereiding in volgorde uit."
+          ],
+          "uitleg": "Vraag een Marokkaan wie de beste couscous maakt. Er is maar één goed antwoord: zijn moeder."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-keuken",
+        "paren": [
+          {
+            "ar": "تحميرة",
+            "nl": "paprikapoeder",
+            "woord": "da-j2-p7-l77-w10"
+          },
+          {
+            "ar": "حامض مصير",
+            "nl": "ingelegde citroen",
+            "woord": "da-j2-p7-l77-w11"
+          },
+          {
+            "ar": "شهيوات",
+            "nl": "lekkernijen",
+            "woord": "da-j2-p7-l77-w20"
+          },
+          {
+            "ar": "راس الحانوت",
+            "nl": "kruidenmengsel",
+            "woord": "da-j2-p7-l77-w08"
+          },
+          {
+            "ar": "على العافية مهيلة",
+            "nl": "op zacht vuur",
+            "woord": "da-j2-p7-l77-w21"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-keuken",
+        "vraag": "Wanneer kies je {ar|قد} en niet {ar|بحال}?",
+        "opties": [
+          "bij een maat of hoeveelheid",
+          "bij een smaak",
+          "bij een kleur"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|قد}: maat.",
+        "woord": "da-j2-p7-l77-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-keuken",
+        "vraag": "Welke is goed?",
+        "opties": [
+          "أحسن رفيسة",
+          "أحسن الرفيسة",
+          "الأحسن رفيسة"
+        ],
+        "juist": 0,
+        "uitleg": "Geen lidwoord.",
+        "woord": "da-j2-p7-l77-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-keuken",
+        "vraag": "Uit welke stad komt de {ar|طنجية}?",
+        "opties": [
+          "Marrakech",
+          "Tanger",
+          "Fes"
+        ],
+        "juist": 0,
+        "uitleg": "De naam lijkt op Tanger, maar ze is van Marrakech.",
+        "woord": "da-j2-p7-l77-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-keuken",
+        "vraag": "Wat betekent {ar|عاون قد ما تقدر}?",
+        "opties": [
+          "Help zoveel je kunt.",
+          "Help als je kunt.",
+          "Je kunt niet helpen."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|قد ما}: zoveel als.",
+        "woord": "da-j2-p7-l77-w02"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-keuken",
+        "tekst": "كانطيبو بالحامض المصير والزيتون",
+        "vraag": "Wat gaat erin?",
+        "opties": [
+          "ingelegde citroen en olijven",
+          "pruimen en amandelen",
+          "olijven en amandelen"
+        ],
+        "juist": 0,
+        "uitleg": "*l-ḥāməḍ l-mṣəyyər u z-zītūn*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-keuken",
+        "tekst": "هاد الكسرونة قد هديك",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Deze pan is even groot als die.",
+          "Deze pan is groter dan die.",
+          "Deze pan is van haar."
+        ],
+        "juist": 0,
+        "uitleg": "*qədd hadīk*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-keuken",
+        "zin": "___ الناس كاياكلو الكسكسو نهار الجمعة.",
+        "nl": "De meeste mensen eten op vrijdag couscous.",
+        "antwoord": [
+          "أغلبية"
+        ],
+        "uitleg": "Meerderheid.",
+        "woordbank": [
+          "أغلبية",
+          "كتر",
+          "أحسن"
+        ],
+        "woord": "da-j2-p7-l77-w03"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-keuken",
+        "zin": "الصباط ماشي ___، صغير عليا.",
+        "nl": "De schoenen zijn niet mijn maat, ze zijn me te klein.",
+        "antwoord": [
+          "قدي"
+        ],
+        "uitleg": "*Mijn maat*.",
+        "woordbank": [
+          "قدي",
+          "بحالي",
+          "ديالي"
+        ],
+        "woord": "da-j2-p7-l77-w01"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-keuken",
+        "nl": "Hoe meer je hem kent, hoe meer je hem waardeert.",
+        "woorden": [
+          "قد",
+          "ما",
+          "كاتعرفو،",
+          "قد",
+          "ما",
+          "كايعجبك."
+        ],
+        "uitleg": "Twee keer {ar|قد ما}."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-keuken",
+        "bron": "مرق الكسكسو بشوية بشوية.",
+        "antwoorden": [
+          "giet de saus beetje bij beetje over de couscous",
+          "giet de saus langzaam over de couscous",
+          "giet de saus stap voor stap over de couscous",
+          "giet de saus rustig over de couscous",
+          "giet saus beetje bij beetje over de couscous",
+          "giet saus langzaam over de couscous",
+          "giet saus stap voor stap over de couscous",
+          "giet saus rustig over de couscous",
+          "giet de jus beetje bij beetje over de couscous",
+          "giet de jus langzaam over de couscous",
+          "giet de jus stap voor stap over de couscous",
+          "giet de jus rustig over de couscous",
+          "giet beetje bij beetje de saus over de couscous",
+          "giet beetje bij beetje saus over de couscous",
+          "giet langzaam de saus over de couscous",
+          "giet langzaam saus over de couscous",
+          "giet rustig de saus over de couscous",
+          "giet rustig saus over de couscous"
+        ],
+        "uitleg": "Van {ar|مرقة}: saus.",
+        "tr": "mərrəq l-kəsksu b-šwiyya b-šwiyya.",
+        "woord": "da-j2-p7-l77-w22"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-keuken",
+        "bron": "De meeste mensen drinken thee.",
+        "antwoorden": [
+          "أغلبية الناس كايشربو أتاي",
+          "أغلبية الناس كايشربو اتاي",
+          "أغلب الناس كايشربو أتاي",
+          "أغلب الناس كايشربو اتاي"
+        ],
+        "uitleg": "*ʾaġlabiyyət n-nās kayšərbu ʾatāy*.",
+        "woord": "da-j2-p7-l77-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-keuken",
+        "bron": "Hij is zo groot als mijn broer.",
+        "antwoorden": [
+          "كبير قد خويا",
+          "طويل قد خويا",
+          "هو كبير قد خويا",
+          "هو طويل قد خويا"
+        ],
+        "uitleg": "*kbīr qədd xūya*.",
+        "woord": "da-j2-p7-l77-w01"
+      }
+    ]
+  }
+}

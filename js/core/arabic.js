@@ -118,6 +118,16 @@ export function searchKeyLat(s) {
   return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[ʿʾ'’`-]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
 }
 
+// Darija heeft geen vaste spelling: dan tellen hamza-, ى/ي- en ة/ه-varianten niet als fout, en harakat nooit mee.
+let looseSpelling = false;
+export function setSpelling(cursus) {
+  looseSpelling = cursus === 'darija';
+}
+/** Losse vorm voor Darija: ook هذا/هادا, een ā aan het eind als ا/ة en de g als گ/ڭ/ك gelijk. */
+function darijaKey(s) {
+  return loose(s).replace(/ذ/g, 'د').replace(/ث/g, 'ت').replace(/[گڭ]/g, 'ك').replace(/ه(?= |$)/g, 'ا').replace(/ء/g, '');
+}
+
 /**
  * Vergelijk een Arabisch antwoord met één of meer goede antwoorden.
  * Standaard zonder harakat; met strict worden ook de harakat vergeleken.
@@ -125,6 +135,11 @@ export function searchKeyLat(s) {
  */
 export function checkArabic(given, answers, { strict = false, final = false } = {}) {
   const list = Array.isArray(answers) ? answers : [answers];
+  if (looseSpelling) {
+    const want = darijaKey(given);
+    const hit = want && list.find((a) => darijaKey(a) === want);
+    return { ok: Boolean(hit), hint: null, match: hit || list[0] };
+  }
   const g = base(given, strict);
   if (!g) return { ok: false, hint: null, match: list[0] };
   for (const a of list) {

@@ -1,15 +1,17 @@
 // Instellingen, export/import van voortgang en de controlelijst voor een moedertaalspreker.
 
 import { h, icon, toast, today } from '../core/util.js';
-import { store } from '../core/store.js';
+import { store, course } from '../core/store.js';
 import { speech } from '../core/speech.js';
 import { content } from '../core/content.js';
 import { ar, tr, reviewFlag } from '../ui/components.js';
+import { audioPath } from '../core/audio-key.js';
 import { applyTranslit } from '../ui/translit.js';
 import { applyTheme } from '../ui/theme.js';
 
 export function renderSettings(main) {
   const s = store.settings;
+  const darija = course.id === 'darija';
 
   const voiceSelect = h('select.sel', { 'aria-label': 'Arabische stem', onchange: (e) => store.setSetting('stem', e.target.value) });
   const fillVoices = () => voiceSelect.replaceChildren(
@@ -22,16 +24,24 @@ export function renderSettings(main) {
 
   main.replaceChildren(
     h('div.page-head', h('h1', 'Instellingen')),
+    h('section.panel.glass.rows', { style: { marginBottom: '18px' } },
+      setting('Cursus', `Je leert nu ${course.voluit}. Elke cursus heeft een eigen voortgang; wisselen kan altijd zonder iets te verliezen.`,
+        h('a.btn.btn--ghost', { href: '#/cursus' }, 'Wissel van cursus'))),
     h('section.panel.glass.rows',
-      setting('Transliteratie', 'Latijnse uitspraak onder het Arabisch. "Automatisch" volgt het leerplan: aan in jaar 1 periode 1 en 2, daarna uit. Bij Darija altijd aan.',
+      setting('Transliteratie', darija
+        ? 'Latijnse uitspraak onder het Arabisch. Laat haar bij Darija liefst aan: de spelling laat de uitspraak niet zien.'
+        : 'Latijnse uitspraak onder het Arabisch. "Automatisch" volgt het leerplan: aan in jaar 1 periode 1 en 2, daarna uit. Bij Darija altijd aan.',
         select([['auto', 'Automatisch'], ['aan', 'Altijd tonen'], ['uit', 'Nooit tonen']], s.translit, (v) => { store.setSetting('translit', v); applyTranslit(); })),
-      setting('Streng op harakat', 'Uit: een antwoord is goed als de letters kloppen. Aan: ook de klinkertekens moeten kloppen.',
+      darija ? null : setting('Streng op harakat', 'Uit: een antwoord is goed als de letters kloppen. Aan: ook de klinkertekens moeten kloppen.',
         select([['false', 'Uit'], ['true', 'Aan']], String(s.strengHarakat), (v) => store.setSetting('strengHarakat', v === 'true'))),
       setting('Nieuwe flashcards per dag', 'Hoeveel nieuwe woorden er per dag in je herhaling komen.',
         h('input.num', { type: 'number', min: 5, max: 60, value: s.nieuwPerDag, style: { width: '90px' }, onchange: (e) => store.setSetting('nieuwPerDag', Math.max(5, Math.min(60, Number(e.target.value) || 20))) })),
-      setting('Arabische stem', speech.supported
-        ? 'Voor de audio wordt de spraak van je browser of besturingssysteem gebruikt. Geen stem? Voeg in Windows een Arabische stem toe via Instellingen > Tijd en taal > Spraak, en herstart de browser. Chrome en Edge hebben vaak ook online stemmen.'
-        : 'Deze browser ondersteunt geen spraaksynthese.', voiceSelect),
+      setting('Flashcards Nl → Ar typen', 'Aan: je typt het Arabisch en de app kijkt het na; soms vul je het woord in een echte zin in. Uit: alleen omdraaien en zelf beoordelen.',
+        select([['true', 'Aan'], ['false', 'Uit']], String(s.kaartTypen !== false), (v) => store.setSetting('kaartTypen', v === 'true'))),
+      setting('Arabische stem', (speech.recordings
+        ? `De app heeft ${speech.recordings} opnames (woorden, luistervragen, voorbeeldzinnen en leesteksten); die worden altijd eerst gebruikt. `
+        : '')
+        + 'Voor tekst zonder opname gebruikt de app de spraak van je browser. Geen stem? In Microsoft Edge zijn Arabische online stemmen standaard aanwezig; in Windows kun je er een toevoegen via Instellingen > Tijd en taal > Spraak (daarna de browser herstarten).', voiceSelect),
       setting('Spreeksnelheid', 'Langzamer helpt bij nieuwe woorden.',
         select([['0.6', 'Langzaam'], ['0.8', 'Rustig'], ['1', 'Normaal']], String(s.spraakSnelheid), (v) => store.setSetting('spraakSnelheid', Number(v)))),
       setting('Weergave', 'Licht, donker of volgens je systeem.',
@@ -39,22 +49,24 @@ export function renderSettings(main) {
 
     h('section.panel.glass.rows', { style: { marginTop: '18px' } },
       h('h2', 'Planning en motivatie'),
-      setting('Startdatum', 'Vanaf deze dag rekent de planning met ± 1,5 eenheid per week. Leeg = je eerste oefendag.',
+      setting('Startdatum', 'Vanaf deze dag rekent de planning met ± ' + String(course.tempo).replace('.', ',') + ' eenheid per week. Leeg = je eerste oefendag.',
         h('input.num', { type: 'date', value: s.startdatum, style: { width: '160px' }, onchange: (e) => store.setSetting('startdatum', e.target.value) })),
       setting('Dagdoel', 'Aantal herhaalde kaarten plus oefenantwoorden per dag. 20 is ongeveer een kwartier.',
         h('input.num', { type: 'number', min: 5, max: 200, step: 5, value: s.dagdoel, style: { width: '90px' }, onchange: (e) => store.setSetting('dagdoel', Math.max(5, Math.min(200, Number(e.target.value) || 20))) })),
+      setting('Rustdagen', 'Op een rustdag breekt overslaan je reeks niet (oefenen mag wel). Daarnaast verdien je na elke 7 dagen op rij een bevriezing (hooguit 2) die één gemiste dag opvangt.',
+        restDays(s.rustdagen || [])),
       reminderSetting()),
 
     offlinePanel(),
 
     h('section.panel.glass', { style: { marginTop: '18px' } },
-      h('h2', 'Voortgang bewaren'),
-      h('p.sub', 'Je voortgang staat alleen in deze browser, en per adres: wat je op http://localhost:8080 deed, staat niet automatisch in de online versie of op je telefoon. Exporteer daar en importeer hier om verder te gaan. Maak ook regelmatig een back-up, zeker voordat je browsergegevens wist.'),
+      h('h2', `Voortgang ${course.naam} bewaren`),
+      h('p.sub', 'Dit geldt voor de cursus die nu open is. Je voortgang staat alleen in deze browser, en per adres: wat je op http://localhost:8080 deed, staat niet automatisch in de online versie of op je telefoon. Exporteer daar en importeer hier om verder te gaan. Maak ook regelmatig een back-up, zeker voordat je browsergegevens wist.'),
       h('div.btn-row',
         h('button.btn', { type: 'button', onclick: exportFile }, 'Exporteer voortgang'),
         h('button.btn.btn--ghost', { type: 'button', onclick: () => fileInput.click() }, 'Importeer voortgang'),
         fileInput,
-        h('button.btn.btn--ghost', { type: 'button', style: { marginLeft: 'auto' }, onclick: resetAll }, 'Alles wissen'))),
+        h('button.btn.btn--ghost', { type: 'button', style: { marginLeft: 'auto' }, onclick: resetAll }, `Voortgang ${course.naam} wissen`))),
 
     h('section.panel.glass', { style: { marginTop: '18px' } },
       h('h2', 'Controlelijst voor een moedertaalspreker'),
@@ -106,10 +118,7 @@ function offlinePanel() {
   const run = async () => {
     btn.disabled = true;
     try {
-      const cur = await content.curriculum();
-      const files = ['content/curriculum.json', 'content/werkwoorden.json', 'content/tags.json', 'content/zoekindex.json',
-        ...cur.order.filter((u) => u.bestand).map((u) => 'content/' + u.bestand),
-        'content/teksten/index.json', ...(await content.texts()).map((t) => 'content/teksten/' + t.bestand)];
+      const files = await content.allFiles();
       const cache = await caches.open('darb-content');
       let done = 0, failed = 0;
       for (const f of files) {
@@ -130,17 +139,71 @@ function offlinePanel() {
     }
     btn.disabled = false;
   };
+  /** Alle opnames in de cache (los van de lessen: het zijn veel meer megabytes). */
+  const runAudio = async () => {
+    audioBtn.disabled = true;
+    try {
+      const ix = await (await fetch('content/audio/index.json', { cache: 'no-cache' })).json();
+      const cache = await caches.open('darb-content');
+      const keys = ix.sleutels || [];
+      let done = 0, failed = 0;
+      const queue = keys.slice();
+      const worker = async () => {
+        for (let k; (k = queue.shift());) {
+          const url = new URL(audioPath(k), location.href).href;
+          try {
+            if (!(await cache.match(url))) {
+              const res = await fetch(url);
+              if (res.ok) await cache.put(url, res); else failed++;
+            }
+          } catch { failed++; }
+          done++;
+          if (done % 50 === 0 || done === keys.length) status.textContent = `${done} van ${keys.length} opnames geladen…`;
+        }
+      };
+      await Promise.all(Array.from({ length: 6 }, worker));
+      status.textContent = failed
+        ? `${keys.length - failed} van ${keys.length} opnames offline beschikbaar; ${failed} mislukt. Probeer het opnieuw met een goede verbinding.`
+        : `Klaar: alle ${keys.length} opnames zijn offline beschikbaar.`;
+      if (!failed) toast('Alle opnames zijn offline beschikbaar');
+    } catch (err) {
+      status.textContent = 'Opnames offline maken lukte niet: ' + err.message;
+    }
+    audioBtn.disabled = false;
+  };
   const btn = h('button.btn', { type: 'button', onclick: run, disabled: !supported }, 'Alle lessen offline beschikbaar maken');
+  const audioBtn = h('button.btn.btn--ghost', { type: 'button', onclick: runAudio, disabled: !supported || !speech.recordings }, 'Ook alle opnames');
+  if (supported) fetch('content/audio/index.json', { cache: 'no-cache' }).then((r) => r.json()).then((ix) => {
+    if (ix.bytes) audioBtn.textContent = `Ook alle opnames (${Math.max(1, Math.round(ix.bytes / 1048576))} MB)`;
+    audioBtn.disabled = !(ix.sleutels || []).length;
+  }).catch(() => {});
   return h('section.panel.glass', { style: { marginTop: '18px' } },
     h('h2', 'Offline en op je telefoon'),
     h('p.sub', supported
-      ? 'Lessen die je hebt geopend werken ook zonder internet. Met deze knop laad je alle 228 eenheden in één keer (ongeveer 4,5 MB). Op je telefoon kun je Darb daarna als app installeren: in Chrome via het menu > "App installeren", in Safari via Delen > "Zet op beginscherm".'
+      ? 'Lessen die je hebt geopend werken ook zonder internet. Met deze knop laad je alle lessen van beide cursussen in één keer (ongeveer 4,5 MB). Op je telefoon kun je Darb daarna als app installeren: in Chrome via het menu > "App installeren", in Safari via Delen > "Zet op beginscherm".'
       : 'Deze browser ondersteunt geen offline gebruik.'),
-    h('div.btn-row', btn), status);
+    h('div.btn-row', btn, audioBtn), status);
 }
 
 function setting(title, desc, control) {
   return h('div.setting', h('div', h('b', title), h('span', desc)), control);
+}
+
+/** Weekdagen als aan/uit-knoppen (maandag eerst). Waarde: getDay()-nummers, 0 = zondag. */
+function restDays(value) {
+  const days = [[1, 'ma'], [2, 'di'], [3, 'wo'], [4, 'do'], [5, 'vr'], [6, 'za'], [0, 'zo']];
+  const names = { 1: 'maandag', 2: 'dinsdag', 3: 'woensdag', 4: 'donderdag', 5: 'vrijdag', 6: 'zaterdag', 0: 'zondag' };
+  let set = new Set(value);
+  return h('div.day-toggles', { role: 'group', 'aria-label': 'Rustdagen' }, days.map(([d, l]) =>
+    h('button.day-toggle', {
+      type: 'button', 'aria-pressed': String(set.has(d)), 'aria-label': names[d],
+      onclick: (e) => {
+        set.has(d) ? set.delete(d) : set.add(d);
+        if (set.size > 3) { set.delete(d); toast('Hooguit 3 rustdagen per week.'); return; }
+        e.currentTarget.setAttribute('aria-pressed', String(set.has(d)));
+        store.setSetting('rustdagen', [...set].sort());
+      },
+    }, l)));
 }
 
 function select(options, value, onChange) {
@@ -149,7 +212,7 @@ function select(options, value, onChange) {
 
 function exportFile() {
   const blob = new Blob([store.exportJson()], { type: 'application/json' });
-  const a = h('a', { href: URL.createObjectURL(blob), download: `arabisch-voortgang-${today()}.json` });
+  const a = h('a', { href: URL.createObjectURL(blob), download: `${course.id}-voortgang-${today()}.json` });
   document.body.appendChild(a);
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
@@ -173,7 +236,7 @@ async function importFile(e) {
 }
 
 function resetAll() {
-  if (confirm('Weet je zeker dat je al je voortgang wilt wissen? Exporteer eerst als je een back-up wilt.')) {
+  if (confirm(`Weet je zeker dat je al je voortgang van ${course.voluit} wilt wissen? Exporteer eerst als je een back-up wilt. De andere cursus blijft staan.`)) {
     store.reset();
     toast('Voortgang gewist');
     location.hash = '#/vandaag';

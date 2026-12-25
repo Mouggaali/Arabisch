@@ -1,0 +1,919 @@
+{
+  "id": "da-j1-p1-l03",
+  "code": "L03",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Waar kom je vandaan?",
+  "thema": "Herkomst, nationaliteit en woonplaats",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen waar ik vandaan kom en waar ik woon.",
+    "een nationaliteit noemen voor een man en een vrouw.",
+    "vragen waar iemand vandaan komt."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l03-w01",
+      "ar": "منين",
+      "tr": "mnīn",
+      "nl": [
+        "waarvandaan"
+      ],
+      "soort": "vraagwoord"
+    },
+    {
+      "id": "da-j1-p1-l03-w02",
+      "ar": "من",
+      "tr": "mən",
+      "nl": [
+        "uit",
+        "van"
+      ],
+      "soort": "voorzetsel"
+    },
+    {
+      "id": "da-j1-p1-l03-w03",
+      "ar": "ف",
+      "tr": "f",
+      "nl": [
+        "in"
+      ],
+      "soort": "voorzetsel",
+      "notitie": "Eén letter, vaak vast aan het volgende woord geschreven: {ar|فالمغرب}.",
+      "alt": [
+        "في"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l03-w04",
+      "ar": "ساكن",
+      "tr": "sākən",
+      "nl": [
+        "woont (over een man)",
+        "wonend"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l03-w05",
+      "ar": "ساكنة",
+      "tr": "sākna",
+      "nl": [
+        "woont (over een vrouw)"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l03-w06",
+      "ar": "مغربي",
+      "tr": "məġribi",
+      "nl": [
+        "Marokkaan",
+        "Marokkaans"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l03-w07",
+      "ar": "مغربية",
+      "tr": "məġribiyya",
+      "nl": [
+        "Marokkaanse"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l03-w08",
+      "ar": "هولندي",
+      "tr": "hulandi",
+      "nl": [
+        "Nederlander",
+        "Nederlands"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l03-w09",
+      "ar": "هولندية",
+      "tr": "hulandiyya",
+      "nl": [
+        "Nederlandse"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l03-w10",
+      "ar": "بلجيكي",
+      "tr": "bəljīki",
+      "nl": [
+        "Belg",
+        "Belgisch"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouwelijk: {ar|بلجيكية} (*bəljīkiyya*)."
+    },
+    {
+      "id": "da-j1-p1-l03-w11",
+      "ar": "المغرب",
+      "tr": "l-məġrib",
+      "nl": [
+        "Marokko"
+      ],
+      "soort": "naam"
+    },
+    {
+      "id": "da-j1-p1-l03-w12",
+      "ar": "هولندا",
+      "tr": "hulanda",
+      "nl": [
+        "Nederland"
+      ],
+      "soort": "naam",
+      "notitie": "Je hoort ook {ar|لاهولاند} (*lā-hulānd*), uit het Frans."
+    },
+    {
+      "id": "da-j1-p1-l03-w13",
+      "ar": "بلجيكا",
+      "tr": "bəljīka",
+      "nl": [
+        "België"
+      ],
+      "soort": "naam"
+    },
+    {
+      "id": "da-j1-p1-l03-w14",
+      "ar": "مدينة",
+      "tr": "mdīna",
+      "nl": [
+        "stad"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|المدينة} is ook de oude binnenstad."
+    },
+    {
+      "id": "da-j1-p1-l03-w15",
+      "ar": "بلاد",
+      "tr": "blād",
+      "nl": [
+        "land",
+        "geboortestreek"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|البلاد} is voor veel mensen: *het dorp of de streek van de familie*.",
+      "alt": [
+        "بلد"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l03-w16",
+      "ar": "كازا",
+      "tr": "kāza",
+      "nl": [
+        "Casablanca"
+      ],
+      "soort": "naam",
+      "notitie": "De gewone, korte naam van {ar|الدار البيضا}."
+    },
+    {
+      "id": "da-j1-p1-l03-w17",
+      "ar": "الرباط",
+      "tr": "r-rbāṭ",
+      "nl": [
+        "Rabat"
+      ],
+      "soort": "naam"
+    },
+    {
+      "id": "da-j1-p1-l03-w18",
+      "ar": "فاس",
+      "tr": "fās",
+      "nl": [
+        "Fes"
+      ],
+      "soort": "naam"
+    },
+    {
+      "id": "da-j1-p1-l03-w19",
+      "ar": "طنجة",
+      "tr": "ṭanja",
+      "nl": [
+        "Tanger"
+      ],
+      "soort": "naam"
+    },
+    {
+      "id": "da-j1-p1-l03-w20",
+      "ar": "ولكن",
+      "tr": "walākin",
+      "nl": [
+        "maar"
+      ],
+      "soort": "voegwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Waar kom je vandaan?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "منين نتا؟",
+              "tr": "mnīn nta?",
+              "nl": "Waar kom je vandaan? (tegen een man)"
+            },
+            {
+              "ar": "أنا من هولندا.",
+              "tr": "āna mən hulanda.",
+              "nl": "Ik kom uit Nederland."
+            },
+            {
+              "ar": "هي من فاس.",
+              "tr": "hiya mən fās.",
+              "nl": "Zij komt uit Fes."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "De vraag is kort: {ar|منين} (*mnīn*, waarvandaan) met de persoon erachter. Het antwoord is: **persoon + {ar|من} + plaats**. Er is geen werkwoord \"komen\" nodig."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|منين} bestaat uit {ar|من} (*van, uit*) en een oud woord voor *waar*. Je hoort het voorzetsel dus al in de vraag en gebruikt het in het antwoord weer: *mnīn? — mən…*"
+        },
+        {
+          "type": "letop",
+          "md": "Tegen een vrouw vraag je {ar|منين نتي؟}. Alleen het voornaamwoord verandert, {ar|منين} blijft gelijk."
+        }
+      ]
+    },
+    {
+      "titel": "Marokkaan of Marokkaanse: de uitgang ‑i en ‑iyya",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أنا مغربي.",
+              "tr": "āna məġribi.",
+              "nl": "Ik ben Marokkaan. (een man spreekt)"
+            },
+            {
+              "ar": "أنا هولندية.",
+              "tr": "āna hulandiyya.",
+              "nl": "Ik ben Nederlandse. (een vrouw spreekt)"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Van een plaats maak je een herkomst met **‑i** voor een man en **‑iyya** voor een vrouw. Een lidwoord of een ‑a aan het eind van de plaatsnaam valt weg:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Plaats",
+            "Man (-i)",
+            "Vrouw (-iyya)"
+          ],
+          "rijen": [
+            [
+              "المغرب|l-məġrib",
+              "مغربي|məġribi",
+              "مغربية|məġribiyya"
+            ],
+            [
+              "هولندا|hulanda",
+              "هولندي|hulandi",
+              "هولندية|hulandiyya"
+            ],
+            [
+              "بلجيكا|bəljīka",
+              "بلجيكي|bəljīki",
+              "بلجيكية|bəljīkiyya"
+            ],
+            [
+              "فاس|fās",
+              "فاسي|fāsi",
+              "فاسية|fāsiyya"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Het is dezelfde regel als bij *ki dāyr / ki dāyra* in les 1: vrouwelijk herken je aan de **‑a** aan het eind. Omdat het woord al op ‑i eindigt, komt er een *yy* tussen, zodat je het goed kunt uitspreken: *məġribi + a → məġribiyya*."
+        },
+        {
+          "type": "letop",
+          "md": "Hier gaat het om wie je **bent**, niet om wie je aanspreekt. Een vrouw zegt over zichzelf altijd {ar|أنا مغربية}, ook tegen een man."
+        }
+      ]
+    },
+    {
+      "titel": "Waar woon je?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أنا ساكن ف هولندا.",
+              "tr": "āna sākən f hulanda.",
+              "nl": "Ik woon in Nederland. (een man spreekt)"
+            },
+            {
+              "ar": "هي ساكنة ف كازا.",
+              "tr": "hiya sākna f kāza.",
+              "nl": "Zij woont in Casablanca."
+            },
+            {
+              "ar": "أنا مغربي، ولكن ساكن ف بلجيكا.",
+              "tr": "āna məġribi, walākin sākən f bəljīka.",
+              "nl": "Ik ben Marokkaan, maar ik woon in België."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|ساكن} betekent letterlijk *wonend*. Het gedraagt zich als een bijvoeglijk naamwoord: *sākən* voor een man, *sākna* voor een vrouw. Daarna komt {ar|ف} (*in*) met de plaats."
+        },
+        {
+          "type": "waarom",
+          "md": "In *sākna* is de ə verdwenen: *sākən + a → sākna*. Een korte ə valt in het Darija weg zodra er een klinker achter komt. Dat gebeurt bij heel veel woorden, dus je hoeft het maar één keer te begrijpen."
+        },
+        {
+          "type": "letop",
+          "md": "Verwar {ar|من} en {ar|ف} niet: *mən* zegt waar je **vandaan** komt, *f* waar je nu **bent** of woont."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: in de trein naar Rabat",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "منين نتي؟",
+              "tr": "mnīn nti?",
+              "nl": "Waar kom je vandaan?"
+            },
+            {
+              "ar": "أنا من الرباط، ولكن ساكنة ف بلجيكا. ونتا؟",
+              "tr": "āna mən r-rbāṭ, walākin sākna f bəljīka. u nta?",
+              "nl": "Ik kom uit Rabat, maar ik woon in België. En jij?"
+            },
+            {
+              "ar": "أنا هولندي. ساكن ف هولندا.",
+              "tr": "āna hulandi. sākən f hulanda.",
+              "nl": "Ik ben Nederlander. Ik woon in Nederland."
+            },
+            {
+              "ar": "متشرفين!",
+              "tr": "mətšərrfīn!",
+              "nl": "Aangenaam!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "In {ar|ساكن ف هولندا} is {ar|أنا} weggelaten. Dat mag als duidelijk is over wie het gaat, net als in een appje: *woon in Nederland*."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "المغرب",
+              "nl": "Marokko",
+              "woord": "da-j1-p1-l03-w11"
+            },
+            {
+              "ar": "هولندا",
+              "nl": "Nederland",
+              "woord": "da-j1-p1-l03-w12"
+            },
+            {
+              "ar": "مدينة",
+              "nl": "stad",
+              "woord": "da-j1-p1-l03-w14"
+            },
+            {
+              "ar": "ولكن",
+              "nl": "maar",
+              "woord": "da-j1-p1-l03-w20"
+            },
+            {
+              "ar": "طنجة",
+              "nl": "Tanger",
+              "woord": "da-j1-p1-l03-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat betekent {ar|منين}?",
+          "opties": [
+            "waarvandaan",
+            "wie",
+            "maar"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|منين} vraagt naar herkomst.",
+          "woord": "da-j1-p1-l03-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Welke stad noemen Marokkanen meestal {ar|كازا}?",
+          "opties": [
+            "Casablanca",
+            "Rabat",
+            "Fes"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|كازا} is de korte naam van Casablanca.",
+          "woord": "da-j1-p1-l03-w16"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "بلجيكا",
+          "vraag": "Welk land hoor je?",
+          "opties": [
+            "België",
+            "Nederland",
+            "Marokko"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|بلجيكا} (*bəljīka*)."
+        }
+      ]
+    },
+    {
+      "titel": "Man of vrouw?",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-herkomst",
+          "instructie": "Geef de vorm voor een vrouw:",
+          "rijen": [
+            {
+              "label": "مغربي",
+              "antwoord": "مغربية",
+              "tr": "məġribiyya"
+            },
+            {
+              "label": "هولندي",
+              "antwoord": "هولندية",
+              "tr": "hulandiyya"
+            },
+            {
+              "label": "بلجيكي",
+              "antwoord": "بلجيكية",
+              "tr": "bəljīkiyya"
+            }
+          ],
+          "uitleg": "*-i* wordt *-iyya*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-herkomst",
+          "vraag": "Salma vertelt over zichzelf. Wat zegt ze?",
+          "opties": [
+            "أنا مغربية",
+            "أنا مغربي",
+            "نتي مغربية"
+          ],
+          "juist": 0,
+          "uitleg": "Ze is een vrouw en praat over zichzelf: {ar|أنا} + *-iyya*.",
+          "woord": "da-j1-p1-l03-w07"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-herkomst",
+          "zin": "كريم ___ ف طنجة.",
+          "nl": "Karim woont in Tanger.",
+          "antwoord": [
+            "ساكن"
+          ],
+          "uitleg": "Karim is een man: *sākən*.",
+          "woordbank": [
+            "ساكن",
+            "ساكنة",
+            "من"
+          ],
+          "woord": "da-j1-p1-l03-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-herkomst",
+          "zin": "هي ___ ف المغرب.",
+          "nl": "Zij woont in Marokko.",
+          "antwoord": [
+            "ساكنة"
+          ],
+          "uitleg": "Bij {ar|هي} hoort de vrouwelijke vorm: *sākna*.",
+          "woordbank": [
+            "ساكنة",
+            "ساكن",
+            "مغربي"
+          ],
+          "woord": "da-j1-p1-l03-w05"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-herkomst",
+          "tekst": "أنا هولندية",
+          "vraag": "Wie spreekt hier?",
+          "opties": [
+            "een Nederlandse vrouw",
+            "een Nederlandse man",
+            "een Belgische vrouw"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *-iyya*, dus een vrouw."
+        }
+      ]
+    },
+    {
+      "titel": "Van of in?",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-herkomst",
+          "zin": "منين نتا؟ أنا ___ فاس.",
+          "nl": "Waar kom je vandaan? Ik kom uit Fes.",
+          "antwoord": [
+            "من"
+          ],
+          "uitleg": "Herkomst: {ar|من}.",
+          "woordbank": [
+            "من",
+            "ف",
+            "منين"
+          ],
+          "woord": "da-j1-p1-l03-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-herkomst",
+          "zin": "أنا ساكن ___ هولندا.",
+          "nl": "Ik woon in Nederland.",
+          "antwoord": [
+            "ف"
+          ],
+          "uitleg": "Waar je woont: {ar|ف}.",
+          "woordbank": [
+            "ف",
+            "من",
+            "ولكن"
+          ],
+          "woord": "da-j1-p1-l03-w03"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-herkomst",
+          "nl": "Ik ben Marokkaan, maar ik woon in België. (man)",
+          "woorden": [
+            "أنا",
+            "مغربي،",
+            "ولكن",
+            "ساكن",
+            "ف",
+            "بلجيكا."
+          ],
+          "uitleg": "{ar|ولكن} verbindt de twee delen."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-herkomst",
+          "nl": "Waar kom je vandaan? (tegen een vrouw)",
+          "woorden": [
+            "منين",
+            "نتي؟"
+          ],
+          "uitleg": "Vraagwoord eerst, dan de persoon."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-herkomst",
+          "bron": "أنا من الرباط.",
+          "antwoorden": [
+            "ik kom uit rabat",
+            "ik ben uit rabat",
+            "ik kom van rabat"
+          ],
+          "uitleg": "{ar|من} is *uit*.",
+          "tr": "āna mən r-rbāṭ.",
+          "woord": "da-j1-p1-l03-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-herkomst",
+          "bron": "هي ساكنة ف كازا.",
+          "antwoorden": [
+            "zij woont in casablanca",
+            "zij woont in casa",
+            "ze woont in casablanca",
+            "ze woont in casa"
+          ],
+          "uitleg": "{ar|ساكنة} is de vrouwelijke vorm.",
+          "tr": "hiya sākna f kāza.",
+          "woord": "da-j1-p1-l03-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-herkomst",
+          "bron": "Waar kom je vandaan? (tegen een man)",
+          "antwoorden": [
+            "منين نتا",
+            "منين أنتا"
+          ],
+          "uitleg": "*mnīn nta?*",
+          "woord": "da-j1-p1-l03-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-herkomst",
+          "bron": "Ik kom uit Nederland.",
+          "antwoorden": [
+            "أنا من هولندا"
+          ],
+          "uitleg": "*āna mən hulanda*.",
+          "woord": "da-j1-p1-l03-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-herkomst",
+          "bron": "Zij is Marokkaanse.",
+          "antwoorden": [
+            "هي مغربية"
+          ],
+          "uitleg": "*hiya məġribiyya*.",
+          "woord": "da-j1-p1-l03-w07"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Vertel hardop waar je vandaan komt, wat je nationaliteit is en waar je woont. Vraag daarna waar de ander vandaan komt.",
+          "model": [
+            {
+              "ar": "أنا هولندي. أنا من هولندا، ساكن ف مدينة كبيرة. ونتا، منين نتا؟",
+              "tr": "āna hulandi. āna mən hulanda, sākən f mdīna kbīra. u nta, mnīn nta?",
+              "nl": "Ik ben Nederlander. Ik kom uit Nederland en woon in een grote stad. En jij, waar kom jij vandaan?"
+            },
+            {
+              "ar": "أنا مغربية، ولكن ساكنة ف هولندا.",
+              "tr": "āna məġribiyya, walākin sākna f hulanda.",
+              "nl": "Ik ben Marokkaanse, maar ik woon in Nederland."
+            }
+          ],
+          "checklist": [
+            "Ik zei mijn herkomst met *mən*.",
+            "Ik koos *-i* of *-iyya*, passend bij mezelf.",
+            "Ik zei waar ik woon met *sākən* of *sākna* en *f*.",
+            "Ik vroeg *mnīn nta?* of *mnīn nti?*"
+          ],
+          "uitleg": "Kies het voorbeeld dat bij je past. {ar|كبيرة} (*kbīra*, groot) leer je in les 7."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "بلاد",
+            "nl": "land",
+            "woord": "da-j1-p1-l03-w15"
+          },
+          {
+            "ar": "فاس",
+            "nl": "Fes",
+            "woord": "da-j1-p1-l03-w18"
+          },
+          {
+            "ar": "هولندي",
+            "nl": "Nederlander",
+            "woord": "da-j1-p1-l03-w08"
+          },
+          {
+            "ar": "بلجيكا",
+            "nl": "België",
+            "woord": "da-j1-p1-l03-w13"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|ولكن}?",
+        "opties": [
+          "maar",
+          "en",
+          "uit"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ولكن} (*walākin*) geeft een tegenstelling.",
+        "woord": "da-j1-p1-l03-w20"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-herkomst",
+        "vraag": "Hoe vraag je een vrouw waar ze vandaan komt?",
+        "opties": [
+          "منين نتي؟",
+          "منين نتا؟",
+          "شكون نتي؟"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|منين} + {ar|نتي}.",
+        "woord": "da-j1-p1-l03-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-herkomst",
+        "vraag": "Wat zegt een Belgische vrouw over zichzelf?",
+        "opties": [
+          "أنا بلجيكية",
+          "أنا بلجيكي",
+          "أنا من بلجيكي"
+        ],
+        "juist": 0,
+        "uitleg": "Vrouwelijk is *-iyya*.",
+        "woord": "da-j1-p1-l03-w10"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-herkomst",
+        "vraag": "Wat past: \"Youssef … f kāza\"?",
+        "opties": [
+          "ساكن",
+          "ساكنة",
+          "منين"
+        ],
+        "juist": 0,
+        "uitleg": "Youssef is een man: *sākən*.",
+        "woord": "da-j1-p1-l03-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-herkomst",
+        "tekst": "أنا من طنجة",
+        "vraag": "Waar komt deze persoon vandaan?",
+        "opties": [
+          "Tanger",
+          "Fes",
+          "Rabat"
+        ],
+        "juist": 0,
+        "uitleg": "Je hoorde {ar|طنجة} (*ṭanja*)."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-herkomst",
+        "tekst": "أنا مغربي",
+        "vraag": "Wie spreekt hier?",
+        "opties": [
+          "een Marokkaanse man",
+          "een Marokkaanse vrouw",
+          "een Nederlandse man"
+        ],
+        "juist": 0,
+        "uitleg": "*-i* zonder *-yya*: een man."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-herkomst",
+        "zin": "أنا ___ هولندا، ولكن ساكن ف المغرب.",
+        "nl": "Ik kom uit Nederland, maar ik woon in Marokko.",
+        "antwoord": [
+          "من"
+        ],
+        "uitleg": "Herkomst: {ar|من}.",
+        "woordbank": [
+          "من",
+          "ف",
+          "ساكن"
+        ],
+        "woord": "da-j1-p1-l03-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-herkomst",
+        "instructie": "Maak de herkomst (man, daarna vrouw):",
+        "rijen": [
+          {
+            "label": "المغرب (man)",
+            "antwoord": "مغربي",
+            "tr": "məġribi"
+          },
+          {
+            "label": "المغرب (vrouw)",
+            "antwoord": "مغربية",
+            "tr": "məġribiyya"
+          },
+          {
+            "label": "هولندا (vrouw)",
+            "antwoord": "هولندية",
+            "tr": "hulandiyya"
+          }
+        ],
+        "uitleg": "Man *-i*, vrouw *-iyya*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-herkomst",
+        "nl": "Zij komt uit Fes, maar ze woont in Nederland.",
+        "woorden": [
+          "هي",
+          "من",
+          "فاس،",
+          "ولكن",
+          "ساكنة",
+          "ف",
+          "هولندا."
+        ],
+        "uitleg": "Eerst *mən*, dan *walākin*, dan *f*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-herkomst",
+        "bron": "منين نتا؟",
+        "antwoorden": [
+          "waar kom je vandaan?",
+          "waar kom jij vandaan?",
+          "waarvandaan kom je?",
+          "waarvandaan kom jij?",
+          "waar ben je vandaan?",
+          "waar ben jij vandaan?"
+        ],
+        "uitleg": "Letterlijk \"waarvandaan jij?\".",
+        "tr": "mnīn nta?",
+        "woord": "da-j1-p1-l03-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-herkomst",
+        "bron": "Ik woon in Marokko. (man)",
+        "antwoorden": [
+          "أنا ساكن ف المغرب",
+          "أنا ساكن في المغرب",
+          "أنا ساكن فالمغرب"
+        ],
+        "uitleg": "*āna sākən f l-məġrib*.",
+        "woord": "da-j1-p1-l03-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-herkomst",
+        "bron": "Hij is Nederlander.",
+        "antwoorden": [
+          "هو هولندي"
+        ],
+        "uitleg": "*huwa hulandi*.",
+        "woord": "da-j1-p1-l03-w08"
+      }
+    ]
+  }
+}

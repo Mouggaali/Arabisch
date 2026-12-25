@@ -4,6 +4,7 @@
 // - Zoeken, diepe links en offline gebruik (service worker).
 // - Leesteksten (runLezen: woord aantikken, vragen goed en fout) en zwakke plekken oefenen (runHerhalen).
 // - Woordfamilies (runWortels: elke wortelpagina toont de juiste woorden; het patroon klopt).
+// - Flashcards en statistieken (runKaarten: planning per richting, typen, zinskaarten, reeks met bevriezing, retentie).
 // Steekproef bij elke push; met DARB_FULL=1 alle 228 eenheden (per jaar een test).
 
 import { test, expect } from '@playwright/test';
@@ -20,6 +21,7 @@ const ROUTES = [
 
 /** Open de app en wacht tot de eerste pagina getekend is. */
 async function openApp(page, hash = '#/vandaag') {
+  await page.addInitScript(() => sessionStorage.setItem('darb.gekozen', '1')); // keuzescherm overslaan: de Fusha-cursus
   await page.goto('/' + hash);
   await expect(page.locator('main#view')).not.toHaveText(/^\s*Laden…\s*$/, { timeout: 20_000 });
 }
@@ -117,6 +119,12 @@ test.describe('inhoud', () => {
     expect(report, report).toMatch(/ronde 10 \+ 5.*afwijkingen: 0$/);
   });
 
+  test('flashcards: planning per richting, typen, zinskaarten, reeks en statistieken', async ({ page }) => {
+    await openApp(page);
+    const report = await selftest(page, 'runKaarten');
+    expect(report, report).toMatch(/zinskaarten\); afwijkingen: 0$/);
+  });
+
   test('woordfamilies: wortelpagina toont de juiste woorden en patronen', async ({ page }) => {
     await openApp(page);
     const report = await selftest(page, 'runWortels', FULL ? undefined : 40);
@@ -150,5 +158,65 @@ test.describe('offline', () => {
     await page.evaluate(() => { location.hash = '#/lezen/j2-p6-t2'; });
     await expect(page.locator('.reader .tok').first()).toBeVisible();
     await context.setOffline(false);
+  });
+});
+
+test.describe('twee cursussen', () => {
+  /** Open de app zoals een gebruiker dat doet: zonder eerdere keuze in dit tabblad. */
+  const cold = async (page, hash = '') => {
+    await page.goto('/' + hash);
+    await expect(page.locator('.choose-card')).toHaveCount(2, { timeout: 20_000 });
+  };
+
+  test('de app opent met het keuzescherm en onthoudt elke cursus apart', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await cold(page, '#/vandaag');
+    await expect(page.locator('.rail')).toBeHidden();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'horizontaal scrollen').toBe(true);
+
+    await page.locator('.choose-card[data-cursus="darija"]').click();
+    await expect(page.locator('.brand')).toContainText('Darija');
+    await expect(page.locator('main#view')).toContainText('L01 Begroeten en afscheid');
+    await expect(page.locator('.bar .tools a[href="#/instellingen"]')).toBeInViewport({ ratio: 1 });
+    await page.evaluate(() => { location.hash = '#/les/da-j1-p1-l01/woorden'; });
+    await expect(page.locator('.word-row')).toHaveCount(18);
+
+    await page.locator('.brand').click();
+    await expect(page.locator('.choose-card[data-cursus="darija"]')).toContainText('Ga verder');
+    await expect(page.locator('.choose-card[data-cursus="fusha"]')).toContainText('Begin');
+    await page.locator('.choose-card[data-cursus="fusha"]').click();
+    await expect(page.locator('.brand')).toContainText('Fusha');
+    const srs = await page.evaluate(() => ['arabisch.v1', 'arabisch.darija.v1'].map((k) => Object.keys(JSON.parse(localStorage.getItem(k) || '{}').srs || {}).length));
+    expect(srs).toEqual([0, 18]);
+
+    // Een link naar een les van de andere cursus wisselt vanzelf.
+    await page.evaluate(() => { location.hash = '#/les/da-j1-p1-l01/grammatica'; });
+    await expect(page.locator('.brand')).toContainText('Darija');
+    await expect(page.locator('main#view')).toContainText('Een groet en zijn vaste antwoord');
+  });
+
+  test('Darija: alle pagina\'s, les, fouten en trainer', async ({ page }) => {
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+    await page.setViewportSize({ width: 375, height: 812 });
+    await cold(page);
+    await page.locator('.choose-card[data-cursus="darija"]').click();
+    await expect(page.locator('.brand')).toContainText('Darija');
+    const L = '#/les/da-j1-p1-l01/';
+    for (const route of ['#/vandaag', '#/lessen', L + 'woorden', L + 'grammatica', L + 'oefeningen', L + 'toets', L.replace('l01', 'l12') + 'grammatica', '#/les/da-j2-p8-l96/grammatica', '#/kaarten', '#/trainer', '#/trainer/msha', '#/voortgang', '#/instellingen', '#/controle', '#/zoeken', '#/zoeken/goed', '#/herhalen', '#/lezen', '#/wortel/كتب']) {
+      await page.evaluate((h) => { location.hash = h; }, route);
+      await page.waitForTimeout(400);
+      await expect(page.locator('main#view'), route).not.toHaveText(/^\s*Laden…\s*$/);
+      await expect(page.locator('main#view'), route).not.toContainText('Er ging iets mis');
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${route}: horizontaal scrollen`).toBe(true);
+    }
+    const goed = await selftest(page, 'run', ['da-j1-p1-l12']);
+    expect(goed, goed).toMatch(/^da-j1-p1-l12 toets: .*100%.*$/);
+    const fout = await selftest(page, 'runFout', ['da-j1-p1-l12']);
+    expect(fout, fout).toMatch(/afwijkingen: 0$/);
+    const trainer = await selftest(page, 'runTrainer');
+    expect(trainer, trainer).toMatch(/afwijkingen: 0$/);
+    expect(errors).toEqual([]);
   });
 });

@@ -1,0 +1,1012 @@
+{
+  "id": "da-j1-p4-l44",
+  "code": "L44",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Het weer en de seizoenen",
+  "thema": "Over het weer praten",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen wat voor weer het is, was en wordt.",
+    "de seizoenen noemen en vergelijken.",
+    "voorzichtig mijn mening geven met *kaybān liya*."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p4-l44-w01",
+      "ar": "الجو",
+      "tr": "j-jəww",
+      "nl": [
+        "het weer"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w02",
+      "ar": "الصهد",
+      "tr": "ṣ-ṣəhd",
+      "nl": [
+        "de hitte"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w03",
+      "ar": "البرد",
+      "tr": "l-bərd",
+      "nl": [
+        "de kou"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w04",
+      "ar": "كاتصب الشتا",
+      "tr": "katṣəbb š-šta",
+      "nl": [
+        "het regent"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *de regen giet*.",
+      "alt": [
+        "الشتا كاتصب",
+        "كاطيح الشتا"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l44-w05",
+      "ar": "الشمس طالعة",
+      "tr": "š-šəms ṭālʿa",
+      "nl": [
+        "de zon schijnt"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *de zon is opgekomen*."
+    },
+    {
+      "id": "da-j1-p4-l44-w06",
+      "ar": "ريح",
+      "tr": "rīḥ",
+      "nl": [
+        "wind"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w07",
+      "ar": "تلج",
+      "tr": "təlj",
+      "nl": [
+        "sneeuw, ijs"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w08",
+      "ar": "سحاب",
+      "tr": "sḥāb",
+      "nl": [
+        "wolken"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w09",
+      "ar": "ضبابة",
+      "tr": "ḍbāba",
+      "nl": [
+        "mist"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w10",
+      "ar": "رعد",
+      "tr": "rʿəd",
+      "nl": [
+        "donder, onweer"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w11",
+      "ar": "برق",
+      "tr": "bərq",
+      "nl": [
+        "bliksem"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w12",
+      "ar": "رطوبة",
+      "tr": "rṭūba",
+      "nl": [
+        "vocht, luchtvochtigheid"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w13",
+      "ar": "درجة",
+      "tr": "dərja",
+      "nl": [
+        "graad"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Meervoud: {ar|درجات} (*dərjāt*)."
+    },
+    {
+      "id": "da-j1-p4-l44-w14",
+      "ar": "فصل",
+      "tr": "fəṣl",
+      "nl": [
+        "seizoen"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Meervoud: {ar|فصول} (*fṣūl*)."
+    },
+    {
+      "id": "da-j1-p4-l44-w15",
+      "ar": "الشتوة",
+      "tr": "š-šətwa",
+      "nl": [
+        "de winter"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w16",
+      "ar": "الربيع",
+      "tr": "r-rbīʿ",
+      "nl": [
+        "de lente"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w17",
+      "ar": "الخريف",
+      "tr": "l-xrīf",
+      "nl": [
+        "de herfst"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l44-w18",
+      "ar": "مضل",
+      "tr": "mḍəll",
+      "nl": [
+        "paraplu, parasol"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "باراسول"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l44-w19",
+      "ar": "گمرة",
+      "tr": "gəmra",
+      "nl": [
+        "maan"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "قمرة"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l44-w20",
+      "ar": "نجوم",
+      "tr": "njūm",
+      "nl": [
+        "sterren"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)",
+      "notitie": "Eén: {ar|نجمة} (*nəjma*)."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Het weer zonder 'het'",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كاين الصهد اليوم.",
+              "tr": "kāyn ṣ-ṣəhd l-yūm.",
+              "nl": "Het is heet vandaag."
+            },
+            {
+              "ar": "كاتصب الشتا.",
+              "tr": "katṣəbb š-šta.",
+              "nl": "Het regent."
+            },
+            {
+              "ar": "الجو زوين.",
+              "tr": "j-jəww zwīn.",
+              "nl": "Het is mooi weer."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "In het Nederlands doet *het* bij het weer niets: *het regent*. Wie regent er dan? Het Darija heeft zo'n leeg woordje niet. Je kiest uit drie manieren:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Manier",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "er is …",
+              "كاين الصهد|kāyn ṣ-ṣəhd",
+              "het is heet"
+            ],
+            [
+              "er is …",
+              "كاين الريح|kāyn r-rīḥ",
+              "het waait"
+            ],
+            [
+              "iets doet iets",
+              "كاتصب الشتا|katṣəbb š-šta",
+              "het regent"
+            ],
+            [
+              "iets doet iets",
+              "كايطيح التلج|kayṭīḥ t-təlj",
+              "het sneeuwt"
+            ],
+            [
+              "het weer is …",
+              "الجو بارد|j-jəww bārəd",
+              "het is koud"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Elke zin heeft een echt onderwerp: de hitte **is er**, de regen **giet**, de sneeuw **valt**, het weer **is** koud. Zoek dus steeds het ding dat er is of iets doet."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|شتا} is vrouwelijk (*kat-ṣəbb*), {ar|تلج} mannelijk (*kay-ṭīḥ*)."
+        }
+      ]
+    },
+    {
+      "titel": "Koud: het weer, het water of ik?",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "الجو بارد|j-jəww bārəd",
+              "het is koud (weer)"
+            ],
+            [
+              "كاين البرد|kāyn l-bərd",
+              "het is koud (buiten)"
+            ],
+            [
+              "الما بارد|l-ma bārəd",
+              "het water is koud"
+            ],
+            [
+              "فيا البرد|fiyya l-bərd",
+              "ik heb het koud"
+            ]
+          ],
+          "arKolommen": [
+            0
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "*Bārəd* beschrijft een ding, *l-bərd* is de kou zelf. Die kou kan **er zijn** (*kāyn*) of **in jou zitten** (*fiyya*), net als honger en dorst uit les 12."
+        },
+        {
+          "type": "letop",
+          "md": "Over jezelf zeg je nooit {ar|أنا بارد}: dat betekent dat je een koele, saaie persoon bent."
+        }
+      ]
+    },
+    {
+      "titel": "Was, wordt en warmer dan",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "البارح كان الصهد.",
+              "tr": "l-bārəḥ kān ṣ-ṣəhd.",
+              "nl": "Gisteren was het heet."
+            },
+            {
+              "ar": "غدا غادي تصب الشتا.",
+              "tr": "ġədda ġādi tṣəbb š-šta.",
+              "nl": "Morgen gaat het regenen."
+            },
+            {
+              "ar": "اليوم سخن من البارح.",
+              "tr": "l-yūm sxən mən l-bārəḥ.",
+              "nl": "Vandaag is het warmer dan gisteren."
+            },
+            {
+              "ar": "كايبان ليا غادي يطيح التلج.",
+              "tr": "kaybān liya ġādi yṭīḥ t-təlj.",
+              "nl": "Het lijkt me dat het gaat sneeuwen."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Alle tijden werken gewoon door: *kāyn* wordt **kān** in het verleden, *katṣəbb* wordt **ṣəbbat** (*het heeft geregend*: {ar|صبات الشتا}) en **ġādi tṣəbb** in de toekomst."
+        },
+        {
+          "type": "waarom",
+          "md": "Ook {ar|كايبان ليا} (*het lijkt me*) en {ar|خاص} (*het moet, het is nodig*) zijn zinnen zonder persoon. Letterlijk: *het verschijnt aan mij*. Zo geef je voorzichtig je mening."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: bellen met Marokko",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كيفاش الجو عندكم؟",
+              "tr": "kīfāš j-jəww ʿəndkum?",
+              "nl": "Wat voor weer is het bij jullie?"
+            },
+            {
+              "ar": "خايب! كاتصب الشتا وكاين الريح. وعندكم؟",
+              "tr": "xāyb! katṣəbb š-šta u kāyn r-rīḥ. u ʿəndkum?",
+              "nl": "Slecht! Het regent en het waait. En bij jullie?"
+            },
+            {
+              "ar": "الشمس طالعة، تلاتين درجة!",
+              "tr": "š-šəms ṭālʿa, tlātīn dərja!",
+              "nl": "De zon schijnt, dertig graden!"
+            },
+            {
+              "ar": "يا سلام! أنا فيا البرد دابا.",
+              "tr": "ya salām! āna fiyya l-bərd dāba.",
+              "nl": "Heerlijk! Ik heb het nu koud."
+            },
+            {
+              "ar": "أجيو عندنا ف الربيع، الجو كايكون زوين بزاف.",
+              "tr": "ājiw ʿəndna f r-rbīʿ, j-jəww kaykūn zwīn bəzzāf.",
+              "nl": "Kom in de lente naar ons toe, dan is het weer heel mooi."
+            },
+            {
+              "ar": "إن شاء الله! ما تنساوش الكسكسو!",
+              "tr": "n šāʾ ḷḷāh! ma tənsāwš l-ksəksu!",
+              "nl": "Hopelijk! Vergeet de couscous niet!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|كايكون} (*kaykūn*) is *is meestal*. Gebruik het voor hoe iets elk jaar of vaak is; voor nu laat je *zijn* weg."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-weer",
+          "paren": [
+            {
+              "ar": "ريح",
+              "nl": "wind",
+              "woord": "da-j1-p4-l44-w06"
+            },
+            {
+              "ar": "تلج",
+              "nl": "sneeuw",
+              "woord": "da-j1-p4-l44-w07"
+            },
+            {
+              "ar": "سحاب",
+              "nl": "wolken",
+              "woord": "da-j1-p4-l44-w08"
+            },
+            {
+              "ar": "ضبابة",
+              "nl": "mist",
+              "woord": "da-j1-p4-l44-w09"
+            },
+            {
+              "ar": "برق",
+              "nl": "bliksem",
+              "woord": "da-j1-p4-l44-w11"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-weer",
+          "paren": [
+            {
+              "ar": "الشتوة",
+              "nl": "de winter",
+              "woord": "da-j1-p4-l44-w15"
+            },
+            {
+              "ar": "الربيع",
+              "nl": "de lente",
+              "woord": "da-j1-p4-l44-w16"
+            },
+            {
+              "ar": "الخريف",
+              "nl": "de herfst",
+              "woord": "da-j1-p4-l44-w17"
+            },
+            {
+              "ar": "صيف",
+              "nl": "zomer",
+              "woord": "da-j1-p3-l29-w18"
+            },
+            {
+              "ar": "فصل",
+              "nl": "seizoen",
+              "woord": "da-j1-p4-l44-w14"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-weer",
+          "tekst": "كاتصب الشتا",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Het regent.",
+            "Het sneeuwt.",
+            "Het waait."
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *katṣəbb š-šta*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-weer",
+          "vraag": "Wat neem je mee als het regent?",
+          "opties": [
+            "مضل",
+            "نجوم",
+            "گمرة"
+          ],
+          "juist": 0,
+          "uitleg": "Een paraplu.",
+          "woord": "da-j1-p4-l44-w18"
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen zonder persoon",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-weer",
+          "zin": "___ الريح برا.",
+          "nl": "Het waait buiten.",
+          "antwoord": [
+            "كاين"
+          ],
+          "uitleg": "*Er is wind*; {ar|ريح} neemt hier {ar|كاين}.",
+          "woordbank": [
+            "كاين",
+            "كاينة",
+            "هو"
+          ],
+          "woord": "da-j1-p4-l44-w06"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-weer",
+          "zin": "ف هولندا ___ التلج ف الشتوة.",
+          "nl": "In Nederland sneeuwt het in de winter.",
+          "antwoord": [
+            "كايطيح"
+          ],
+          "uitleg": "Sneeuw *valt*.",
+          "woordbank": [
+            "كايطيح",
+            "كايصب",
+            "كايهضر"
+          ],
+          "woord": "da-j1-p4-l44-w07"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-weer",
+          "zin": "ف الصيف كاين ___ ف مراكش.",
+          "nl": "In de zomer is het heet in Marrakesh.",
+          "antwoord": [
+            "الصهد"
+          ],
+          "uitleg": "{ar|الصهد}: hitte.",
+          "woordbank": [
+            "الصهد",
+            "التلج",
+            "الضبابة"
+          ],
+          "woord": "da-j1-p4-l44-w02"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-weer",
+          "vraag": "Hoe zeg je \"Ik heb het koud\"?",
+          "opties": [
+            "فيا البرد",
+            "أنا بارد",
+            "الجو بارد"
+          ],
+          "juist": 0,
+          "uitleg": "De kou zit *in mij*.",
+          "woord": "da-j1-p4-l44-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-weer",
+          "vraag": "Wat betekent {ar|كايبان ليا}?",
+          "opties": [
+            "het lijkt me",
+            "het bevalt me",
+            "het doet me pijn"
+          ],
+          "juist": 0,
+          "uitleg": "*Het verschijnt aan mij.*"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-weer",
+          "tekst": "الجو بارد ولكن الشمس طالعة",
+          "vraag": "Wat voor weer is het?",
+          "opties": [
+            "koud en zonnig",
+            "warm en zonnig",
+            "koud en bewolkt"
+          ],
+          "juist": 0,
+          "uitleg": "*bārəd … š-šəms ṭālʿa*."
+        }
+      ]
+    },
+    {
+      "titel": "Gisteren, morgen, warmer",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-weer",
+          "zin": "البارح ___ الضبابة ف الطريق.",
+          "nl": "Gisteren was er mist op de weg.",
+          "antwoord": [
+            "كانت"
+          ],
+          "uitleg": "{ar|ضبابة} is vrouwelijk.",
+          "woordbank": [
+            "كانت",
+            "كاينة",
+            "غادي"
+          ],
+          "woord": "da-j1-p4-l44-w09"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-weer",
+          "zin": "خود المضل، ___ تصب الشتا.",
+          "nl": "Neem de paraplu, het gaat regenen.",
+          "antwoord": [
+            "غادي"
+          ],
+          "uitleg": "Toekomst: {ar|غادي}.",
+          "woordbank": [
+            "غادي",
+            "كانت",
+            "باش"
+          ],
+          "woord": "da-j1-p4-l44-w18"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-weer",
+          "nl": "In de herfst is Nederland kouder dan Marokko.",
+          "woorden": [
+            "ف",
+            "الخريف",
+            "هولندا",
+            "برد",
+            "من",
+            "المغرب."
+          ],
+          "uitleg": "*Kouder dan*: {ar|برد من} (*brəd mən*).",
+          "ook": [
+            [
+              "هولندا",
+              "برد",
+              "من",
+              "المغرب",
+              "ف",
+              "الخريف."
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-weer",
+          "nl": "Gisteren heeft het de hele dag geregend.",
+          "woorden": [
+            "البارح",
+            "صبات",
+            "الشتا",
+            "النهار",
+            "كامل."
+          ],
+          "uitleg": "*ṣəbbat*: zij goot.",
+          "ook": [
+            [
+              "صبات",
+              "الشتا",
+              "البارح",
+              "النهار",
+              "كامل."
+            ],
+            [
+              "البارح",
+              "النهار",
+              "كامل",
+              "صبات",
+              "الشتا."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-weer",
+          "bron": "ف الليل كانو النجوم والگمرة زوينين.",
+          "antwoorden": [
+            "'s nachts waren de sterren en de maan mooi",
+            "in de nacht waren de sterren en de maan mooi",
+            "s nachts waren de sterren en de maan mooi"
+          ],
+          "uitleg": "{ar|النجوم}: de sterren.",
+          "tr": "f l-līl kānu n-njūm u l-gəmra zwīnīn.",
+          "woord": "da-j1-p4-l44-w20"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-weer",
+          "bron": "شمن فصل كايعجبك؟",
+          "antwoorden": [
+            "welk seizoen vind je leuk?",
+            "welk seizoen vind jij leuk?",
+            "welk seizoen bevalt je?",
+            "welk seizoen vind je mooi?",
+            "welk seizoen vind je het leukst?",
+            "welk seizoen vind je fijn?",
+            "van welk seizoen houd je?",
+            "van welk seizoen houd jij?",
+            "van welk seizoen hou je?",
+            "van welk seizoen hou jij?"
+          ],
+          "uitleg": "{ar|شمن}: welk.",
+          "tr": "šmən fəṣl kayʿəjbək?",
+          "woord": "da-j1-p4-l44-w14"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-weer",
+          "bron": "Het regent.",
+          "antwoorden": [
+            "كاتصب الشتا",
+            "الشتا كاتصب",
+            "كاطيح الشتا",
+            "كاتطيح الشتا"
+          ],
+          "uitleg": "*katṣəbb š-šta*.",
+          "woord": "da-j1-p4-l44-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-weer",
+          "bron": "Het is mooi weer.",
+          "antwoorden": [
+            "الجو زوين",
+            "الجو مزيان"
+          ],
+          "uitleg": "*j-jəww zwīn*.",
+          "woord": "da-j1-p4-l44-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-weer",
+          "bron": "Gisteren was het heet.",
+          "antwoorden": [
+            "البارح كان الصهد",
+            "البارح كان سخون",
+            "البارح كان فيه الصهد",
+            "البارح كان فيه سخون",
+            "كان الصهد البارح",
+            "البارح كان الجو سخون",
+            "الجو كان سخون البارح"
+          ],
+          "uitleg": "*l-bārəḥ kān ṣ-ṣəhd*.",
+          "woord": "da-j1-p4-l44-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-weer",
+          "opdracht": "Doe hardop het weerbericht voor gisteren, vandaag en morgen, in Nederland en in Marokko. Vertel daarna welk seizoen je het leukst vindt en waarom.",
+          "model": [
+            {
+              "ar": "البارح كان الجو خايب، اليوم الشمس طالعة وغدا غادي يكون الريح.",
+              "tr": "l-bārəḥ kān j-jəww xāyb, l-yūm š-šəms ṭālʿa u ġədda ġādi ykūn r-rīḥ.",
+              "nl": "Gisteren was het slecht weer, vandaag schijnt de zon en morgen gaat het waaien."
+            },
+            {
+              "ar": "كايعجبني الربيع، حيت ماشي بارد وماشي سخون.",
+              "tr": "kayʿjəbni r-rbīʿ, ḥīt māši bārəd u māši sxūn.",
+              "nl": "Ik houd van de lente, omdat het niet koud en niet heet is."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *kāyn, kān* en *ġādi ykūn*.",
+            "Ik zei dat het regent, waait of sneeuwt.",
+            "Ik noemde een temperatuur in graden.",
+            "Ik vergeleek twee dagen of landen."
+          ],
+          "uitleg": "Vraag bij elk telefoongesprek met Marokko eerst naar het weer. Het is de makkelijkste opening die er is."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-weer",
+        "paren": [
+          {
+            "ar": "رعد",
+            "nl": "donder",
+            "woord": "da-j1-p4-l44-w10"
+          },
+          {
+            "ar": "رطوبة",
+            "nl": "vocht",
+            "woord": "da-j1-p4-l44-w12"
+          },
+          {
+            "ar": "درجة",
+            "nl": "graad",
+            "woord": "da-j1-p4-l44-w13"
+          },
+          {
+            "ar": "گمرة",
+            "nl": "maan",
+            "woord": "da-j1-p4-l44-w19"
+          },
+          {
+            "ar": "مضل",
+            "nl": "paraplu",
+            "woord": "da-j1-p4-l44-w18"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weer",
+        "vraag": "In welk seizoen valt {ar|يناير} in Marokko?",
+        "opties": [
+          "الشتوة",
+          "الصيف",
+          "الربيع"
+        ],
+        "juist": 0,
+        "uitleg": "Januari is winter.",
+        "woord": "da-j1-p4-l44-w15"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weer",
+        "vraag": "Hoe zeg je \"Het waait\"?",
+        "opties": [
+          "كاين الريح",
+          "كايريح",
+          "هو الريح"
+        ],
+        "juist": 0,
+        "uitleg": "*Er is wind.*",
+        "woord": "da-j1-p4-l44-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weer",
+        "vraag": "Wat betekent {ar|الما بارد}?",
+        "opties": [
+          "Het water is koud.",
+          "Ik heb het koud.",
+          "Het is koud weer."
+        ],
+        "juist": 0,
+        "uitleg": "*Bārəd* beschrijft een ding.",
+        "woord": "da-j1-p1-l07-w15"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weer",
+        "vraag": "Hoe zeg je \"Vandaag is het warmer dan gisteren\"?",
+        "opties": [
+          "اليوم سخن من البارح",
+          "اليوم سخون من البارح",
+          "البارح سخن من اليوم"
+        ],
+        "juist": 0,
+        "uitleg": "Vergelijken: korte vorm + {ar|من}.",
+        "woord": "da-j1-p1-l07-w14"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-weer",
+        "tekst": "غدا غادي يطيح التلج",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Morgen gaat het sneeuwen.",
+          "Morgen gaat het regenen.",
+          "Gisteren sneeuwde het."
+        ],
+        "juist": 0,
+        "uitleg": "*t-təlj*: de sneeuw."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-weer",
+        "tekst": "كاين البرق والرعد، سد السرجم",
+        "vraag": "Wat voor weer is het?",
+        "opties": [
+          "onweer",
+          "mist",
+          "hitte"
+        ],
+        "juist": 0,
+        "uitleg": "*l-bərq u r-rʿəd*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-weer",
+        "zin": "البارح ___ الصهد بزاف.",
+        "nl": "Gisteren was het heel heet.",
+        "antwoord": [
+          "كان"
+        ],
+        "uitleg": "Verleden van *kāyn*: {ar|كان}.",
+        "woordbank": [
+          "كان",
+          "كاين",
+          "غادي"
+        ],
+        "woord": "da-j1-p4-l44-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-weer",
+        "zin": "ما ___ الشمس اليوم.",
+        "nl": "Er is vandaag geen zon.",
+        "antwoord": [
+          "كايناش"
+        ],
+        "uitleg": "{ar|شمس} is vrouwelijk: *ma kāynāš*.",
+        "woordbank": [
+          "كايناش",
+          "كانتش",
+          "عندهاش"
+        ],
+        "woord": "da-j1-p1-l06-w17"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-weer",
+        "nl": "Morgen gaat het regenen, neem de paraplu mee.",
+        "woorden": [
+          "غدا",
+          "غادي",
+          "تصب",
+          "الشتا،",
+          "جيب",
+          "معاك",
+          "المضل."
+        ],
+        "uitleg": "Toekomst en opdracht."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-weer",
+        "bron": "ملي كاتصب الشتا كانبقى ف الدار.",
+        "antwoorden": [
+          "als het regent, blijf ik thuis",
+          "als het regent, blijf ik in huis",
+          "als het regent blijf ik thuis",
+          "als het regent blijf ik in huis",
+          "wanneer het regent, blijf ik thuis",
+          "wanneer het regent, blijf ik in huis",
+          "wanneer het regent blijf ik thuis",
+          "wanneer het regent blijf ik in huis",
+          "ik blijf thuis als het regent",
+          "ik blijf thuis wanneer het regent"
+        ],
+        "uitleg": "{ar|ملي}: als, wanneer.",
+        "tr": "məlli katṣəbb š-šta kanbqa f d-dār.",
+        "woord": "da-j1-p4-l44-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-weer",
+        "bron": "Het is koud vandaag.",
+        "antwoorden": [
+          "الجو بارد اليوم",
+          "كاين البرد اليوم",
+          "اليوم الجو بارد",
+          "اليوم كاين البرد",
+          "اليوم بارد"
+        ],
+        "uitleg": "*kāyn l-bərd l-yūm*.",
+        "woord": "da-j1-p4-l44-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-weer",
+        "bron": "De zon schijnt.",
+        "antwoorden": [
+          "الشمس طالعة",
+          "الشمس كاينة"
+        ],
+        "uitleg": "*š-šəms ṭālʿa*.",
+        "woord": "da-j1-p4-l44-w05"
+      }
+    ]
+  }
+}

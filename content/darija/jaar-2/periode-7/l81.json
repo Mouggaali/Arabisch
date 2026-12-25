@@ -1,0 +1,1023 @@
+{
+  "id": "da-j2-p7-l81",
+  "code": "L81",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Migratie en familie",
+  "thema": "Leven tussen twee landen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "vertellen hoelang iets al duurt.",
+    "*al* en *geleden* uit elkaar houden.",
+    "over migratie en familie praten."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p7-l81-w01",
+      "ar": "هجرة",
+      "tr": "hijra",
+      "nl": [
+        "migratie, emigratie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w02",
+      "ar": "هاجر",
+      "tr": "hājər",
+      "nl": [
+        "hij emigreerde"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w03",
+      "ar": "مهاجر",
+      "tr": "muhājir",
+      "nl": [
+        "migrant"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w04",
+      "ar": "الخارج",
+      "tr": "l-xārij",
+      "nl": [
+        "het buitenland"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w05",
+      "ar": "لبلاد",
+      "tr": "l-blād",
+      "nl": [
+        "het land van herkomst, 'thuis'"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Zo noemen Marokkanen in Europa Marokko.",
+      "alt": [
+        "البلاد"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l81-w06",
+      "ar": "ولاد لبلاد",
+      "tr": "wlād l-blād",
+      "nl": [
+        "landgenoten"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "ولاد البلاد"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l81-w07",
+      "ar": "الجالية",
+      "tr": "l-jālya",
+      "nl": [
+        "de gemeenschap in het buitenland"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w08",
+      "ar": "الزمگرة",
+      "tr": "z-zmāgra",
+      "nl": [
+        "Marokkanen uit het buitenland"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)",
+      "notitie": "Van het Franse *immigrés*. Kan spottend klinken.",
+      "alt": [
+        "الزماگرية"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l81-w09",
+      "ar": "والف",
+      "tr": "wālf",
+      "nl": [
+        "gewend"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|والفة} (*wālfa*)."
+    },
+    {
+      "id": "da-j2-p7-l81-w10",
+      "ar": "كانولف",
+      "tr": "kanwəlləf",
+      "nl": [
+        "ik wen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w11",
+      "ar": "الجنسية المزدوجة",
+      "tr": "l-jinsiyya l-muzdawija",
+      "nl": [
+        "de dubbele nationaliteit"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l81-w12",
+      "ar": "الإقامة",
+      "tr": "l-ʾiqāma",
+      "nl": [
+        "de verblijfsvergunning"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w13",
+      "ar": "الستينات",
+      "tr": "s-səttīnāt",
+      "nl": [
+        "de jaren zestig"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l81-w14",
+      "ar": "الجيل الأول",
+      "tr": "l-jīl l-ʾuwwəl",
+      "nl": [
+        "de eerste generatie"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l81-w15",
+      "ar": "الجيل الثاني",
+      "tr": "l-jīl t-tāni",
+      "nl": [
+        "de tweede generatie"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "الجيل التاني"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l81-w16",
+      "ar": "حفاد",
+      "tr": "ḥfād",
+      "nl": [
+        "kleinkinderen"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l81-w17",
+      "ar": "جدور",
+      "tr": "judūr",
+      "nl": [
+        "wortels, afkomst"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)",
+      "alt": [
+        "جذور"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l81-w18",
+      "ar": "لغة الأم",
+      "tr": "luġat l-ʾumm",
+      "nl": [
+        "moedertaal"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l81-w19",
+      "ar": "عنصرية",
+      "tr": "ʿunṣuriyya",
+      "nl": [
+        "racisme"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w20",
+      "ar": "اندماج",
+      "tr": "indimāj",
+      "nl": [
+        "integratie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w21",
+      "ar": "كانتقاعد",
+      "tr": "kantqāʿəd",
+      "nl": [
+        "ik ga met pensioen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w22",
+      "ar": "رجعة",
+      "tr": "rəjʿa",
+      "nl": [
+        "terugkeer"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l81-w23",
+      "ar": "وليداتي",
+      "tr": "wlīdāti",
+      "nl": [
+        "mijn (lieve) kinderen"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l81-w24",
+      "ar": "بين جوج بلدان",
+      "tr": "bīn jūj buldān",
+      "nl": [
+        "tussen twee landen"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Al zo lang: hādi … u āna …",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هادي عشرين عام وأنا ساكن ف هولندا.",
+              "tr": "hādi ʿəšrīn ʿām u āna sākən f hulanda.",
+              "nl": "Ik woon al twintig jaar in Nederland."
+            },
+            {
+              "ar": "هادي ساعة وحنا كانتسناوك!",
+              "tr": "hādi sāʿa u ḥna kantsənnāwk!",
+              "nl": "We wachten al een uur op je!"
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Bouwsteen",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "hoelang",
+              "هادي عامين|hādi ʿāmayn",
+              "het is twee jaar"
+            ],
+            [
+              "en wie",
+              "وهي|u hiya",
+              "en zij"
+            ],
+            [
+              "wat nog loopt",
+              "كاتقرا|katqra",
+              "studeert"
+            ],
+            [
+              "samen",
+              "هادي عامين وهي كاتقرا|hādi ʿāmayn u hiya katqra",
+              "ze studeert al twee jaar"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Letterlijk: *dit is twintig jaar **en ik** woon*. Je zet eerst de klok neer en dan het plaatje dat al die tijd doorloopt. Omdat het nog steeds zo is, gebruik je het **heden** of een deelwoord, nooit de verleden tijd."
+        }
+      ]
+    },
+    {
+      "titel": "Geleden of al? Let op de tijd",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Darija",
+            "Nederlands",
+            "Tijd"
+          ],
+          "rijen": [
+            [
+              "هادي عام باش مشيت|hādi ʿām bāš mšīt",
+              "ik ging een jaar geleden",
+              "verleden: één keer"
+            ],
+            [
+              "هادي عام وأنا كانمشي|hādi ʿām u āna kanmši",
+              "ik ga al een jaar",
+              "heden: loopt door"
+            ],
+            [
+              "هادي عام ما مشيت|hādi ʿām ma mšīt",
+              "ik ben al een jaar niet geweest",
+              "ma + verleden"
+            ]
+          ],
+          "arKolommen": [
+            0
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|هادي عام} is steeds hetzelfde; het werkwoord erachter beslist. Verleden tijd: het is **klaar**, dus *geleden*. Heden: het **loopt**, dus *al*. Je hoort het verschil pas aan het eind, dus luister de zin uit."
+        }
+      ]
+    },
+    {
+      "titel": "Praten over twee landen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هنا كايقولو ليا المغربي، وتما كايقولو ليا الهولندي.",
+              "tr": "hna kayqūlu liya l-məġribi, u təmma kayqūlu liya l-hulandi.",
+              "nl": "Hier noemen ze me de Marokkaan en daar de Nederlander."
+            },
+            {
+              "ar": "با جا ف السبعينات باش يخدم عامين، وبقا حياتو كلها.",
+              "tr": "bba ja f s-səbʿīnāt bāš yəxdəm ʿāmayn, u bqa ḥyātu kullha.",
+              "nl": "Mijn vader kwam in de jaren zeventig om twee jaar te werken en bleef zijn hele leven."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Die twee zinnen hoor je in bijna elke Marokkaans-Nederlandse familie. Wie ze kan zeggen en begrijpen, kan met opa en oma praten over wat er echt toe doet."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|لبلاد} met lidwoord is altijd **het** land: Marokko. *We gaan van de zomer naar huis*: {ar|غادي نهبطو للبلاد}."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: opa vertelt",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "جدي، شحال هادي ونتا ف هولندا؟",
+              "tr": "jəddi, šḥāl hādi u nta f hulanda?",
+              "nl": "Opa, hoelang woon je al in Nederland?"
+            },
+            {
+              "ar": "هادي كتر من خمسين عام. جيت ف الباطو، بڤاليز وحدة.",
+              "tr": "hādi ktər mən xəmsīn ʿām. jīt f l-bāṭu, b-vālīz wəḥda.",
+              "nl": "Al meer dan vijftig jaar. Ik kwam met de boot, met één koffer."
+            },
+            {
+              "ar": "وكيفاش كانت الأيام اللولة؟",
+              "tr": "u kīfāš kānət l-ʾiyyām l-luwwla?",
+              "nl": "En hoe waren de eerste dagen?"
+            },
+            {
+              "ar": "صعاب. البرد، وما كنتش كانفهم حتى كلمة!",
+              "tr": "ṣʿāb. l-bərd, u ma kuntš kanfhəm ḥtta kəlma!",
+              "nl": "Zwaar. De kou, en ik begreep geen woord!"
+            },
+            {
+              "ar": "عمرك ما فكرتي ترجع؟",
+              "tr": "ʿəmmrək ma fəkkərti tərjəʿ?",
+              "nl": "Heb je er nooit aan gedacht terug te gaan?"
+            },
+            {
+              "ar": "كل عام كنت كانقول: العام الجاي. ولكن وليداتي وحفادي هنا.",
+              "tr": "kul ʿām kunt kanqūl: l-ʿām j-jāy. walākin wlīdāti u ḥfādi hna.",
+              "nl": "Elk jaar zei ik: volgend jaar. Maar mijn kinderen en kleinkinderen zijn hier."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Opname maken? Vraag eerst: {ar|واش ممكن نسجلك؟} (*mag ik je opnemen?*). In les 84 doe je dat echt."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-migratie",
+          "paren": [
+            {
+              "ar": "هجرة",
+              "nl": "migratie",
+              "woord": "da-j2-p7-l81-w01"
+            },
+            {
+              "ar": "الخارج",
+              "nl": "het buitenland",
+              "woord": "da-j2-p7-l81-w04"
+            },
+            {
+              "ar": "حفاد",
+              "nl": "kleinkinderen",
+              "woord": "da-j2-p7-l81-w16"
+            },
+            {
+              "ar": "جدور",
+              "nl": "wortels",
+              "woord": "da-j2-p7-l81-w17"
+            },
+            {
+              "ar": "باطو",
+              "nl": "veerboot",
+              "woord": "da-j1-p4-l43-w14"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-migratie",
+          "paren": [
+            {
+              "ar": "والف",
+              "nl": "gewend",
+              "woord": "da-j2-p7-l81-w09"
+            },
+            {
+              "ar": "مهاجر",
+              "nl": "migrant",
+              "woord": "da-j2-p7-l81-w03"
+            },
+            {
+              "ar": "عنصرية",
+              "nl": "racisme",
+              "woord": "da-j2-p7-l81-w19"
+            },
+            {
+              "ar": "رجعة",
+              "nl": "terugkeer",
+              "woord": "da-j2-p7-l81-w22"
+            },
+            {
+              "ar": "الإقامة",
+              "nl": "de verblijfsvergunning",
+              "woord": "da-j2-p7-l81-w12"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-migratie",
+          "tekst": "هادي سيمانة وأنا مريض",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Ik ben al een week ziek.",
+            "Ik was een week geleden ziek.",
+            "Ik ben over een week beter."
+          ],
+          "juist": 0,
+          "uitleg": "Het loopt nog: *al*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-migratie",
+          "vraag": "Wat bedoelt een Marokkaan in Nederland met {ar|لبلاد}?",
+          "opties": [
+            "Marokko",
+            "Nederland",
+            "het platteland"
+          ],
+          "juist": 0,
+          "uitleg": "*Het* land.",
+          "woord": "da-j2-p7-l81-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Al of geleden",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-migratie",
+          "zin": "هادي تلت سنين وأنا ___ الدارجة.",
+          "nl": "Ik leer al drie jaar Darija.",
+          "antwoord": [
+            "كانتعلم"
+          ],
+          "uitleg": "Loopt nog: heden.",
+          "woordbank": [
+            "كانتعلم",
+            "تعلمت",
+            "نتعلم"
+          ]
+        },
+        {
+          "type": "invullen",
+          "tag": "da-migratie",
+          "zin": "هادي شهر باش ___ ف البرطمة الجديدة.",
+          "nl": "We zijn een maand geleden in het nieuwe appartement gaan wonen.",
+          "antwoord": [
+            "سكنا"
+          ],
+          "uitleg": "Eén moment: verleden.",
+          "woordbank": [
+            "سكنا",
+            "كانسكنو",
+            "ساكنين"
+          ],
+          "woord": "da-j1-p2-l14-w14"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-migratie",
+          "zin": "هادي عام ما ___ جداتي.",
+          "nl": "Ik heb mijn oma al een jaar niet gezien.",
+          "antwoord": [
+            "شفت"
+          ],
+          "uitleg": "{ar|ما} + verleden.",
+          "woordbank": [
+            "شفت",
+            "كانشوف",
+            "نشوف"
+          ],
+          "woord": "da-j1-p1-l11-w13"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-migratie",
+          "vraag": "Wat betekent {ar|هادي نص ساعة وهو كايهضر}?",
+          "opties": [
+            "Hij praat al een half uur.",
+            "Hij praatte een half uur geleden.",
+            "Hij gaat een half uur praten."
+          ],
+          "juist": 0,
+          "uitleg": "{ar|وهو} + heden: al.",
+          "woord": "da-j1-p2-l23-w02"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-migratie",
+          "vraag": "Hoe vraag je hoelang iemand hier al woont?",
+          "opties": [
+            "شحال هادي ونتا ساكن هنا؟",
+            "فوقاش غادي تسكن هنا؟",
+            "علاش سكنتي هنا؟"
+          ],
+          "juist": 0,
+          "uitleg": "*Hoelang is het, en jij woont hier?*"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-migratie",
+          "tekst": "مازال ما والفت البرد",
+          "vraag": "Wat zegt deze persoon?",
+          "opties": [
+            "Ik ben nog niet gewend aan de kou.",
+            "Ik hou van de kou.",
+            "Het is nog niet koud."
+          ],
+          "juist": 0,
+          "uitleg": "*ma wālft*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-migratie",
+          "nl": "Mijn ouders zijn al veertig jaar getrouwd.",
+          "woorden": [
+            "هادي",
+            "ربعين",
+            "عام",
+            "والواليدين",
+            "مزوجين."
+          ],
+          "uitleg": "Klok, *en*, plaatje."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-migratie",
+          "nl": "Mijn opa kwam om te werken en bleef hier.",
+          "woorden": [
+            "جدي",
+            "جا",
+            "باش",
+            "يخدم",
+            "وبقا",
+            "هنا."
+          ],
+          "uitleg": "Doel + vervolg."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-migratie",
+          "tekst": "الجيل الأول كان كايحلم بالرجعة",
+          "vraag": "Waar droomde de eerste generatie van?",
+          "opties": [
+            "van teruggaan",
+            "van een groot huis",
+            "van een pensioen"
+          ],
+          "juist": 0,
+          "uitleg": "*r-rəjʿa*: de terugkeer."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-migratie",
+          "bron": "هادي عشر سنين وحنا بين جوج بلدان.",
+          "antwoorden": [
+            "we leven al tien jaar tussen twee landen",
+            "we zitten al tien jaar tussen twee landen",
+            "we wonen al tien jaar tussen twee landen",
+            "wij leven al tien jaar tussen twee landen",
+            "wij zitten al tien jaar tussen twee landen",
+            "wij wonen al tien jaar tussen twee landen",
+            "al tien jaar leven we tussen twee landen",
+            "al tien jaar leven wij tussen twee landen",
+            "al tien jaar zitten we tussen twee landen",
+            "al tien jaar zitten wij tussen twee landen",
+            "al tien jaar wonen we tussen twee landen",
+            "al tien jaar wonen wij tussen twee landen",
+            "we leven tien jaar tussen twee landen",
+            "we zitten tien jaar tussen twee landen",
+            "we wonen tien jaar tussen twee landen",
+            "wij leven tien jaar tussen twee landen",
+            "wij zitten tien jaar tussen twee landen",
+            "wij wonen tien jaar tussen twee landen"
+          ],
+          "uitleg": "*Al*: het loopt nog.",
+          "tr": "hādi ʿəšr snīn u ḥna bīn jūj buldān.",
+          "woord": "da-j2-p7-l81-w24"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-migratie",
+          "bron": "ولادي كايفهمو الدارجة، ولكن كايجاوبو بالهولندية.",
+          "antwoorden": [
+            "mijn kinderen begrijpen Darija, maar antwoorden in het Nederlands",
+            "mijn kinderen begrijpen Darija, maar ze antwoorden in het Nederlands",
+            "mijn kinderen begrijpen Darija maar antwoorden in het Nederlands",
+            "mijn kinderen begrijpen Darija maar ze antwoorden in het Nederlands",
+            "mijn kinderen begrijpen het Darija, maar antwoorden in het Nederlands",
+            "mijn kinderen begrijpen het Darija, maar ze antwoorden in het Nederlands",
+            "mijn kinderen begrijpen het Darija maar antwoorden in het Nederlands",
+            "mijn kinderen begrijpen het Darija maar ze antwoorden in het Nederlands",
+            "mijn kinderen verstaan Darija, maar antwoorden in het Nederlands",
+            "mijn kinderen verstaan Darija, maar ze antwoorden in het Nederlands",
+            "mijn kinderen verstaan Darija maar antwoorden in het Nederlands",
+            "mijn kinderen verstaan Darija maar ze antwoorden in het Nederlands",
+            "mijn kinderen verstaan het Darija, maar antwoorden in het Nederlands",
+            "mijn kinderen verstaan het Darija, maar ze antwoorden in het Nederlands",
+            "mijn kinderen verstaan het Darija maar antwoorden in het Nederlands",
+            "mijn kinderen verstaan het Darija maar ze antwoorden in het Nederlands"
+          ],
+          "uitleg": "Een heel bekend verhaal.",
+          "tr": "wlādi kayfəhmu d-dārija, walākin kayjāwbu b l-hulandiyya.",
+          "woord": "da-j1-p1-l11-w20"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-migratie",
+          "bron": "Ik woon al vijf jaar hier. (een man)",
+          "antwoorden": [
+            "هادي خمس سنين وأنا ساكن هنا",
+            "هادي خمس سنين وأنا كانسكن هنا",
+            "هادي خمس سنين وأنا عايش هنا",
+            "هادي خمس سنين وانا ساكن هنا",
+            "هادي خمس سنين وانا كانسكن هنا",
+            "هادي خمس سنين وانا عايش هنا"
+          ],
+          "uitleg": "*hādi xəms snīn u āna sākən hna*."
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-migratie",
+          "bron": "Ik ben het gewend. (een man)",
+          "antwoorden": [
+            "والف",
+            "والفت",
+            "ولفت",
+            "أنا والف",
+            "أنا والفت",
+            "أنا ولفت"
+          ],
+          "uitleg": "*wālf* of *wālft*.",
+          "woord": "da-j2-p7-l81-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-migratie",
+          "bron": "Mijn opa emigreerde.",
+          "antwoorden": [
+            "جدي هاجر"
+          ],
+          "uitleg": "*jəddi hājər*.",
+          "woord": "da-j2-p7-l81-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-migratie",
+          "opdracht": "Vertel hardop het verhaal van iemand die van land wisselde: een opa, een buurvrouw, een collega of jijzelf. Wanneer, waarom, hoe, wat was moeilijk, en hoelang al? Gebruik *hādi … u …* minstens vier keer.",
+          "model": [
+            {
+              "ar": "جارتي جات من سوريا. هادي ست سنين وهي ساكنة حدانا.",
+              "tr": "jārti jāt mən Sūrya. hādi sətt snīn u hiya sākna ḥdāna.",
+              "nl": "Mijn buurvrouw komt uit Syrië. Ze woont al zes jaar naast ons."
+            },
+            {
+              "ar": "ف الأول كانت كاتبكي بزاف، ودابا هي اللي كاتعاون الناس الجداد.",
+              "tr": "f l-ʾuwwəl kānət katbki bəzzāf, u dāba hiya lli katʿāwən n-nās j-jdād.",
+              "nl": "In het begin huilde ze veel, en nu is zij degene die nieuwkomers helpt."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *hādi … u …* met het heden.",
+            "Ik gebruikte *hādi … bāš* met het verleden.",
+            "Ik vertelde wat moeilijk was en wat er veranderde.",
+            "Ik gebruikte minstens zes nieuwe woorden."
+          ],
+          "uitleg": "Vraag een oudere Marokkaan in je buurt naar zijn eerste dag in Nederland. Neem de tijd en luister."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-migratie",
+        "paren": [
+          {
+            "ar": "الجالية",
+            "nl": "de gemeenschap in het buitenland",
+            "woord": "da-j2-p7-l81-w07"
+          },
+          {
+            "ar": "لغة الأم",
+            "nl": "moedertaal",
+            "woord": "da-j2-p7-l81-w18"
+          },
+          {
+            "ar": "الجيل الأول",
+            "nl": "de eerste generatie",
+            "woord": "da-j2-p7-l81-w14"
+          },
+          {
+            "ar": "الجنسية المزدوجة",
+            "nl": "de dubbele nationaliteit",
+            "woord": "da-j2-p7-l81-w11"
+          },
+          {
+            "ar": "اندماج",
+            "nl": "integratie",
+            "woord": "da-j2-p7-l81-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-migratie",
+        "vraag": "{ar|هادي عامين وأنا كانتسنى}. Wacht deze persoon nog?",
+        "opties": [
+          "ja",
+          "nee",
+          "dat weet je niet"
+        ],
+        "juist": 0,
+        "uitleg": "Heden: het loopt nog."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-migratie",
+        "vraag": "{ar|هادي عامين باش تلاقينا}. Wat betekent dat?",
+        "opties": [
+          "We hebben elkaar twee jaar geleden ontmoet.",
+          "We zien elkaar al twee jaar.",
+          "We zien elkaar over twee jaar."
+        ],
+        "juist": 0,
+        "uitleg": "Verleden: geleden."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-migratie",
+        "vraag": "Welke vorm komt er na {ar|هادي عام وهي}?",
+        "opties": [
+          "كاتقلب على خدمة",
+          "قلبات على خدمة",
+          "تقلب على خدمة"
+        ],
+        "juist": 0,
+        "uitleg": "Loopt door: *ka-*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-migratie",
+        "vraag": "Wie zijn {ar|ولاد لبلاد}?",
+        "opties": [
+          "landgenoten",
+          "kinderen van het platteland",
+          "kleinkinderen"
+        ],
+        "juist": 0,
+        "uitleg": "Mensen uit hetzelfde land.",
+        "woord": "da-j2-p7-l81-w06"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-migratie",
+        "tekst": "با غادي يتقاعد العام الجاي ويرجع للمغرب",
+        "vraag": "Wat gaat zijn vader doen?",
+        "opties": [
+          "met pensioen en terug naar Marokko",
+          "in Marokko gaan werken",
+          "volgend jaar op bezoek komen"
+        ],
+        "juist": 0,
+        "uitleg": "*ytqāʿəd*: met pensioen."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-migratie",
+        "tekst": "هادي خمسطاشر يوم وحنا كاندورو على برطمة",
+        "vraag": "Hoelang zoeken ze al?",
+        "opties": [
+          "vijftien dagen",
+          "vijf dagen",
+          "vijftig dagen"
+        ],
+        "juist": 0,
+        "uitleg": "*xəmsṭāš*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-migratie",
+        "zin": "هادي ساعتين ___ كانعيط ليك!",
+        "nl": "Ik bel je al twee uur!",
+        "antwoord": [
+          "وأنا"
+        ],
+        "uitleg": "{ar|و} + wie.",
+        "woordbank": [
+          "وأنا",
+          "باش",
+          "ما"
+        ]
+      },
+      {
+        "type": "invullen",
+        "tag": "da-migratie",
+        "zin": "شوية بشوية غادي ___ الجو.",
+        "nl": "Beetje bij beetje zul je aan het weer wennen.",
+        "antwoord": [
+          "تولف"
+        ],
+        "uitleg": "Toekomst: kaal.",
+        "woordbank": [
+          "تولف",
+          "ولفتي",
+          "كاتولف"
+        ],
+        "woord": "da-j2-p7-l81-w10"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-migratie",
+        "instructie": "Zet {ar|هاجر} (emigreren) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "هاجرت",
+            "tr": "hājərt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "هاجرات",
+            "tr": "hājrat"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "هاجرو",
+            "tr": "hājru"
+          }
+        ],
+        "uitleg": "*hājərt, hājrat, hājru*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-migratie",
+        "nl": "We gaan elke zomer met de boot naar Marokko.",
+        "woorden": [
+          "كل",
+          "صيف",
+          "كانمشيو",
+          "للمغرب",
+          "ف",
+          "الباطو."
+        ],
+        "uitleg": "Gewoonte.",
+        "ook": [
+          [
+            "كانمشيو",
+            "للمغرب",
+            "ف",
+            "الباطو",
+            "كل",
+            "صيف."
+          ],
+          [
+            "كل",
+            "صيف",
+            "كانمشيو",
+            "ف",
+            "الباطو",
+            "للمغرب."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-migratie",
+        "bron": "جداتي عمرها ما ولفات البرد ديال هولندا.",
+        "antwoorden": [
+          "mijn oma is nooit gewend geraakt aan de kou van Nederland",
+          "mijn oma is nooit gewend geraakt aan de kou in Nederland",
+          "mijn oma is nooit gewend geraakt aan de Nederlandse kou",
+          "mijn oma is nooit gewend aan de kou van Nederland",
+          "mijn oma is nooit gewend aan de kou in Nederland",
+          "mijn oma is nooit gewend aan de Nederlandse kou",
+          "mijn grootmoeder is nooit gewend geraakt aan de kou van Nederland",
+          "mijn grootmoeder is nooit gewend geraakt aan de kou in Nederland",
+          "mijn grootmoeder is nooit gewend geraakt aan de Nederlandse kou",
+          "mijn grootmoeder is nooit gewend aan de kou van Nederland",
+          "mijn grootmoeder is nooit gewend aan de kou in Nederland",
+          "mijn grootmoeder is nooit gewend aan de Nederlandse kou",
+          "mijn oma heeft nooit aan de kou van Nederland kunnen wennen",
+          "mijn oma heeft nooit aan de kou in Nederland kunnen wennen",
+          "mijn oma heeft nooit aan de Nederlandse kou kunnen wennen",
+          "mijn grootmoeder heeft nooit aan de kou van Nederland kunnen wennen",
+          "mijn grootmoeder heeft nooit aan de kou in Nederland kunnen wennen",
+          "mijn grootmoeder heeft nooit aan de Nederlandse kou kunnen wennen"
+        ],
+        "uitleg": "{ar|عمرها ما}: nooit.",
+        "tr": "jəddāti ʿəmmərha ma wəllfat l-bərd dyāl hulanda.",
+        "woord": "da-j2-p7-l81-w10"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-migratie",
+        "bron": "Hoelang ben je al hier? (tegen een man)",
+        "antwoorden": [
+          "شحال هادي ونتا هنا",
+          "شحال هادي وانت هنا",
+          "شحال هادي وانتا هنا",
+          "شحال هادي و نتا هنا"
+        ],
+        "uitleg": "*šḥāl hādi u nta hna?*"
+      }
+    ]
+  }
+}

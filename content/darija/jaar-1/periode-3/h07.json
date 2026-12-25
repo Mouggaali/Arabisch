@@ -1,0 +1,822 @@
+{
+  "id": "da-j1-p3-h07",
+  "code": "H07",
+  "type": "herhaling",
+  "dialect": "darija",
+  "titel": "Herhaling blok 7",
+  "thema": "De verleden tijd en vroeger",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "vertellen wat er gisteren en vorige week gebeurde.",
+    "zeggen wat er niet gebeurde.",
+    "vertellen hoe het vroeger was."
+  ],
+  "woorden": [],
+  "woordenUitleg": "Een herhalingsles heeft geen nieuwe woorden. Herhaal eerst de woorden van les 25 tot en met 28 in je flashcards; hieronder komen ze door elkaar terug.",
+  "grammatica": [
+    {
+      "titel": "Overzicht: de verleden tijd",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Wel",
+            "Niet"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "شربت|šrəbt",
+              "ما شربتش|ma šrəbtš"
+            ],
+            [
+              "jij (man of vrouw)",
+              "شربتي|šrəbti",
+              "ما شربتيش|ma šrəbtīš"
+            ],
+            [
+              "hij",
+              "شرب|šrəb",
+              "ما شربش|ma šrəbš"
+            ],
+            [
+              "zij (één vrouw)",
+              "شربات|šərbat",
+              "ما شرباتش|ma šərbatš"
+            ],
+            [
+              "wij",
+              "شربنا|šrəbna",
+              "ما شربناش|ma šrəbnāš"
+            ],
+            [
+              "jullie",
+              "شربتو|šrəbtu",
+              "ما شربتوش|ma šrəbtūš"
+            ],
+            [
+              "zij (groep)",
+              "شربو|šərbu",
+              "ما شربوش|ma šərbūš"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Vergelijk met het heden. Daar zit de persoon vooraan (*ka-n-šrəb*), hier achteraan (*šrəb-t*). Zeven vormen in plaats van acht, want *jij* is voor man en vrouw gelijk."
+        }
+      ]
+    },
+    {
+      "titel": "Overzicht: vroeger",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Je wilt zeggen…",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "hoe iets was",
+              "كان زوين|kān zwīn",
+              "het was mooi"
+            ],
+            [
+              "wat je had",
+              "كان عندي|kān ʿəndi",
+              "ik had"
+            ],
+            [
+              "wat er niet was",
+              "ما كانش|ma kānš",
+              "er was geen"
+            ],
+            [
+              "één keer",
+              "لعبت|lʿəbt",
+              "ik speelde"
+            ],
+            [
+              "altijd",
+              "كنت كانلعب|kunt kanlʿəb",
+              "ik speelde altijd"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Een volledig gesprek",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "فين كنتي البارح؟ ما لقيتكش ف الدار.",
+              "tr": "fīn kunti l-bārəḥ? ma lqītəkš f d-dār.",
+              "nl": "Waar was je gisteren? Je was niet thuis."
+            },
+            {
+              "ar": "سافرت لفاس مع خويا. كان عندنا عرس.",
+              "tr": "sāfərt l-Fās mʿa xūya. kān ʿəndna ʿərs.",
+              "nl": "Ik ben met mijn broer naar Fes gereisd. We hadden een bruiloft."
+            },
+            {
+              "ar": "وكيفاش كان؟",
+              "tr": "u kīfāš kān?",
+              "nl": "En hoe was het?"
+            },
+            {
+              "ar": "زوين بزاف! شطحنا، ضحكنا وما نعسناش.",
+              "tr": "zwīn bəzzāf! šṭəḥna, ḍḥəkna u ma nʿəsnāš.",
+              "nl": "Heel mooi! We hebben gedanst, gelachen en niet geslapen."
+            },
+            {
+              "ar": "واش رجعتو ف التران؟",
+              "tr": "wāš rjəʿtu f t-trān?",
+              "nl": "Zijn jullie met de trein teruggekomen?"
+            },
+            {
+              "ar": "لا، تعطلنا. رجعنا ف الطوبيس.",
+              "tr": "la, tʿəṭṭəlna. rjəʿna f ṭ-ṭūbīs.",
+              "nl": "Nee, we waren te laat. We zijn met de bus teruggekomen."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|ما لقيتكش} is letterlijk *ik vond je niet*: *lqīt* + *‑k* (jou) + *‑š*. Zulke vormen hoef je nu alleen te herkennen."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Gemengde woordenschat",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "أول البارح",
+              "nl": "eergisteren",
+              "woord": "da-j1-p3-l25-w15"
+            },
+            {
+              "ar": "عرس",
+              "nl": "bruiloft",
+              "woord": "da-j1-p3-l26-w18"
+            },
+            {
+              "ar": "زحام",
+              "nl": "file",
+              "woord": "da-j1-p3-l27-w14"
+            },
+            {
+              "ar": "زمان",
+              "nl": "vroeger",
+              "woord": "da-j1-p3-l28-w09"
+            },
+            {
+              "ar": "مطعم",
+              "nl": "restaurant",
+              "woord": "da-j1-p3-l26-w15"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "وصلت",
+              "nl": "ik kwam aan",
+              "woord": "da-j1-p3-l25-w11"
+            },
+            {
+              "ar": "نسيت",
+              "nl": "ik vergat",
+              "woord": "da-j1-p3-l27-w01"
+            },
+            {
+              "ar": "گلسنا",
+              "nl": "we zaten",
+              "woord": "da-j1-p3-l26-w02"
+            },
+            {
+              "ar": "كانو",
+              "nl": "zij waren",
+              "woord": "da-j1-p3-l28-w05"
+            },
+            {
+              "ar": "خسرنا",
+              "nl": "we verloren",
+              "woord": "da-j1-p3-l26-w11"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "الطوبيس كان خاسر",
+          "vraag": "Wat was er met de bus?",
+          "opties": [
+            "Hij was kapot.",
+            "Hij was te laat.",
+            "Hij was vol."
+          ],
+          "juist": 0,
+          "uitleg": "{ar|خاسر} is *kapot*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Welk woord hoort **niet** in het rijtje?",
+          "opties": [
+            "ضياف",
+            "بحر",
+            "جبل"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|ضياف} zijn gasten; de andere twee zijn plekken.",
+          "woord": "da-j1-p3-l26-w20"
+        }
+      ]
+    },
+    {
+      "titel": "De juiste vorm",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-verleden",
+          "instructie": "Zet {ar|سمع} (horen) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "سمعت",
+              "tr": "sməʿt"
+            },
+            {
+              "label": "jij (man of vrouw)",
+              "antwoord": "سمعتي",
+              "tr": "sməʿti"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "سمعات",
+              "tr": "səmʿat"
+            },
+            {
+              "label": "wij",
+              "antwoord": "سمعنا",
+              "tr": "sməʿna"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "سمعو",
+              "tr": "səmʿu"
+            }
+          ],
+          "uitleg": "*-t, -ti, -at, -na, -u*."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-niet-verleden",
+          "instructie": "Maak ontkennend: {ar|وصل} (aankomen)",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "ما وصلتش",
+              "tr": "ma wṣəltš"
+            },
+            {
+              "label": "hij",
+              "antwoord": "ما وصلش",
+              "tr": "ma wṣəlš"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "ما وصلوش",
+              "tr": "ma wəṣlūš"
+            }
+          ],
+          "uitleg": "{ar|ش} na de uitgang."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vroeger",
+          "zin": "مي وبا ___ ساكنين ف الدوار.",
+          "nl": "Mijn moeder en vader woonden in het dorp.",
+          "antwoord": [
+            "كانو"
+          ],
+          "uitleg": "Twee personen: *kānu*.",
+          "woordbank": [
+            "كانو",
+            "كان",
+            "كنا"
+          ],
+          "woord": "da-j1-p3-l28-w05"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-verleden",
+          "zin": "نتوما ___ معطلين!",
+          "nl": "Jullie zijn laat teruggekomen!",
+          "antwoord": [
+            "رجعتو"
+          ],
+          "uitleg": "Jullie: *-tu*.",
+          "woordbank": [
+            "رجعتو",
+            "رجعتي",
+            "رجعو"
+          ],
+          "woord": "da-j1-p3-l25-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Nu, gisteren of vroeger",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-verleden",
+          "vraag": "Welke zin betekent \"Zij werkt\"?",
+          "opties": [
+            "كاتخدم",
+            "خدمات",
+            "كانت كاتخدم"
+          ],
+          "juist": 0,
+          "uitleg": "Heden: *ka-*.",
+          "woord": "da-j1-p2-l18-w07"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-vroeger",
+          "vraag": "Welke zin betekent \"Zij werkte altijd in Rabat\"?",
+          "opties": [
+            "كانت كاتخدم ف الرباط",
+            "خدمات ف الرباط هاد الصباح",
+            "كاتخدم ف الرباط"
+          ],
+          "juist": 0,
+          "uitleg": "Gewoonte van vroeger.",
+          "woord": "da-j1-p3-l28-w03"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vertellen",
+          "nl": "Gisteren werkte de internetverbinding niet.",
+          "woorden": [
+            "البارح",
+            "ما",
+            "خدماتش",
+            "الكونيكسيون."
+          ],
+          "uitleg": "{ar|كونيكسيون} is vrouwelijk: *-at*.",
+          "ook": [
+            [
+              "الكونيكسيون",
+              "ما",
+              "خدماتش",
+              "البارح."
+            ],
+            [
+              "البارح",
+              "الكونيكسيون",
+              "ما",
+              "خدماتش."
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vertellen",
+          "nl": "We stapten in de trein en kwamen om negen uur aan.",
+          "woorden": [
+            "ركبنا",
+            "ف",
+            "التران",
+            "ووصلنا",
+            "مع",
+            "التسعود."
+          ],
+          "uitleg": "Twee keer *-na*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-niet-verleden",
+          "bron": "ما هضرت مع حتى واحد.",
+          "antwoorden": [
+            "ik heb met niemand gepraat",
+            "ik heb met niemand gesproken",
+            "ik praatte met niemand",
+            "ik sprak met niemand"
+          ],
+          "uitleg": "Bij *niemand* geen {ar|ش}.",
+          "tr": "ma hḍərt mʿa ḥtta wāḥəd.",
+          "woord": "da-j1-p3-l25-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-vroeger",
+          "bron": "ملي كنا صغار، كنا كانعومو ف البحر.",
+          "antwoorden": [
+            "toen we klein waren, zwommen we in de zee",
+            "toen we klein waren, zwommen we in zee",
+            "toen we klein waren, zwommen we altijd in de zee",
+            "toen we klein waren, zwommen we altijd in zee",
+            "toen we klein waren, zwommen wij in de zee",
+            "toen we klein waren, zwommen wij in zee",
+            "toen we klein waren, zwommen wij altijd in de zee",
+            "toen we klein waren, zwommen wij altijd in zee",
+            "toen we klein waren zwommen we in de zee",
+            "toen we klein waren zwommen we in zee",
+            "toen we klein waren zwommen we altijd in de zee",
+            "toen we klein waren zwommen we altijd in zee",
+            "toen we klein waren zwommen wij in de zee",
+            "toen we klein waren zwommen wij in zee",
+            "toen we klein waren zwommen wij altijd in de zee",
+            "toen we klein waren zwommen wij altijd in zee",
+            "toen wij klein waren, zwommen we in de zee",
+            "toen wij klein waren, zwommen we in zee",
+            "toen wij klein waren, zwommen we altijd in de zee",
+            "toen wij klein waren, zwommen we altijd in zee",
+            "toen wij klein waren, zwommen wij in de zee",
+            "toen wij klein waren, zwommen wij in zee",
+            "toen wij klein waren, zwommen wij altijd in de zee",
+            "toen wij klein waren, zwommen wij altijd in zee",
+            "toen wij klein waren zwommen we in de zee",
+            "toen wij klein waren zwommen we in zee",
+            "toen wij klein waren zwommen we altijd in de zee",
+            "toen wij klein waren zwommen we altijd in zee",
+            "toen wij klein waren zwommen wij in de zee",
+            "toen wij klein waren zwommen wij in zee",
+            "toen wij klein waren zwommen wij altijd in de zee",
+            "toen wij klein waren zwommen wij altijd in zee"
+          ],
+          "uitleg": "{ar|صغار} is het meervoud van {ar|صغير}.",
+          "tr": "məlli kunna ṣġār, kunna kanʿūmu f l-bḥər.",
+          "woord": "da-j1-p3-l28-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verleden",
+          "bron": "Ik ben gisteren vroeg teruggekomen.",
+          "antwoorden": [
+            "رجعت بكري البارح",
+            "أنا رجعت بكري البارح",
+            "البارح رجعت بكري",
+            "البارح أنا رجعت بكري",
+            "رجعت البارح بكري",
+            "أنا رجعت البارح بكري"
+          ],
+          "uitleg": "*l-bārəḥ rjəʿt bəkri*.",
+          "woord": "da-j1-p3-l25-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-niet-verleden",
+          "bron": "Wij hebben niet verloren.",
+          "antwoorden": [
+            "ما خسرناش",
+            "ماخسرناش",
+            "حنا ما خسرناش",
+            "حنا ماخسرناش"
+          ],
+          "uitleg": "*ma xsərnāš*.",
+          "woord": "da-j1-p3-l26-w11"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-vroeger",
+          "bron": "Het was mooi.",
+          "antwoorden": [
+            "كان زوين"
+          ],
+          "uitleg": "*kān zwīn*.",
+          "woord": "da-j1-p3-l28-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-vertellen",
+          "opdracht": "Vertel hardop een verhaal van minstens tien zinnen over een bijzondere dag. Begin met hoe het was, vertel wat er gebeurde en ook wat er níet gebeurde.",
+          "model": [
+            {
+              "ar": "كان نهار السبت والجو كان سخون. خرجنا بكري.",
+              "tr": "kān nhār s-səbt u j-jəww kān sxūn. xrəjna bəkri.",
+              "nl": "Het was zaterdag en het weer was warm. We gingen vroeg weg."
+            },
+            {
+              "ar": "وصلنا للبحر، ولكن ما لقيناش البلاصة. من بعد رجعنا وضحكنا!",
+              "tr": "wṣəlna l-l-bḥər, walākin ma lqīnāš l-blāṣa. mən bəʿd rjəʿna u ḍḥəkna!",
+              "nl": "We kwamen bij de zee aan, maar vonden geen plek. Daarna gingen we terug en hebben we gelachen!"
+            }
+          ],
+          "checklist": [
+            "Ik begon met *kān*.",
+            "Ik gebruikte zes werkwoorden in de verleden tijd.",
+            "Ik ontkende twee keer met *ma … š*.",
+            "Ik gebruikte minstens drie verschillende personen."
+          ],
+          "uitleg": "Vertel het verhaal nog eens zonder te kijken. De tweede keer gaat het altijd vloeiender."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "لقيت",
+            "nl": "ik vond",
+            "woord": "da-j1-p3-l27-w02"
+          },
+          {
+            "ar": "طوبيس",
+            "nl": "bus",
+            "woord": "da-j1-p3-l25-w19"
+          },
+          {
+            "ar": "محلول",
+            "nl": "open",
+            "woord": "da-j1-p3-l27-w11"
+          },
+          {
+            "ar": "حكاية",
+            "nl": "verhaal",
+            "woord": "da-j1-p3-l28-w18"
+          },
+          {
+            "ar": "سوق",
+            "nl": "markt",
+            "woord": "da-j1-p3-l26-w14"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verleden",
+        "vraag": "Welke vorm is \"ik ben ingestapt\"?",
+        "opties": [
+          "ركبت",
+          "ركب",
+          "كانركب"
+        ],
+        "juist": 0,
+        "uitleg": "*-t* achteraan.",
+        "woord": "da-j1-p3-l25-w12"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verleden",
+        "vraag": "Wat betekent {ar|لعبو}?",
+        "opties": [
+          "zij speelden",
+          "wij spelen",
+          "zij spelen"
+        ],
+        "juist": 0,
+        "uitleg": "*-u* zonder *ka-*: verleden.",
+        "woord": "da-j1-p3-l25-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-niet-verleden",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "ما كلينا والو",
+          "ما كليناش والو",
+          "كلينا والو"
+        ],
+        "juist": 0,
+        "uitleg": "Bij {ar|والو} geen {ar|ش}.",
+        "woord": "da-j1-p3-l27-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vroeger",
+        "vraag": "Hoe zeg je \"Er was geen licht\"?",
+        "opties": [
+          "ما كانش الضو",
+          "ماشي الضو",
+          "ما كاينش الضو"
+        ],
+        "juist": 0,
+        "uitleg": "*Er was geen*: *ma kānš*.",
+        "woord": "da-j1-p3-l28-w07"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-verleden",
+        "tekst": "نجحات ف الامتحان",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Zij is voor het examen geslaagd.",
+          "Hij is voor het examen geslaagd.",
+          "Zij is voor het examen gezakt."
+        ],
+        "juist": 0,
+        "uitleg": "*nəjḥat*: zij slaagde."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-tijd",
+        "tekst": "رجعو هادي ساعة",
+        "vraag": "Wanneer kwamen ze terug?",
+        "opties": [
+          "een uur geleden",
+          "om één uur",
+          "over een uur"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|هادي ساعة}: een uur geleden."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vroeger",
+        "zin": "الكتاب ___ غالي.",
+        "nl": "Het boek was duur.",
+        "antwoord": [
+          "كان"
+        ],
+        "uitleg": "{ar|كتاب} is mannelijk.",
+        "woordbank": [
+          "كان",
+          "كانت",
+          "كنت"
+        ],
+        "woord": "da-j1-p3-l28-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-niet-verleden",
+        "zin": "ختي ___ القهوة هاد الصباح.",
+        "nl": "Mijn zus heeft vanochtend geen koffie gedronken.",
+        "antwoord": [
+          "ما شرباتش"
+        ],
+        "uitleg": "Zij, voorbij: *ma šərbatš*.",
+        "woordbank": [
+          "ما شرباتش",
+          "ما شربش",
+          "ما كاتشربش"
+        ],
+        "woord": "da-j1-p3-l25-w13"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-verleden",
+        "instructie": "Zet {ar|نعس} (slapen) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "jij (man of vrouw)",
+            "antwoord": "نعستي",
+            "tr": "nʿəsti"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "نعسات",
+            "tr": "nəʿsat"
+          },
+          {
+            "label": "wij",
+            "antwoord": "نعسنا",
+            "tr": "nʿəsna"
+          }
+        ],
+        "uitleg": "*-ti, -at, -na*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-vroeger",
+        "instructie": "Geef de vorm van \"was / waren\":",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كنت",
+            "tr": "kunt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "كانت",
+            "tr": "kānət"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كانو",
+            "tr": "kānu"
+          }
+        ],
+        "uitleg": "*kunt, kānət, kānu*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vroeger",
+        "nl": "Toen ik in Rabat woonde, had ik een fiets.",
+        "woorden": [
+          "ملي",
+          "كنت",
+          "ساكن",
+          "ف",
+          "الرباط،",
+          "كان",
+          "عندي",
+          "بيسكليت."
+        ],
+        "uitleg": "*məlli kunt …, kān ʿəndi …*",
+        "ook": [
+          [
+            "كان",
+            "عندي",
+            "بيسكليت.",
+            "ملي",
+            "كنت",
+            "ساكن",
+            "ف",
+            "الرباط،"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-vertellen",
+        "bron": "سديت الباب ونسيت السوارت!",
+        "antwoorden": [
+          "ik deed de deur dicht en ik vergat de sleutels!",
+          "ik deed de deur dicht en ik ben de sleutels vergeten!",
+          "ik deed de deur dicht en ik vergat mijn sleutels!",
+          "ik deed de deur dicht en vergat de sleutels!",
+          "ik deed de deur dicht en ben de sleutels vergeten!",
+          "ik deed de deur dicht en vergat mijn sleutels!",
+          "ik heb de deur dichtgedaan en ik vergat de sleutels!",
+          "ik heb de deur dichtgedaan en ik ben de sleutels vergeten!",
+          "ik heb de deur dichtgedaan en ik vergat mijn sleutels!",
+          "ik heb de deur dichtgedaan en vergat de sleutels!",
+          "ik heb de deur dichtgedaan en ben de sleutels vergeten!",
+          "ik heb de deur dichtgedaan en vergat mijn sleutels!",
+          "ik sloot de deur en ik vergat de sleutels!",
+          "ik sloot de deur en ik ben de sleutels vergeten!",
+          "ik sloot de deur en ik vergat mijn sleutels!",
+          "ik sloot de deur en vergat de sleutels!",
+          "ik sloot de deur en ben de sleutels vergeten!",
+          "ik sloot de deur en vergat mijn sleutels!"
+        ],
+        "uitleg": "Twee keer *-t*: ik.",
+        "tr": "səddīt l-bāb u nsīt s-swārət!",
+        "woord": "da-j1-p3-l27-w07"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verleden",
+        "bron": "Hebben jullie gewonnen?",
+        "antwoorden": [
+          "واش ربحتو",
+          "واش نتوما ربحتو",
+          "ربحتو",
+          "نتوما ربحتو"
+        ],
+        "uitleg": "*wāš rbəḥtu?*",
+        "woord": "da-j1-p3-l26-w10"
+      }
+    ]
+  }
+}

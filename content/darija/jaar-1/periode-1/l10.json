@@ -1,0 +1,990 @@
+{
+  "id": "da-j1-p1-l10",
+  "code": "L10",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Hebben",
+  "thema": "Zeggen wat je hebt",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen wat ik en anderen hebben.",
+    "vragen of iemand iets heeft.",
+    "een leeftijd herkennen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l10-w01",
+      "ar": "عندي",
+      "tr": "ʿəndi",
+      "nl": [
+        "ik heb"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *bij mij*."
+    },
+    {
+      "id": "da-j1-p1-l10-w02",
+      "ar": "عندك",
+      "tr": "ʿəndək",
+      "nl": [
+        "jij hebt"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Voor een man en een vrouw."
+    },
+    {
+      "id": "da-j1-p1-l10-w03",
+      "ar": "عندو",
+      "tr": "ʿəndu",
+      "nl": [
+        "hij heeft"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "عنده"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l10-w04",
+      "ar": "عندها",
+      "tr": "ʿəndha",
+      "nl": [
+        "zij heeft"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l10-w05",
+      "ar": "عندنا",
+      "tr": "ʿəndna",
+      "nl": [
+        "wij hebben"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l10-w06",
+      "ar": "عندكم",
+      "tr": "ʿəndkum",
+      "nl": [
+        "jullie hebben"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l10-w07",
+      "ar": "عندهم",
+      "tr": "ʿəndhum",
+      "nl": [
+        "zij hebben"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l10-w08",
+      "ar": "طوموبيل",
+      "tr": "ṭumubīl",
+      "nl": [
+        "auto"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk. Uit het Frans (*automobile*).",
+      "alt": [
+        "طوموبيلة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l10-w09",
+      "ar": "بيسكليت",
+      "tr": "bisklīt",
+      "nl": [
+        "fiets"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk. Je hoort ook {ar|بيكالا} (*bikāla*).",
+      "alt": [
+        "بيكالا",
+        "بسكليت"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l10-w10",
+      "ar": "فلوس",
+      "tr": "flūs",
+      "nl": [
+        "geld"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Meervoud in het Darija."
+    },
+    {
+      "id": "da-j1-p1-l10-w11",
+      "ar": "وقت",
+      "tr": "wəqt",
+      "nl": [
+        "tijd"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "وقيتة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l10-w12",
+      "ar": "خدمة",
+      "tr": "xədma",
+      "nl": [
+        "werk, baan"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Familie van {ar|خدام}."
+    },
+    {
+      "id": "da-j1-p1-l10-w13",
+      "ar": "قط",
+      "tr": "qəṭṭ",
+      "nl": [
+        "kat"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Je hoort ook {ar|مش} (*məšš*).",
+      "alt": [
+        "مش"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l10-w14",
+      "ar": "كلب",
+      "tr": "kəlb",
+      "nl": [
+        "hond"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l10-w15",
+      "ar": "سؤال",
+      "tr": "suʾāl",
+      "nl": [
+        "vraag"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "سوال"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l10-w16",
+      "ar": "مشكل",
+      "tr": "muškil",
+      "nl": [
+        "probleem"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "مشكلة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l10-w17",
+      "ar": "فكرة",
+      "tr": "fikra",
+      "nl": [
+        "idee"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l10-w18",
+      "ar": "عام",
+      "tr": "ʿām",
+      "nl": [
+        "jaar"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Meer jaren, bij 3 tot 10: {ar|سنين} (*snīn*)."
+    },
+    {
+      "id": "da-j1-p1-l10-w19",
+      "ar": "حفلة",
+      "tr": "ḥəfla",
+      "nl": [
+        "feestje"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l10-w20",
+      "ar": "موعد",
+      "tr": "mawʿid",
+      "nl": [
+        "afspraak"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Je hoort ook {ar|رونديفو} (*rundivu*).",
+      "alt": [
+        "رونديفو",
+        "رانديفو"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "\"Bij mij\" betekent \"ik heb\"",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عندي سؤال.",
+              "tr": "ʿəndi suʾāl.",
+              "nl": "Ik heb een vraag."
+            },
+            {
+              "ar": "عندها خدمة جديدة.",
+              "tr": "ʿəndha xədma jdīda.",
+              "nl": "Zij heeft een nieuwe baan."
+            },
+            {
+              "ar": "عندنا الوقت.",
+              "tr": "ʿəndna l-wəqt.",
+              "nl": "Wij hebben tijd."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Het Darija heeft **geen werkwoord \"hebben\"**. Je zegt \"bij mij (is) een vraag\". Het woordje {ar|عند} (*ʿənd*, bij) krijgt daarvoor een uitgang:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie?",
+            "Darija",
+            "Uitgang"
+          ],
+          "rijen": [
+            [
+              "ik heb",
+              "عندي|ʿəndi",
+              "-i"
+            ],
+            [
+              "jij hebt",
+              "عندك|ʿəndək",
+              "-ək"
+            ],
+            [
+              "hij heeft",
+              "عندو|ʿəndu",
+              "-u"
+            ],
+            [
+              "zij heeft",
+              "عندها|ʿəndha",
+              "-ha"
+            ],
+            [
+              "wij hebben",
+              "عندنا|ʿəndna",
+              "-na"
+            ],
+            [
+              "jullie hebben",
+              "عندكم|ʿəndkum",
+              "-kum"
+            ],
+            [
+              "zij hebben",
+              "عندهم|ʿəndhum",
+              "-hum"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "De eerste vier uitgangen ken je al: *smiyt-i, smiyt-ək, smiyt-u, smiyt-ha*. Het zijn precies dezelfde. Je leert er nu drie bij voor groepen, en dan is de rij compleet. Deze zeven uitgangen kun je achter bijna elk woord zetten."
+        },
+        {
+          "type": "letop",
+          "md": "Denk niet in *ik* en *heb* als twee woorden. {ar|أنا عندي سؤال} mag wel, maar {ar|أنا} is alleen nadruk: *ík heb een vraag*."
+        }
+      ]
+    },
+    {
+      "titel": "Zeggen wíe iets heeft",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كريم عندو طوموبيل.",
+              "tr": "Karīm ʿəndu ṭumubīl.",
+              "nl": "Karim heeft een auto."
+            },
+            {
+              "ar": "سلمى ونادية عندهم موعد.",
+              "tr": "Salma u Nādya ʿəndhum mawʿid.",
+              "nl": "Salma en Nadia hebben een afspraak."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Noem je de persoon bij naam, dan blijft de uitgang er **ook** bij staan: *Karim, bij hem een auto*. Naam en uitgang moeten kloppen: *Karīm → ‑u*, *Salma → ‑ha*, twee personen → *‑hum*."
+        },
+        {
+          "type": "waarom",
+          "md": "De uitgang is het enige dat zegt wie de bezitter is. Laat je hem weg, dan valt de zin uit elkaar. De naam vooraan is eigenlijk extra uitleg: *Karim, hij heeft…*"
+        },
+        {
+          "type": "letop",
+          "md": "Vergelijk met les 2: *huwa ṣāḥbi, smiytu Yūsəf*. Ook daar wees de *‑u* terug naar *hij*."
+        }
+      ]
+    },
+    {
+      "titel": "Vragen of iemand iets heeft, en hoe oud iemand is",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "واش عندك فكرة؟",
+              "tr": "wāš ʿəndək fikra?",
+              "nl": "Heb je een idee?"
+            },
+            {
+              "ar": "شحال عندك د الفلوس؟",
+              "tr": "šḥāl ʿəndək d l-flūs?",
+              "nl": "Hoeveel geld heb je?"
+            },
+            {
+              "ar": "البنت عندها سبع سنين.",
+              "tr": "l-bənt ʿəndha səbʿ snīn.",
+              "nl": "Het meisje is zeven jaar."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Een vraag maak je met {ar|واش} of met je stem. Ook je **leeftijd** zeg je met *hebben*: *zij heeft zeven jaren*. Vragen naar leeftijd doe je met {ar|شحال ف عمرك؟} (*šḥāl f ʿəmrək?*)."
+        },
+        {
+          "type": "waarom",
+          "md": "Leeftijd is in het Darija iets wat je **hebt**, net als in het Frans (*j'ai sept ans*). Wij zeggen *zij is zeven*; vertaal dus nooit woord voor woord."
+        },
+        {
+          "type": "letop",
+          "md": "Bij jaren gebruik je de korte getallen: *tlət snīn* (3), *rbəʿ snīn* (4), *xəms snīn* (5), *sətt snīn* (6), *səbʿ snīn* (7). Herkennen is nu genoeg."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: heb je tijd?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سلمى، واش عندك الوقت اليوم؟",
+              "tr": "Salma, wāš ʿəndək l-wəqt l-yūm?",
+              "nl": "Salma, heb je vandaag tijd?"
+            },
+            {
+              "ar": "إييه، عندي شوية د الوقت. علاه؟",
+              "tr": "iyyəh, ʿəndi šwiyya d l-wəqt. ʿlāh?",
+              "nl": "Ja, ik heb een beetje tijd. Hoezo?"
+            },
+            {
+              "ar": "عندنا حفلة ف الدار.",
+              "tr": "ʿəndna ḥəfla f d-dār.",
+              "nl": "We hebben een feestje thuis."
+            },
+            {
+              "ar": "فكرة زوينة! شكون تما؟",
+              "tr": "fikra zwīna! škūn təmma?",
+              "nl": "Leuk idee! Wie zijn er?"
+            },
+            {
+              "ar": "كريم وصحابو. عندهم طوموبيل.",
+              "tr": "Karīm u ṣḥābu. ʿəndhum ṭumubīl.",
+              "nl": "Karim en zijn vrienden. Zij hebben een auto."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|شوية د الوقت}: hier is het lijmwoordje {ar|د} uit les 9 weer, nu na *een beetje*. En {ar|علاه؟} (*ʿlāh?*) is een korte manier om *hoezo?* te vragen."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "طوموبيل",
+              "nl": "auto",
+              "woord": "da-j1-p1-l10-w08"
+            },
+            {
+              "ar": "بيسكليت",
+              "nl": "fiets",
+              "woord": "da-j1-p1-l10-w09"
+            },
+            {
+              "ar": "قط",
+              "nl": "kat",
+              "woord": "da-j1-p1-l10-w13"
+            },
+            {
+              "ar": "كلب",
+              "nl": "hond",
+              "woord": "da-j1-p1-l10-w14"
+            },
+            {
+              "ar": "فلوس",
+              "nl": "geld",
+              "woord": "da-j1-p1-l10-w10"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "سؤال",
+              "nl": "vraag",
+              "woord": "da-j1-p1-l10-w15"
+            },
+            {
+              "ar": "مشكل",
+              "nl": "probleem",
+              "woord": "da-j1-p1-l10-w16"
+            },
+            {
+              "ar": "فكرة",
+              "nl": "idee",
+              "woord": "da-j1-p1-l10-w17"
+            },
+            {
+              "ar": "وقت",
+              "nl": "tijd",
+              "woord": "da-j1-p1-l10-w11"
+            },
+            {
+              "ar": "موعد",
+              "nl": "afspraak",
+              "woord": "da-j1-p1-l10-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "حفلة",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "feestje",
+            "werk",
+            "idee"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|حفلة} (*ḥəfla*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Welk woord is familie van {ar|خدام}?",
+          "opties": [
+            "خدمة",
+            "خبز",
+            "كلب"
+          ],
+          "juist": 0,
+          "uitleg": "*xəddām* (aan het werk) en *xədma* (werk) hebben dezelfde medeklinkers.",
+          "woord": "da-j1-p1-l10-w12"
+        }
+      ]
+    },
+    {
+      "titel": "De zeven vormen",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-hebben",
+          "instructie": "Geef de vorm van \"hebben\" (één persoon):",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "عندي",
+              "tr": "ʿəndi"
+            },
+            {
+              "label": "jij",
+              "antwoord": "عندك",
+              "tr": "ʿəndək"
+            },
+            {
+              "label": "hij",
+              "antwoord": "عندو",
+              "tr": "ʿəndu"
+            },
+            {
+              "label": "zij",
+              "antwoord": "عندها",
+              "tr": "ʿəndha"
+            }
+          ],
+          "uitleg": "Dezelfde uitgangen als bij *smiyti, smiytək…*"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-hebben",
+          "instructie": "Geef de vorm van \"hebben\" (groep):",
+          "rijen": [
+            {
+              "label": "wij",
+              "antwoord": "عندنا",
+              "tr": "ʿəndna"
+            },
+            {
+              "label": "jullie",
+              "antwoord": "عندكم",
+              "tr": "ʿəndkum"
+            },
+            {
+              "label": "zij",
+              "antwoord": "عندهم",
+              "tr": "ʿəndhum"
+            }
+          ],
+          "uitleg": "*-na, -kum, -hum*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-hebben",
+          "zin": "كريم ___ كلب كبير.",
+          "nl": "Karim heeft een grote hond.",
+          "antwoord": [
+            "عندو"
+          ],
+          "uitleg": "Karim is een man: *-u*.",
+          "woordbank": [
+            "عندو",
+            "عندها",
+            "عندي"
+          ],
+          "woord": "da-j1-p1-l10-w03"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-hebben",
+          "zin": "سلمى ___ خدمة مزيانة.",
+          "nl": "Salma heeft een goede baan.",
+          "antwoord": [
+            "عندها"
+          ],
+          "uitleg": "Salma: *-ha*.",
+          "woordbank": [
+            "عندها",
+            "عندو",
+            "عندهم"
+          ],
+          "woord": "da-j1-p1-l10-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-hebben",
+          "zin": "حنا ___ جوج بيسكليتات.",
+          "nl": "Wij hebben twee fietsen.",
+          "antwoord": [
+            "عندنا"
+          ],
+          "uitleg": "Bij {ar|حنا} hoort *-na*.",
+          "woordbank": [
+            "عندنا",
+            "عندكم",
+            "عندهم"
+          ],
+          "woord": "da-j1-p1-l10-w05"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-hebben",
+          "tekst": "عندهم مشكل",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Zij hebben een probleem.",
+            "Jullie hebben een probleem.",
+            "Wij hebben een probleem."
+          ],
+          "juist": 0,
+          "uitleg": "*-hum*: zij (meer personen)."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen en vragen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-hebben",
+          "nl": "Heb je een vraag?",
+          "woorden": [
+            "واش",
+            "عندك",
+            "سؤال؟"
+          ],
+          "uitleg": "{ar|واش} + gewone zin."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-hebben",
+          "nl": "Mijn vriend heeft een nieuwe auto.",
+          "woorden": [
+            "صاحبي",
+            "عندو",
+            "طوموبيل",
+            "جديدة."
+          ],
+          "uitleg": "Persoon – *bij hem* – ding – hoe het is."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-hebben",
+          "vraag": "Wat betekent {ar|الولد عندو خمس سنين}?",
+          "opties": [
+            "De jongen is vijf jaar.",
+            "De jongen heeft vijf broers.",
+            "De vijf jongens zijn hier."
+          ],
+          "juist": 0,
+          "uitleg": "Leeftijd zeg je met *hebben*.",
+          "woord": "da-j1-p1-l10-w18"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-hebben",
+          "vraag": "Hoe vraag je aan een groep of ze tijd hebben?",
+          "opties": [
+            "واش عندكم الوقت؟",
+            "واش عندك الوقت؟",
+            "واش عندهم الوقت؟"
+          ],
+          "juist": 0,
+          "uitleg": "Tegen een groep: *-kum*.",
+          "woord": "da-j1-p1-l10-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-hebben",
+          "bron": "عندي موعد اليوم.",
+          "antwoorden": [
+            "ik heb vandaag een afspraak",
+            "ik heb een afspraak vandaag"
+          ],
+          "uitleg": "*bij mij een afspraak*.",
+          "tr": "ʿəndi mawʿid l-yūm.",
+          "woord": "da-j1-p1-l10-w20"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-hebben",
+          "bron": "واش عندكم قط؟",
+          "antwoorden": [
+            "hebben jullie een kat?",
+            "hebben jullie een poes?"
+          ],
+          "uitleg": "*-kum* is *jullie*.",
+          "tr": "wāš ʿəndkum qəṭṭ?",
+          "woord": "da-j1-p1-l10-w13"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-hebben",
+          "bron": "Ik heb een idee.",
+          "antwoorden": [
+            "عندي فكرة"
+          ],
+          "uitleg": "*ʿəndi fikra*.",
+          "woord": "da-j1-p1-l10-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-hebben",
+          "bron": "Hij heeft geld.",
+          "antwoorden": [
+            "عندو فلوس",
+            "عندو الفلوس"
+          ],
+          "uitleg": "*ʿəndu l-flūs*. Zonder lidwoord mag ook.",
+          "woord": "da-j1-p1-l10-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-hebben",
+          "bron": "Wij hebben een klein huis.",
+          "antwoorden": [
+            "عندنا دار صغيرة"
+          ],
+          "uitleg": "*ʿəndna dār ṣġīra*. {ar|دار} is vrouwelijk.",
+          "woord": "da-j1-p1-l10-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Vertel hardop vier dingen die jij hebt en twee dingen die een vriend of vriendin heeft. Stel daarna twee vragen met *wāš ʿəndək*.",
+          "model": [
+            {
+              "ar": "عندي بيسكليت قديمة وتيليفون جديد. عندي خدمة وشوية د الوقت.",
+              "tr": "ʿəndi bisklīt qdīma u tilifūn jdīd. ʿəndi xədma u šwiyya d l-wəqt.",
+              "nl": "Ik heb een oude fiets en een nieuwe telefoon. Ik heb werk en een beetje tijd."
+            },
+            {
+              "ar": "صاحبتي عندها قط. واش عندك كلب؟",
+              "tr": "ṣāḥəbti ʿəndha qəṭṭ. wāš ʿəndək kəlb?",
+              "nl": "Mijn vriendin heeft een kat. Heb jij een hond?"
+            }
+          ],
+          "checklist": [
+            "Ik noemde vier dingen met *ʿəndi*.",
+            "Ik koos *ʿəndu* of *ʿəndha*, passend bij de ander.",
+            "Ik zei bij twee dingen hoe ze zijn.",
+            "Ik stelde twee vragen met *wāš ʿəndək*."
+          ],
+          "uitleg": "Begin de ʿ van *ʿəndi* diep in je keel."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-hebben",
+        "paren": [
+          {
+            "ar": "عندي",
+            "nl": "ik heb",
+            "woord": "da-j1-p1-l10-w01"
+          },
+          {
+            "ar": "عندو",
+            "nl": "hij heeft",
+            "woord": "da-j1-p1-l10-w03"
+          },
+          {
+            "ar": "عندنا",
+            "nl": "wij hebben",
+            "woord": "da-j1-p1-l10-w05"
+          },
+          {
+            "ar": "عندهم",
+            "nl": "zij hebben",
+            "woord": "da-j1-p1-l10-w07"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|وقت}?",
+        "opties": [
+          "tijd",
+          "geld",
+          "jaar"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|عندي الوقت}: ik heb tijd.",
+        "woord": "da-j1-p1-l10-w11"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-hebben",
+        "vraag": "Wat betekent {ar|عندي} letterlijk?",
+        "opties": [
+          "bij mij",
+          "ik ben",
+          "van mij af"
+        ],
+        "juist": 0,
+        "uitleg": "Het Darija heeft geen werkwoord *hebben*.",
+        "woord": "da-j1-p1-l10-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-hebben",
+        "vraag": "Nadia … een vraag. Welke vorm past?",
+        "opties": [
+          "عندها",
+          "عندو",
+          "عندك"
+        ],
+        "juist": 0,
+        "uitleg": "Eén vrouw: *-ha*.",
+        "woord": "da-j1-p1-l10-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-hebben",
+        "vraag": "Hoe zeg je \"Zij is zes jaar\"?",
+        "opties": [
+          "عندها ست سنين",
+          "هي ست سنين",
+          "عندي ست سنين"
+        ],
+        "juist": 0,
+        "uitleg": "Leeftijd met *hebben*: *ʿəndha sətt snīn*.",
+        "woord": "da-j1-p1-l10-w18"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-hebben",
+        "tekst": "عندنا حفلة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Wij hebben een feestje.",
+          "Zij heeft een feestje.",
+          "Jullie hebben een feestje."
+        ],
+        "juist": 0,
+        "uitleg": "*-na* is *wij*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-hebben",
+        "tekst": "واش عندك طوموبيل؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Heb je een auto?",
+          "Heeft hij een auto?",
+          "Heb je een fiets?"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿəndək … ṭumubīl*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-hebben",
+        "zin": "الطلبة ___ سؤال.",
+        "nl": "De studenten hebben een vraag.",
+        "antwoord": [
+          "عندهم"
+        ],
+        "uitleg": "Een groep over wie je praat: *-hum*.",
+        "woordbank": [
+          "عندهم",
+          "عندكم",
+          "عندو"
+        ],
+        "woord": "da-j1-p1-l10-w07"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-hebben",
+        "instructie": "Geef de vorm van \"hebben\":",
+        "rijen": [
+          {
+            "label": "jij",
+            "antwoord": "عندك",
+            "tr": "ʿəndək"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "عندها",
+            "tr": "ʿəndha"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "عندكم",
+            "tr": "ʿəndkum"
+          }
+        ],
+        "uitleg": "*-ək, -ha, -kum*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-hebben",
+        "nl": "Karim heeft een klein probleem.",
+        "woorden": [
+          "كريم",
+          "عندو",
+          "مشكل",
+          "صغير."
+        ],
+        "uitleg": "Naam – *bij hem* – ding – hoe het is."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-hebben",
+        "bron": "عندها خدمة ف الرباط.",
+        "antwoorden": [
+          "zij heeft werk in rabat",
+          "zij heeft een baan in rabat",
+          "ze heeft werk in rabat",
+          "ze heeft een baan in rabat"
+        ],
+        "uitleg": "*-ha* is *zij*.",
+        "tr": "ʿəndha xədma f r-rbāṭ.",
+        "woord": "da-j1-p1-l10-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-hebben",
+        "bron": "Ik heb een vraag.",
+        "antwoorden": [
+          "عندي سؤال"
+        ],
+        "uitleg": "*ʿəndi suʾāl*.",
+        "woord": "da-j1-p1-l10-w15"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-hebben",
+        "bron": "Heb je tijd?",
+        "antwoorden": [
+          "واش عندك الوقت",
+          "واش عندك وقت",
+          "عندك الوقت",
+          "عندك وقت"
+        ],
+        "uitleg": "*wāš ʿəndək l-wəqt?*",
+        "woord": "da-j1-p1-l10-w11"
+      }
+    ]
+  }
+}

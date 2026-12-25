@@ -1,0 +1,1171 @@
+{
+  "id": "da-j1-p2-l24",
+  "code": "L24",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Vragen stellen",
+  "thema": "Een gesprek op gang houden",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "met alle vraagwoorden vragen stellen.",
+    "iemand vragen iets te herhalen of langzamer te praten.",
+    "vulwoorden gebruiken om natuurlijk te klinken."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p2-l24-w01",
+      "ar": "فوقاش",
+      "tr": "fuqāš",
+      "nl": [
+        "wanneer"
+      ],
+      "soort": "vraagwoord",
+      "notitie": "Je hoort ook {ar|إمتى} (*imta*).",
+      "alt": [
+        "إمتى",
+        "وقتاش",
+        "فوقاس"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l24-w02",
+      "ar": "علاش",
+      "tr": "ʿlāš",
+      "nl": [
+        "waarom"
+      ],
+      "soort": "vraagwoord"
+    },
+    {
+      "id": "da-j1-p2-l24-w03",
+      "ar": "كيفاش",
+      "tr": "kīfāš",
+      "nl": [
+        "hoe"
+      ],
+      "soort": "vraagwoord",
+      "alt": [
+        "كفاش",
+        "كي"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l24-w04",
+      "ar": "شمن",
+      "tr": "šmən",
+      "nl": [
+        "welke, wat voor"
+      ],
+      "soort": "vraagwoord",
+      "alt": [
+        "أشمن",
+        "آشمن"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l24-w05",
+      "ar": "شنو قلتي؟",
+      "tr": "šnu qəlti?",
+      "nl": [
+        "wat zei je?"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l24-w06",
+      "ar": "عاود",
+      "tr": "ʿāwəd",
+      "nl": [
+        "herhaal, zeg nog eens"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Beleefd: {ar|عاود عافاك}."
+    },
+    {
+      "id": "da-j1-p2-l24-w07",
+      "ar": "بشوية",
+      "tr": "b-šwiyya",
+      "nl": [
+        "langzaam, rustig"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "بشوية عليك"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l24-w08",
+      "ar": "ما فهمتش",
+      "tr": "ma fhəmtš",
+      "nl": [
+        "ik begreep het niet",
+        "ik begrijp het niet"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "مافهمتش",
+        "ما فهمت"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l24-w09",
+      "ar": "ما عرفتش",
+      "tr": "ma ʿrəftš",
+      "nl": [
+        "ik weet het niet, geen idee"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "ماعرفتش"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l24-w10",
+      "ar": "جواب",
+      "tr": "jwāb",
+      "nl": [
+        "antwoord"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l24-w11",
+      "ar": "ياك؟",
+      "tr": "yāk?",
+      "nl": [
+        "toch?, hè?"
+      ],
+      "soort": "tussenwerpsel",
+      "notitie": "Vraagt om bevestiging, aan het begin of het eind."
+    },
+    {
+      "id": "da-j1-p2-l24-w12",
+      "ar": "يعني",
+      "tr": "yəʿni",
+      "nl": [
+        "dus, ik bedoel"
+      ],
+      "soort": "tussenwerpsel"
+    },
+    {
+      "id": "da-j1-p2-l24-w13",
+      "ar": "زعما",
+      "tr": "zəʿma",
+      "nl": [
+        "zogenaamd",
+        "dat wil zeggen"
+      ],
+      "soort": "tussenwerpsel"
+    },
+    {
+      "id": "da-j1-p2-l24-w14",
+      "ar": "إوا",
+      "tr": "iwa",
+      "nl": [
+        "nou, en?"
+      ],
+      "soort": "tussenwerpsel",
+      "alt": [
+        "ايوا",
+        "إيوا"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l24-w15",
+      "ar": "طبعا",
+      "tr": "ṭəbʿan",
+      "nl": [
+        "natuurlijk"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p2-l24-w16",
+      "ar": "يمكن",
+      "tr": "yəmkən",
+      "nl": [
+        "misschien",
+        "het kan"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p2-l24-w17",
+      "ar": "مثلا",
+      "tr": "mətalan",
+      "nl": [
+        "bijvoorbeeld"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "متلا"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l24-w18",
+      "ar": "والله",
+      "tr": "wəḷḷāh",
+      "nl": [
+        "echt waar, ik zweer het"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l24-w19",
+      "ar": "كيف كيف",
+      "tr": "kīf kīf",
+      "nl": [
+        "hetzelfde",
+        "maakt niet uit"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Ook in het Frans en in Nederlandse straattaal te horen."
+    },
+    {
+      "id": "da-j1-p2-l24-w20",
+      "ar": "علاش لا",
+      "tr": "ʿlāš la",
+      "nl": [
+        "waarom niet"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Alle vraagwoorden bij elkaar",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "فوقاش كاتخدم؟",
+              "tr": "fuqāš katxdəm?",
+              "nl": "Wanneer werk je?"
+            },
+            {
+              "ar": "علاش ما كاتاكلش اللحم؟",
+              "tr": "ʿlāš ma katākulš l-lḥəm?",
+              "nl": "Waarom eet je geen vlees?"
+            },
+            {
+              "ar": "كيفاش كاتطيبي الحريرة؟",
+              "tr": "kīfāš kaṭṭəyybi l-ḥrīra?",
+              "nl": "Hoe maak je harira?"
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Vraagwoord",
+            "Nederlands",
+            "Je krijgt als antwoord"
+          ],
+          "rijen": [
+            [
+              "شنو|šnu",
+              "wat",
+              "een ding"
+            ],
+            [
+              "شكون|škūn",
+              "wie",
+              "een persoon"
+            ],
+            [
+              "فين|fīn",
+              "waar",
+              "een plek"
+            ],
+            [
+              "منين|mnīn",
+              "waarvandaan",
+              "een herkomst"
+            ],
+            [
+              "فوقاش|fuqāš",
+              "wanneer",
+              "een dag of tijd"
+            ],
+            [
+              "شحال|šḥāl",
+              "hoeveel",
+              "een getal"
+            ],
+            [
+              "علاش|ʿlāš",
+              "waarom",
+              "een reden"
+            ],
+            [
+              "كيفاش|kīfāš",
+              "hoe",
+              "een manier"
+            ],
+            [
+              "شمن|šmən",
+              "welke",
+              "een keuze"
+            ],
+            [
+              "ديالمن|dyālmən",
+              "van wie",
+              "een bezitter"
+            ]
+          ],
+          "arKolommen": [
+            0
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Het vraagwoord staat vooraan en de rest van de zin blijft gewoon staan. Je draait dus niets om."
+        },
+        {
+          "type": "waarom",
+          "md": "Kijk naar het eind van *ʿlāš*, *kīfāš* en *fuqāš*: overal *‑āš*, een oud woord voor *wat*. *ʿla + āš* is *waar-om*, *kīf + āš* *op wat voor manier*, *f-uq(t)‑āš* *op welke tijd*. Eén bouwsteen, drie vraagwoorden."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|شمن} (*welke*) krijgt het ding zonder lidwoord achter zich: {ar|شمن لون؟} (*welke kleur?*), {ar|شمن نهار؟} (*welke dag?*)."
+        }
+      ]
+    },
+    {
+      "titel": "Redding als je het niet begrijpt",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سمح ليا، ما فهمتش.",
+              "tr": "sməḥ liya, ma fhəmtš.",
+              "nl": "Sorry, ik begrijp het niet."
+            },
+            {
+              "ar": "عاود، عافاك.",
+              "tr": "ʿāwəd, ʿāfāk.",
+              "nl": "Zeg het nog eens, alsjeblieft."
+            },
+            {
+              "ar": "بشوية، عافاك. كانتعلم الدارجة.",
+              "tr": "b-šwiyya, ʿāfāk. kantʿəlləm d-dārija.",
+              "nl": "Langzaam, alsjeblieft. Ik leer Darija."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Met deze drie zinnen houd je elk gesprek op gang. Leer ze zo goed dat ze er vanzelf uitkomen."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|ما فهمتش} is verleden tijd: *ik begreep niet* (wat je net zei). Dat is logisch, want het praten is al gebeurd. {ar|ما كانفهمش} gebruik je voor *ik begrijp nooit iets van…*"
+        },
+        {
+          "type": "letop",
+          "md": "Schakelt iemand over op Frans of Engels? Zeg vriendelijk: {ar|بالدارجة، عافاك}."
+        }
+      ]
+    },
+    {
+      "titel": "Vulwoorden: klink als een Marokkaan",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "نتا من هولندا، ياك؟",
+              "tr": "nta mən hulanda, yāk?",
+              "nl": "Jij komt uit Nederland, toch?"
+            },
+            {
+              "ar": "إوا، شنو كادير؟",
+              "tr": "iwa, šnu kaddīr?",
+              "nl": "Nou, wat doe je?"
+            },
+            {
+              "ar": "يعني، ما بغيتيش؟",
+              "tr": "yəʿni, ma bġītīš?",
+              "nl": "Dus je wilt niet?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Kleine woorden als {ar|إوا}, {ar|يعني}, {ar|زعما} en {ar|ياك؟} hebben weinig betekenis, maar ze geven je **bedenktijd** en maken je spraak natuurlijk."
+        },
+        {
+          "type": "waarom",
+          "md": "Wij doen precies hetzelfde met *nou, dus, zeg maar, toch?* Wie ze weglaat, klinkt als een lesboek. Wie ze gebruikt, klinkt als iemand die meedoet."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: in de trein",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سمحي ليا، شمن محطة هادي؟",
+              "tr": "səmḥi liya, šmən məḥəṭṭa hādi?",
+              "nl": "Sorry, welk station is dit?"
+            },
+            {
+              "ar": "هادي الرباط. فين غادي؟",
+              "tr": "hādi r-rbāṭ. fīn ġādi?",
+              "nl": "Dit is Rabat. Waar ga je heen?"
+            },
+            {
+              "ar": "سمحي ليا، ما فهمتش. عاودي بشوية، عافاك.",
+              "tr": "səmḥi liya, ma fhəmtš. ʿāwdi b-šwiyya, ʿāfāk.",
+              "nl": "Sorry, ik begreep het niet. Nog eens, langzaam alsjeblieft."
+            },
+            {
+              "ar": "فين كاتمشي؟",
+              "tr": "fīn katmši?",
+              "nl": "Waar ga je naartoe?"
+            },
+            {
+              "ar": "آه! لطنجة. فوقاش كايخرج التران؟",
+              "tr": "āh! l-ṭanja. fuqāš kayxrəj t-trān?",
+              "nl": "O! Naar Tanger. Wanneer vertrekt de trein?"
+            },
+            {
+              "ar": "مع الجوج ونص. نتا كاتهضر الدارجة مزيان!",
+              "tr": "mʿa j-jūj u nəṣṣ. nta kathḍər d-dārija məzyān!",
+              "nl": "Om half drie. Je spreekt goed Darija!"
+            },
+            {
+              "ar": "شكرا! كانتعلم شوية شوية.",
+              "tr": "šukran! kantʿəlləm šwiyya šwiyya.",
+              "nl": "Dank je! Ik leer beetje bij beetje."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|غادي} (*ġādi*) is *gaande*: *waar ga je heen?* Je komt het in les 33 tegen bij de toekomst."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-vragen",
+          "paren": [
+            {
+              "ar": "فوقاش",
+              "nl": "wanneer",
+              "woord": "da-j1-p2-l24-w01"
+            },
+            {
+              "ar": "علاش",
+              "nl": "waarom",
+              "woord": "da-j1-p2-l24-w02"
+            },
+            {
+              "ar": "كيفاش",
+              "nl": "hoe",
+              "woord": "da-j1-p2-l24-w03"
+            },
+            {
+              "ar": "شمن",
+              "nl": "welke",
+              "woord": "da-j1-p2-l24-w04"
+            },
+            {
+              "ar": "شكون",
+              "nl": "wie",
+              "woord": "da-j1-p1-l02-w07"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "طبعا",
+              "nl": "natuurlijk",
+              "woord": "da-j1-p2-l24-w15"
+            },
+            {
+              "ar": "يمكن",
+              "nl": "misschien",
+              "woord": "da-j1-p2-l24-w16"
+            },
+            {
+              "ar": "مثلا",
+              "nl": "bijvoorbeeld",
+              "woord": "da-j1-p2-l24-w17"
+            },
+            {
+              "ar": "جواب",
+              "nl": "antwoord",
+              "woord": "da-j1-p2-l24-w10"
+            },
+            {
+              "ar": "كيف كيف",
+              "nl": "hetzelfde",
+              "woord": "da-j1-p2-l24-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "بشوية",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "langzaam",
+            "misschien",
+            "natuurlijk"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|بشوية} (*b-šwiyya*)."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-vragen",
+          "tekst": "علاش لا؟",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Waarom niet?",
+            "Waarom?",
+            "Hoe niet?"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *ʿlāš la*."
+        }
+      ]
+    },
+    {
+      "titel": "Het juiste vraagwoord",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-vragen",
+          "zin": "___ كاترجعي للدار؟ مع الستة.",
+          "nl": "Wanneer kom je thuis? Om zes uur.",
+          "antwoord": [
+            "فوقاش"
+          ],
+          "uitleg": "Het antwoord is een tijd.",
+          "woordbank": [
+            "فوقاش",
+            "فين",
+            "شحال"
+          ],
+          "woord": "da-j1-p2-l24-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vragen",
+          "zin": "___ ما كاتشربش القهوة؟ حيت ما كاتعجبنيش.",
+          "nl": "Waarom drink je geen koffie? Omdat ik het niet lekker vind.",
+          "antwoord": [
+            "علاش"
+          ],
+          "uitleg": "Het antwoord begint met *omdat* (*ḥīt*).",
+          "woordbank": [
+            "علاش",
+            "كيفاش",
+            "شكون"
+          ],
+          "woord": "da-j1-p2-l24-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vragen",
+          "zin": "___ كاتمشي للخدمة؟ بالبيسكليت.",
+          "nl": "Hoe ga je naar je werk? Met de fiets.",
+          "antwoord": [
+            "كيفاش"
+          ],
+          "uitleg": "Het antwoord is een manier.",
+          "woordbank": [
+            "كيفاش",
+            "فوقاش",
+            "شمن"
+          ],
+          "woord": "da-j1-p2-l24-w03"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vragen",
+          "zin": "___ لون بغيتي؟ الحمر.",
+          "nl": "Welke kleur wil je? De rode.",
+          "antwoord": [
+            "شمن"
+          ],
+          "uitleg": "*Welke* + ding zonder lidwoord.",
+          "woordbank": [
+            "شمن",
+            "شنو",
+            "ديالمن"
+          ],
+          "woord": "da-j1-p2-l24-w04"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-vragen",
+          "vraag": "Iemand antwoordt: {ar|من بلجيكا}. Wat was de vraag?",
+          "opties": [
+            "منين نتا؟",
+            "فين نتا؟",
+            "شكون نتا؟"
+          ],
+          "juist": 0,
+          "uitleg": "*Waarvandaan?*",
+          "woord": "da-j1-p1-l03-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-vragen",
+          "vraag": "Iemand antwoordt: {ar|ديال ختي}. Wat was de vraag?",
+          "opties": [
+            "ديالمن هادا؟",
+            "شكون هادا؟",
+            "شحال هادا؟"
+          ],
+          "juist": 0,
+          "uitleg": "*Van wie?*",
+          "woord": "da-j1-p2-l13-w09"
+        }
+      ]
+    },
+    {
+      "titel": "Het gesprek redden",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-gesprek",
+          "vraag": "Iemand praat te snel. Wat zeg je?",
+          "opties": [
+            "بشوية، عافاك",
+            "دغيا، عافاك",
+            "كيف كيف"
+          ],
+          "juist": 0,
+          "uitleg": "*Langzaam, alsjeblieft.* {ar|دغيا} is juist *snel*.",
+          "woord": "da-j1-p2-l24-w07"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-gesprek",
+          "vraag": "Je hebt iets niet verstaan. Wat zeg je?",
+          "opties": [
+            "عاود، عافاك",
+            "علاش لا",
+            "والله"
+          ],
+          "juist": 0,
+          "uitleg": "*Zeg het nog eens.*",
+          "woord": "da-j1-p2-l24-w06"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-gesprek",
+          "nl": "Sorry, ik begreep het niet. Wat zei je?",
+          "woorden": [
+            "سمح",
+            "ليا،",
+            "ما",
+            "فهمتش.",
+            "شنو",
+            "قلتي؟"
+          ],
+          "uitleg": "Drie korte zinnetjes achter elkaar.",
+          "ook": [
+            [
+              "ما",
+              "فهمتش.",
+              "سمح",
+              "ليا،",
+              "شنو",
+              "قلتي؟"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vragen",
+          "nl": "Jij woont in Rabat, toch?",
+          "woorden": [
+            "نتا",
+            "ساكن",
+            "ف",
+            "الرباط،",
+            "ياك؟"
+          ],
+          "uitleg": "{ar|ياك؟} vraagt om bevestiging."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-vragen",
+          "bron": "فوقاش كاتنعس؟",
+          "antwoorden": [
+            "wanneer slaap je?",
+            "wanneer slaap je slapen?",
+            "wanneer slaap jij?",
+            "wanneer slaap jij slapen?",
+            "wanneer ga je?",
+            "wanneer ga je slapen?",
+            "wanneer ga jij?",
+            "wanneer ga jij slapen?",
+            "hoe laat ga je slapen?",
+            "hoe laat ga je naar bed?",
+            "hoe laat ga jij slapen?",
+            "hoe laat ga jij naar bed?",
+            "wanneer slaapt ze?",
+            "wanneer slaapt ze slapen?",
+            "wanneer slaapt zij?",
+            "wanneer slaapt zij slapen?",
+            "wanneer gaat ze?",
+            "wanneer gaat ze slapen?",
+            "wanneer gaat zij?",
+            "wanneer gaat zij slapen?"
+          ],
+          "uitleg": "*kat-* kan *jij* of *zij* zijn.",
+          "tr": "fuqāš katnʿəs?",
+          "woord": "da-j1-p2-l24-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-gesprek",
+          "bron": "يمكن، ما عرفتش.",
+          "antwoorden": [
+            "misschien, ik weet het niet",
+            "misschien, geen idee",
+            "misschien, weet ik niet",
+            "misschien ik weet het niet",
+            "misschien geen idee",
+            "misschien weet ik niet"
+          ],
+          "uitleg": "{ar|ما عرفتش} is ook *geen idee*.",
+          "tr": "yəmkən, ma ʿrəftš.",
+          "woord": "da-j1-p2-l24-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-gesprek",
+          "bron": "Ik begrijp het niet.",
+          "antwoorden": [
+            "ما فهمتش",
+            "مافهمتش",
+            "ما كانفهمش",
+            "ماكانفهمش"
+          ],
+          "uitleg": "*ma fhəmtš*.",
+          "woord": "da-j1-p2-l24-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-vragen",
+          "bron": "Waarom?",
+          "antwoorden": [
+            "علاش"
+          ],
+          "uitleg": "*ʿlāš?*",
+          "woord": "da-j1-p2-l24-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-vragen",
+          "bron": "Hoe gaat het met je moeder? (letterlijk: hoe is je moeder)",
+          "antwoorden": [
+            "كيفاش دايرة مك",
+            "كيفاش دايرة يماك",
+            "كيفاش مك",
+            "كيفاش يماك",
+            "كي دايرة مك",
+            "كي دايرة يماك",
+            "كي مك",
+            "كي يماك",
+            "كي دايرة مك",
+            "كي دايرة يماك"
+          ],
+          "uitleg": "*kīfāš dāyra mmək?* Ook goed: *ki dāyra mmək?*",
+          "woord": "da-j1-p2-l24-w03"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-vragen",
+          "opdracht": "Interview hardop iemand (echt of verzonnen). Stel tien vragen met minstens acht verschillende vraagwoorden, en geef er korte antwoorden bij.",
+          "model": [
+            {
+              "ar": "شنو سميتك؟ منين نتي؟ فين ساكنة؟ مع من؟",
+              "tr": "šnu smiytək? mnīn nti? fīn sākna? mʿa mən?",
+              "nl": "Hoe heet je? Waar kom je vandaan? Waar woon je? Met wie?"
+            },
+            {
+              "ar": "فوقاش كاتنوضي؟ كيفاش كاتمشي للخدمة؟ علاش كاتعلمي الدارجة؟",
+              "tr": "fuqāš katnūḍi? kīfāš katmši l-l-xədma? ʿlāš kattʿəllmi d-dārija?",
+              "nl": "Wanneer sta je op? Hoe ga je naar je werk? Waarom leer je Darija?"
+            }
+          ],
+          "checklist": [
+            "Ik stelde tien vragen.",
+            "Ik gebruikte acht verschillende vraagwoorden.",
+            "Ik gebruikte *b-šwiyya*, *ʿāwəd* of *ma fhəmtš*.",
+            "Ik gebruikte minstens twee vulwoorden (*iwa, yəʿni, yāk*)."
+          ],
+          "uitleg": "Doe dit interview ook echt, met een buur, collega of familielid. Tien minuten is genoeg."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-vragen",
+        "paren": [
+          {
+            "ar": "كيفاش",
+            "nl": "hoe",
+            "woord": "da-j1-p2-l24-w03"
+          },
+          {
+            "ar": "فوقاش",
+            "nl": "wanneer",
+            "woord": "da-j1-p2-l24-w01"
+          },
+          {
+            "ar": "فين",
+            "nl": "waar",
+            "woord": "da-j1-p2-l15-w01"
+          },
+          {
+            "ar": "شحال",
+            "nl": "hoeveel",
+            "woord": "da-j1-p1-l09-w12"
+          },
+          {
+            "ar": "شنو",
+            "nl": "wat",
+            "woord": "da-j1-p1-l02-w06"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|ياك؟}",
+        "opties": [
+          "toch?",
+          "waarom?",
+          "oké"
+        ],
+        "juist": 0,
+        "uitleg": "Het vraagt om bevestiging.",
+        "woord": "da-j1-p2-l24-w11"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vragen",
+        "vraag": "Iemand antwoordt: {ar|حيت أنا عيان}. Wat was de vraag?",
+        "opties": [
+          "علاش؟",
+          "كيفاش؟",
+          "شكون؟"
+        ],
+        "juist": 0,
+        "uitleg": "*Omdat ik moe ben* hoort bij *waarom*.",
+        "woord": "da-j1-p2-l24-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vragen",
+        "vraag": "Iemand antwoordt: {ar|نهار الجمعة}. Wat was de vraag?",
+        "opties": [
+          "فوقاش؟",
+          "فين؟",
+          "منين؟"
+        ],
+        "juist": 0,
+        "uitleg": "Een dag hoort bij *wanneer*.",
+        "woord": "da-j1-p2-l24-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-gesprek",
+        "vraag": "Welke zin helpt als iemand te snel praat?",
+        "opties": [
+          "بشوية، عافاك",
+          "صافي، شكرا",
+          "كيف كيف"
+        ],
+        "juist": 0,
+        "uitleg": "*Langzaam, alsjeblieft.*",
+        "woord": "da-j1-p2-l24-w07"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-vragen",
+        "tekst": "كيفاش كاتكتب هاد الكلمة؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Hoe schrijf je dit woord?",
+          "Waarom schrijf je dit woord?",
+          "Waar schrijf je dit woord?"
+        ],
+        "juist": 0,
+        "uitleg": "*kīfāš* is *hoe*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-gesprek",
+        "tekst": "طبعا",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "natuurlijk",
+          "misschien",
+          "bijvoorbeeld"
+        ],
+        "juist": 0,
+        "uitleg": "Je hoorde *ṭəbʿan*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vragen",
+        "zin": "___ نهار عندك عطلة؟",
+        "nl": "Welke dag heb je vrij?",
+        "antwoord": [
+          "شمن"
+        ],
+        "uitleg": "*Welke* + ding.",
+        "woordbank": [
+          "شمن",
+          "شكون",
+          "علاش"
+        ],
+        "woord": "da-j1-p2-l24-w04"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-vragen",
+        "instructie": "Geef het vraagwoord:",
+        "rijen": [
+          {
+            "label": "waarom",
+            "antwoord": "علاش",
+            "tr": "ʿlāš"
+          },
+          {
+            "label": "hoe",
+            "antwoord": "كيفاش",
+            "tr": "kīfāš"
+          },
+          {
+            "label": "wie",
+            "antwoord": "شكون",
+            "tr": "škūn"
+          }
+        ],
+        "uitleg": "Uit de tabel van les 24."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vragen",
+        "nl": "Waarom wil je niet eten? Ik zit vol.",
+        "woorden": [
+          "علاش",
+          "ما",
+          "بغيتيش",
+          "تاكل؟",
+          "شبعان."
+        ],
+        "uitleg": "Vraagwoord vooraan, dan de ontkenning."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-gesprek",
+        "bron": "عاود بشوية، ما فهمتش.",
+        "antwoorden": [
+          "herhaal het langzaam, ik begrijp het niet",
+          "herhaal het langzaam, ik begreep het niet",
+          "herhaal het langzaam, ik snap het niet",
+          "herhaal het langzaam, ik snapte het niet",
+          "herhaal het langzaam ik begrijp het niet",
+          "herhaal het langzaam ik begreep het niet",
+          "herhaal het langzaam ik snap het niet",
+          "herhaal het langzaam ik snapte het niet",
+          "herhaal het nog eens langzaam, ik begrijp het niet",
+          "herhaal het nog eens langzaam, ik begreep het niet",
+          "herhaal het nog eens langzaam, ik snap het niet",
+          "herhaal het nog eens langzaam, ik snapte het niet",
+          "herhaal het nog eens langzaam ik begrijp het niet",
+          "herhaal het nog eens langzaam ik begreep het niet",
+          "herhaal het nog eens langzaam ik snap het niet",
+          "herhaal het nog eens langzaam ik snapte het niet",
+          "herhaal het langzaam nog eens, ik begrijp het niet",
+          "herhaal het langzaam nog eens, ik begreep het niet",
+          "herhaal het langzaam nog eens, ik snap het niet",
+          "herhaal het langzaam nog eens, ik snapte het niet",
+          "herhaal het langzaam nog eens ik begrijp het niet",
+          "herhaal het langzaam nog eens ik begreep het niet",
+          "herhaal het langzaam nog eens ik snap het niet",
+          "herhaal het langzaam nog eens ik snapte het niet",
+          "herhaal het nog een keer langzaam, ik begrijp het niet",
+          "herhaal het nog een keer langzaam, ik begreep het niet",
+          "herhaal het nog een keer langzaam, ik snap het niet",
+          "herhaal het nog een keer langzaam, ik snapte het niet",
+          "herhaal het nog een keer langzaam ik begrijp het niet",
+          "herhaal het nog een keer langzaam ik begreep het niet",
+          "herhaal het nog een keer langzaam ik snap het niet",
+          "herhaal het nog een keer langzaam ik snapte het niet",
+          "herhaal langzaam, ik begrijp het niet",
+          "herhaal langzaam, ik begreep het niet",
+          "herhaal langzaam, ik snap het niet",
+          "herhaal langzaam, ik snapte het niet",
+          "herhaal langzaam ik begrijp het niet",
+          "herhaal langzaam ik begreep het niet",
+          "herhaal langzaam ik snap het niet",
+          "herhaal langzaam ik snapte het niet",
+          "herhaal nog eens langzaam, ik begrijp het niet",
+          "herhaal nog eens langzaam, ik begreep het niet",
+          "herhaal nog eens langzaam, ik snap het niet",
+          "herhaal nog eens langzaam, ik snapte het niet",
+          "herhaal nog eens langzaam ik begrijp het niet",
+          "herhaal nog eens langzaam ik begreep het niet",
+          "herhaal nog eens langzaam ik snap het niet",
+          "herhaal nog eens langzaam ik snapte het niet",
+          "herhaal langzaam nog eens, ik begrijp het niet",
+          "herhaal langzaam nog eens, ik begreep het niet",
+          "herhaal langzaam nog eens, ik snap het niet",
+          "herhaal langzaam nog eens, ik snapte het niet",
+          "herhaal langzaam nog eens ik begrijp het niet",
+          "herhaal langzaam nog eens ik begreep het niet",
+          "herhaal langzaam nog eens ik snap het niet",
+          "herhaal langzaam nog eens ik snapte het niet",
+          "herhaal nog een keer langzaam, ik begrijp het niet",
+          "herhaal nog een keer langzaam, ik begreep het niet",
+          "herhaal nog een keer langzaam, ik snap het niet",
+          "herhaal nog een keer langzaam, ik snapte het niet",
+          "herhaal nog een keer langzaam ik begrijp het niet",
+          "herhaal nog een keer langzaam ik begreep het niet",
+          "herhaal nog een keer langzaam ik snap het niet",
+          "herhaal nog een keer langzaam ik snapte het niet",
+          "zeg het langzaam, ik begrijp het niet",
+          "zeg het langzaam, ik begreep het niet",
+          "zeg het langzaam, ik snap het niet",
+          "zeg het langzaam, ik snapte het niet",
+          "zeg het langzaam ik begrijp het niet",
+          "zeg het langzaam ik begreep het niet",
+          "zeg het langzaam ik snap het niet",
+          "zeg het langzaam ik snapte het niet",
+          "zeg het nog eens langzaam, ik begrijp het niet",
+          "zeg het nog eens langzaam, ik begreep het niet",
+          "zeg het nog eens langzaam, ik snap het niet",
+          "zeg het nog eens langzaam, ik snapte het niet",
+          "zeg het nog eens langzaam ik begrijp het niet",
+          "zeg het nog eens langzaam ik begreep het niet",
+          "zeg het nog eens langzaam ik snap het niet",
+          "zeg het nog eens langzaam ik snapte het niet",
+          "zeg het langzaam nog eens, ik begrijp het niet",
+          "zeg het langzaam nog eens, ik begreep het niet",
+          "zeg het langzaam nog eens, ik snap het niet",
+          "zeg het langzaam nog eens, ik snapte het niet",
+          "zeg het langzaam nog eens ik begrijp het niet",
+          "zeg het langzaam nog eens ik begreep het niet",
+          "zeg het langzaam nog eens ik snap het niet",
+          "zeg het langzaam nog eens ik snapte het niet",
+          "zeg het nog een keer langzaam, ik begrijp het niet",
+          "zeg het nog een keer langzaam, ik begreep het niet",
+          "zeg het nog een keer langzaam, ik snap het niet",
+          "zeg het nog een keer langzaam, ik snapte het niet",
+          "zeg het nog een keer langzaam ik begrijp het niet",
+          "zeg het nog een keer langzaam ik begreep het niet",
+          "zeg het nog een keer langzaam ik snap het niet",
+          "zeg het nog een keer langzaam ik snapte het niet",
+          "zeg langzaam, ik begrijp het niet",
+          "zeg langzaam, ik begreep het niet",
+          "zeg langzaam, ik snap het niet",
+          "zeg langzaam, ik snapte het niet",
+          "zeg langzaam ik begrijp het niet",
+          "zeg langzaam ik begreep het niet",
+          "zeg langzaam ik snap het niet",
+          "zeg langzaam ik snapte het niet",
+          "zeg nog eens langzaam, ik begrijp het niet",
+          "zeg nog eens langzaam, ik begreep het niet",
+          "zeg nog eens langzaam, ik snap het niet",
+          "zeg nog eens langzaam, ik snapte het niet",
+          "zeg nog eens langzaam ik begrijp het niet",
+          "zeg nog eens langzaam ik begreep het niet",
+          "zeg nog eens langzaam ik snap het niet",
+          "zeg nog eens langzaam ik snapte het niet",
+          "zeg langzaam nog eens, ik begrijp het niet",
+          "zeg langzaam nog eens, ik begreep het niet",
+          "zeg langzaam nog eens, ik snap het niet",
+          "zeg langzaam nog eens, ik snapte het niet",
+          "zeg langzaam nog eens ik begrijp het niet",
+          "zeg langzaam nog eens ik begreep het niet",
+          "zeg langzaam nog eens ik snap het niet",
+          "zeg langzaam nog eens ik snapte het niet",
+          "zeg nog een keer langzaam, ik begrijp het niet",
+          "zeg nog een keer langzaam, ik begreep het niet",
+          "zeg nog een keer langzaam, ik snap het niet",
+          "zeg nog een keer langzaam, ik snapte het niet",
+          "zeg nog een keer langzaam ik begrijp het niet",
+          "zeg nog een keer langzaam ik begreep het niet",
+          "zeg nog een keer langzaam ik snap het niet",
+          "zeg nog een keer langzaam ik snapte het niet"
+        ],
+        "uitleg": "Een zin om altijd bij je te hebben.",
+        "tr": "ʿāwəd b-šwiyya, ma fhəmtš.",
+        "woord": "da-j1-p2-l24-w06"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-vragen",
+        "bron": "Waar woon je? (tegen een man)",
+        "antwoorden": [
+          "فين ساكن"
+        ],
+        "uitleg": "*fīn sākən?*",
+        "woord": "da-j1-p2-l15-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-gesprek",
+        "bron": "Waarom niet?",
+        "antwoorden": [
+          "علاش لا"
+        ],
+        "uitleg": "*ʿlāš la?*",
+        "woord": "da-j1-p2-l24-w20"
+      }
+    ]
+  }
+}

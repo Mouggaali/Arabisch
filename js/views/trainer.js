@@ -3,35 +3,44 @@
 
 import { h, icon, pct, shuffle, bidi } from '../core/util.js';
 import { content } from '../core/content.js';
-import { store } from '../core/store.js';
+import { store, course } from '../core/store.js';
 import { conjugate, PERSONS, TENSES } from '../core/conjugate.js';
 import { ar, tr, playButton, reviewFlag, rootChip } from '../ui/components.js';
 import { runExercises, score } from '../exercises/runner.js';
 import { lightPart } from '../ui/world.js';
 
+const DARIJA = course.id === 'darija';
+
 const GROUPS = {
   alle: 'Alle personen',
   enkelvoud: 'Enkelvoud',
   meervoud: 'Meervoud',
-  dualis: 'Dualis',
+  ...(DARIJA ? {} : { dualis: 'Dualis' }),
 };
 
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 
 // Korte uitleg per wijs, met de les waarin hij behandeld wordt.
-const MOOD_HINT = {
+const MOOD_HINT = DARIJA ? {
+  heden: 'كا- staat voor wat je nu of altijd doet. Zowel “ik” als “wij” begint met n-; bij “wij” komt er -u achter.',
+  toekomst: 'غادي + de kale vorm, dus zonder كا. غادية en غاديين hoor je ook; de app rekent ze goed.',
+  kaal: 'De vorm zonder كا, na een ander werkwoord: بغيت نمشي (“ik wil gaan”).',
+  gebiedend: 'Alleen jij en jullie. Dit is de kale vorm zonder voorvoegsel.',
+  nietHeden: 'ما komt vóór het werkwoord, ش erachter.',
+  nietVerleden: 'ما komt vóór het werkwoord, ش erachter. Aan elkaar geschreven is ook goed.',
+} : {
   mansub: 'Manṣūb (aanvoegende wijs): na أَنْ، لَنْ، كَيْ، لِـ en حَتّى. Enkelvoud op -a, de vijf vormen op -na/-ni verliezen de nūn. Zie les 50.',
   majzum: 'Majzūm (verkorte wijs): na لَمْ (verleden ontkend) en لا (verbod). Enkelvoud met sukūn; holle en defectieve werkwoorden worden korter. Zie les 51.',
   amr: 'Gebiedende wijs: alleen de 2e personen. Afgeleid van de majzūm zonder تَـ; begint de stam met twee medeklinkers, dan komt er اُ of اِ voor. Zie les 52 en 89.',
 };
 
-const VERB_GROUPS = [
+const VERB_GROUPS = DARIJA ? ['Regelmatig', 'Hol (ā in het midden)', 'Op een klinker', 'Verdubbeld'].map((g) => [g, (v) => v.groep === g]) : [
   ['Vorm I (regelmatig)', (v) => !v.zwak && (v.vorm || 1) === 1],
   ['Afgeleide vormen II–X', (v) => !v.zwak && (v.vorm || 1) > 1],
   ['Zwakke werkwoorden', (v) => !!v.zwak],
 ];
 
-const sel = { verb: null, tijd: 'madi', groep: 'enkelvoud' };
+const sel = { verb: null, tijd: DARIJA ? 'heden' : 'madi', groep: 'enkelvoud' };
 
 export async function renderTrainer(main, [verbId] = []) {
   const data = await content.verbs();
@@ -44,7 +53,7 @@ export async function renderTrainer(main, [verbId] = []) {
   const option = (v) => {
     const st = store.state.trainer[v.id];
     const extra = st ? ` · ${pct(st.goed / Math.max(1, st.goed + st.fout))}` : '';
-    const soort = v.zwak ? v.zwak : `vorm ${ROMAN[v.vorm || 1]}`;
+    const soort = v.groep || v.zwak || `vorm ${ROMAN[v.vorm || 1]}`;
     return h('option', { value: v.id, selected: v.id === sel.verb }, `${v.nl} (${v.tr}) · ${soort}${extra}`);
   };
   const verbSelect = h('select.sel', { 'aria-label': 'Werkwoord', onchange: (e) => { sel.verb = e.target.value; showTable(); } },
@@ -58,7 +67,7 @@ export async function renderTrainer(main, [verbId] = []) {
   const panel = h('section.panel.glass');
   main.replaceChildren(
     h('div.page-head', h('h1', 'Vervoegingstrainer'),
-      h('p', 'Oefen de vervoeging in alle personen: verleden en tegenwoordige tijd, de aanvoegende wijs (manṣūb), de verkorte wijs (majzūm) en de gebiedende wijs. Voor regelmatige werkwoorden van vorm I, de afgeleide vormen II–VIII en X, en zwakke werkwoorden (hol, defectief, verdubbeld, hamza, assimilerend en dubbel zwak).')),
+      h('p', DARIJA ? 'Oefen de vervoeging voor alle acht personen: heden, verleden, toekomst, de kale vorm, de gebiedende wijs en de ontkenning.' : 'Oefen de vervoeging in alle personen: verleden en tegenwoordige tijd, de aanvoegende wijs (manṣūb), de verkorte wijs (majzūm) en de gebiedende wijs. Voor regelmatige werkwoorden van vorm I, de afgeleide vormen II–VIII en X, en zwakke werkwoorden (hol, defectief, verdubbeld, hamza, assimilerend en dubbel zwak).')),
     h('section.panel.glass', { style: { marginBottom: '18px' } },
       h('div.btn-row.trainer-controls', { style: { gap: '14px' } }, verbSelect, tenseSeg, groupSeg)),
     panel);
@@ -67,7 +76,7 @@ export async function renderTrainer(main, [verbId] = []) {
   function showTable() {
     const v = verb();
     const forms = conjugate(v, sel.tijd).filter((f) => f.ar && persons().includes(f.person.id));
-    const soort = `vorm ${ROMAN[v.vorm || 1]}${v.zwak ? ' · ' + v.zwak : ''}`;
+    const soort = v.groep || `vorm ${ROMAN[v.vorm || 1]}${v.zwak ? ' · ' + v.zwak : ''}`;
     panel.replaceChildren(
       h('div.kv', { style: { flexWrap: 'wrap' } },
         h('div', h('h2', { style: { marginBottom: '2px' } }, `${v.nl}`), h('p.soft.small', { style: { margin: 0 } }, `${soort} · ${TENSES[sel.tijd].naam}`), rootChip(v.wortel, { label: 'woordfamilie' })),

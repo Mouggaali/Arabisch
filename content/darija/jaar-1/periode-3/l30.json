@@ -1,0 +1,1136 @@
+{
+  "id": "da-j1-p3-l30",
+  "code": "L30",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Zien en zeggen",
+  "thema": "Een gebeurtenis navertellen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een gebeurtenis navertellen.",
+    "de verleden tijd maken van holle werkwoorden zoals *šāf* en *qāl*.",
+    "zeggen wat iemand tegen mij zei."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p3-l30-w01",
+      "ar": "شفت",
+      "tr": "šəft",
+      "nl": [
+        "ik zag",
+        "ik heb gezien"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w02",
+      "ar": "قلت",
+      "tr": "qəlt",
+      "nl": [
+        "ik zei",
+        "ik heb gezegd"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w03",
+      "ar": "جبت",
+      "tr": "jəbt",
+      "nl": [
+        "ik bracht mee",
+        "ik heb meegebracht",
+        "ik haalde"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w04",
+      "ar": "درت",
+      "tr": "dərt",
+      "nl": [
+        "ik deed",
+        "ik heb gedaan",
+        "ik maakte"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w05",
+      "ar": "فقت",
+      "tr": "fəqt",
+      "nl": [
+        "ik werd wakker",
+        "ik ben wakker geworden"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w06",
+      "ar": "نضت",
+      "tr": "nəḍt",
+      "nl": [
+        "ik stond op",
+        "ik ben opgestaan"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w07",
+      "ar": "طحت",
+      "tr": "ṭəḥt",
+      "nl": [
+        "ik viel",
+        "ik ben gevallen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w08",
+      "ar": "سقت",
+      "tr": "səqt",
+      "nl": [
+        "ik reed",
+        "ik heb gereden"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Zelf een auto besturen."
+    },
+    {
+      "id": "da-j1-p3-l30-w09",
+      "ar": "سولت",
+      "tr": "səwwəlt",
+      "nl": [
+        "ik vroeg",
+        "ik heb gevraagd"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w10",
+      "ar": "جاوبت",
+      "tr": "jāwəbt",
+      "nl": [
+        "ik antwoordde",
+        "ik heb geantwoord"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w11",
+      "ar": "عيطت",
+      "tr": "ʿəyyəṭt",
+      "nl": [
+        "ik riep",
+        "ik belde",
+        "ik heb gebeld"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Iemand bellen: {ar|عيطت ل} (*ʿəyyəṭt l*)."
+    },
+    {
+      "id": "da-j1-p3-l30-w12",
+      "ar": "واحد النهار",
+      "tr": "wāḥəd n-nhār",
+      "nl": [
+        "op een dag"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Zo begint een verhaal."
+    },
+    {
+      "id": "da-j1-p3-l30-w13",
+      "ar": "ساعتها",
+      "tr": "sāʿətha",
+      "nl": [
+        "toen, op dat moment"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "ساعتها",
+        "ديك الساعة"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l30-w14",
+      "ar": "ف اللخر",
+      "tr": "f l-ləxxər",
+      "nl": [
+        "op het eind, uiteindelijk"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "فالأخير",
+        "ف الأخير",
+        "فاللخر"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l30-w15",
+      "ar": "بوليس",
+      "tr": "būlīs",
+      "nl": [
+        "politie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w16",
+      "ar": "كسيدة",
+      "tr": "ksīda",
+      "nl": [
+        "ongeluk (in het verkeer)"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*accident*)."
+    },
+    {
+      "id": "da-j1-p3-l30-w17",
+      "ar": "شفار",
+      "tr": "šəffār",
+      "nl": [
+        "dief"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w18",
+      "ar": "صوت",
+      "tr": "ṣūt",
+      "nl": [
+        "geluid, stem"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w19",
+      "ar": "غريب",
+      "tr": "ġrīb",
+      "nl": [
+        "vreemd"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l30-w20",
+      "ar": "هرب",
+      "tr": "hrəb",
+      "nl": [
+        "hij vluchtte, hij rende weg"
+      ],
+      "soort": "werkwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Zag en zei: de ā wordt kort",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شفت كريم ف المحطة.",
+              "tr": "šəft Karīm f l-məḥəṭṭa.",
+              "nl": "Ik zag Karim op het station."
+            },
+            {
+              "ar": "شنو قالت ليك؟",
+              "tr": "šnu qālət līk?",
+              "nl": "Wat zei ze tegen je?"
+            },
+            {
+              "ar": "جبنا الخبز والحليب.",
+              "tr": "jəbna l-xubz u l-ḥlīb.",
+              "nl": "We hebben brood en melk meegebracht."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Werkwoorden met een lange **ā** in het midden heten *hol*. In het verleden houden *hij* en *zij* die lange klinker. Bij *ik, jij, wij* en *jullie* wordt hij kort:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Zien",
+            "Zeggen"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "شفت|šəft",
+              "قلت|qəlt"
+            ],
+            [
+              "jij (man of vrouw)",
+              "شفتي|šəfti",
+              "قلتي|qəlti"
+            ],
+            [
+              "hij",
+              "شاف|šāf",
+              "قال|qāl"
+            ],
+            [
+              "zij (één vrouw)",
+              "شافت|šāfət",
+              "قالت|qālət"
+            ],
+            [
+              "wij",
+              "شفنا|šəfna",
+              "قلنا|qəlna"
+            ],
+            [
+              "jullie",
+              "شفتو|šəftu",
+              "قلتو|qəltu"
+            ],
+            [
+              "zij (groep)",
+              "شافو|šāfu",
+              "قالو|qālu"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Zeg maar eens snel *šāft*: een lange klinker met twee medeklinkers erachter struikelt. Daarom krimpt hij: *šəft*. Bij *šāf* en *šāfu* staat er maar één medeklinker achter, dus daar mag hij lang blijven. De uitgang bepaalt dus de klinker."
+        },
+        {
+          "type": "letop",
+          "md": "*Zij* (één vrouw) krijgt hier **‑ət**: *šāfət, qālət*. Schrijf je {ar|شافت}, dan zit je goed."
+        }
+      ]
+    },
+    {
+      "titel": "Drie tijden van een hol werkwoord",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Heden (ik)",
+            "Verleden (ik)",
+            "Verleden (hij)"
+          ],
+          "rijen": [
+            [
+              "كانشوف|kanšūf",
+              "شفت|šəft",
+              "شاف|šāf"
+            ],
+            [
+              "كانقول|kanqūl",
+              "قلت|qəlt",
+              "قال|qāl"
+            ],
+            [
+              "كاننوض|kannūḍ",
+              "نضت|nəḍt",
+              "ناض|nāḍ"
+            ],
+            [
+              "كانسوق|kansūq",
+              "سقت|səqt",
+              "ساق|sāq"
+            ],
+            [
+              "كانجيب|kanjīb",
+              "جبت|jəbt",
+              "جاب|jāb"
+            ],
+            [
+              "كاندير|kandīr",
+              "درت|dərt",
+              "دار|dār"
+            ],
+            [
+              "كانطيح|kanṭīḥ",
+              "طحت|ṭəḥt",
+              "طاح|ṭāḥ"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "نضت مع السبعة ودرت القهوة.",
+              "tr": "nəḍt mʿa s-səbʿa u dərt l-qəhwa.",
+              "nl": "Ik stond om zeven uur op en zette koffie."
+            },
+            {
+              "ar": "الولد طاح من البيسكليت.",
+              "tr": "l-wəld ṭāḥ mən l-bisklīt.",
+              "nl": "De jongen viel van de fiets."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In het heden hoor je *ū* of *ī*, in het verleden altijd *ā* of niets. Het midden van deze werkwoorden is een zwakke plek die steeds van kleur verschiet; de medeklinkers eromheen (*š-f, q-l, j-b*) blijven staan. Luister dus naar de medeklinkers."
+        }
+      ]
+    },
+    {
+      "titel": "Wat zei je tegen wie? līk, liya, lih",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "قلت ليه: أجي!",
+              "tr": "qəlt lih: āji!",
+              "nl": "Ik zei tegen hem: kom!"
+            },
+            {
+              "ar": "سولتها، ولكن ما جاوباتش.",
+              "tr": "səwwəltha, walākin ma jāwbatš.",
+              "nl": "Ik vroeg het haar, maar ze antwoordde niet."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Darija",
+            "Nederlands",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "ليا|liya",
+              "(aan) mij",
+              "لينا|līna",
+              "(aan) ons"
+            ],
+            [
+              "ليك|līk",
+              "(aan) jou",
+              "ليكم|līkum",
+              "(aan) jullie"
+            ],
+            [
+              "ليه|lih",
+              "(aan) hem",
+              "ليهم|līhum",
+              "(aan) hen"
+            ],
+            [
+              "ليها|līha",
+              "(aan) haar",
+              "",
+              ""
+            ]
+          ],
+          "arKolommen": [
+            0,
+            2
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Tegen* of *aan* iemand is {ar|ل} met de uitgangen van {ar|عندي}. Je kent al {ar|سمح ليا} en {ar|جيب ليا}."
+        },
+        {
+          "type": "waarom",
+          "md": "Weer dezelfde uitgangen: *‑k, ‑h, ‑ha, ‑na, ‑kum, ‑hum*. Ze werken bij bezit (*dyālək*), bij hebben (*ʿəndək*) en nu bij *aan* (*līk*). Eén rijtje, drie toepassingen."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: wat is er gebeurd?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو وقع البارح ف الزنقة؟",
+              "tr": "šnu wqəʿ l-bārəḥ f z-zənqa?",
+              "nl": "Wat is er gisteren op straat gebeurd?"
+            },
+            {
+              "ar": "كنت ف الدار وسمعت واحد الصوت غريب.",
+              "tr": "kunt f d-dār u sməʿt wāḥəd ṣ-ṣūt ġrīb.",
+              "nl": "Ik was thuis en hoorde een vreemd geluid."
+            },
+            {
+              "ar": "وشنو درتي؟",
+              "tr": "u šnu dərti?",
+              "nl": "En wat deed je?"
+            },
+            {
+              "ar": "خرجت وشفت واحد الشفار حدا الطوموبيل ديالك!",
+              "tr": "xrəjt u šəft wāḥəd š-šəffār ḥda ṭ-ṭumubīl dyālək!",
+              "nl": "Ik ging naar buiten en zag een dief naast jouw auto!"
+            },
+            {
+              "ar": "أويلي! وساعتها؟",
+              "tr": "awili! u sāʿətha?",
+              "nl": "O nee! En toen?"
+            },
+            {
+              "ar": "عيطت للبوليس. هرب، ولكن ف اللخر شدوه.",
+              "tr": "ʿəyyəṭt l-l-būlīs. hrəb, walākin f l-ləxxər šəddūh.",
+              "nl": "Ik belde de politie. Hij vluchtte, maar uiteindelijk hebben ze hem gepakt."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|شدوه} (*šəddūh*) is *ze pakten hem*: *šədd* (vastpakken) + *‑u* + *‑h* (hem)."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "شفت",
+              "nl": "ik zag",
+              "woord": "da-j1-p3-l30-w01"
+            },
+            {
+              "ar": "قلت",
+              "nl": "ik zei",
+              "woord": "da-j1-p3-l30-w02"
+            },
+            {
+              "ar": "درت",
+              "nl": "ik deed",
+              "woord": "da-j1-p3-l30-w04"
+            },
+            {
+              "ar": "طحت",
+              "nl": "ik viel",
+              "woord": "da-j1-p3-l30-w07"
+            },
+            {
+              "ar": "سولت",
+              "nl": "ik vroeg",
+              "woord": "da-j1-p3-l30-w09"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "بوليس",
+              "nl": "politie",
+              "woord": "da-j1-p3-l30-w15"
+            },
+            {
+              "ar": "شفار",
+              "nl": "dief",
+              "woord": "da-j1-p3-l30-w17"
+            },
+            {
+              "ar": "كسيدة",
+              "nl": "ongeluk",
+              "woord": "da-j1-p3-l30-w16"
+            },
+            {
+              "ar": "صوت",
+              "nl": "geluid",
+              "woord": "da-j1-p3-l30-w18"
+            },
+            {
+              "ar": "غريب",
+              "nl": "vreemd",
+              "woord": "da-j1-p3-l30-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "واحد النهار",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "op een dag",
+            "elke dag",
+            "vandaag"
+          ],
+          "juist": 0,
+          "uitleg": "Zo begint een verhaal."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat is het tegenovergestelde van {ar|سولت}?",
+          "opties": [
+            "جاوبت",
+            "عيطت",
+            "سقت"
+          ],
+          "juist": 0,
+          "uitleg": "Vragen en antwoorden.",
+          "woord": "da-j1-p3-l30-w10"
+        }
+      ]
+    },
+    {
+      "titel": "Lang of kort?",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-zwak",
+          "instructie": "Zet {ar|شاف} (zien) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "شفت",
+              "tr": "šəft"
+            },
+            {
+              "label": "jij (man of vrouw)",
+              "antwoord": "شفتي",
+              "tr": "šəfti"
+            },
+            {
+              "label": "hij",
+              "antwoord": "شاف",
+              "tr": "šāf"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "شافت",
+              "tr": "šāfət"
+            },
+            {
+              "label": "wij",
+              "antwoord": "شفنا",
+              "tr": "šəfna"
+            }
+          ],
+          "uitleg": "Kort voor *-t, -ti, -na*; lang bij hij en zij."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-zwak",
+          "instructie": "Zet {ar|قال} (zeggen) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "قلت",
+              "tr": "qəlt"
+            },
+            {
+              "label": "hij",
+              "antwoord": "قال",
+              "tr": "qāl"
+            },
+            {
+              "label": "jullie",
+              "antwoord": "قلتو",
+              "tr": "qəltu"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "قالو",
+              "tr": "qālu"
+            }
+          ],
+          "uitleg": "*qəlt, qāl, qəltu, qālu*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-zwak",
+          "zin": "با ___ بكري هاد الصباح.",
+          "nl": "Mijn vader is vanochtend vroeg wakker geworden.",
+          "antwoord": [
+            "فاق"
+          ],
+          "uitleg": "Hij: lange ā.",
+          "woordbank": [
+            "فاق",
+            "فقت",
+            "كايفيق"
+          ],
+          "woord": "da-j1-p3-l30-w05"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-zwak",
+          "zin": "شنو ___ نتوما ف العطلة؟",
+          "nl": "Wat hebben jullie in de vakantie gedaan?",
+          "antwoord": [
+            "درتو"
+          ],
+          "uitleg": "Jullie: *dərtu*.",
+          "woordbank": [
+            "درتو",
+            "دارو",
+            "درتي"
+          ],
+          "woord": "da-j1-p3-l30-w04"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-zwak",
+          "vraag": "Welke vorm is \"zij bracht mee\"?",
+          "opties": [
+            "جابت",
+            "جبت",
+            "جات"
+          ],
+          "juist": 0,
+          "uitleg": "*jābət*. {ar|جات} is *zij kwam*.",
+          "woord": "da-j1-p3-l30-w03"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-zwak",
+          "tekst": "طاحت من الدروج",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Zij viel van de trap.",
+            "Ik viel van de trap.",
+            "Hij viel van de trap."
+          ],
+          "juist": 0,
+          "uitleg": "*ṭāḥət*: zij viel."
+        }
+      ]
+    },
+    {
+      "titel": "Een gebeurtenis",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-vertellen",
+          "zin": "سولت الراجل، ولكن هو ما ___.",
+          "nl": "Ik vroeg het de man, maar hij antwoordde niet.",
+          "antwoord": [
+            "جاوبش"
+          ],
+          "uitleg": "Hij: geen uitgang, wel *-š*.",
+          "woordbank": [
+            "جاوبش",
+            "جاوبت",
+            "كايجاوب"
+          ],
+          "woord": "da-j1-p3-l30-w10"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-vertellen",
+          "zin": "شفت كريم وقلت ___: لاباس؟",
+          "nl": "Ik zag Karim en zei tegen hem: alles goed?",
+          "antwoord": [
+            "ليه"
+          ],
+          "uitleg": "*Tegen hem*: {ar|ليه}.",
+          "woordbank": [
+            "ليه",
+            "ليك",
+            "ليكم"
+          ],
+          "woord": "da-j1-p3-l30-w02"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vertellen",
+          "nl": "Op een dag zag ik een vreemde man voor de deur.",
+          "woorden": [
+            "واحد",
+            "النهار",
+            "شفت",
+            "واحد",
+            "الراجل",
+            "غريب",
+            "قدام",
+            "الباب."
+          ],
+          "uitleg": "*Een man*: {ar|واحد الراجل}."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vertellen",
+          "nl": "Uiteindelijk belde mijn zus de politie.",
+          "woorden": [
+            "ف",
+            "اللخر",
+            "ختي",
+            "عيطات",
+            "للبوليس."
+          ],
+          "uitleg": "Bellen naar: {ar|عيط ل}.",
+          "ook": [
+            [
+              "ف",
+              "اللخر",
+              "عيطات",
+              "ختي",
+              "للبوليس."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-zwak",
+          "bron": "شنو قلتي ليها؟",
+          "antwoorden": [
+            "wat zei je tegen haar?",
+            "wat zei jij tegen haar?",
+            "wat heb je tegen haar gezegd?",
+            "wat heb je haar gezegd?",
+            "wat heb jij tegen haar gezegd?",
+            "wat heb jij haar gezegd?",
+            "wat heb je gezegd tegen haar?",
+            "wat heb jij gezegd tegen haar?"
+          ],
+          "uitleg": "{ar|ليها}: tegen haar.",
+          "tr": "šnu qəlti līha?",
+          "woord": "da-j1-p3-l30-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-vertellen",
+          "bron": "كانت كسيدة، ولكن حتى واحد ما مات.",
+          "antwoorden": [
+            "er was een ongeluk, maar niemand is overleden",
+            "er was een ongeluk, maar niemand is doodgegaan",
+            "er was een ongeluk, maar niemand ging dood",
+            "er was een ongeluk, maar er is niemand overleden",
+            "er was een ongeluk, maar niemand overleed",
+            "er was een ongeluk, maar niemand stierf",
+            "er was een ongeluk maar niemand is overleden",
+            "er was een ongeluk maar niemand is doodgegaan",
+            "er was een ongeluk maar niemand ging dood",
+            "er was een ongeluk maar er is niemand overleden",
+            "er was een ongeluk maar niemand overleed",
+            "er was een ongeluk maar niemand stierf"
+          ],
+          "uitleg": "{ar|مات} (*māt*) is *hij is overleden*; ook een hol werkwoord.",
+          "tr": "kānət ksīda, walākin ḥtta wāḥəd ma māt.",
+          "woord": "da-j1-p3-l30-w16"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-zwak",
+          "bron": "Ik heb jouw broer gezien.",
+          "antwoorden": [
+            "شفت خوك",
+            "أنا شفت خوك"
+          ],
+          "uitleg": "*šəft xūk*.",
+          "woord": "da-j1-p3-l30-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-zwak",
+          "bron": "Hij zei: nee.",
+          "antwoorden": [
+            "قال لا",
+            "هو قال لا"
+          ],
+          "uitleg": "*qāl: la*.",
+          "woord": "da-j1-p3-l30-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-zwak",
+          "bron": "Wat heb je gedaan?",
+          "antwoorden": [
+            "شنو درتي",
+            "آشنو درتي"
+          ],
+          "uitleg": "*šnu dərti?*",
+          "woord": "da-j1-p3-l30-w04"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-vertellen",
+          "opdracht": "Vertel hardop een spannende of grappige gebeurtenis, echt of verzonnen. Gebruik een begin, een midden en een eind, en zeg wat mensen tegen elkaar zeiden.",
+          "model": [
+            {
+              "ar": "واحد النهار كنت ف السوق وشفت واحد القط كبير.",
+              "tr": "wāḥəd n-nhār kunt f s-sūq u šəft wāḥəd l-qəṭṭ kbīr.",
+              "nl": "Op een dag was ik op de markt en zag ik een grote kat."
+            },
+            {
+              "ar": "خدا الحوت وهرب! مول الحانوت قال: شفار! ساعتها ضحكنا كاملين.",
+              "tr": "xda l-ḥūt u hrəb! mūl l-ḥānūt qāl: šəffār! sāʿətha ḍḥəkna kāmlīn.",
+              "nl": "Hij pakte de vis en rende weg! De winkelier zei: dief! Toen lachten we allemaal."
+            }
+          ],
+          "checklist": [
+            "Ik begon met *wāḥəd n-nhār*.",
+            "Ik gebruikte *šəft*, *qəlt/qāl* en *dərt/dār*.",
+            "Ik gebruikte *sāʿətha* en *f l-ləxxər*.",
+            "Ik zei wat iemand zei, met *liya, lih* of *līha*."
+          ],
+          "uitleg": "Vertel het verhaal eerst in de *ik*-vorm en daarna nog eens over iemand anders. Let op lang en kort."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "نضت",
+            "nl": "ik stond op",
+            "woord": "da-j1-p3-l30-w06"
+          },
+          {
+            "ar": "سقت",
+            "nl": "ik reed",
+            "woord": "da-j1-p3-l30-w08"
+          },
+          {
+            "ar": "عيطت",
+            "nl": "ik belde",
+            "woord": "da-j1-p3-l30-w11"
+          },
+          {
+            "ar": "هرب",
+            "nl": "hij vluchtte",
+            "woord": "da-j1-p3-l30-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|ف اللخر}?",
+        "opties": [
+          "uiteindelijk",
+          "op een dag",
+          "vorige week"
+        ],
+        "juist": 0,
+        "uitleg": "*f l-ləxxər*: op het eind.",
+        "woord": "da-j1-p3-l30-w14"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-zwak",
+        "vraag": "Welke vorm is \"ik zag\"?",
+        "opties": [
+          "شفت",
+          "شاف",
+          "كانشوف"
+        ],
+        "juist": 0,
+        "uitleg": "Kort: *šəft*.",
+        "woord": "da-j1-p3-l30-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-zwak",
+        "vraag": "Waarom is het *šəft* en niet *šāft*?",
+        "opties": [
+          "omdat er twee medeklinkers achter elkaar komen",
+          "omdat het een vraag is",
+          "omdat het vrouwelijk is"
+        ],
+        "juist": 0,
+        "uitleg": "De uitgang *-t* maakt de klinker kort."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-zwak",
+        "vraag": "Welke vorm is \"zij (groep) deden\"?",
+        "opties": [
+          "دارو",
+          "درتو",
+          "كايديرو"
+        ],
+        "juist": 0,
+        "uitleg": "*dāru*: lang.",
+        "woord": "da-j1-p3-l30-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-zwak",
+        "tekst": "شنو شفتي؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Wat heb je gezien?",
+          "Wat heb je gezegd?",
+          "Wat zie je?"
+        ],
+        "juist": 0,
+        "uitleg": "*šəfti*: jij zag."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-vertellen",
+        "tekst": "ساعتها سمعنا واحد الصوت",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Toen hoorden we een geluid.",
+          "Toen hoorden ze een geluid.",
+          "Daarna zagen we een geluid."
+        ],
+        "juist": 0,
+        "uitleg": "*sāʿətha sməʿna*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-zwak",
+        "zin": "حنا ___ الماكلة للحفلة.",
+        "nl": "Wij hebben het eten naar het feest gebracht.",
+        "antwoord": [
+          "جبنا"
+        ],
+        "uitleg": "*jəbna*. {ar|جينا} is *wij kwamen*.",
+        "woordbank": [
+          "جبنا",
+          "جابو",
+          "جينا"
+        ],
+        "woord": "da-j1-p3-l30-w03"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-zwak",
+        "instructie": "Zet {ar|ناض} (opstaan) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "نضت",
+            "tr": "nəḍt"
+          },
+          {
+            "label": "jij (man of vrouw)",
+            "antwoord": "نضتي",
+            "tr": "nəḍti"
+          },
+          {
+            "label": "hij",
+            "antwoord": "ناض",
+            "tr": "nāḍ"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "ناضو",
+            "tr": "nāḍu"
+          }
+        ],
+        "uitleg": "*nəḍt, nəḍti, nāḍ, nāḍu*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-zwak",
+        "instructie": "Maak ontkennend: {ar|شاف} (zien)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "ما شفتش",
+            "tr": "ma šəftš"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "ما شافتش",
+            "tr": "ma šāfətš"
+          },
+          {
+            "label": "wij",
+            "antwoord": "ما شفناش",
+            "tr": "ma šəfnāš"
+          }
+        ],
+        "uitleg": "*ma šəftš, ma šāfətš, ma šəfnāš*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vertellen",
+        "nl": "Mijn moeder zei tegen mij: eet!",
+        "woorden": [
+          "مي",
+          "قالت",
+          "ليا:",
+          "كول!"
+        ],
+        "uitleg": "*Tegen mij*: {ar|ليا}.",
+        "ook": [
+          [
+            "قالت",
+            "ليا",
+            "مي:",
+            "كول!"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-vertellen",
+        "bron": "سولنا البوليس على الطريق.",
+        "antwoorden": [
+          "we vroegen de politie naar de weg",
+          "wij vroegen de politie naar de weg",
+          "we vroegen de politie de weg",
+          "wij vroegen de politie de weg",
+          "we vroegen de weg aan de politie",
+          "we hebben de politie de weg gevraagd",
+          "we hebben de politie naar de weg gevraagd",
+          "we hebben de weg aan de politie gevraagd",
+          "wij vroegen de weg aan de politie",
+          "wij hebben de politie de weg gevraagd",
+          "wij hebben de politie naar de weg gevraagd",
+          "wij hebben de weg aan de politie gevraagd"
+        ],
+        "uitleg": "*Vragen naar*: {ar|سول على}.",
+        "tr": "səwwəlna l-būlīs ʿla ṭ-ṭrīq.",
+        "woord": "da-j1-p3-l30-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-zwak",
+        "bron": "Ik ben gevallen.",
+        "antwoorden": [
+          "طحت",
+          "أنا طحت"
+        ],
+        "uitleg": "*ṭəḥt*.",
+        "woord": "da-j1-p3-l30-w07"
+      }
+    ]
+  }
+}

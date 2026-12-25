@@ -4,7 +4,7 @@
 
 import { h, icon, pct, toast, today, rich } from '../core/util.js';
 import { content } from '../core/content.js';
-import { store } from '../core/store.js';
+import { store, course } from '../core/store.js';
 import { stripMarks } from '../core/arabic.js';
 import { speech } from '../core/speech.js';
 import { newCard } from '../core/srs.js';
@@ -50,6 +50,7 @@ export async function renderReading(main, [id] = []) {
   main.replaceChildren(
     h('div.page-head', h('h1', 'Leesteksten'),
       h('p', 'Korte teksten met alleen woorden die je in de lessen al gehad hebt. Tik op een woord voor de vertaling, laat de tekst voorlezen en beantwoord daarna de vragen.')),
+    list.length ? '' : h('section.panel.glass', h('p.soft', { style: { margin: 0 } }, 'Voor deze cursus zijn er nog geen leesteksten. Ze volgen als er genoeg lessen zijn om uit te putten.')),
     ...c.jaren.map((jaar) => {
       const ofYear = list.filter((t) => t.jaar === jaar.nr);
       if (!ofYear.length) return '';
@@ -80,7 +81,7 @@ async function renderText(main, id) {
   const readAll = h('button.btn.btn--small', {
     type: 'button',
     onclick: () => {
-      if (!speech.speak(text.zinnen.map((z) => z.ar).join(' '))) toast('Geen Arabische stem gevonden in deze browser (zie Instellingen).');
+      if (!speech.speakAll(text.zinnen.map((z) => z.ar))) toast('Geen opnames en geen Arabische stem in deze browser (zie Instellingen).');
     },
   }, icon('sound'), 'Voorlezen');
 
@@ -152,7 +153,7 @@ async function renderText(main, id) {
       return;
     }
     const unit = c.index.get(w.unit);
-    store.addCards([newCard({ id: w.id, ar: w.ar, tr: w.tr, nl: w.nl.split(' · ') }, { id: w.unit, code: w.code, dialect: unit?.dialect || 'fusha' })]);
+    store.addCards([newCard({ id: w.id, ar: w.ar, tr: w.tr, nl: w.nl.split(' · ') }, { id: w.unit, code: w.code, dialect: unit?.dialect || course.dialect })]);
     toast('Toegevoegd aan je flashcards.');
   }
 
@@ -169,7 +170,7 @@ async function renderText(main, id) {
     const host = h('div');
     questions.replaceChildren(h('h2', 'Vragen bij de tekst'), host);
     runExercises(host, text.vragen, {
-      mode: 'oefen', dialect: 'fusha',
+      mode: 'oefen', dialect: course.dialect,
       onDone(results) {
         const s = score(results);
         store.recordText(id, s.pct);

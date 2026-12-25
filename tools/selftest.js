@@ -6,6 +6,7 @@
 //   await t.runLezen();                             // alle leesteksten: woord aantikken, vragen goed en fout
 //   await t.runHerhalen();                          // zwakke plekken oefenen: pool, ronde, mini-toets, tags bijgewerkt
 //   await t.runWortels();                           // woordfamilies: elke wortelpagina toont de juiste woorden; patroon
+//   await t.runKaarten();                           // flashcards per richting, typen, zinskaarten, reeks, statistieken
 //   t.ids({ jaar: 1 }) / t.ids({ jaar: 3, periode: 12 })   // lijst met les-id's om door te geven
 // run() schrijft voortgang weg (toetsresultaten, tags). runFout() bewaart de voortgang vooraf en zet die achteraf terug.
 
@@ -212,13 +213,13 @@ export async function runTrainer() {
   const { content } = await import('/js/core/content.js');
   const { rowsFor } = await import('/js/exercises/conjugate.js');
   const { checkArabic } = await import('/js/core/arabic.js');
-  const { TENSES } = await import('/js/core/conjugate.js');
+  const { TENSES, PERSONS } = await import('/js/core/conjugate.js');
   const report = [];
   const { werkwoorden } = await content.verbs();
   for (const v of werkwoorden) {
     for (const tijd of Object.keys(TENSES)) {
       const rows = rowsFor({ werkwoord: v, tijd });
-      const verwacht = tijd === 'amr' ? 5 : 13;
+      const verwacht = tijd === 'amr' ? 5 : tijd === 'gebiedend' ? 3 : PERSONS.length;
       if (rows.length !== verwacht) report.push(`${v.id} ${tijd}: ${rows.length} vormen i.p.v. ${verwacht}`);
       for (const r of rows) {
         for (const a of [r.antwoord, ...(r.alt || [])]) {
@@ -423,3 +424,164 @@ export async function ids({ jaar, periode } = {}) {
     .flatMap((j) => j.periodes.filter((p) => !periode || p.nr === periode))
     .flatMap((p) => p.eenheden.filter((u) => u.bestand).map((u) => u.id));
 }
+/**
+ * Flashcards en statistieken:
+ * - migratie v2 → v3 (actieve planning voor gekende kaarten, gespreid over 14 dagen)
+ * - aparte planning per richting (beoordelen in de ene richting raakt de andere niet)
+ * - Nl → Ar met typen: goed (focus op Goed) en fout (focus op Opnieuw), zinskaarten met het juiste woord,
+ *   telling voor de retentie
+ * - luistermodus (uit zonder Arabische stem, anders geen Arabisch op de voorkant)
+ * - reeks met rustdag en bevriezing, retentie en prognose op bekende getallen
+ * De voortgang wordt vooraf bewaard en achteraf teruggezet.
+ */
+export async function runKaarten(lesIds = ['j1-p1-l01', 'j1-p1-l02', 'j1-p1-l03', 'j1-p1-l04']) {
+  const { content } = await import('/js/core/content.js');
+  const { store } = await import('/js/core/store.js');
+  const srs = await import('/js/core/srs.js');
+  const { today } = await import('/js/core/util.js');
+  const { speech } = await import('/js/core/speech.js');
+  const model = await import('/js/views/progress-model.js');
+  const snapshot = store.exportJson();
+  const report = [];
+  const note = (ok, msg) => { if (!ok) report.push(msg); };
+  let gezien = 0, zinskaarten = 0;
+  try {
+    // 1. Migratie: een voortgangsbestand van versie 2 importeren.
+    const lessons = await Promise.all(lesIds.map((id) => content.lesson(id)));
+    const v2 = { app: 'darb-arabisch', v: 2, settings: { kaartTypen: true }, lessen: {}, srs: {}, tags: {}, trainer: {}, dagen: {}, teksten: {} };
+    let i = 0;
+    for (const l of lessons) {
+      v2.lessen[l.id] = { onderdelen: { woorden: today(-30) }, oefen: { goed: 0, totaal: 0 }, toetsen: [] };
+      for (const w of l.woorden) {
+        const c = srs.newCard(w, l);
+        if (i++ % 2 === 0) Object.assign(c, { isNew: false, reps: 2, interval: 6, due: today(), last: today(-6) });
+        v2.srs[w.id] = c;
+      }
+    }
+    store.importJson(JSON.stringify(v2));
+    const cards = srs.allCards();
+    note(store.state.v === 3, `versie na migratie ${store.state.v}, verwacht 3`);
+    note(cards.filter((c) => c.reps >= 1).every((c) => c.actief), 'gekende kaart zonder actieve planning na migratie');
+    note(cards.filter((c) => c.isNew).every((c) => !c.actief), 'nieuwe kaart met actieve planning na migratie');
+    note(cards.every((c) => !c.actief || (c.actief.due >= today() && c.actief.due <= today(13))), 'actieve planning niet gespreid over 14 dagen');
+    note(store.state.reeks && store.state.reeks.bevriezingen === 0, 'reeks ontbreekt na migratie');
+
+    // 2. Planning per richting.
+    const known = cards.find((c) => c.actief);
+    const a = srs.grade(known, 4, 'actief');
+    note(a.due === known.due && a.interval === known.interval && a.ef === known.ef, 'actief beoordelen verandert de herken-planning');
+    note(a.actief.reps === 1 && a.actief.due > today(), 'actief beoordelen werkt de actieve planning niet bij');
+    const fresh = cards.find((c) => c.isNew);
+    const f = srs.grade(fresh, 4);
+    note(!f.isNew && f.actief && f.actief.due === today(), 'een herkend nieuw woord krijgt geen actieve planning');
+    note(!srs.grade(fresh, 1).actief, 'een niet-herkend nieuw woord krijgt al een actieve planning');
+
+    // 3. Nl → Ar met typen in de app. Alle actieve kaarten vandaag en al eens gezien (tellen dan mee voor de retentie).
+    for (const c of srs.allCards()) if (c.actief) store.state.srs[c.id] = { ...c, actief: { ...c.actief, reps: 1, interval: 1, due: today() } };
+    store.setSetting('kaartTypen', true);
+    const due = srs.dueToday({ dir: 'actief' }).length;
+    await go('#/kaarten');
+    document.querySelectorAll('.segment button')[1].click();
+    let goed = 0;
+    for (let n = 0; n < Math.min(due, 14); n++) {
+      let inner = null;
+      for (let t = 0; t < 40; t++) {
+        inner = document.querySelector('.card-inner[data-mode="actief"]');
+        if (inner?.querySelector('input:not([disabled])')) break;
+        await wait(50);
+      }
+      const input = inner?.querySelector('input');
+      if (!input || input.disabled) { report.push(`kaart ${n}: geen invoerveld`); break; }
+      const id = inner.dataset.card;
+      const card = store.card(id);
+      let expected = card.ar;
+      if (inner.querySelector('.cloze')) {
+        zinskaarten++;
+        const nl = inner.querySelector('.cloze-nl').textContent;
+        const zin = (await content.sentencesFor(id)).find((z) => z.nl === nl);
+        if (!zin) { report.push(`${id}: zinskaart met onbekende zin`); break; }
+        note(store.state.lessen[zin.les], `${id}: zin uit een les die niet begonnen is (${zin.les})`);
+        expected = zin.ar.slice(zin.begin, zin.begin + zin.lengte);
+      }
+      const right = n % 3 !== 2;
+      type(input, right ? expected : 'خطأ');
+      input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }));
+      await wait(60);
+      const res = inner.querySelector('.card-result').textContent;
+      note(right ? /Goed/.test(res) : /Niet goed/.test(res), `${id}: '${right ? expected : 'خطأ'}' gaf "${res}"`);
+      note(document.activeElement?.classList.contains(right ? 'good' : 'again'), `${id}: focus niet op ${right ? 'Goed' : 'Opnieuw'}`);
+      const before = store.card(id);
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: right ? '3' : '1', bubbles: true }));
+      await wait(30);
+      const after = store.card(id);
+      note(after.due === before.due && after.ef === before.ef, `${id}: Nl → Ar veranderde de herken-planning`);
+      if (right) { goed++; note(after.actief.due > today(), `${id}: goed maar actief niet later gepland`); }
+      else note(after.actief.lapses === (before.actief.lapses || 0) + 1 && after.actief.due === today(), `${id}: fout maar niet vandaag terug`);
+      gezien++;
+    }
+    const dag = store.state.dagen[today()] || {};
+    note(dag.herhaald === gezien && dag.onthouden === goed, `retentietelling: ${dag.onthouden}/${dag.herhaald}, verwacht ${goed}/${gezien}`);
+    note(zinskaarten > 0, 'geen enkele zinskaart getoond');
+
+    // 4. Luisteren.
+    const listen = document.querySelectorAll('.segment button')[2];
+    if (!speech.available) note(listen.disabled, 'luisterknop aan zonder Arabische stem');
+    else {
+      listen.click();
+      await wait(300);
+      const inner = document.querySelector('.card-inner[data-mode="luisteren"]');
+      note(inner && inner.querySelector('.card-back').classList.contains('hidden'), 'luisterkaart toont meteen het antwoord');
+      note(inner && !inner.children[1].querySelector('.ar'), 'luisterkaart toont Arabisch op de voorkant');
+      speech.stop();
+    }
+
+    // 5. Reeks, rustdag en bevriezing.
+    const setDays = (missing) => {
+      store.state.dagen = {};
+      for (let d = 1; d <= 10; d++) if (!missing.includes(d)) store.state.dagen[today(-d)] = { kaarten: 1, oefen: 0, nieuw: 0 };
+      store.state.reeks = { bevriezingen: 0, gebruikt: [], verdiend: [] };
+      store.setSetting('rustdagen', []);
+    };
+    const weekday = (off) => { const [y, m, d] = today(off).split('-').map(Number); return new Date(y, m - 1, d).getDay(); };
+    setDays([3]);
+    note(model.streak() === 2, `reeks met gat zonder bevriezing: ${model.streak()}, verwacht 2`);
+    // Gisteren gemist (de app kijkt elke dag bij het opstarten): een bevriezing vangt die dag op.
+    setDays([1]);
+    store.state.reeks.bevriezingen = 1;
+    model.applyFreezes();
+    note(store.state.reeks.gebruikt.includes(today(-1)), 'bevriezing niet gebruikt voor de gemiste dag');
+    note(model.streak() === 9, `reeks na bevriezing: ${model.streak()}, verwacht 9`);
+    note(store.state.reeks.bevriezingen === 1, `bevriezingen na 9 dagen: ${store.state.reeks.bevriezingen}, verwacht 1 (gebruikt en opnieuw verdiend)`);
+    setDays([3]);
+    store.setSetting('rustdagen', [weekday(-3)]);
+    note(model.streak() === 9, `reeks met rustdag: ${model.streak()}, verwacht 9`);
+    setDays([1, 2]);
+    store.state.reeks.bevriezingen = 1;
+    model.applyFreezes();
+    note(store.state.reeks.bevriezingen === 1 && !store.state.reeks.gebruikt.length, 'bevriezing gebruikt terwijl er te weinig waren');
+    note(model.streak() === 0, `reeks na twee gemiste dagen: ${model.streak()}, verwacht 0`);
+
+    // 6. Retentie, prognose en groei.
+    store.state.dagen = { [today(-1)]: { herhaald: 10, onthouden: 8 }, [today(-8)]: { herhaald: 10, onthouden: 5 } };
+    const ret = model.retention(28);
+    note(Math.abs(ret.ratio - 0.65) < 1e-9, `retentie ${ret.ratio}, verwacht 0.65`);
+    note(Math.abs(ret.weken.at(-1).ratio - 0.8) < 1e-9, `retentie deze week ${ret.weken.at(-1).ratio}, verwacht 0.8`);
+    const base = { ar: 'x', tr: '', nl: ['x'], les: 'x', lesCode: 'x', dialect: 'fusha', ef: 2.5, interval: 1, reps: 1, lapses: 0, added: today(), last: null, isNew: false };
+    store.state.srs = {
+      a: { ...base, id: 'a', due: today(-2) },
+      b: { ...base, id: 'b', due: today(3), actief: { ef: 2.5, interval: 1, reps: 1, lapses: 0, due: today(3), last: null } },
+      c: { ...base, id: 'c', due: today(30), isNew: true },
+    };
+    const fc = model.forecast(14);
+    note(fc[0].herkennen === 1 && fc[3].totaal === 2 && fc.reduce((s, d) => s + d.totaal, 0) === 3, `prognose ${JSON.stringify(fc.slice(0, 4))}`);
+    note(model.vocabGrowth(4).at(-1).kaarten === 3, 'groei telt de kaarten niet');
+  } catch (e) {
+    report.push('FOUT: ' + e.message);
+  } finally {
+    store.importJson(snapshot);
+  }
+  report.push(`Kaarten: ${gezien} kaarten Nl → Ar (${zinskaarten} zinskaarten); afwijkingen: ${report.length}`);
+  console.log(report.join('\n'));
+  return report.join('\n');
+}
+

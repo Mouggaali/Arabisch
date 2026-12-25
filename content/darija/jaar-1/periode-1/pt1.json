@@ -1,0 +1,694 @@
+{
+  "id": "da-j1-p1-pt1",
+  "code": "PT1",
+  "type": "periodetoets",
+  "dialect": "darija",
+  "titel": "Periodetoets 1",
+  "thema": "Alle leerdoelen van periode 1 (les 1 tot en met 12)",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Getoetst:** begroeten, kennismaken en herkomst (L01–L03).",
+    "**Getoetst:** zinnen zonder \"zijn\", mannelijk, vrouwelijk en groep (L04–L05).",
+    "**Getoetst:** lidwoord, beschrijven, aanwijzen en vragen (L06–L08).",
+    "**Getoetst:** getallen, hebben, familie en ontkennen (L09–L12).",
+    "Geslaagd vanaf 70%. Maak eerst H03 en herhaal je flashcards."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "شكرا",
+            "nl": "dank je",
+            "woord": "da-j1-p1-l01-w14"
+          },
+          {
+            "ar": "عافاك",
+            "nl": "alsjeblieft",
+            "woord": "da-j1-p1-l02-w16"
+          },
+          {
+            "ar": "بسلامة",
+            "nl": "tot ziens",
+            "woord": "da-j1-p1-l01-w17"
+          },
+          {
+            "ar": "متشرفين",
+            "nl": "aangenaam",
+            "woord": "da-j1-p1-l02-w12"
+          },
+          {
+            "ar": "سمح ليا",
+            "nl": "sorry",
+            "woord": "da-j1-p1-l02-w17"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "سرجم",
+            "nl": "raam",
+            "woord": "da-j1-p1-l06-w11"
+          },
+          {
+            "ar": "كرسي",
+            "nl": "stoel",
+            "woord": "da-j1-p1-l06-w05"
+          },
+          {
+            "ar": "ناموسية",
+            "nl": "bed",
+            "woord": "da-j1-p1-l06-w22"
+          },
+          {
+            "ar": "خبز",
+            "nl": "brood",
+            "woord": "da-j1-p1-l06-w16"
+          },
+          {
+            "ar": "زنقة",
+            "nl": "straat",
+            "woord": "da-j1-p1-l06-w21"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-familie",
+        "paren": [
+          {
+            "ar": "خويا",
+            "nl": "mijn broer",
+            "woord": "da-j1-p1-l11-w05"
+          },
+          {
+            "ar": "مي",
+            "nl": "mijn moeder",
+            "woord": "da-j1-p1-l11-w03"
+          },
+          {
+            "ar": "عمي",
+            "nl": "mijn oom (kant van vader)",
+            "woord": "da-j1-p1-l11-w14"
+          },
+          {
+            "ar": "مراتي",
+            "nl": "mijn vrouw",
+            "woord": "da-j1-p1-l11-w22"
+          },
+          {
+            "ar": "جدي",
+            "nl": "mijn opa",
+            "woord": "da-j1-p1-l11-w12"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat is het tegenovergestelde van {ar|غالي}?",
+        "opties": [
+          "رخيص",
+          "صعيب",
+          "بارد"
+        ],
+        "juist": 0,
+        "uitleg": "*ġāli* duur, *rxīṣ* goedkoop.",
+        "woord": "da-j1-p1-l07-w17"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|دابا}?",
+        "opties": [
+          "nu",
+          "vandaag",
+          "daar"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|دابا} is *nu*.",
+        "woord": "da-j1-p1-l04-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aanspreken",
+        "vraag": "Je vraagt aan je buurvrouw hoe het gaat. Wat zeg je?",
+        "opties": [
+          "كي دايرة؟",
+          "كي داير؟",
+          "كي دايرين؟"
+        ],
+        "juist": 0,
+        "uitleg": "Eén vrouw: *-a*.",
+        "woord": "da-j1-p1-l01-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-groeten",
+        "vraag": "Wat zeg je vlak voordat iemand gaat slapen?",
+        "opties": [
+          "تصبح على خير",
+          "صباح الخير",
+          "مرحبا"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|تصبح على خير} is *welterusten*.",
+        "woord": "da-j1-p1-l01-w18"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-naam",
+        "vraag": "Wat betekent {ar|سميتو}?",
+        "opties": [
+          "zijn naam",
+          "jouw naam",
+          "mijn naam"
+        ],
+        "juist": 0,
+        "uitleg": "*-u* is *zijn*.",
+        "woord": "da-j1-p1-l02-w10"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-naam",
+        "tekst": "شنو سميتك؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Hoe heet je?",
+          "Hoe gaat het?",
+          "Wie is hij?"
+        ],
+        "juist": 0,
+        "uitleg": "*šnu smiytək?*"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-herkomst",
+        "tekst": "أنا من طنجة، ولكن ساكنة ف كازا",
+        "vraag": "Waar **woont** deze vrouw?",
+        "opties": [
+          "Casablanca",
+          "Tanger",
+          "Rabat"
+        ],
+        "juist": 0,
+        "uitleg": "*sākna f kāza*; ze komt *uit* Tanger."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-gesprek",
+        "nl": "Ik heet Salma en ik kom uit België.",
+        "woorden": [
+          "سميتي",
+          "سلمى",
+          "وأنا",
+          "من",
+          "بلجيكا."
+        ],
+        "uitleg": "Twee korte zinnen met {ar|و}.",
+        "ook": [
+          [
+            "وأنا",
+            "من",
+            "بلجيكا.",
+            "سميتي",
+            "سلمى"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-naam",
+        "bron": "Hoe heet je?",
+        "antwoorden": [
+          "شنو سميتك",
+          "آشنو سميتك"
+        ],
+        "uitleg": "*šnu smiytək?*",
+        "woord": "da-j1-p1-l02-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-herkomst",
+        "bron": "Waar kom je vandaan? (tegen een vrouw)",
+        "antwoorden": [
+          "منين نتي",
+          "منين أنتي"
+        ],
+        "uitleg": "*mnīn nti?*",
+        "woord": "da-j1-p1-l03-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-zijn",
+        "vraag": "Welke zin betekent \"Nadia is lerares\"?",
+        "opties": [
+          "نادية أستاذة",
+          "نادية هي من أستاذة",
+          "نادية أستاذ"
+        ],
+        "juist": 0,
+        "uitleg": "Geen woord voor *is*, wel *-a*.",
+        "woord": "da-j1-p1-l04-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-voornaamwoorden",
+        "zin": "___ هنا؟ لا، هوما ف الدار.",
+        "nl": "Zijn zij hier? Nee, ze zijn thuis.",
+        "antwoord": [
+          "هوما"
+        ],
+        "uitleg": "Meer personen over wie je praat.",
+        "woordbank": [
+          "هوما",
+          "حنا",
+          "نتوما"
+        ],
+        "woord": "da-j1-p1-l05-w03"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-geslacht",
+        "instructie": "Geef de vorm voor een vrouw:",
+        "rijen": [
+          {
+            "label": "طالب",
+            "antwoord": "طالبة",
+            "tr": "ṭāliba"
+          },
+          {
+            "label": "مغربي",
+            "antwoord": "مغربية",
+            "tr": "məġribiyya"
+          },
+          {
+            "label": "ساكن",
+            "antwoord": "ساكنة",
+            "tr": "sākna"
+          }
+        ],
+        "uitleg": "Met *-a*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-meervoud",
+        "instructie": "Geef de vorm voor een groep:",
+        "rijen": [
+          {
+            "label": "خدام",
+            "antwoord": "خدامين",
+            "tr": "xəddāmīn"
+          },
+          {
+            "label": "عيان",
+            "antwoord": "عيانين",
+            "tr": "ʿəyyānīn"
+          },
+          {
+            "label": "واجد",
+            "antwoord": "واجدين",
+            "tr": "wājdīn"
+          }
+        ],
+        "uitleg": "Met *-īn*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-meervoud",
+        "bron": "حنا مشغولين بزاف اليوم.",
+        "antwoorden": [
+          "wij zijn vandaag heel druk",
+          "wij zijn vandaag heel druk vandaag",
+          "wij zijn vandaag erg druk",
+          "wij zijn vandaag erg druk vandaag",
+          "wij zijn heel druk",
+          "wij zijn heel druk vandaag",
+          "wij zijn erg druk",
+          "wij zijn erg druk vandaag",
+          "we zijn vandaag heel druk",
+          "we zijn vandaag heel druk vandaag",
+          "we zijn vandaag erg druk",
+          "we zijn vandaag erg druk vandaag",
+          "we zijn heel druk",
+          "we zijn heel druk vandaag",
+          "we zijn erg druk",
+          "we zijn erg druk vandaag",
+          "wij hebben het vandaag heel druk",
+          "wij hebben het vandaag heel druk vandaag",
+          "wij hebben het vandaag erg druk",
+          "wij hebben het vandaag erg druk vandaag",
+          "wij hebben het heel druk",
+          "wij hebben het heel druk vandaag",
+          "wij hebben het erg druk",
+          "wij hebben het erg druk vandaag",
+          "we hebben het vandaag heel druk",
+          "we hebben het vandaag heel druk vandaag",
+          "we hebben het vandaag erg druk",
+          "we hebben het vandaag erg druk vandaag",
+          "we hebben het heel druk",
+          "we hebben het heel druk vandaag",
+          "we hebben het erg druk",
+          "we hebben het erg druk vandaag"
+        ],
+        "uitleg": "{ar|بزاف} is *heel*.",
+        "tr": "ḥna məšġūlīn bəzzāf l-yūm.",
+        "woord": "da-j1-p1-l05-w06"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-zijn",
+        "bron": "Hij is student.",
+        "antwoorden": [
+          "هو طالب"
+        ],
+        "uitleg": "*huwa ṭālib*.",
+        "woord": "da-j1-p1-l04-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lidwoord",
+        "vraag": "Bij welk woord hoor je de *l* van het lidwoord **niet**?",
+        "opties": [
+          "الطبلة",
+          "الباب",
+          "القسم"
+        ],
+        "juist": 0,
+        "uitleg": "*ṭ-ṭəbla*.",
+        "woord": "da-j1-p1-l06-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bijvoeglijk",
+        "vraag": "Wat betekent {ar|الباب الصغير}?",
+        "opties": [
+          "de kleine deur",
+          "De deur is klein.",
+          "een kleine deur"
+        ],
+        "juist": 0,
+        "uitleg": "Twee keer {ar|ال}.",
+        "woord": "da-j1-p1-l07-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bijvoeglijk",
+        "zin": "الدار ___.",
+        "nl": "Het huis is mooi.",
+        "antwoord": [
+          "زوينة"
+        ],
+        "uitleg": "{ar|دار} is vrouwelijk; geen tweede lidwoord.",
+        "woordbank": [
+          "زوينة",
+          "زوين",
+          "الزوينة"
+        ],
+        "woord": "da-j1-p1-l07-w05"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-aanwijzen",
+        "zin": "___ تصويرة قديمة.",
+        "nl": "Dit is een oude foto.",
+        "antwoord": [
+          "هادي"
+        ],
+        "uitleg": "{ar|تصويرة} is vrouwelijk.",
+        "woordbank": [
+          "هادي",
+          "هادا",
+          "هادو"
+        ],
+        "woord": "da-j1-p1-l08-w02"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-aanwijzen",
+        "tekst": "هدوك صحابي",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Dat zijn mijn vrienden.",
+          "Dit is mijn vriend.",
+          "Dat is mijn vriendin."
+        ],
+        "juist": 0,
+        "uitleg": "*hadūk*: meer dan één, verder weg."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vragen",
+        "nl": "Is dit de nieuwe leraar?",
+        "woorden": [
+          "واش",
+          "هادا",
+          "الأستاذ",
+          "الجديد؟"
+        ],
+        "uitleg": "{ar|واش} + *dit* + *de leraar de nieuwe*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-vragen",
+        "bron": "شنو معنى هادي بالهولندية؟",
+        "antwoorden": [
+          "wat betekent dit in het nederlands?",
+          "wat betekent deze in het nederlands?",
+          "wat betekent dat in het nederlands?"
+        ],
+        "uitleg": "De nuttigste vraag van periode 1.",
+        "tr": "šnu məʿna hādi b-l-hulandiyya?",
+        "woord": "da-j1-p1-l08-w11"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-aanwijzen",
+        "bron": "Wat is dit?",
+        "antwoorden": [
+          "شنو هادا",
+          "شنو هدا",
+          "آشنو هادا",
+          "آشنو هدا"
+        ],
+        "uitleg": "*šnu hāda?*",
+        "woord": "da-j1-p1-l08-w01"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-getallen",
+        "tekst": "صفر، ستة، سبعة، تسعود",
+        "vraag": "Welke cijfers hoor je?",
+        "opties": [
+          "0 6 7 9",
+          "0 6 9 7",
+          "0 5 7 9"
+        ],
+        "juist": 0,
+        "uitleg": "*ṣifr, sətta, səbʿa, təsʿūd*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-getallen",
+        "instructie": "Schrijf het getal voluit:",
+        "rijen": [
+          {
+            "label": "2",
+            "antwoord": "جوج",
+            "tr": "jūj"
+          },
+          {
+            "label": "4",
+            "antwoord": "ربعة",
+            "tr": "rəbʿa"
+          },
+          {
+            "label": "8",
+            "antwoord": "تمنية",
+            "tr": "tmənya"
+          }
+        ],
+        "uitleg": "Uit het rijtje van les 9."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-getallen",
+        "vraag": "Hoe zeg je \"vijf dirham\"?",
+        "opties": [
+          "خمسة د الدراهم",
+          "خمسة د درهم واحد",
+          "درهم خمسة"
+        ],
+        "juist": 0,
+        "uitleg": "Van 3 tot 10 met {ar|د} en het meervoud.",
+        "woord": "da-j1-p1-l09-w14"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-hebben",
+        "instructie": "Geef de vorm van \"hebben\":",
+        "rijen": [
+          {
+            "label": "jij",
+            "antwoord": "عندك",
+            "tr": "ʿəndək"
+          },
+          {
+            "label": "hij",
+            "antwoord": "عندو",
+            "tr": "ʿəndu"
+          },
+          {
+            "label": "wij",
+            "antwoord": "عندنا",
+            "tr": "ʿəndna"
+          }
+        ],
+        "uitleg": "*-ək, -u, -na*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-hebben",
+        "zin": "ليلى ___ قط صغير.",
+        "nl": "Layla heeft een kleine kat.",
+        "antwoord": [
+          "عندها"
+        ],
+        "uitleg": "Eén vrouw: *-ha*.",
+        "woordbank": [
+          "عندها",
+          "عندو",
+          "عندهم"
+        ],
+        "woord": "da-j1-p1-l10-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-familie",
+        "bron": "بنتي عندها خمس سنين.",
+        "antwoorden": [
+          "mijn dochter is vijf",
+          "mijn dochter is vijf jaar",
+          "mijn dochter is vijf jaar oud",
+          "mijn dochter is 5",
+          "mijn dochter is 5 jaar",
+          "mijn dochter is 5 jaar oud"
+        ],
+        "uitleg": "Leeftijd met *hebben*.",
+        "tr": "bənti ʿəndha xəms snīn.",
+        "woord": "da-j1-p1-l11-w19"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-hebben",
+        "bron": "Heb je een vraag?",
+        "antwoorden": [
+          "واش عندك سؤال",
+          "عندك سؤال"
+        ],
+        "uitleg": "*wāš ʿəndək suʾāl?*",
+        "woord": "da-j1-p1-l10-w15"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-familie",
+        "bron": "Mijn zus is getrouwd.",
+        "antwoorden": [
+          "ختي مزوجة",
+          "أختي مزوجة"
+        ],
+        "uitleg": "*xti mzəwwja*.",
+        "woord": "da-j1-p1-l11-w23"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-ontkenning",
+        "vraag": "Hoe zeg je \"Ik heb geen fiets\"?",
+        "opties": [
+          "ما عنديش بيسكليت",
+          "أنا ماشي بيسكليت",
+          "ماشي عندي بيسكليت"
+        ],
+        "juist": 0,
+        "uitleg": "Bij *hebben*: *ma … š*.",
+        "woord": "da-j1-p1-l12-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-ontkenning",
+        "zin": "الكتاب ___ ساهل.",
+        "nl": "Het boek is niet makkelijk.",
+        "antwoord": [
+          "ماشي"
+        ],
+        "uitleg": "Een zin zonder werkwoord: {ar|ماشي}.",
+        "woordbank": [
+          "ماشي",
+          "ما عندوش",
+          "غير"
+        ],
+        "woord": "da-j1-p1-l12-w01"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-gevoel",
+        "tekst": "واش فيك الجوع؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Heb je honger?",
+          "Heb je slaap?",
+          "Heb je het koud?"
+        ],
+        "juist": 0,
+        "uitleg": "*fīk j-jūʿ*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-ontkenning",
+        "nl": "Mijn vader is niet boos, hij is alleen maar moe.",
+        "woorden": [
+          "با",
+          "ماشي",
+          "معصب،",
+          "غير",
+          "عيان."
+        ],
+        "uitleg": "{ar|ماشي} vóór *boos*, {ar|غير} vóór *moe*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-ontkenning",
+        "bron": "Geen probleem.",
+        "antwoorden": [
+          "ماشي مشكل",
+          "ماشي مشكلة",
+          "ماشي موشكيل"
+        ],
+        "uitleg": "*māši muškil*.",
+        "woord": "da-j1-p1-l12-w18"
+      }
+    ]
+  }
+}

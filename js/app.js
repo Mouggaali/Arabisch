@@ -1,10 +1,13 @@
 // Darb: Arabisch leren. Opstart, navigatie (hash-router) en de vaste schil.
 // Routes: #/vandaag  #/lessen  #/les/<id>/<onderdeel>[/<woord-id of grammatica-nr>]  #/kaarten  #/trainer[/<werkwoord>]
+//         #/cursus (keuzescherm)
 //         #/voortgang  #/instellingen  #/controle  #/zoeken[/<term>]  #/wortel/<letters>  #/herhalen[/<tag,…>]  #/lezen[/<id>]
 
 import { h, icon } from './core/util.js';
-import { store } from './core/store.js';
-import { dueToday } from './core/srs.js';
+import { store, course } from './core/store.js';
+import { setSpelling } from './core/arabic.js';
+import { setConjugation } from './core/conjugate.js';
+import { dueCount } from './core/srs.js';
 import { keyboard } from './ui/keyboard.js';
 import { mountWorld, dimAll, relayoutWorld } from './ui/world.js';
 import { applyTranslit } from './ui/translit.js';
@@ -19,9 +22,11 @@ import { renderSettings, renderReviewList } from './views/settings.js';
 import { renderSearch, renderRoot } from './views/search.js';
 import { renderReview } from './views/review.js';
 import { renderReading } from './views/reading.js';
-import { dayTotal, streak } from './views/progress-model.js';
+import { renderChoose, openCourse } from './views/choose.js';
+import { streak, applyFreezes } from './views/progress-model.js';
 
 const ROUTES = {
+  cursus: { render: renderChoose, title: 'Kies je cursus' },
   vandaag: { render: renderToday, title: 'Vandaag' },
   lessen: { render: renderLessons, title: 'Lessen' },
   les: { render: renderLesson, title: 'Les', nav: 'lessen' },
@@ -65,7 +70,8 @@ function buildShell() {
   }
 
   const bar = h('header.bar',
-    h('a.brand.glass', { href: '#/vandaag' }, h('span.ar', { lang: 'ar' }, 'دَرْب'), h('span.label', 'Darb · Arabisch')),
+    h('a.brand.glass', { href: '#/cursus', title: 'Wissel van cursus', 'aria-label': `Darb, cursus ${course.naam}. Wissel van cursus` },
+      h('span.ar', { lang: 'ar' }, 'دَرْب'), h('span.label', 'Darb ·'), h('span', course.naam), icon('swap')),
     h('span.spacer'),
     h('div.tools.glass',
       h('a.icon-btn', { href: '#/zoeken', title: 'Zoeken', 'aria-label': 'Zoeken' }, icon('search')),
@@ -85,14 +91,20 @@ function buildShell() {
 function updateBadge() {
   const b = document.getElementById('due-badge');
   if (!b) return;
-  const n = dueToday().length;
+  const n = dueCount();
   b.textContent = n > 99 ? '99+' : n;
   b.classList.toggle('hidden', n === 0);
 }
 
 async function route() {
   const [name = 'vandaag', ...params] = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  // Een link naar een les van de andere cursus (id's van Darija beginnen met da-) opent eerst die cursus.
+  if ((name === 'les' || name === 'lezen') && params[0]) {
+    const owner = params[0].startsWith('da-') ? 'darija' : 'fusha';
+    if (owner !== course.id) { openCourse(owner, location.hash); return; }
+  }
   const r = ROUTES[name] || ROUTES.vandaag;
+  document.body.classList.toggle('is-choosing', r === ROUTES.cursus);
   const navId = r.nav || (ROUTES[name] ? name : 'vandaag');
   document.querySelectorAll('.rail a').forEach((a) =>
     a.dataset.nav === navId ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -123,7 +135,15 @@ function relayout() {
   if (sc) requestAnimationFrame(() => { sc.layout(); relayoutWorld(); });
 }
 
+setSpelling(course.id);
+setConjugation(course.id);
 applyTheme();
+applyFreezes();
+// Bij het openen van de app eerst de cursus kiezen. Herladen of een link naar een bepaalde pagina gaat meteen door.
+if (/^(#\/?(vandaag)?)?$/.test(location.hash) && !sessionStorage.getItem('darb.gekozen')) {
+  history.replaceState(null, '', '#/cursus');
+}
+sessionStorage.setItem('darb.gekozen', '1');
 const shell = buildShell();
 mountWorld();
 if (window.ScrollCraft) {
@@ -139,6 +159,35 @@ const scheduleReminder = () => { clearTimeout(reminderTimer); reminderTimer = se
 store.onChange(scheduleReminder);
 window.addEventListener('darb-herinnering', syncReminder);
 scheduleReminder();
+trackStudyTime();
+
+/**
+ * Studietijd: seconden waarin het tabblad zichtbaar is en er in de laatste 60 s gebruikersinvoer was.
+ * Wordt elke 30 s en bij het verbergen van het tabblad bij vandaag opgeteld (niet bij elke tik opslaan).
+ */
+function trackStudyTime() {
+  let lastInput = 0;
+  let pending = 0;
+  let tick = Date.now();
+  const mark = () => { lastInput = Date.now(); };
+  ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach((ev) => window.addEventListener(ev, mark, { passive: true, capture: true }));
+  const accrue = () => {
+    const now = Date.now();
+    if (document.visibilityState === 'visible' && now - lastInput < 60000) pending += Math.min(now - tick, 15000) / 1000;
+    tick = now;
+  };
+  const flush = () => {
+    accrue();
+    if (pending >= 1) { store.addTime(pending); pending = 0; }
+  };
+  setInterval(accrue, 5000);
+  setInterval(flush, 30000);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') flush();
+    else { tick = Date.now(); applyFreezes(); }
+  });
+  window.addEventListener('pagehide', flush);
+}
 
 /**
  * Herinnering: de service worker kan localStorage niet lezen. Daarom schrijft de pagina de laatste oefendag,
@@ -150,8 +199,7 @@ async function syncReminder() {
     const reg = await navigator.serviceWorker.ready;
     const cache = await caches.open('darb-status');
     const old = await cache.match('status.json').then((r) => r?.json()).catch(() => null) || {};
-    const actief = Object.keys(store.state.dagen).filter((k) => dayTotal(k) > 0).sort();
-    const status = { ...old, herinnering: store.settings.herinnering, laatsteActiviteit: actief.at(-1) || '', reeks: streak() };
+    const status = { ...old, herinnering: store.settings.herinnering, laatsteActiviteit: store.lastActivity(), reeks: streak(), rustdagen: store.settings.rustdagen || [] };
     await cache.put('status.json', new Response(JSON.stringify(status), { headers: { 'Content-Type': 'application/json' } }));
     if ('periodicSync' in reg) {
       if (store.settings.herinnering && Notification.permission === 'granted') {

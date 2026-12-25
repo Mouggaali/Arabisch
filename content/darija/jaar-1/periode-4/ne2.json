@@ -1,0 +1,710 @@
+{
+  "id": "da-j1-p4-ne2",
+  "code": "NE2",
+  "type": "evaluatie",
+  "dialect": "darija",
+  "titel": "Niveau-evaluatie A2−",
+  "thema": "Ben je klaar voor jaar 2? Lezen, luisteren, grammatica en woordenschat van heel jaar 1",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Lezen:** een levensverhaal, een dag op de markt en een bericht over een afspraak.",
+    "**Luisteren:** de weg, reistijden, klachten en gebeurtenissen verstaan.",
+    "**Grammatica:** alle tijden, de ontkenning en de aangehechte voornaamwoorden.",
+    "**Woordenschat en vertalen:** de thema's van heel jaar 1.",
+    "Advies: ga door naar jaar 2 als je in totaal 70% haalt én geen onderdeel onder 60% scoort. Zie de uitslag per onderdeel."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Hoe oud was Hassan toen hij naar Nederland ging?",
+        "opties": [
+          "20",
+          "25",
+          "65"
+        ],
+        "juist": 0,
+        "uitleg": "*məlli kān ʿəndi ʿəšrīn ʿām*.",
+        "ar": "سميتي حسن وعندي خمسة وستين عام. تزاديت ف دوار صغير حدا أگادير. هاجرت لهولندا ملي كان عندي عشرين عام، وخدمت ف معمل د الفرماج. دابا ما بقيتش خدام. كل شتوة كانمشي للمغرب حيت ف هولندا كاين البرد."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waar werkte Hassan?",
+        "opties": [
+          "in een kaasfabriek",
+          "in een restaurant",
+          "op een boerderij"
+        ],
+        "juist": 0,
+        "uitleg": "*f məʿməl d l-fərmāj*.",
+        "ar": "سميتي حسن وعندي خمسة وستين عام. تزاديت ف دوار صغير حدا أگادير. هاجرت لهولندا ملي كان عندي عشرين عام، وخدمت ف معمل د الفرماج. دابا ما بقيتش خدام. كل شتوة كانمشي للمغرب حيت ف هولندا كاين البرد."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waarom gaat hij elke winter naar Marokko?",
+        "opties": [
+          "omdat het in Nederland koud is",
+          "omdat zijn kinderen daar wonen",
+          "omdat hij daar werkt"
+        ],
+        "juist": 0,
+        "uitleg": "*ḥīt f hulanda kāyn l-bərd*.",
+        "ar": "سميتي حسن وعندي خمسة وستين عام. تزاديت ف دوار صغير حدا أگادير. هاجرت لهولندا ملي كان عندي عشرين عام، وخدمت ف معمل د الفرماج. دابا ما بقيتش خدام. كل شتوة كانمشي للمغرب حيت ف هولندا كاين البرد."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waarom gingen ze naar de markt?",
+        "opties": [
+          "om een jurk voor een bruiloft te kopen",
+          "om een cadeau te kopen",
+          "om schoenen te ruilen"
+        ],
+        "juist": 0,
+        "uitleg": "*bāš nəšriw kəswa l-l-ʿərs*.",
+        "ar": "البارح مشيت مع ختي للسوق باش نشريو كسوة للعرس. جربات تلاتة د الكساوي. اللولة كانت غالية، التانية مزيرة، ولكن التالتة جات معاها. البياع بغا ربعمية درهم. قلت ليه ينقص شوية، وف اللخر خديناها بتلاتمية وعشرين."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat was er met de tweede jurk?",
+        "opties": [
+          "te strak",
+          "te duur",
+          "te wijd"
+        ],
+        "juist": 0,
+        "uitleg": "*t-tānya mzəyyra*.",
+        "ar": "البارح مشيت مع ختي للسوق باش نشريو كسوة للعرس. جربات تلاتة د الكساوي. اللولة كانت غالية، التانية مزيرة، ولكن التالتة جات معاها. البياع بغا ربعمية درهم. قلت ليه ينقص شوية، وف اللخر خديناها بتلاتمية وعشرين."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Hoeveel betaalden ze?",
+        "opties": [
+          "320 dirham",
+          "400 dirham",
+          "300 dirham"
+        ],
+        "juist": 0,
+        "uitleg": "*b-tlātmyya u ʿəšrīn*.",
+        "ar": "البارح مشيت مع ختي للسوق باش نشريو كسوة للعرس. جربات تلاتة د الكساوي. اللولة كانت غالية، التانية مزيرة، ولكن التالتة جات معاها. البياع بغا ربعمية درهم. قلت ليه ينقص شوية، وف اللخر خديناها بتلاتمية وعشرين."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waarom kan deze vrouw morgen niet?",
+        "opties": [
+          "Haar zoon is ziek.",
+          "Ze moet werken.",
+          "Ze is zelf ziek."
+        ],
+        "juist": 0,
+        "uitleg": "*wəldi mrīḍ, fih s-sxāna*.",
+        "ar": "سلام نادية! سمحي ليا، ما نقدرش نجي غدا. ولدي مريض، فيه السخانة، وخاصني نبقى معاه ف الدار. واش نأجلوها للحد؟ عيطي ليا العشية من بعد التمنية، قبل ما غاديش نكون مسالية."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat stelt ze voor?",
+        "opties": [
+          "naar zondag verzetten",
+          "naar zaterdag verzetten",
+          "helemaal afzeggen"
+        ],
+        "juist": 0,
+        "uitleg": "*nʾəjjlūha l-l-ḥədd*.",
+        "ar": "سلام نادية! سمحي ليا، ما نقدرش نجي غدا. ولدي مريض، فيه السخانة، وخاصني نبقى معاه ف الدار. واش نأجلوها للحد؟ عيطي ليا العشية من بعد التمنية، قبل ما غاديش نكون مسالية."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wanneer moet Nadia bellen?",
+        "opties": [
+          "na acht uur 's avonds",
+          "voor acht uur 's avonds",
+          "morgenochtend"
+        ],
+        "juist": 0,
+        "uitleg": "*mən bəʿd t-tmənya*.",
+        "ar": "سلام نادية! سمحي ليا، ما نقدرش نجي غدا. ولدي مريض، فيه السخانة، وخاصني نبقى معاه ف الدار. واش نأجلوها للحد؟ عيطي ليا العشية من بعد التمنية، قبل ما غاديش نكون مسالية."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "سير نيشان، دوز القنطرة ودور على ليسر",
+        "vraag": "Wat doe je na de brug?",
+        "opties": [
+          "linksaf slaan",
+          "rechtsaf slaan",
+          "rechtdoor gaan"
+        ],
+        "juist": 0,
+        "uitleg": "*dūr ʿla līsər*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "التران د الخمسة فيه روطار د نص ساعة",
+        "vraag": "Hoe laat vertrekt de trein nu?",
+        "opties": [
+          "half zes",
+          "vijf uur",
+          "half vijf"
+        ],
+        "juist": 0,
+        "uitleg": "Vijf uur plus een half uur."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "كايضرني ضهري هادي سيمانة",
+        "vraag": "Wat is er aan de hand?",
+        "opties": [
+          "een week rugpijn",
+          "een week hoofdpijn",
+          "een maand rugpijn"
+        ],
+        "juist": 0,
+        "uitleg": "*ḍəhri … hādi sīmāna*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "الصيف اللي فات زرنا العائلة ف طنجة",
+        "vraag": "Wat deden ze vorige zomer?",
+        "opties": [
+          "Ze bezochten familie.",
+          "Ze werkten in Tanger.",
+          "Ze bleven thuis."
+        ],
+        "juist": 0,
+        "uitleg": "*zərna l-ʿāʾila*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "ما غاديش نشريها، غلى من لاخرى",
+        "vraag": "Waarom koopt deze persoon het niet?",
+        "opties": [
+          "Het is duurder dan de andere.",
+          "Het is kleiner dan de andere.",
+          "Het is niet mooi."
+        ],
+        "juist": 0,
+        "uitleg": "*ġla mən*: duurder dan."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "شكون ديك المرا اللي لابسة جلابة خضرة؟",
+        "vraag": "Naar wie vraagt deze persoon?",
+        "opties": [
+          "een vrouw met een groene djellaba",
+          "een vrouw met een blauwe djellaba",
+          "een man met een groene jas"
+        ],
+        "juist": 0,
+        "uitleg": "*lābsa jəllāba xəḍra*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "عيطت ليك جوج د المرات ولكن ما جاوبتيش",
+        "vraag": "Wat zegt deze persoon?",
+        "opties": [
+          "Ik heb je twee keer gebeld.",
+          "Je hebt me twee keer gebeld.",
+          "Ik heb je tien keer gebeld."
+        ],
+        "juist": 0,
+        "uitleg": "*ʿəyyəṭṭ līk jūj d l-mərrāt*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "عندي تلاتة د الولاد، الكبير عندو طناش عام",
+        "vraag": "Hoe oud is het oudste kind?",
+        "opties": [
+          "12",
+          "3",
+          "20"
+        ],
+        "juist": 0,
+        "uitleg": "*ṭnāš ʿām*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-heden",
+        "instructie": "Vervoeg in het heden: {ar|قرا} (lezen, leren)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كانقرا",
+            "tr": "kanqra"
+          },
+          {
+            "label": "jij (vrouw)",
+            "antwoord": "كاتقراي",
+            "tr": "katqrāy"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كايقراو",
+            "tr": "kayqrāw"
+          }
+        ],
+        "uitleg": "*ka-* + persoonsletter."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-verleden",
+        "instructie": "Vervoeg in het verleden: {ar|رجع} (terugkomen)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "رجعت",
+            "tr": "rjəʿt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "رجعات",
+            "tr": "rəjʿat"
+          },
+          {
+            "label": "wij",
+            "antwoord": "رجعنا",
+            "tr": "rjəʿna"
+          }
+        ],
+        "uitleg": "*-t, -at, -na*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-toekomst",
+        "instructie": "Zet {ar|دار} (doen) in de toekomst:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "غادي ندير",
+            "tr": "ġādi ndīr"
+          },
+          {
+            "label": "hij",
+            "antwoord": "غادي يدير",
+            "tr": "ġādi ydīr"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "غادي تديرو",
+            "tr": "ġādi tdīru"
+          }
+        ],
+        "uitleg": "{ar|غادي} + kaal werkwoord."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-niet-verleden",
+        "instructie": "Maak ontkennend in het verleden: {ar|شاف} (zien)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "ما شفتش",
+            "tr": "ma šəftš"
+          },
+          {
+            "label": "hij",
+            "antwoord": "ما شافش",
+            "tr": "ma šāfš"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "ما شافوش",
+            "tr": "ma šāfūš"
+          }
+        ],
+        "uitleg": "{ar|ما} … {ar|ش}."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-kaal",
+        "zin": "خاصهم ___ دابا.",
+        "nl": "Ze moeten nu gaan.",
+        "antwoord": [
+          "يمشيو"
+        ],
+        "uitleg": "Na *moeten* de kale vorm.",
+        "woordbank": [
+          "يمشيو",
+          "كايمشيو",
+          "مشاو"
+        ],
+        "woord": "da-j1-p3-l34-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vroeger",
+        "zin": "ملي كنت صغير ___ كانخاف من الضلام.",
+        "nl": "Toen ik klein was, was ik bang in het donker.",
+        "antwoord": [
+          "كنت"
+        ],
+        "uitleg": "Gewoonte van vroeger: *kunt kan-*.",
+        "woordbank": [
+          "كنت",
+          "كان",
+          "غادي"
+        ],
+        "woord": "da-j1-p3-l28-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-hem-haar",
+        "zin": "مي؟ ___ البارح.",
+        "nl": "Mijn moeder? Die heb ik gisteren gezien.",
+        "antwoord": [
+          "شفتها"
+        ],
+        "uitleg": "Direct: *-ha*.",
+        "woordbank": [
+          "شفتها",
+          "شفتو",
+          "شفت ليها"
+        ],
+        "woord": "da-j1-p4-l37-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-aan-wie",
+        "zin": "الأستاذة شرحات ___ الدرس مزيان.",
+        "nl": "De lerares legde ons de les goed uit.",
+        "antwoord": [
+          "لينا"
+        ],
+        "uitleg": "*Aan ons*.",
+        "woordbank": [
+          "لينا",
+          "ليهم",
+          "عندنا"
+        ],
+        "woord": "da-j1-p4-l38-w05"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bezig",
+        "zin": "سلمى ___ حدا الباب.",
+        "nl": "Salma staat bij de deur.",
+        "antwoord": [
+          "واقفة"
+        ],
+        "uitleg": "Vrouw: *-a*.",
+        "woordbank": [
+          "واقفة",
+          "واقف",
+          "واقفين"
+        ],
+        "woord": "da-j1-p4-l43-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-gebiedend",
+        "vraag": "Hoe zeg je \"Vergeet het niet!\" tegen een vrouw?",
+        "opties": [
+          "ما تنسايش",
+          "ما نسيتيش",
+          "ما كاتنسايش"
+        ],
+        "juist": 0,
+        "uitleg": "Verbod: kale vorm in de sandwich.",
+        "woord": "da-j1-p3-l35-w20"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aantallen",
+        "vraag": "Welke vorm is goed?",
+        "opties": [
+          "ربعة د البيوت",
+          "ربعة بيت",
+          "ربعة د البيت"
+        ],
+        "juist": 0,
+        "uitleg": "3 tot en met 10: meervoud.",
+        "woord": "da-j1-p2-l14-w23"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-verbinden",
+        "nl": "Ik ben naar de apotheek gegaan om medicijnen te kopen.",
+        "woorden": [
+          "مشيت",
+          "للفرماسيان",
+          "باش",
+          "نشري",
+          "الدوا."
+        ],
+        "uitleg": "{ar|باش} + kale vorm."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vergelijken",
+        "nl": "Mijn nieuwe huis is groter dan het oude.",
+        "woorden": [
+          "الدار",
+          "الجديدة",
+          "ديالي",
+          "كبر",
+          "من",
+          "القديمة."
+        ],
+        "uitleg": "{ar|كبر من} verandert niet."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "سبيطار",
+            "nl": "ziekenhuis",
+            "woord": "da-j1-p3-l32-w13"
+          },
+          {
+            "ar": "جيران",
+            "nl": "buren",
+            "woord": "da-j1-p2-l14-w24"
+          },
+          {
+            "ar": "صالير",
+            "nl": "salaris",
+            "woord": "da-j1-p4-l46-w07"
+          },
+          {
+            "ar": "قراية",
+            "nl": "studie",
+            "woord": "da-j1-p3-l33-w13"
+          },
+          {
+            "ar": "عرس",
+            "nl": "bruiloft",
+            "woord": "da-j1-p3-l26-w18"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "ديما",
+            "nl": "altijd",
+            "woord": "da-j1-p2-l19-w09"
+          },
+          {
+            "ar": "من بعد",
+            "nl": "daarna",
+            "woord": "da-j1-p2-l18-w22"
+          },
+          {
+            "ar": "هادي شحال",
+            "nl": "lang geleden",
+            "woord": "da-j1-p3-l28-w10"
+          },
+          {
+            "ar": "دابا",
+            "nl": "nu",
+            "woord": "da-j1-p1-l04-w19"
+          },
+          {
+            "ar": "بعد غدا",
+            "nl": "overmorgen",
+            "woord": "da-j1-p3-l33-w06"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bezoek",
+        "vraag": "Iemand is net getrouwd. Wat zeg je?",
+        "opties": [
+          "مبروك",
+          "الله يشافيك",
+          "على سلامتك"
+        ],
+        "juist": 0,
+        "uitleg": "*Gefeliciteerd.*",
+        "woord": "da-j1-p4-l47-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-chat",
+        "vraag": "Wat staat hier? **7na f l9ahwa, aji 3ndna!**",
+        "opties": [
+          "We zijn in het café, kom naar ons!",
+          "Ik drink koffie, wil je ook?",
+          "We gaan naar huis, kom je mee?"
+        ],
+        "juist": 0,
+        "uitleg": "*ḥna f l-qəhwa, āji ʿəndna!*"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-verhaal",
+        "bron": "كبرت ف الرباط، ولكن قررت نسكن ف هولندا.",
+        "antwoorden": [
+          "ik groeide op in Rabat, maar besloot in Nederland te gaan wonen",
+          "ik groeide op in Rabat, maar besloot in Nederland te wonen",
+          "ik groeide op in Rabat, maar heb besloten in Nederland te gaan wonen",
+          "ik groeide op in Rabat, maar heb besloten in Nederland te wonen",
+          "ik groeide op in Rabat, maar ik besloot in Nederland te gaan wonen",
+          "ik groeide op in Rabat, maar ik besloot in Nederland te wonen",
+          "ik groeide op in Rabat, maar ik heb besloten in Nederland te gaan wonen",
+          "ik groeide op in Rabat, maar ik heb besloten in Nederland te wonen",
+          "ik groeide op in Rabat maar besloot in Nederland te gaan wonen",
+          "ik groeide op in Rabat maar besloot in Nederland te wonen",
+          "ik groeide op in Rabat maar heb besloten in Nederland te gaan wonen",
+          "ik groeide op in Rabat maar heb besloten in Nederland te wonen",
+          "ik groeide op in Rabat maar ik besloot in Nederland te gaan wonen",
+          "ik groeide op in Rabat maar ik besloot in Nederland te wonen",
+          "ik groeide op in Rabat maar ik heb besloten in Nederland te gaan wonen",
+          "ik groeide op in Rabat maar ik heb besloten in Nederland te wonen",
+          "ik ben opgegroeid in Rabat, maar besloot in Nederland te gaan wonen",
+          "ik ben opgegroeid in Rabat, maar besloot in Nederland te wonen",
+          "ik ben opgegroeid in Rabat, maar heb besloten in Nederland te gaan wonen",
+          "ik ben opgegroeid in Rabat, maar heb besloten in Nederland te wonen",
+          "ik ben opgegroeid in Rabat, maar ik besloot in Nederland te gaan wonen",
+          "ik ben opgegroeid in Rabat, maar ik besloot in Nederland te wonen",
+          "ik ben opgegroeid in Rabat, maar ik heb besloten in Nederland te gaan wonen",
+          "ik ben opgegroeid in Rabat, maar ik heb besloten in Nederland te wonen",
+          "ik ben opgegroeid in Rabat maar besloot in Nederland te gaan wonen",
+          "ik ben opgegroeid in Rabat maar besloot in Nederland te wonen",
+          "ik ben opgegroeid in Rabat maar heb besloten in Nederland te gaan wonen",
+          "ik ben opgegroeid in Rabat maar heb besloten in Nederland te wonen",
+          "ik ben opgegroeid in Rabat maar ik besloot in Nederland te gaan wonen",
+          "ik ben opgegroeid in Rabat maar ik besloot in Nederland te wonen",
+          "ik ben opgegroeid in Rabat maar ik heb besloten in Nederland te gaan wonen",
+          "ik ben opgegroeid in Rabat maar ik heb besloten in Nederland te wonen",
+          "ik ben in Rabat opgegroeid, maar besloot in Nederland te gaan wonen",
+          "ik ben in Rabat opgegroeid, maar besloot in Nederland te wonen",
+          "ik ben in Rabat opgegroeid, maar heb besloten in Nederland te gaan wonen",
+          "ik ben in Rabat opgegroeid, maar heb besloten in Nederland te wonen",
+          "ik ben in Rabat opgegroeid, maar ik besloot in Nederland te gaan wonen",
+          "ik ben in Rabat opgegroeid, maar ik besloot in Nederland te wonen",
+          "ik ben in Rabat opgegroeid, maar ik heb besloten in Nederland te gaan wonen",
+          "ik ben in Rabat opgegroeid, maar ik heb besloten in Nederland te wonen",
+          "ik ben in Rabat opgegroeid maar besloot in Nederland te gaan wonen",
+          "ik ben in Rabat opgegroeid maar besloot in Nederland te wonen",
+          "ik ben in Rabat opgegroeid maar heb besloten in Nederland te gaan wonen",
+          "ik ben in Rabat opgegroeid maar heb besloten in Nederland te wonen",
+          "ik ben in Rabat opgegroeid maar ik besloot in Nederland te gaan wonen",
+          "ik ben in Rabat opgegroeid maar ik besloot in Nederland te wonen",
+          "ik ben in Rabat opgegroeid maar ik heb besloten in Nederland te gaan wonen",
+          "ik ben in Rabat opgegroeid maar ik heb besloten in Nederland te wonen"
+        ],
+        "uitleg": "Na *besluiten* de kale vorm.",
+        "tr": "kbərt f r-Rbāṭ, walākin qərrərt nəskən f hulanda.",
+        "woord": "da-j1-p4-l48-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-niet-verleden",
+        "bron": "ما نعستش مزيان حيت كان الصهد.",
+        "antwoorden": [
+          "ik heb niet goed geslapen omdat het heet was",
+          "ik heb niet goed geslapen omdat het warm was",
+          "ik heb niet goed geslapen want het was heet",
+          "ik heb niet goed geslapen want het was warm",
+          "ik sliep niet goed omdat het heet was",
+          "ik sliep niet goed omdat het warm was",
+          "ik sliep niet goed want het was heet",
+          "ik sliep niet goed want het was warm",
+          "ik heb slecht geslapen omdat het heet was",
+          "ik heb slecht geslapen omdat het warm was",
+          "ik heb slecht geslapen want het was heet",
+          "ik heb slecht geslapen want het was warm",
+          "ik sliep slecht omdat het heet was",
+          "ik sliep slecht omdat het warm was",
+          "ik sliep slecht want het was heet",
+          "ik sliep slecht want het was warm"
+        ],
+        "uitleg": "{ar|كان الصهد}: het was heet.",
+        "tr": "ma nʿəstš məzyān ḥīt kān ṣ-ṣəhd.",
+        "woord": "da-j1-p4-l44-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verleden",
+        "bron": "Gisteren ben ik naar de markt gegaan.",
+        "antwoorden": [
+          "البارح مشيت للسوق",
+          "البارح مشيت ل السوق",
+          "البارح أنا مشيت للسوق",
+          "البارح أنا مشيت ل السوق",
+          "مشيت للسوق البارح",
+          "مشيت ل السوق البارح",
+          "أنا مشيت للسوق البارح",
+          "أنا مشيت ل السوق البارح"
+        ],
+        "uitleg": "*l-bārəḥ mšīt l-s-sūq*.",
+        "woord": "da-j1-p3-l29-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-kaal",
+        "bron": "Ik kan morgen niet komen.",
+        "antwoorden": [
+          "ما نقدرش نجي غدا",
+          "مانقدرش نجي غدا",
+          "أنا ما نقدرش نجي غدا",
+          "أنا مانقدرش نجي غدا",
+          "غدا ما نقدرش نجي",
+          "غدا مانقدرش نجي",
+          "غدا أنا ما نقدرش نجي",
+          "غدا أنا مانقدرش نجي"
+        ],
+        "uitleg": "*ma nəqdərš nji ġədda*.",
+        "woord": "da-j1-p3-l34-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-aan-wie",
+        "bron": "Geef me je nummer. (tegen een man)",
+        "antwoorden": [
+          "عطيني النمرة ديالك",
+          "عطيني نمرتك",
+          "عطيني الرقم ديالك"
+        ],
+        "uitleg": "*ʿṭīni n-nəmra dyālək*.",
+        "woord": "da-j1-p2-l22-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-vergelijken",
+        "bron": "Dit café is beter dan dat.",
+        "antwoorden": [
+          "هاد القهوة حسن من ديك",
+          "هاد القهوة حسن من هديك",
+          "هاد القهوة حسن من لاخرى",
+          "هاد القهوة أحسن من ديك",
+          "هاد القهوة أحسن من هديك",
+          "هاد القهوة أحسن من لاخرى"
+        ],
+        "uitleg": "*had l-qəhwa ḥsən mən dīk*.",
+        "woord": "da-j1-p4-l40-w03"
+      }
+    ]
+  }
+}

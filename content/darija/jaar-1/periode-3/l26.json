@@ -1,0 +1,1110 @@
+{
+  "id": "da-j1-p3-l26",
+  "code": "L26",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Het weekend",
+  "thema": "Vertellen wat jullie samen deden",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "vertellen wat wij en anderen deden.",
+    "de verleden tijd maken voor *wij*, *jullie* en *zij*.",
+    "een weekend in de goede volgorde navertellen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p3-l26-w01",
+      "ar": "تفرجنا",
+      "tr": "tfərrəjna",
+      "nl": [
+        "we keken (tv, film)",
+        "we hebben gekeken"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Kijken naar: {ar|ف} (*tfərrəjna f film*)."
+    },
+    {
+      "id": "da-j1-p3-l26-w02",
+      "ar": "گلسنا",
+      "tr": "gləsna",
+      "nl": [
+        "we zaten",
+        "we gingen zitten"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "جلسنا"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l26-w03",
+      "ar": "سافرنا",
+      "tr": "sāfərna",
+      "nl": [
+        "we reisden",
+        "we zijn op reis geweest"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w04",
+      "ar": "زرنا",
+      "tr": "zərna",
+      "nl": [
+        "we bezochten",
+        "we hebben bezocht"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w05",
+      "ar": "عمنا",
+      "tr": "ʿəmna",
+      "nl": [
+        "we zwommen",
+        "we hebben gezwommen"
+      ],
+      "soort": "werkwoord",
+      "notitie": "*Hij zwom* is {ar|عام} (*ʿām*), net als *jaar*."
+    },
+    {
+      "id": "da-j1-p3-l26-w06",
+      "ar": "شطحنا",
+      "tr": "šṭəḥna",
+      "nl": [
+        "we dansten",
+        "we hebben gedanst"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w07",
+      "ar": "طيبنا",
+      "tr": "ṭəyyəbna",
+      "nl": [
+        "we kookten",
+        "we hebben gekookt"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w08",
+      "ar": "عاوننا",
+      "tr": "ʿāwənna",
+      "nl": [
+        "we hielpen",
+        "we hebben geholpen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w09",
+      "ar": "ضحكنا",
+      "tr": "ḍḥəkna",
+      "nl": [
+        "we lachten",
+        "we hebben gelachen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w10",
+      "ar": "ربحنا",
+      "tr": "rbəḥna",
+      "nl": [
+        "we wonnen",
+        "we hebben gewonnen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w11",
+      "ar": "خسرنا",
+      "tr": "xsərna",
+      "nl": [
+        "we verloren",
+        "we hebben verloren"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w12",
+      "ar": "بحر",
+      "tr": "bḥər",
+      "nl": [
+        "zee"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|ف البحر} is ook *op het strand*."
+    },
+    {
+      "id": "da-j1-p3-l26-w13",
+      "ar": "جبل",
+      "tr": "jbəl",
+      "nl": [
+        "berg"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w14",
+      "ar": "سوق",
+      "tr": "sūq",
+      "nl": [
+        "markt"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w15",
+      "ar": "مطعم",
+      "tr": "məṭʿəm",
+      "nl": [
+        "restaurant"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "ريسطورا"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l26-w16",
+      "ar": "سينما",
+      "tr": "sīnima",
+      "nl": [
+        "bioscoop"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w17",
+      "ar": "ماتش",
+      "tr": "mātš",
+      "nl": [
+        "wedstrijd"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w18",
+      "ar": "عرس",
+      "tr": "ʿərs",
+      "nl": [
+        "bruiloft"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l26-w19",
+      "ar": "عيد ميلاد",
+      "tr": "ʿīd mīlād",
+      "nl": [
+        "verjaardag"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "عيد الميلاد"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l26-w20",
+      "ar": "ضياف",
+      "tr": "ḍyāf",
+      "nl": [
+        "gasten"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)",
+      "notitie": "Eén gast: {ar|ضيف} (*ḍīf*)."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Wij, jullie, zij: ‑na, ‑tu, ‑u",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ف الويكاند زرنا جداتي.",
+              "tr": "f l-wikānd zərna jəddāti.",
+              "nl": "In het weekend hebben we mijn oma bezocht."
+            },
+            {
+              "ar": "واش ربحتو الماتش؟",
+              "tr": "wāš rbəḥtu l-mātš?",
+              "nl": "Hebben jullie de wedstrijd gewonnen?"
+            },
+            {
+              "ar": "الضياف خرجو معطلين.",
+              "tr": "ḍ-ḍyāf xərju mʿəṭṭlīn.",
+              "nl": "De gasten zijn laat weggegaan."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Verleden",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "wij",
+              "كتبنا|ktəbna",
+              "wij schreven"
+            ],
+            [
+              "jullie",
+              "كتبتو|ktəbtu",
+              "jullie schreven"
+            ],
+            [
+              "zij (groep)",
+              "كتبو|kətbu",
+              "zij schreven"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "*‑na* ken je van {ar|ديالنا} en {ar|عندنا}: het is altijd *wij* of *ons*. *Jullie* is *jij* + de *‑u* van de groep: *‑ti → ‑tu*. En *zij* heeft alleen die *‑u*. Alles is dus opgebouwd uit stukjes die je al hebt."
+        },
+        {
+          "type": "letop",
+          "md": "Bij *zij* springt de ə weer: *ktəb → kətbu*. Bij *wij* en *jullie* niet, want *‑na* en *‑tu* beginnen met een medeklinker."
+        }
+      ]
+    },
+    {
+      "titel": "Heden en verleden naast elkaar",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Heden",
+            "Verleden"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "كانلعب|kanlʿəb",
+              "لعبت|lʿəbt"
+            ],
+            [
+              "jij",
+              "كاتلعب|katlʿəb",
+              "لعبتي|lʿəbti"
+            ],
+            [
+              "hij",
+              "كايلعب|kaylʿəb",
+              "لعب|lʿəb"
+            ],
+            [
+              "zij",
+              "كاتلعب|katlʿəb",
+              "لعبات|ləʿbat"
+            ],
+            [
+              "wij",
+              "كانلعبو|kanləʿbu",
+              "لعبنا|lʿəbna"
+            ],
+            [
+              "jullie",
+              "كاتلعبو|katləʿbu",
+              "لعبتو|lʿəbtu"
+            ],
+            [
+              "zij (groep)",
+              "كايلعبو|kayləʿbu",
+              "لعبو|ləʿbu"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Let op de *n*. In het heden staat hij vooraan en hoort hij bij *ik* én *wij*. In het verleden staat hij achteraan, en dan is het altijd **wij**. Hoor je *‑na*, dan weet je twee dingen tegelijk: wij, en het is voorbij."
+        }
+      ]
+    },
+    {
+      "titel": "Vertellen: eerst, daarna, op het eind",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "مشينا للسوق، شرينا الحوت ومن بعد طيبنا.",
+              "tr": "mšīna l-s-sūq, šrīna l-ḥūt u mən bəʿd ṭəyyəbna.",
+              "nl": "We gingen naar de markt, kochten vis en daarna kookten we."
+            },
+            {
+              "ar": "تفرجنا ف الماتش وضحكنا بزاف.",
+              "tr": "tfərrəjna f l-mātš u ḍḥəkna bəzzāf.",
+              "nl": "We keken naar de wedstrijd en hebben veel gelachen."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Een verhaal is een rij korte werkwoorden achter elkaar. Je hoeft het woord *wij* niet te herhalen: de uitgang zegt het steeds opnieuw."
+        },
+        {
+          "type": "waarom",
+          "md": "In het Nederlands moet je kiezen tussen *hebben* en *zijn* (*we **hebben** gekookt*, *we **zijn** gegaan*). Het Darija kent dat hulpwerkwoord niet. Eén woord per gebeurtenis is genoeg."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: hoe was jullie weekend?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "إوا، شنو درتو ف الويكاند؟",
+              "tr": "iwa, šnu dərtu f l-wikānd?",
+              "nl": "En, wat hebben jullie in het weekend gedaan?"
+            },
+            {
+              "ar": "سافرنا لطنجة وعمنا ف البحر.",
+              "tr": "sāfərna l-ṭanja u ʿəmna f l-bḥər.",
+              "nl": "We zijn naar Tanger gereisd en hebben in zee gezwommen."
+            },
+            {
+              "ar": "مزيان! والولاد؟",
+              "tr": "məzyān! u l-wlād?",
+              "nl": "Leuk! En de kinderen?"
+            },
+            {
+              "ar": "لعبو الكورة ومن بعد كلاو ف واحد المطعم.",
+              "tr": "ləʿbu l-kūra u mən bəʿd klāw f wāḥəd l-məṭʿəm.",
+              "nl": "Ze hebben gevoetbald en daarna in een restaurant gegeten."
+            },
+            {
+              "ar": "حنا كان عندنا العرس ديال ختي. شطحنا حتى للصباح!",
+              "tr": "ḥna kān ʿəndna l-ʿərs dyāl xti. šṭəḥna ḥtta l-ṣ-ṣbāḥ!",
+              "nl": "Wij hadden de bruiloft van mijn zus. We hebben tot de ochtend gedanst!"
+            },
+            {
+              "ar": "مبروك!",
+              "tr": "məbrūk!",
+              "nl": "Gefeliciteerd!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|مبروك} (*məbrūk*) zeg je bij alles wat gevierd wordt. Het antwoord is {ar|الله يبارك فيك} (*ḷḷāh ybārək fīk*)."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "سافرنا",
+              "nl": "we reisden",
+              "woord": "da-j1-p3-l26-w03"
+            },
+            {
+              "ar": "زرنا",
+              "nl": "we bezochten",
+              "woord": "da-j1-p3-l26-w04"
+            },
+            {
+              "ar": "عمنا",
+              "nl": "we zwommen",
+              "woord": "da-j1-p3-l26-w05"
+            },
+            {
+              "ar": "ربحنا",
+              "nl": "we wonnen",
+              "woord": "da-j1-p3-l26-w10"
+            },
+            {
+              "ar": "خسرنا",
+              "nl": "we verloren",
+              "woord": "da-j1-p3-l26-w11"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "بحر",
+              "nl": "zee",
+              "woord": "da-j1-p3-l26-w12"
+            },
+            {
+              "ar": "جبل",
+              "nl": "berg",
+              "woord": "da-j1-p3-l26-w13"
+            },
+            {
+              "ar": "مطعم",
+              "nl": "restaurant",
+              "woord": "da-j1-p3-l26-w15"
+            },
+            {
+              "ar": "عرس",
+              "nl": "bruiloft",
+              "woord": "da-j1-p3-l26-w18"
+            },
+            {
+              "ar": "ضياف",
+              "nl": "gasten",
+              "woord": "da-j1-p3-l26-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "شطحنا",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "we dansten",
+            "we lachten",
+            "we zwommen"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|شطحنا} (*šṭəḥna*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat is het tegenovergestelde van {ar|ربحنا}?",
+          "opties": [
+            "خسرنا",
+            "ضحكنا",
+            "گلسنا"
+          ],
+          "juist": 0,
+          "uitleg": "Winnen en verliezen.",
+          "woord": "da-j1-p3-l26-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Wij, jullie, zij",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-verleden",
+          "instructie": "Zet {ar|كتب} (schrijven) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "wij",
+              "antwoord": "كتبنا",
+              "tr": "ktəbna"
+            },
+            {
+              "label": "jullie",
+              "antwoord": "كتبتو",
+              "tr": "ktəbtu"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "كتبو",
+              "tr": "kətbu"
+            }
+          ],
+          "uitleg": "*-na, -tu, -u*."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-verleden",
+          "instructie": "Zet {ar|سافر} (reizen) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "سافرت",
+              "tr": "sāfərt"
+            },
+            {
+              "label": "wij",
+              "antwoord": "سافرنا",
+              "tr": "sāfərna"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "سافرو",
+              "tr": "sāfru"
+            }
+          ],
+          "uitleg": "*sāfərt, sāfərna, sāfru*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-verleden",
+          "zin": "البارح ___ ف السينما.",
+          "nl": "Gisteren zaten we in de bioscoop.",
+          "antwoord": [
+            "گلسنا"
+          ],
+          "uitleg": "Wij in het verleden: *-na*.",
+          "woordbank": [
+            "گلسنا",
+            "گلسو",
+            "كانگلسو"
+          ],
+          "woord": "da-j1-p3-l26-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-verleden",
+          "zin": "الجيران ___ من المغرب.",
+          "nl": "De buren zijn uit Marokko teruggekomen.",
+          "antwoord": [
+            "رجعو"
+          ],
+          "uitleg": "Zij (groep): *-u*.",
+          "woordbank": [
+            "رجعو",
+            "رجع",
+            "رجعنا"
+          ],
+          "woord": "da-j1-p3-l25-w05"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-verleden",
+          "zin": "واش ___ الدار مع مك؟",
+          "nl": "Hebben jullie het huis met je moeder schoongemaakt?",
+          "antwoord": [
+            "غسلتو"
+          ],
+          "uitleg": "Jullie: *-tu*.",
+          "woordbank": [
+            "غسلتو",
+            "غسلتي",
+            "غسلو"
+          ],
+          "woord": "da-j1-p2-l18-w03"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-verleden",
+          "tekst": "عاونتو الواليدين",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Jullie hebben de ouders geholpen.",
+            "Wij hebben de ouders geholpen.",
+            "Zij hebben de ouders geholpen."
+          ],
+          "juist": 0,
+          "uitleg": "*-tu* is *jullie*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertellen",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-verleden",
+          "vraag": "Wat is het verschil tussen {ar|كانلعبو} en {ar|لعبنا}?",
+          "opties": [
+            "*wij spelen* en *wij speelden*",
+            "*wij speelden* en *wij spelen*",
+            "*ik speel* en *wij speelden*"
+          ],
+          "juist": 0,
+          "uitleg": "Persoon vooraan is nu, achteraan is voorbij.",
+          "woord": "da-j1-p2-l19-w01"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vertellen",
+          "nl": "Wij keken een film en daarna gingen we naar buiten.",
+          "woorden": [
+            "تفرجنا",
+            "ف",
+            "فيلم",
+            "ومن",
+            "بعد",
+            "خرجنا."
+          ],
+          "uitleg": "Twee werkwoorden met *-na*."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-vertellen",
+          "nl": "Mijn ouders hebben vorige week Fes bezocht.",
+          "woorden": [
+            "الواليدين",
+            "زارو",
+            "فاس",
+            "السيمانة",
+            "اللي",
+            "فاتت."
+          ],
+          "uitleg": "*zāru*: zij bezochten.",
+          "ook": [
+            [
+              "السيمانة",
+              "اللي",
+              "فاتت.",
+              "الواليدين",
+              "زارو",
+              "فاس"
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-vertellen",
+          "tekst": "سافرنا للجبل ومن بعد رجعنا للدار",
+          "vraag": "Waar waren ze?",
+          "opties": [
+            "in de bergen",
+            "aan zee",
+            "op de markt"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|الجبل} is *de berg, de bergen*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-verleden",
+          "bron": "الضياف وصلو مع السبعة.",
+          "antwoorden": [
+            "de gasten kwamen om zeven uur aan",
+            "de gasten kwamen om zeven uur aangekomen",
+            "de gasten kwamen om 7 uur aan",
+            "de gasten kwamen om 7 uur aangekomen",
+            "de gasten zijn om zeven uur aan",
+            "de gasten zijn om zeven uur aangekomen",
+            "de gasten zijn om 7 uur aan",
+            "de gasten zijn om 7 uur aangekomen"
+          ],
+          "uitleg": "*wəṣlu*: zij kwamen aan.",
+          "tr": "ḍ-ḍyāf wəṣlu mʿa s-səbʿa.",
+          "woord": "da-j1-p3-l26-w20"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-verleden",
+          "bron": "ضحكنا بزاف ف العرس.",
+          "antwoorden": [
+            "we lachten veel op de bruiloft",
+            "we lachten veel tijdens de bruiloft",
+            "we hebben veel op de bruiloft",
+            "we hebben veel tijdens de bruiloft",
+            "wij lachten veel op de bruiloft",
+            "wij lachten veel tijdens de bruiloft",
+            "wij hebben veel op de bruiloft",
+            "wij hebben veel tijdens de bruiloft",
+            "we hebben veel gelachen op de bruiloft",
+            "we hebben veel gelachen tijdens de bruiloft",
+            "wij hebben veel gelachen op de bruiloft",
+            "wij hebben veel gelachen tijdens de bruiloft",
+            "we hebben op de bruiloft veel gelachen",
+            "we hebben tijdens de bruiloft veel gelachen",
+            "wij hebben op de bruiloft veel gelachen",
+            "wij hebben tijdens de bruiloft veel gelachen"
+          ],
+          "uitleg": "*-na*: wij.",
+          "tr": "ḍḥəkna bəzzāf f l-ʿərs.",
+          "woord": "da-j1-p3-l26-w18"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verleden",
+          "bron": "Wij hebben gewonnen.",
+          "antwoorden": [
+            "ربحنا",
+            "حنا ربحنا"
+          ],
+          "uitleg": "*rbəḥna*.",
+          "woord": "da-j1-p3-l26-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verleden",
+          "bron": "Zij (groep) hebben gewerkt.",
+          "antwoorden": [
+            "خدمو",
+            "هوما خدمو"
+          ],
+          "uitleg": "*xədmu*.",
+          "woord": "da-j1-p3-l25-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verleden",
+          "bron": "Wij zwommen in de zee.",
+          "antwoorden": [
+            "عمنا ف البحر",
+            "حنا عمنا ف البحر"
+          ],
+          "uitleg": "*ʿəmna f l-bḥər*.",
+          "woord": "da-j1-p3-l26-w12"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-vertellen",
+          "opdracht": "Vertel hardop over een weekend of vakantie met anderen: waar jullie waren, wat jullie deden en wat de anderen deden. Minstens acht zinnen.",
+          "model": [
+            {
+              "ar": "ف الصيف سافرنا لأگادير. عمنا ف البحر وگلسنا ف القهوة.",
+              "tr": "f ṣ-ṣīf sāfərna l-Agādīr. ʿəmna f l-bḥər u gləsna f l-qəhwa.",
+              "nl": "In de zomer zijn we naar Agadir gereisd. We hebben in zee gezwommen en in het café gezeten."
+            },
+            {
+              "ar": "الولاد لعبو الكورة، وحنا تفرجنا. من بعد طيبنا الحوت.",
+              "tr": "l-wlād ləʿbu l-kūra, u ḥna tfərrəjna. mən bəʿd ṭəyyəbna l-ḥūt.",
+              "nl": "De kinderen hebben gevoetbald en wij hebben gekeken. Daarna hebben we vis gekookt."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte vijf werkwoorden met *-na*.",
+            "Ik gebruikte twee werkwoorden met *-u*.",
+            "Ik gebruikte *mən bəʿd*.",
+            "Ik stelde aan het eind een vraag met *-tu*."
+          ],
+          "uitleg": "Pak drie vakantiefoto's op je telefoon en vertel bij elke foto twee zinnen."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "تفرجنا",
+            "nl": "we keken",
+            "woord": "da-j1-p3-l26-w01"
+          },
+          {
+            "ar": "شطحنا",
+            "nl": "we dansten",
+            "woord": "da-j1-p3-l26-w06"
+          },
+          {
+            "ar": "طيبنا",
+            "nl": "we kookten",
+            "woord": "da-j1-p3-l26-w07"
+          },
+          {
+            "ar": "عاوننا",
+            "nl": "we hielpen",
+            "woord": "da-j1-p3-l26-w08"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|عيد ميلاد}?",
+        "opties": [
+          "verjaardag",
+          "bruiloft",
+          "vakantie"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿīd mīlād*.",
+        "woord": "da-j1-p3-l26-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verleden",
+        "vraag": "Welke vorm is \"jullie hebben gelachen\"?",
+        "opties": [
+          "ضحكتو",
+          "ضحكتي",
+          "ضحكو"
+        ],
+        "juist": 0,
+        "uitleg": "*-tu*.",
+        "woord": "da-j1-p3-l26-w09"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verleden",
+        "vraag": "Welke vorm is \"zij (groep) hebben gedronken\"?",
+        "opties": [
+          "شربو",
+          "شربنا",
+          "كايشربو"
+        ],
+        "juist": 0,
+        "uitleg": "*šərbu*.",
+        "woord": "da-j1-p3-l25-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verleden",
+        "vraag": "Wat hoor je aan *-na*?",
+        "opties": [
+          "wij, en het is voorbij",
+          "wij, en het is nu",
+          "ik, en het is voorbij"
+        ],
+        "juist": 0,
+        "uitleg": "In het heden staat de *n* vooraan."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-verleden",
+        "tekst": "خسرو الماتش",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Zij hebben de wedstrijd verloren.",
+          "Wij hebben de wedstrijd verloren.",
+          "Zij hebben de wedstrijd gewonnen."
+        ],
+        "juist": 0,
+        "uitleg": "*xəsru*: zij verloren."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-vertellen",
+        "tekst": "زرنا عمتي ف طنجة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "We hebben mijn tante in Tanger bezocht.",
+          "Ze hebben mijn tante in Tanger bezocht.",
+          "We bezoeken mijn tante in Tanger."
+        ],
+        "juist": 0,
+        "uitleg": "*zərna*: wij bezochten."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verleden",
+        "zin": "حنا ___ ف القهوة البارح.",
+        "nl": "Wij zaten gisteren in het café.",
+        "antwoord": [
+          "گلسنا"
+        ],
+        "uitleg": "Wij: *-na*.",
+        "woordbank": [
+          "گلسنا",
+          "گلستو",
+          "گلسو"
+        ],
+        "woord": "da-j1-p3-l26-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-verleden",
+        "instructie": "Zet {ar|خرج} (weggaan) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "wij",
+            "antwoord": "خرجنا",
+            "tr": "xrəjna"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "خرجتو",
+            "tr": "xrəjtu"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "خرجو",
+            "tr": "xərju"
+          }
+        ],
+        "uitleg": "*-na, -tu, -u*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vertellen",
+        "nl": "Jullie hebben gekookt en wij hebben de borden gewassen.",
+        "woorden": [
+          "نتوما",
+          "طيبتو",
+          "وحنا",
+          "غسلنا",
+          "الطباسل."
+        ],
+        "uitleg": "*-tu* en *-na*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-vertellen",
+        "bron": "سافرو للمغرب ف التران؟ لا، ف الطوموبيل.",
+        "antwoorden": [
+          "zijn ze met de trein naar marokko gereisd? nee, met de auto",
+          "zijn ze met de trein naar marokko gereisd? nee met de auto",
+          "zijn ze met de trein naar marokko gereisd met de trein? nee, met de auto",
+          "zijn ze met de trein naar marokko gereisd met de trein? nee met de auto",
+          "zijn ze met de trein naar marokko gegaan? nee, met de auto",
+          "zijn ze met de trein naar marokko gegaan? nee met de auto",
+          "zijn ze met de trein naar marokko gegaan met de trein? nee, met de auto",
+          "zijn ze met de trein naar marokko gegaan met de trein? nee met de auto",
+          "zijn ze met de trein naar marokko geweest? nee, met de auto",
+          "zijn ze met de trein naar marokko geweest? nee met de auto",
+          "zijn ze met de trein naar marokko geweest met de trein? nee, met de auto",
+          "zijn ze met de trein naar marokko geweest met de trein? nee met de auto",
+          "zijn ze naar marokko gereisd? nee, met de auto",
+          "zijn ze naar marokko gereisd? nee met de auto",
+          "zijn ze naar marokko gereisd met de trein? nee, met de auto",
+          "zijn ze naar marokko gereisd met de trein? nee met de auto",
+          "zijn ze naar marokko gegaan? nee, met de auto",
+          "zijn ze naar marokko gegaan? nee met de auto",
+          "zijn ze naar marokko gegaan met de trein? nee, met de auto",
+          "zijn ze naar marokko gegaan met de trein? nee met de auto",
+          "zijn ze naar marokko geweest? nee, met de auto",
+          "zijn ze naar marokko geweest? nee met de auto",
+          "zijn ze naar marokko geweest met de trein? nee, met de auto",
+          "zijn ze naar marokko geweest met de trein? nee met de auto",
+          "zijn zij met de trein naar marokko gereisd? nee, met de auto",
+          "zijn zij met de trein naar marokko gereisd? nee met de auto",
+          "zijn zij met de trein naar marokko gereisd met de trein? nee, met de auto",
+          "zijn zij met de trein naar marokko gereisd met de trein? nee met de auto",
+          "zijn zij met de trein naar marokko gegaan? nee, met de auto",
+          "zijn zij met de trein naar marokko gegaan? nee met de auto",
+          "zijn zij met de trein naar marokko gegaan met de trein? nee, met de auto",
+          "zijn zij met de trein naar marokko gegaan met de trein? nee met de auto",
+          "zijn zij met de trein naar marokko geweest? nee, met de auto",
+          "zijn zij met de trein naar marokko geweest? nee met de auto",
+          "zijn zij met de trein naar marokko geweest met de trein? nee, met de auto",
+          "zijn zij met de trein naar marokko geweest met de trein? nee met de auto",
+          "zijn zij naar marokko gereisd? nee, met de auto",
+          "zijn zij naar marokko gereisd? nee met de auto",
+          "zijn zij naar marokko gereisd met de trein? nee, met de auto",
+          "zijn zij naar marokko gereisd met de trein? nee met de auto",
+          "zijn zij naar marokko gegaan? nee, met de auto",
+          "zijn zij naar marokko gegaan? nee met de auto",
+          "zijn zij naar marokko gegaan met de trein? nee, met de auto",
+          "zijn zij naar marokko gegaan met de trein? nee met de auto",
+          "zijn zij naar marokko geweest? nee, met de auto",
+          "zijn zij naar marokko geweest? nee met de auto",
+          "zijn zij naar marokko geweest met de trein? nee, met de auto",
+          "zijn zij naar marokko geweest met de trein? nee met de auto",
+          "reisden ze met de trein naar marokko gereisd? nee, met de auto",
+          "reisden ze met de trein naar marokko gereisd? nee met de auto",
+          "reisden ze met de trein naar marokko gereisd met de trein? nee, met de auto",
+          "reisden ze met de trein naar marokko gereisd met de trein? nee met de auto",
+          "reisden ze met de trein naar marokko gegaan? nee, met de auto",
+          "reisden ze met de trein naar marokko gegaan? nee met de auto",
+          "reisden ze met de trein naar marokko gegaan met de trein? nee, met de auto",
+          "reisden ze met de trein naar marokko gegaan met de trein? nee met de auto",
+          "reisden ze met de trein naar marokko geweest? nee, met de auto",
+          "reisden ze met de trein naar marokko geweest? nee met de auto",
+          "reisden ze met de trein naar marokko geweest met de trein? nee, met de auto",
+          "reisden ze met de trein naar marokko geweest met de trein? nee met de auto",
+          "reisden ze naar marokko gereisd? nee, met de auto",
+          "reisden ze naar marokko gereisd? nee met de auto",
+          "reisden ze naar marokko gereisd met de trein? nee, met de auto",
+          "reisden ze naar marokko gereisd met de trein? nee met de auto",
+          "reisden ze naar marokko gegaan? nee, met de auto",
+          "reisden ze naar marokko gegaan? nee met de auto",
+          "reisden ze naar marokko gegaan met de trein? nee, met de auto",
+          "reisden ze naar marokko gegaan met de trein? nee met de auto",
+          "reisden ze naar marokko geweest? nee, met de auto",
+          "reisden ze naar marokko geweest? nee met de auto",
+          "reisden ze naar marokko geweest met de trein? nee, met de auto",
+          "reisden ze naar marokko geweest met de trein? nee met de auto",
+          "reisden zij met de trein naar marokko gereisd? nee, met de auto",
+          "reisden zij met de trein naar marokko gereisd? nee met de auto",
+          "reisden zij met de trein naar marokko gereisd met de trein? nee, met de auto",
+          "reisden zij met de trein naar marokko gereisd met de trein? nee met de auto",
+          "reisden zij met de trein naar marokko gegaan? nee, met de auto",
+          "reisden zij met de trein naar marokko gegaan? nee met de auto",
+          "reisden zij met de trein naar marokko gegaan met de trein? nee, met de auto",
+          "reisden zij met de trein naar marokko gegaan met de trein? nee met de auto",
+          "reisden zij met de trein naar marokko geweest? nee, met de auto",
+          "reisden zij met de trein naar marokko geweest? nee met de auto",
+          "reisden zij met de trein naar marokko geweest met de trein? nee, met de auto",
+          "reisden zij met de trein naar marokko geweest met de trein? nee met de auto",
+          "reisden zij naar marokko gereisd? nee, met de auto",
+          "reisden zij naar marokko gereisd? nee met de auto",
+          "reisden zij naar marokko gereisd met de trein? nee, met de auto",
+          "reisden zij naar marokko gereisd met de trein? nee met de auto",
+          "reisden zij naar marokko gegaan? nee, met de auto",
+          "reisden zij naar marokko gegaan? nee met de auto",
+          "reisden zij naar marokko gegaan met de trein? nee, met de auto",
+          "reisden zij naar marokko gegaan met de trein? nee met de auto",
+          "reisden zij naar marokko geweest? nee, met de auto",
+          "reisden zij naar marokko geweest? nee met de auto",
+          "reisden zij naar marokko geweest met de trein? nee, met de auto",
+          "reisden zij naar marokko geweest met de trein? nee met de auto",
+          "reisden ze met de trein naar marokko? nee, met de auto",
+          "reisden ze met de trein naar marokko? nee met de auto",
+          "reisden zij met de trein naar marokko? nee, met de auto",
+          "reisden zij met de trein naar marokko? nee met de auto",
+          "reisden ze naar marokko met de trein? nee, met de auto",
+          "reisden ze naar marokko met de trein? nee met de auto",
+          "reisden zij naar marokko met de trein? nee, met de auto",
+          "reisden zij naar marokko met de trein? nee met de auto"
+        ],
+        "uitleg": "*sāfru*: zij reisden.",
+        "tr": "sāfru l-l-məġrib f t-trān? la, f ṭ-ṭumubīl.",
+        "woord": "da-j1-p3-l26-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verleden",
+        "bron": "Wij zijn vroeg aangekomen.",
+        "antwoorden": [
+          "وصلنا بكري",
+          "حنا وصلنا بكري"
+        ],
+        "uitleg": "*wṣəlna bəkri*.",
+        "woord": "da-j1-p3-l25-w11"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verleden",
+        "bron": "Hebben jullie geslapen?",
+        "antwoorden": [
+          "واش نعستو",
+          "واش نتوما نعستو",
+          "نعستو",
+          "نتوما نعستو"
+        ],
+        "uitleg": "*wāš nʿəstu?*",
+        "woord": "da-j1-p3-l25-w07"
+      }
+    ]
+  }
+}

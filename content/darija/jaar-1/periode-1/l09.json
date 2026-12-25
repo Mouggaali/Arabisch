@@ -1,0 +1,1016 @@
+{
+  "id": "da-j1-p1-l09",
+  "code": "L09",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Getallen 0–10",
+  "thema": "Tellen, prijzen en telefoonnummers",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "tellen van nul tot tien.",
+    "mijn telefoonnummer geven en een nummer verstaan.",
+    "zeggen hoeveel dingen er zijn en een kleine prijs vragen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l09-w01",
+      "ar": "صفر",
+      "tr": "ṣifr",
+      "nl": [
+        "nul"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j1-p1-l09-w02",
+      "ar": "واحد",
+      "tr": "wāḥəd",
+      "nl": [
+        "één"
+      ],
+      "soort": "telwoord",
+      "notitie": "Bij een vrouwelijk woord: {ar|وحدة} (*wəḥda*)."
+    },
+    {
+      "id": "da-j1-p1-l09-w03",
+      "ar": "جوج",
+      "tr": "jūj",
+      "nl": [
+        "twee"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j1-p1-l09-w04",
+      "ar": "تلاتة",
+      "tr": "tlāta",
+      "nl": [
+        "drie"
+      ],
+      "soort": "telwoord",
+      "alt": [
+        "ثلاثة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l09-w05",
+      "ar": "ربعة",
+      "tr": "rəbʿa",
+      "nl": [
+        "vier"
+      ],
+      "soort": "telwoord",
+      "alt": [
+        "أربعة",
+        "اربعة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l09-w06",
+      "ar": "خمسة",
+      "tr": "xəmsa",
+      "nl": [
+        "vijf"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j1-p1-l09-w07",
+      "ar": "ستة",
+      "tr": "sətta",
+      "nl": [
+        "zes"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j1-p1-l09-w08",
+      "ar": "سبعة",
+      "tr": "səbʿa",
+      "nl": [
+        "zeven"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j1-p1-l09-w09",
+      "ar": "تمنية",
+      "tr": "tmənya",
+      "nl": [
+        "acht"
+      ],
+      "soort": "telwoord",
+      "alt": [
+        "ثمنية",
+        "تمانية"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l09-w10",
+      "ar": "تسعود",
+      "tr": "təsʿūd",
+      "nl": [
+        "negen"
+      ],
+      "soort": "telwoord",
+      "alt": [
+        "تسعة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l09-w11",
+      "ar": "عشرة",
+      "tr": "ʿəšra",
+      "nl": [
+        "tien"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j1-p1-l09-w12",
+      "ar": "شحال",
+      "tr": "šḥāl",
+      "nl": [
+        "hoeveel"
+      ],
+      "soort": "vraagwoord"
+    },
+    {
+      "id": "da-j1-p1-l09-w13",
+      "ar": "نمرة",
+      "tr": "nəmra",
+      "nl": [
+        "nummer"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk. Je hoort ook {ar|رقم} (*rəqm*).",
+      "alt": [
+        "رقم"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l09-w14",
+      "ar": "درهم",
+      "tr": "dərhəm",
+      "nl": [
+        "dirham"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "De munt van Marokko. Meer dan één: {ar|دراهم} (*drāhəm*)."
+    },
+    {
+      "id": "da-j1-p1-l09-w15",
+      "ar": "كتوبة",
+      "tr": "ktūba",
+      "nl": [
+        "boeken"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Eén boek: {ar|كتاب}."
+    },
+    {
+      "id": "da-j1-p1-l09-w16",
+      "ar": "ولاد",
+      "tr": "wlād",
+      "nl": [
+        "jongens",
+        "kinderen"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Eén jongen: {ar|ولد}."
+    },
+    {
+      "id": "da-j1-p1-l09-w17",
+      "ar": "بنات",
+      "tr": "bnāt",
+      "nl": [
+        "meisjes"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Eén meisje: {ar|بنت}."
+    },
+    {
+      "id": "da-j1-p1-l09-w18",
+      "ar": "مرة",
+      "tr": "mərra",
+      "nl": [
+        "keer"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "*Eén keer* is {ar|مرة وحدة}. Meer keren: {ar|مرات} (*mərrāt*)."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Tellen van nul tot tien",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "واحد، جوج، تلاتة!",
+              "tr": "wāḥəd, jūj, tlāta!",
+              "nl": "Eén, twee, drie!"
+            },
+            {
+              "ar": "ربعة، خمسة، ستة",
+              "tr": "rəbʿa, xəmsa, sətta",
+              "nl": "vier, vijf, zes"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Leer de getallen als een liedje, in drie groepjes: 1-2-3, 4-5-6 en 7-8-9-10. Zeg ze daarna ook achterstevoren."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Getal",
+            "Darija",
+            "Getal",
+            "Darija"
+          ],
+          "rijen": [
+            [
+              "1",
+              "واحد|wāḥəd",
+              "6",
+              "ستة|sətta"
+            ],
+            [
+              "2",
+              "جوج|jūj",
+              "7",
+              "سبعة|səbʿa"
+            ],
+            [
+              "3",
+              "تلاتة|tlāta",
+              "8",
+              "تمنية|tmənya"
+            ],
+            [
+              "4",
+              "ربعة|rəbʿa",
+              "9",
+              "تسعود|təsʿūd"
+            ],
+            [
+              "5",
+              "خمسة|xəmsa",
+              "10",
+              "عشرة|ʿəšra"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            3
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|جوج} lijkt op geen enkel ander getal. Het betekende oorspronkelijk *een paar*, zoals wij *een paar schoenen* zeggen. In Marokko heeft dat woord het gewone getal twee verdrongen. Je hoort er een Marokkaan meteen aan."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|سبعة} (7) en {ar|تسعود} (9) worden door beginners vaak verwisseld. Luister naar het begin: *səbʿa* begint met s en *təsʿūd* met t."
+        }
+      ]
+    },
+    {
+      "titel": "Je telefoonnummer geven",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو نمرة التيليفون؟",
+              "tr": "šnu nəmrət t-tilifūn?",
+              "nl": "Wat is het telefoonnummer?"
+            },
+            {
+              "ar": "صفر، ستة، جوج، خمسة…",
+              "tr": "ṣifr, sətta, jūj, xəmsa…",
+              "nl": "nul, zes, twee, vijf…"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Zeg een nummer cijfer voor cijfer, zoals wij dat ook doen. Een mobiel nummer begint in Marokko net als in Nederland vaak met {ar|صفر ستة} (06)."
+        },
+        {
+          "type": "waarom",
+          "md": "In {ar|نمرة التيليفون} (*nəmrət t-tilifūn*) hoor je een *t* tussen de twee woorden. Dat ken je van {ar|جارة سلمى}: een woord op *‑a* krijgt een *‑t* als er meteen achter staat waar het bij hoort: *nummer-van de telefoon*."
+        },
+        {
+          "type": "letop",
+          "md": "Veel Marokkanen geven hun nummer in het Frans en in tweetallen. Vraag gerust {ar|بالدارجة، عافاك} (*in het Darija, alsjeblieft*)."
+        }
+      ]
+    },
+    {
+      "titel": "Drie boeken, vijf dirham",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "جوج كتوبة",
+              "tr": "jūj ktūba",
+              "nl": "twee boeken"
+            },
+            {
+              "ar": "تلاتة د الكتوبة",
+              "tr": "tlāta d l-ktūba",
+              "nl": "drie boeken"
+            },
+            {
+              "ar": "خمسة د الدراهم",
+              "tr": "xəmsa d d-drāhəm",
+              "nl": "vijf dirham"
+            },
+            {
+              "ar": "شحال؟",
+              "tr": "šḥāl?",
+              "nl": "Hoeveel?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Na **twee** komt het meervoud meestal meteen. Van **drie tot en met tien** zet je er {ar|د} (*d*, van) en het lidwoord tussen: *drie van de boeken*. Bij **één** staat het getal erachter: {ar|كتاب واحد}."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Aantal",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "1",
+              "كتاب واحد|ktāb wāḥəd",
+              "één boek"
+            ],
+            [
+              "2",
+              "جوج كتوبة|jūj ktūba",
+              "twee boeken"
+            ],
+            [
+              "3–10",
+              "ربعة د الكتوبة|rəbʿa d l-ktūba",
+              "vier boeken"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|د} is een klein lijmwoordje. Wij kennen het ook: *een glas **van** het water* werd *een glas water*, maar het Darija laat het lijmwoordje staan. In les 13 kom je de lange vorm tegen."
+        },
+        {
+          "type": "letop",
+          "md": "Je hoort ook korte vormen zonder {ar|د}, zoals *səbʿ snīn* (zeven jaar). Die hoef je nog niet zelf te maken."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: in het winkeltje",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم. شحال الخبز؟",
+              "tr": "s-salāmu ʿlīkum. šḥāl l-xubz?",
+              "nl": "Goedendag. Hoeveel kost het brood?"
+            },
+            {
+              "ar": "جوج دراهم.",
+              "tr": "jūj drāhəm.",
+              "nl": "Twee dirham."
+            },
+            {
+              "ar": "وأتاي؟",
+              "tr": "u atāy?",
+              "nl": "En thee?"
+            },
+            {
+              "ar": "عشرة د الدراهم.",
+              "tr": "ʿəšra d d-drāhəm.",
+              "nl": "Tien dirham."
+            },
+            {
+              "ar": "مزيان. شكرا، بسلامة!",
+              "tr": "məzyān. šukran, b-slāma!",
+              "nl": "Goed. Dank je, tot ziens!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Voor *kost* heb je geen werkwoord nodig: *hoeveel het brood?* is genoeg."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Getallen herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-getallen",
+          "paren": [
+            {
+              "ar": "واحد",
+              "nl": "1",
+              "woord": "da-j1-p1-l09-w02"
+            },
+            {
+              "ar": "جوج",
+              "nl": "2",
+              "woord": "da-j1-p1-l09-w03"
+            },
+            {
+              "ar": "تلاتة",
+              "nl": "3",
+              "woord": "da-j1-p1-l09-w04"
+            },
+            {
+              "ar": "ربعة",
+              "nl": "4",
+              "woord": "da-j1-p1-l09-w05"
+            },
+            {
+              "ar": "خمسة",
+              "nl": "5",
+              "woord": "da-j1-p1-l09-w06"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-getallen",
+          "paren": [
+            {
+              "ar": "ستة",
+              "nl": "6",
+              "woord": "da-j1-p1-l09-w07"
+            },
+            {
+              "ar": "سبعة",
+              "nl": "7",
+              "woord": "da-j1-p1-l09-w08"
+            },
+            {
+              "ar": "تمنية",
+              "nl": "8",
+              "woord": "da-j1-p1-l09-w09"
+            },
+            {
+              "ar": "تسعود",
+              "nl": "9",
+              "woord": "da-j1-p1-l09-w10"
+            },
+            {
+              "ar": "عشرة",
+              "nl": "10",
+              "woord": "da-j1-p1-l09-w11"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-getallen",
+          "tekst": "سبعة",
+          "vraag": "Welk getal hoor je?",
+          "opties": [
+            "7",
+            "9",
+            "4"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|سبعة} (*səbʿa*)."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-getallen",
+          "tekst": "تسعود",
+          "vraag": "Welk getal hoor je?",
+          "opties": [
+            "9",
+            "7",
+            "10"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|تسعود} (*təsʿūd*)."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-getallen",
+          "tekst": "صفر، ستة، جوج",
+          "vraag": "Welk begin van een telefoonnummer hoor je?",
+          "opties": [
+            "0 6 2",
+            "0 7 2",
+            "0 6 3"
+          ],
+          "juist": 0,
+          "uitleg": "*ṣifr, sətta, jūj*."
+        }
+      ]
+    },
+    {
+      "titel": "Tellen",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-getallen",
+          "instructie": "Schrijf het getal voluit:",
+          "rijen": [
+            {
+              "label": "2",
+              "antwoord": "جوج",
+              "tr": "jūj"
+            },
+            {
+              "label": "5",
+              "antwoord": "خمسة",
+              "tr": "xəmsa"
+            },
+            {
+              "label": "8",
+              "antwoord": "تمنية",
+              "tr": "tmənya"
+            },
+            {
+              "label": "10",
+              "antwoord": "عشرة",
+              "tr": "ʿəšra"
+            }
+          ],
+          "uitleg": "Kijk naar het rijtje in de grammatica."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-getallen",
+          "zin": "واحد، جوج، ___، ربعة",
+          "nl": "één, twee, …, vier",
+          "antwoord": [
+            "تلاتة"
+          ],
+          "uitleg": "Tussen 2 en 4: *tlāta*.",
+          "woordbank": [
+            "تلاتة",
+            "ستة",
+            "تمنية"
+          ],
+          "woord": "da-j1-p1-l09-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-getallen",
+          "zin": "عشرة، تسعود، ___، سبعة",
+          "nl": "tien, negen, …, zeven",
+          "antwoord": [
+            "تمنية"
+          ],
+          "uitleg": "Terugtellen: *tmənya*.",
+          "woordbank": [
+            "تمنية",
+            "خمسة",
+            "ستة"
+          ],
+          "woord": "da-j1-p1-l09-w09"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-getallen",
+          "vraag": "Hoeveel is {ar|ربعة} + {ar|جوج}?",
+          "opties": [
+            "ستة",
+            "سبعة",
+            "خمسة"
+          ],
+          "juist": 0,
+          "uitleg": "4 + 2 = 6.",
+          "woord": "da-j1-p1-l09-w07"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-getallen",
+          "vraag": "Hoeveel is {ar|عشرة} − {ar|واحد}?",
+          "opties": [
+            "تسعود",
+            "سبعة",
+            "تمنية"
+          ],
+          "juist": 0,
+          "uitleg": "10 − 1 = 9.",
+          "woord": "da-j1-p1-l09-w10"
+        }
+      ]
+    },
+    {
+      "titel": "Getal en ding",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-getallen",
+          "vraag": "Hoe zeg je \"vijf boeken\"?",
+          "opties": [
+            "خمسة د الكتوبة",
+            "خمسة كتاب",
+            "الكتوبة د خمسة"
+          ],
+          "juist": 0,
+          "uitleg": "Van 3 tot 10: getal + {ar|د} + lidwoord + meervoud.",
+          "woord": "da-j1-p1-l09-w15"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-getallen",
+          "zin": "تلاتة ___ البنات",
+          "nl": "drie meisjes",
+          "antwoord": [
+            "د"
+          ],
+          "uitleg": "Het lijmwoordje is {ar|د}.",
+          "woordbank": [
+            "د",
+            "ف",
+            "من"
+          ],
+          "woord": "da-j1-p1-l09-w17"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-getallen",
+          "nl": "Twee jongens en vier meisjes.",
+          "woorden": [
+            "جوج",
+            "ولاد",
+            "وربعة",
+            "د",
+            "البنات."
+          ],
+          "uitleg": "Na *twee* meteen het meervoud, na *vier* {ar|د} + lidwoord."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-getallen",
+          "nl": "Hoeveel kost het nieuwe boek?",
+          "woorden": [
+            "شحال",
+            "الكتاب",
+            "الجديد؟"
+          ],
+          "uitleg": "Geen werkwoord nodig."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-getallen",
+          "bron": "شحال الخبز؟ تلاتة د الدراهم.",
+          "antwoorden": [
+            "hoeveel kost het brood? drie dirham",
+            "hoeveel kost het brood? drie dirhams",
+            "hoeveel kost het brood? 3 dirham",
+            "hoeveel kost het brood? 3 dirhams",
+            "wat kost het brood? drie dirham",
+            "wat kost het brood? drie dirhams",
+            "wat kost het brood? 3 dirham",
+            "wat kost het brood? 3 dirhams",
+            "hoeveel is het brood? drie dirham",
+            "hoeveel is het brood? drie dirhams",
+            "hoeveel is het brood? 3 dirham",
+            "hoeveel is het brood? 3 dirhams"
+          ],
+          "uitleg": "{ar|شحال} is *hoeveel*.",
+          "tr": "šḥāl l-xubz? tlāta d d-drāhəm.",
+          "woord": "da-j1-p1-l09-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-getallen",
+          "bron": "ستة د الولاد هنا.",
+          "antwoorden": [
+            "er zijn zes jongens",
+            "er zijn zes jongens hier",
+            "er zijn zes kinderen",
+            "er zijn zes kinderen hier",
+            "er zijn 6 jongens",
+            "er zijn 6 jongens hier",
+            "er zijn 6 kinderen",
+            "er zijn 6 kinderen hier",
+            "hier zijn zes jongens",
+            "hier zijn zes jongens hier",
+            "hier zijn zes kinderen",
+            "hier zijn zes kinderen hier",
+            "hier zijn 6 jongens",
+            "hier zijn 6 jongens hier",
+            "hier zijn 6 kinderen",
+            "hier zijn 6 kinderen hier",
+            "zes jongens zijn hier",
+            "zes kinderen zijn hier",
+            "6 jongens zijn hier",
+            "6 kinderen zijn hier"
+          ],
+          "uitleg": "{ar|ولاد} is het meervoud van {ar|ولد}.",
+          "tr": "sətta d l-wlād hna.",
+          "woord": "da-j1-p1-l09-w16"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-getallen",
+          "bron": "twee keer",
+          "antwoorden": [
+            "جوج مرات",
+            "جوج د المرات",
+            "مرتين"
+          ],
+          "uitleg": "*jūj mərrāt*.",
+          "woord": "da-j1-p1-l09-w18"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-getallen",
+          "bron": "Hoeveel?",
+          "antwoorden": [
+            "شحال",
+            "بشحال"
+          ],
+          "uitleg": "*šḥāl?* {ar|بشحال} vraagt naar een prijs.",
+          "woord": "da-j1-p1-l09-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-getallen",
+          "bron": "tien dirham",
+          "antwoorden": [
+            "عشرة د الدراهم",
+            "عشرة دراهم",
+            "عشرة د الدرهم",
+            "عشرة دالدراهم"
+          ],
+          "uitleg": "*ʿəšra d d-drāhəm*.",
+          "woord": "da-j1-p1-l09-w14"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-getallen",
+          "opdracht": "Zeg hardop je telefoonnummer cijfer voor cijfer (een verzonnen nummer mag). Tel daarna dingen in je kamer: één ding, twee dingen en vier dingen.",
+          "model": [
+            {
+              "ar": "النمرة: صفر، ستة، واحد، تلاتة، خمسة، تمنية.",
+              "tr": "n-nəmra: ṣifr, sətta, wāḥəd, tlāta, xəmsa, tmənya.",
+              "nl": "Het nummer: 0, 6, 1, 3, 5, 8."
+            },
+            {
+              "ar": "باب واحد، جوج كتوبة، ربعة د الكتوبة.",
+              "tr": "bāb wāḥəd, jūj ktūba, rəbʿa d l-ktūba.",
+              "nl": "Eén deur, twee boeken, vier boeken."
+            }
+          ],
+          "checklist": [
+            "Ik zei alle cijfers zonder te spieken.",
+            "Ik zei *jūj* voor twee.",
+            "Ik gebruikte *d* en het lidwoord na drie of meer.",
+            "Ik zette *wāḥəd* achter het woord."
+          ],
+          "uitleg": "Neem elke dag één nummer dat je ziet, een huisnummer of kenteken, en lees het hardop voor."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-getallen",
+        "paren": [
+          {
+            "ar": "صفر",
+            "nl": "0",
+            "woord": "da-j1-p1-l09-w01"
+          },
+          {
+            "ar": "سبعة",
+            "nl": "7",
+            "woord": "da-j1-p1-l09-w08"
+          },
+          {
+            "ar": "تسعود",
+            "nl": "9",
+            "woord": "da-j1-p1-l09-w10"
+          },
+          {
+            "ar": "ربعة",
+            "nl": "4",
+            "woord": "da-j1-p1-l09-w05"
+          },
+          {
+            "ar": "ستة",
+            "nl": "6",
+            "woord": "da-j1-p1-l09-w07"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|شحال}?",
+        "opties": [
+          "hoeveel",
+          "wat",
+          "nummer"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|شحال} vraagt naar een aantal of prijs.",
+        "woord": "da-j1-p1-l09-w12"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-getallen",
+        "vraag": "Hoeveel is {ar|تلاتة} + {ar|خمسة}?",
+        "opties": [
+          "تمنية",
+          "سبعة",
+          "تسعود"
+        ],
+        "juist": 0,
+        "uitleg": "3 + 5 = 8.",
+        "woord": "da-j1-p1-l09-w09"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-getallen",
+        "vraag": "Hoe zeg je \"zeven meisjes\"?",
+        "opties": [
+          "سبعة د البنات",
+          "سبعة بنت",
+          "البنات سبعة د"
+        ],
+        "juist": 0,
+        "uitleg": "Getal + {ar|د} + lidwoord + meervoud.",
+        "woord": "da-j1-p1-l09-w17"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-getallen",
+        "vraag": "Hoe zeg je \"één boek\"?",
+        "opties": [
+          "كتاب واحد",
+          "واحد د الكتوبة",
+          "كتوبة واحد"
+        ],
+        "juist": 0,
+        "uitleg": "*Eén* staat achter het woord.",
+        "woord": "da-j1-p1-l09-w02"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-getallen",
+        "tekst": "عشرة د الدراهم",
+        "vraag": "Welke prijs hoor je?",
+        "opties": [
+          "10 dirham",
+          "7 dirham",
+          "4 dirham"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿəšra* is tien."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-getallen",
+        "tekst": "ربعة، سبعة، واحد",
+        "vraag": "Welke cijfers hoor je?",
+        "opties": [
+          "4 7 1",
+          "4 9 1",
+          "7 4 1"
+        ],
+        "juist": 0,
+        "uitleg": "*rəbʿa, səbʿa, wāḥəd*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-getallen",
+        "zin": "خمسة، ستة، ___، تمنية",
+        "nl": "vijf, zes, …, acht",
+        "antwoord": [
+          "سبعة"
+        ],
+        "uitleg": "Tussen 6 en 8: *səbʿa*.",
+        "woordbank": [
+          "سبعة",
+          "تسعود",
+          "تلاتة"
+        ],
+        "woord": "da-j1-p1-l09-w08"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-getallen",
+        "instructie": "Schrijf het getal voluit:",
+        "rijen": [
+          {
+            "label": "3",
+            "antwoord": "تلاتة",
+            "tr": "tlāta"
+          },
+          {
+            "label": "6",
+            "antwoord": "ستة",
+            "tr": "sətta"
+          },
+          {
+            "label": "9",
+            "antwoord": "تسعود",
+            "tr": "təsʿūd"
+          }
+        ],
+        "uitleg": "Kijk naar het rijtje."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-getallen",
+        "nl": "Vijf boeken en één pen.",
+        "woorden": [
+          "خمسة",
+          "د",
+          "الكتوبة",
+          "وستيلو",
+          "واحد."
+        ],
+        "uitleg": "Na vijf {ar|د} + lidwoord; *één* staat achteraan."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-getallen",
+        "bron": "شنو نمرة التيليفون؟",
+        "antwoorden": [
+          "wat is het telefoonnummer?",
+          "wat is het nummer van de telefoon?"
+        ],
+        "uitleg": "Letterlijk *nummer-van de telefoon*.",
+        "tr": "šnu nəmrət t-tilifūn?",
+        "woord": "da-j1-p1-l09-w13"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-getallen",
+        "bron": "twee boeken",
+        "antwoorden": [
+          "جوج كتوبة",
+          "جوج د الكتوبة",
+          "جوج كتب"
+        ],
+        "uitleg": "*jūj ktūba*.",
+        "woord": "da-j1-p1-l09-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-getallen",
+        "bron": "drie dirham",
+        "antwoorden": [
+          "تلاتة د الدراهم",
+          "تلاتة دراهم",
+          "تلاتة دالدراهم"
+        ],
+        "uitleg": "*tlāta d d-drāhəm*.",
+        "woord": "da-j1-p1-l09-w04"
+      }
+    ]
+  }
+}

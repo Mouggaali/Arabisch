@@ -1,6 +1,7 @@
 // Service worker: maakt de app installeerbaar en offline bruikbaar.
 // - App-schil (html, css, js, vendor): in productie cache-first; tools/build-dist.mjs vult VERSION en SHELL in.
 // - Lesinhoud (content/*.json): eerst uit de cache, op de achtergrond ververst (stale-while-revalidate).
+// - Opnames (content/audio/*.mp3): cache-first, Range-verzoeken uit de cache beantwoord (zie audio()).
 // - Lettertypen van Google Fonts: runtimecache.
 // Lokaal (VERSION 'dev') gaat alles eerst naar het netwerk, zodat wijzigingen meteen zichtbaar zijn;
 // de cache is dan alleen terugval als de server uit staat.
@@ -49,6 +50,7 @@ async function remind() {
   const vandaag = new Date().toLocaleDateString('sv-SE');
   if (!status.herinnering || status.laatsteActiviteit === vandaag || status.laatsteMelding === vandaag) return;
   if (new Date().getHours() < 9) return; // niet 's nachts
+  if ((status.rustdagen || []).includes(new Date().getDay())) return; // rustdag
   await self.registration.showNotification('Tijd voor Arabisch', {
     body: status.reeks > 1 ? `Houd je reeks van ${status.reeks} dagen vast: herhaal even je flashcards.` : 'Je flashcards staan klaar. Een kwartiertje is genoeg.',
     icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag: 'darb-herinnering', data: { url: './#/kaarten' },
@@ -78,6 +80,10 @@ self.addEventListener('fetch', (e) => {
   }
   if (url.origin !== self.location.origin) return;
 
+  if (url.pathname.includes('/content/audio/') && url.pathname.endsWith('.mp3')) {
+    e.respondWith(audio(req));
+    return;
+  }
   if (url.pathname.includes('/content/')) {
     e.respondWith(VERSION === 'dev' ? networkFirst(req, CONTENT_CACHE) : staleWhileRevalidate(req, CONTENT_CACHE));
     return;
@@ -117,4 +123,38 @@ async function staleWhileRevalidate(req, name) {
     return res;
   }).catch(() => null);
   return hit || (await update) || Response.error();
+}
+
+/**
+ * Opnames (content/audio/*.mp3): de naam komt uit de tekst, dus een opname verandert nooit. Eerst uit de cache;
+ * anders het hele bestand ophalen (zonder Range) en bewaren. Een Range-verzoek van de mediaspeler (Safari doet
+ * dat altijd) krijgt een 206-antwoord met het gevraagde stuk; een deel-antwoord kan zelf niet in de cache.
+ */
+async function audio(req) {
+  const cache = await caches.open(CONTENT_CACHE);
+  let res = await cache.match(req.url, { ignoreSearch: true });
+  if (!res) {
+    res = await fetch(req.url);
+    if (!res.ok) return res;
+    await cache.put(req.url, res.clone());
+  }
+  const range = req.headers.get('range');
+  const m = range && /bytes=(\d*)-(\d*)/.exec(range);
+  if (!m) return res;
+  const buf = await res.arrayBuffer();
+  const size = buf.byteLength;
+  let start = m[1] === '' ? Math.max(0, size - Number(m[2])) : Number(m[1]);
+  let end = m[1] !== '' && m[2] !== '' ? Math.min(Number(m[2]), size - 1) : size - 1;
+  if (start >= size || start > end) {
+    return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
+  }
+  return new Response(buf.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      'Content-Type': res.headers.get('Content-Type') || 'audio/mpeg',
+      'Content-Range': `bytes ${start}-${end}/${size}`,
+      'Content-Length': String(end - start + 1),
+      'Accept-Ranges': 'bytes',
+    },
+  });
 }

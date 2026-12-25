@@ -1,0 +1,1110 @@
+{
+  "id": "da-j1-p4-l38",
+  "code": "L38",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Geven en vertellen",
+  "thema": "Zeggen aan wie",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen aan wie ik iets geef, stuur of vertel.",
+    "het verschil horen tussen *šəftha* en *qəlt līha*.",
+    "iemand de groeten doen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p4-l38-w01",
+      "ar": "ليا",
+      "tr": "liya",
+      "nl": [
+        "aan mij, voor mij"
+      ],
+      "soort": "voornaamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w02",
+      "ar": "ليك",
+      "tr": "līk",
+      "nl": [
+        "aan jou, voor jou"
+      ],
+      "soort": "voornaamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w03",
+      "ar": "ليه",
+      "tr": "lih",
+      "nl": [
+        "aan hem, voor hem"
+      ],
+      "soort": "voornaamwoord",
+      "alt": [
+        "لو"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l38-w04",
+      "ar": "ليها",
+      "tr": "līha",
+      "nl": [
+        "aan haar, voor haar"
+      ],
+      "soort": "voornaamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w05",
+      "ar": "لينا",
+      "tr": "līna",
+      "nl": [
+        "aan ons, voor ons"
+      ],
+      "soort": "voornaamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w06",
+      "ar": "ليكم",
+      "tr": "līkum",
+      "nl": [
+        "aan jullie, voor jullie"
+      ],
+      "soort": "voornaamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w07",
+      "ar": "ليهم",
+      "tr": "līhum",
+      "nl": [
+        "aan hen, voor hen"
+      ],
+      "soort": "voornaamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w08",
+      "ar": "حكيت",
+      "tr": "ḥkīt",
+      "nl": [
+        "ik vertelde",
+        "ik heb verteld"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w09",
+      "ar": "صيفطت",
+      "tr": "ṣīfəṭt",
+      "nl": [
+        "ik stuurde",
+        "ik heb gestuurd"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w10",
+      "ar": "وريت",
+      "tr": "wərrīt",
+      "nl": [
+        "ik liet zien",
+        "ik heb laten zien"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w11",
+      "ar": "سلفت",
+      "tr": "səlləft",
+      "nl": [
+        "ik leende uit",
+        "ik heb uitgeleend"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w12",
+      "ar": "رديت",
+      "tr": "rəddīt",
+      "nl": [
+        "ik gaf terug",
+        "ik heb teruggegeven"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w13",
+      "ar": "شرحت",
+      "tr": "šrəḥt",
+      "nl": [
+        "ik legde uit",
+        "ik heb uitgelegd"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w14",
+      "ar": "وعدت",
+      "tr": "wʿədt",
+      "nl": [
+        "ik beloofde",
+        "ik heb beloofd"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w15",
+      "ar": "سلم على",
+      "tr": "səlləm ʿla",
+      "nl": [
+        "doe de groeten aan"
+      ],
+      "soort": "werkwoord",
+      "notitie": "{ar|سلم عليه} (*səlləm ʿlīh*): doe hem de groeten."
+    },
+    {
+      "id": "da-j1-p4-l38-w16",
+      "ar": "سر",
+      "tr": "sərr",
+      "nl": [
+        "geheim"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w17",
+      "ar": "نصيحة",
+      "tr": "nṣīḥa",
+      "nl": [
+        "advies, raad"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w18",
+      "ar": "كدوب",
+      "tr": "kdūb",
+      "nl": [
+        "leugens"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "كذوب"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l38-w19",
+      "ar": "الحقيقة",
+      "tr": "l-ḥaqīqa",
+      "nl": [
+        "de waarheid"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l38-w20",
+      "ar": "عنوان",
+      "tr": "ʿunwān",
+      "nl": [
+        "adres"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "لادريس"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Aan wie? liya, līk, lih",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عطيت ليها الكتاب.",
+              "tr": "ʿṭīt līha l-ktāb.",
+              "nl": "Ik heb haar het boek gegeven."
+            },
+            {
+              "ar": "شنو قال ليك؟",
+              "tr": "šnu qāl līk?",
+              "nl": "Wat zei hij tegen je?"
+            },
+            {
+              "ar": "صيفط ليا العنوان، عافاك.",
+              "tr": "ṣīfəṭ liya l-ʿunwān, ʿāfāk.",
+              "nl": "Stuur me het adres, alsjeblieft."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Bij *geven, zeggen, vertellen, sturen* en *laten zien* is er iemand die iets **krijgt**. Die zet je achter het werkwoord met {ar|ل} en een uitgang. Je kent het rijtje uit les 30; nu ga je het zelf gebruiken."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Darija",
+            "Wie",
+            "Darija"
+          ],
+          "rijen": [
+            [
+              "aan mij",
+              "ليا|liya",
+              "aan ons",
+              "لينا|līna"
+            ],
+            [
+              "aan jou",
+              "ليك|līk",
+              "aan jullie",
+              "ليكم|līkum"
+            ],
+            [
+              "aan hem",
+              "ليه|lih",
+              "aan hen",
+              "ليهم|līhum"
+            ],
+            [
+              "aan haar",
+              "ليها|līha",
+              "",
+              ""
+            ]
+          ],
+          "arKolommen": [
+            1,
+            3
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In les 37 zat het voornaamwoord **vast** aan het werkwoord: *šəftha*, ik zag haar. Nu staat er *l-* voor, want zij is niet het ding dat je geeft, maar de ontvanger. Het Nederlands maakt dat verschil niet: *ik zag haar, ik gaf haar*. Test: kun je *aan* zeggen? Dan *līha*."
+        }
+      ]
+    },
+    {
+      "titel": "Aan een persoon met een naam",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عطيت الكتاب لسلمى.",
+              "tr": "ʿṭīt l-ktāb l-Salma.",
+              "nl": "Ik heb het boek aan Salma gegeven."
+            },
+            {
+              "ar": "قلت لمي الحقيقة.",
+              "tr": "qəlt l-mmi l-ḥaqīqa.",
+              "nl": "Ik heb mijn moeder de waarheid verteld."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Noem je de persoon, dan staat {ar|ل} vast voor de naam: {ar|لسلمى}, {ar|لمي}, {ar|للأستاذ} (*l-l-ʾustād*)."
+        },
+        {
+          "type": "waarom",
+          "md": "Je ziet {ar|ل} nu in drie rollen: *naar* een plek (*l-d-dār*), *aan* iemand (*l-Salma*) en *tot* (*ḥtta l-*). In alle drie wijst het een richting aan. Een cadeau gaat net zo goed ergens heen als een reiziger."
+        }
+      ]
+    },
+    {
+      "titel": "Niet geven, en samen met het",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ما قلتش ليه السر.",
+              "tr": "ma qəltš lih s-sərr.",
+              "nl": "Ik heb hem het geheim niet verteld."
+            },
+            {
+              "ar": "وريتو ليهم.",
+              "tr": "wərrītu līhum.",
+              "nl": "Ik heb het hun laten zien."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "De {ar|ش} komt na het werkwoord en **voor** {ar|ليه}: {ar|ما قلتش ليه}. Zeg je ook *het*, dan plakt dat aan het werkwoord en volgt {ar|ليه} los: {ar|عطيتو ليها} (*ik gaf het haar*)."
+        },
+        {
+          "type": "waarom",
+          "md": "Het ding zit dichter bij het werkwoord dan de ontvanger. Daarom plakt *‑u* en blijft *līha* een los woordje dat buiten de sandwich valt."
+        },
+        {
+          "type": "letop",
+          "md": "Je hoort ook {ar|ما قلتليهش}, met alles aan elkaar. Dat betekent hetzelfde; je hoeft het alleen te herkennen."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: een geheim",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو قالت ليك نادية؟",
+              "tr": "šnu qālət līk Nādya?",
+              "nl": "Wat heeft Nadia tegen je gezegd?"
+            },
+            {
+              "ar": "ما نقدرش نقول ليك. سر!",
+              "tr": "ma nəqdərš nqūl līk. sərr!",
+              "nl": "Dat kan ik je niet vertellen. Geheim!"
+            },
+            {
+              "ar": "عافاك، غير ليا!",
+              "tr": "ʿāfāk, ġīr liya!",
+              "nl": "Alsjeblieft, alleen aan mij!"
+            },
+            {
+              "ar": "واخا، ولكن ما تقوليش لخوك.",
+              "tr": "wāxxa, walākin ma tqūlīš l-xūk.",
+              "nl": "Oké, maar vertel het niet aan je broer."
+            },
+            {
+              "ar": "وعدتك.",
+              "tr": "wʿədtək.",
+              "nl": "Dat beloof ik je."
+            },
+            {
+              "ar": "شرات لينا الباليزات: غادي نسافرو كاملين!",
+              "tr": "šrāt līna l-bālīzāt: ġādi nsāfru kāmlīn!",
+              "nl": "Ze heeft koffers voor ons gekocht: we gaan allemaal op reis!"
+            },
+            {
+              "ar": "وعلاش سر؟ أنا غادي نحكي ليه دابا!",
+              "tr": "u ʿlāš sərr? āna ġādi nəḥki lih dāba!",
+              "nl": "En waarom is dat geheim? Ik ga het hem nu vertellen!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Bij *beloven* zit de persoon direct aan het werkwoord: {ar|وعدتك}, ik beloofde (het) je."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-aan-wie",
+          "paren": [
+            {
+              "ar": "ليا",
+              "nl": "aan mij",
+              "woord": "da-j1-p4-l38-w01"
+            },
+            {
+              "ar": "ليك",
+              "nl": "aan jou",
+              "woord": "da-j1-p4-l38-w02"
+            },
+            {
+              "ar": "ليها",
+              "nl": "aan haar",
+              "woord": "da-j1-p4-l38-w04"
+            },
+            {
+              "ar": "لينا",
+              "nl": "aan ons",
+              "woord": "da-j1-p4-l38-w05"
+            },
+            {
+              "ar": "ليهم",
+              "nl": "aan hen",
+              "woord": "da-j1-p4-l38-w07"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "سر",
+              "nl": "geheim",
+              "woord": "da-j1-p4-l38-w16"
+            },
+            {
+              "ar": "نصيحة",
+              "nl": "advies",
+              "woord": "da-j1-p4-l38-w17"
+            },
+            {
+              "ar": "عنوان",
+              "nl": "adres",
+              "woord": "da-j1-p4-l38-w20"
+            },
+            {
+              "ar": "الحقيقة",
+              "nl": "de waarheid",
+              "woord": "da-j1-p4-l38-w19"
+            },
+            {
+              "ar": "كدوب",
+              "nl": "leugens",
+              "woord": "da-j1-p4-l38-w18"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "صيفطت",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "ik stuurde",
+            "ik vertelde",
+            "ik liet zien"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|صيفطت} (*ṣīfəṭt*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat is het tegenovergestelde van {ar|الحقيقة}?",
+          "opties": [
+            "كدوب",
+            "سر",
+            "نصيحة"
+          ],
+          "juist": 0,
+          "uitleg": "Waarheid en leugens.",
+          "woord": "da-j1-p4-l38-w18"
+        }
+      ]
+    },
+    {
+      "titel": "Aan wie?",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-aan-wie",
+          "instructie": "Zeg het met {ar|قال} (hij zei tegen …):",
+          "rijen": [
+            {
+              "label": "tegen mij",
+              "antwoord": "قال ليا",
+              "tr": "qāl liya"
+            },
+            {
+              "label": "tegen jou",
+              "antwoord": "قال ليك",
+              "tr": "qāl līk"
+            },
+            {
+              "label": "tegen haar",
+              "antwoord": "قال ليها",
+              "tr": "qāl līha"
+            },
+            {
+              "label": "tegen hen",
+              "antwoord": "قال ليهم",
+              "tr": "qāl līhum"
+            }
+          ],
+          "uitleg": "*l-* met de uitgangen van *ʿəndi*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-aan-wie",
+          "zin": "ختي مريضة. شريت ___ الدوا.",
+          "nl": "Mijn zus is ziek. Ik heb medicijnen voor haar gekocht.",
+          "antwoord": [
+            "ليها"
+          ],
+          "uitleg": "*Voor haar*.",
+          "woordbank": [
+            "ليها",
+            "ليك",
+            "ليهم"
+          ],
+          "woord": "da-j1-p4-l38-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-aan-wie",
+          "zin": "عطيت الفلوس ___ مول الحانوت.",
+          "nl": "Ik gaf het geld aan de winkelier.",
+          "antwoord": [
+            "ل"
+          ],
+          "uitleg": "Een persoon die je noemt: {ar|ل}.",
+          "woordbank": [
+            "ل",
+            "ليه",
+            "من"
+          ],
+          "woord": "da-j1-p3-l29-w09"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-aan-wie",
+          "vraag": "Kies: \"ik heb haar gezien\".",
+          "opties": [
+            "شفتها",
+            "شفت ليها",
+            "شفت ليك"
+          ],
+          "juist": 0,
+          "uitleg": "Zij krijgt niets: direct aan het werkwoord.",
+          "woord": "da-j1-p4-l37-w02"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-aan-wie",
+          "vraag": "Kies: \"ik heb haar geantwoord dat ik kom\" (ik zei tegen haar).",
+          "opties": [
+            "قلت ليها",
+            "قلتها",
+            "قلت معاها"
+          ],
+          "juist": 0,
+          "uitleg": "*Tegen haar*: {ar|ليها}.",
+          "woord": "da-j1-p4-l38-w04"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-aan-wie",
+          "tekst": "حكات لينا كلشي",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Zij heeft ons alles verteld.",
+            "Zij heeft jou alles verteld.",
+            "Wij hebben alles verteld."
+          ],
+          "juist": 0,
+          "uitleg": "*līna*: aan ons."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-aan-wie",
+          "nl": "Hij heeft mij zijn huis laten zien.",
+          "woorden": [
+            "ورى",
+            "ليا",
+            "الدار",
+            "ديالو."
+          ],
+          "uitleg": "Werkwoord, ontvanger, ding."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-aan-wie",
+          "nl": "Ik heb hem de waarheid niet verteld.",
+          "woorden": [
+            "ما",
+            "قلتش",
+            "ليه",
+            "الحقيقة."
+          ],
+          "uitleg": "{ar|ش} voor {ar|ليه}."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-aan-wie",
+          "zin": "سلم ___ باك!",
+          "nl": "Doe de groeten aan je vader!",
+          "antwoord": [
+            "على"
+          ],
+          "uitleg": "Groeten: {ar|سلم على}.",
+          "woordbank": [
+            "على",
+            "ليه",
+            "مع"
+          ],
+          "woord": "da-j1-p4-l38-w15"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-aan-wie",
+          "zin": "سلفت ليه الكتاب، ولكن ما ___ ليا.",
+          "nl": "Ik heb hem het boek geleend, maar hij heeft het me niet teruggegeven.",
+          "antwoord": [
+            "ردوش"
+          ],
+          "uitleg": "*rədd* + *-u* + *-š*: hij gaf het niet terug.",
+          "woordbank": [
+            "ردوش",
+            "رديتوش",
+            "ردهاش"
+          ],
+          "woord": "da-j1-p4-l38-w12"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-aan-wie",
+          "bron": "الأستاذ شرح لينا الكلمة.",
+          "antwoorden": [
+            "de leraar legde ons het woord uit",
+            "de leraar legde ons het woord uitgelegd",
+            "de leraar legde het woord aan ons uit",
+            "de leraar legde het woord aan ons uitgelegd",
+            "de leraar heeft ons het woord uit",
+            "de leraar heeft ons het woord uitgelegd",
+            "de leraar heeft het woord aan ons uit",
+            "de leraar heeft het woord aan ons uitgelegd",
+            "de docent legde ons het woord uit",
+            "de docent legde ons het woord uitgelegd",
+            "de docent legde het woord aan ons uit",
+            "de docent legde het woord aan ons uitgelegd",
+            "de docent heeft ons het woord uit",
+            "de docent heeft ons het woord uitgelegd",
+            "de docent heeft het woord aan ons uit",
+            "de docent heeft het woord aan ons uitgelegd"
+          ],
+          "uitleg": "*līna*: aan ons.",
+          "tr": "l-ʾustād šrəḥ līna l-kəlma.",
+          "woord": "da-j1-p4-l38-w13"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-aan-wie",
+          "bron": "واش تقدر تعطيني نصيحة؟",
+          "antwoorden": [
+            "kun je me advies geven?",
+            "kun je me raad geven?",
+            "kun je me een advies geven?",
+            "kun je me een raad geven?",
+            "kun je mij advies geven?",
+            "kun je mij raad geven?",
+            "kun je mij een advies geven?",
+            "kun je mij een raad geven?",
+            "kun jij me advies geven?",
+            "kun jij me raad geven?",
+            "kun jij me een advies geven?",
+            "kun jij me een raad geven?",
+            "kun jij mij advies geven?",
+            "kun jij mij raad geven?",
+            "kun jij mij een advies geven?",
+            "kun jij mij een raad geven?",
+            "kan je me advies geven?",
+            "kan je me raad geven?",
+            "kan je me een advies geven?",
+            "kan je me een raad geven?",
+            "kan je mij advies geven?",
+            "kan je mij raad geven?",
+            "kan je mij een advies geven?",
+            "kan je mij een raad geven?",
+            "kan jij me advies geven?",
+            "kan jij me raad geven?",
+            "kan jij me een advies geven?",
+            "kan jij me een raad geven?",
+            "kan jij mij advies geven?",
+            "kan jij mij raad geven?",
+            "kan jij mij een advies geven?",
+            "kan jij mij een raad geven?"
+          ],
+          "uitleg": "*Geef mij* mag ook met *-ni*: {ar|عطيني}.",
+          "tr": "wāš təqdər təʿṭīni nṣīḥa?",
+          "woord": "da-j1-p4-l38-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-aan-wie",
+          "bron": "Wat zei hij tegen jou?",
+          "antwoorden": [
+            "شنو قال ليك",
+            "آشنو قال ليك"
+          ],
+          "uitleg": "*šnu qāl līk?*",
+          "woord": "da-j1-p4-l38-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-aan-wie",
+          "bron": "Ik heb haar een brief gestuurd.",
+          "antwoorden": [
+            "صيفطت ليها رسالة",
+            "صيفطت ليها شي رسالة",
+            "صيفطت ليها واحد الرسالة",
+            "أنا صيفطت ليها رسالة",
+            "أنا صيفطت ليها شي رسالة",
+            "أنا صيفطت ليها واحد الرسالة"
+          ],
+          "uitleg": "*ṣīfəṭt līha risāla*.",
+          "woord": "da-j1-p4-l38-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-aan-wie",
+          "bron": "Ik vertelde hun alles.",
+          "antwoorden": [
+            "حكيت ليهم كلشي",
+            "قلت ليهم كلشي",
+            "أنا حكيت ليهم كلشي",
+            "أنا قلت ليهم كلشي"
+          ],
+          "uitleg": "*ḥkīt līhum kulši*.",
+          "woord": "da-j1-p4-l38-w07"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-aan-wie",
+          "opdracht": "Vertel hardop over de laatste cadeaus die je gaf en kreeg: aan wie, wat, en wat er gezegd werd. Minstens acht zinnen.",
+          "model": [
+            {
+              "ar": "ف العيد شريت لمي خاتم. عطيتو ليها ف الدار.",
+              "tr": "f l-ʿīd šrīt l-mmi xātəm. ʿṭītu līha f d-dār.",
+              "nl": "Op het feest kocht ik een ring voor mijn moeder. Ik gaf hem haar thuis."
+            },
+            {
+              "ar": "قالت ليا: زوين بزاف! وراتو لينا كاملين.",
+              "tr": "qālət liya: zwīn bəzzāf! wərrātu līna kāmlīn.",
+              "nl": "Ze zei tegen me: heel mooi! Ze liet hem ons allemaal zien."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte minstens vier vormen van *liya, līk, lih …*",
+            "Ik gebruikte *l-* voor een persoon met een naam.",
+            "Ik vertelde wat iemand tegen me zei.",
+            "Ik gebruikte één keer *ma … š* met *lih* of *līha*."
+          ],
+          "uitleg": "Maak de *aan*-test: kun je in het Nederlands *aan* of *tegen* zeggen, dan heb je *l-* nodig."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "حكيت",
+            "nl": "ik vertelde",
+            "woord": "da-j1-p4-l38-w08"
+          },
+          {
+            "ar": "وريت",
+            "nl": "ik liet zien",
+            "woord": "da-j1-p4-l38-w10"
+          },
+          {
+            "ar": "سلفت",
+            "nl": "ik leende uit",
+            "woord": "da-j1-p4-l38-w11"
+          },
+          {
+            "ar": "رديت",
+            "nl": "ik gaf terug",
+            "woord": "da-j1-p4-l38-w12"
+          },
+          {
+            "ar": "وعدت",
+            "nl": "ik beloofde",
+            "woord": "da-j1-p4-l38-w14"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aan-wie",
+        "vraag": "Wat betekent {ar|ليكم}?",
+        "opties": [
+          "aan jullie",
+          "aan jou",
+          "aan hen"
+        ],
+        "juist": 0,
+        "uitleg": "*-kum*: jullie.",
+        "woord": "da-j1-p4-l38-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aan-wie",
+        "vraag": "Hoe zeg je \"voor ons\"?",
+        "opties": [
+          "لينا",
+          "ليهم",
+          "عندنا"
+        ],
+        "juist": 0,
+        "uitleg": "*-na*: ons.",
+        "woord": "da-j1-p4-l38-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aan-wie",
+        "vraag": "Welke zin betekent \"Ik gaf het hem\" (het boek)?",
+        "opties": [
+          "عطيتو ليه",
+          "عطيت ليها",
+          "عطيتها ليك"
+        ],
+        "juist": 0,
+        "uitleg": "Eerst *-u* (het), dan *lih* (hem).",
+        "woord": "da-j1-p4-l38-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aan-wie",
+        "vraag": "Waar staat {ar|ش} in \"ik zei het niet tegen haar\"?",
+        "opties": [
+          "voor {ar|ليها}",
+          "na {ar|ليها}",
+          "voor {ar|قلت}"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ما قلتش ليها}.",
+        "woord": "da-j1-p4-l38-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-aan-wie",
+        "tekst": "صيفط ليا النمرة ديالك",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Stuur me je nummer.",
+          "Ik stuurde je mijn nummer.",
+          "Stuur haar je nummer."
+        ],
+        "juist": 0,
+        "uitleg": "*liya*: aan mij."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-aan-wie",
+        "tekst": "شرينا ليهم هدية",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "We hebben een cadeau voor hen gekocht.",
+          "Ze hebben een cadeau voor ons gekocht.",
+          "We hebben een cadeau voor jou gekocht."
+        ],
+        "juist": 0,
+        "uitleg": "*šrīna līhum*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-aan-wie",
+        "zin": "سمحي ___، نسيت العنوان.",
+        "nl": "Vergeef me, ik ben het adres vergeten.",
+        "antwoord": [
+          "ليا"
+        ],
+        "uitleg": "*sməḥ liya*: vergeef mij.",
+        "woordbank": [
+          "ليا",
+          "ليك",
+          "ليكم"
+        ],
+        "woord": "da-j1-p4-l38-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-aan-wie",
+        "instructie": "Geef de vorm van \"aan\":",
+        "rijen": [
+          {
+            "label": "aan jou",
+            "antwoord": "ليك",
+            "tr": "līk"
+          },
+          {
+            "label": "aan ons",
+            "antwoord": "لينا",
+            "tr": "līna"
+          },
+          {
+            "label": "aan jullie",
+            "antwoord": "ليكم",
+            "tr": "līkum"
+          }
+        ],
+        "uitleg": "*l-* + uitgang."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-aan-wie",
+        "nl": "Mijn oma vertelde ons een mooi verhaal.",
+        "woorden": [
+          "جداتي",
+          "حكات",
+          "لينا",
+          "حكاية",
+          "زوينة."
+        ],
+        "uitleg": "Werkwoord, ontvanger, verhaal.",
+        "ook": [
+          [
+            "حكات",
+            "لينا",
+            "جداتي",
+            "حكاية",
+            "زوينة."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-aan-wie",
+        "bron": "علاش ما قلتيش ليا؟",
+        "antwoorden": [
+          "waarom heb je het niet tegen me gezegd?",
+          "waarom heb je het niet tegen mij gezegd?",
+          "waarom heb je het me niet gezegd?",
+          "waarom heb je het mij niet gezegd?",
+          "waarom heb je het niet tegen me?",
+          "waarom heb je het niet tegen mij?",
+          "waarom heb je het me niet verteld?",
+          "waarom heb je dat niet tegen me gezegd?",
+          "waarom heb je dat niet tegen mij gezegd?",
+          "waarom heb je dat me niet gezegd?",
+          "waarom heb je dat mij niet gezegd?",
+          "waarom heb je dat niet tegen me?",
+          "waarom heb je dat niet tegen mij?",
+          "waarom heb je dat me niet verteld?",
+          "waarom heb je niet tegen me gezegd?",
+          "waarom heb je niet tegen mij gezegd?",
+          "waarom heb je me niet gezegd?",
+          "waarom heb je mij niet gezegd?",
+          "waarom heb je niet tegen me?",
+          "waarom heb je niet tegen mij?",
+          "waarom heb je me niet verteld?",
+          "waarom heb jij het niet tegen me gezegd?",
+          "waarom heb jij het niet tegen mij gezegd?",
+          "waarom heb jij het me niet gezegd?",
+          "waarom heb jij het mij niet gezegd?",
+          "waarom heb jij het niet tegen me?",
+          "waarom heb jij het niet tegen mij?",
+          "waarom heb jij het me niet verteld?",
+          "waarom heb jij dat niet tegen me gezegd?",
+          "waarom heb jij dat niet tegen mij gezegd?",
+          "waarom heb jij dat me niet gezegd?",
+          "waarom heb jij dat mij niet gezegd?",
+          "waarom heb jij dat niet tegen me?",
+          "waarom heb jij dat niet tegen mij?",
+          "waarom heb jij dat me niet verteld?",
+          "waarom heb jij niet tegen me gezegd?",
+          "waarom heb jij niet tegen mij gezegd?",
+          "waarom heb jij me niet gezegd?",
+          "waarom heb jij mij niet gezegd?",
+          "waarom heb jij niet tegen me?",
+          "waarom heb jij niet tegen mij?",
+          "waarom heb jij me niet verteld?",
+          "waarom zei je het niet tegen me gezegd?",
+          "waarom zei je het niet tegen mij gezegd?",
+          "waarom zei je het me niet gezegd?",
+          "waarom zei je het mij niet gezegd?",
+          "waarom zei je het niet tegen me?",
+          "waarom zei je het niet tegen mij?",
+          "waarom zei je het me niet verteld?",
+          "waarom zei je dat niet tegen me gezegd?",
+          "waarom zei je dat niet tegen mij gezegd?",
+          "waarom zei je dat me niet gezegd?",
+          "waarom zei je dat mij niet gezegd?",
+          "waarom zei je dat niet tegen me?",
+          "waarom zei je dat niet tegen mij?",
+          "waarom zei je dat me niet verteld?",
+          "waarom zei je niet tegen me gezegd?",
+          "waarom zei je niet tegen mij gezegd?",
+          "waarom zei je me niet gezegd?",
+          "waarom zei je mij niet gezegd?",
+          "waarom zei je niet tegen me?",
+          "waarom zei je niet tegen mij?",
+          "waarom zei je me niet verteld?",
+          "waarom zei jij het niet tegen me gezegd?",
+          "waarom zei jij het niet tegen mij gezegd?",
+          "waarom zei jij het me niet gezegd?",
+          "waarom zei jij het mij niet gezegd?",
+          "waarom zei jij het niet tegen me?",
+          "waarom zei jij het niet tegen mij?",
+          "waarom zei jij het me niet verteld?",
+          "waarom zei jij dat niet tegen me gezegd?",
+          "waarom zei jij dat niet tegen mij gezegd?",
+          "waarom zei jij dat me niet gezegd?",
+          "waarom zei jij dat mij niet gezegd?",
+          "waarom zei jij dat niet tegen me?",
+          "waarom zei jij dat niet tegen mij?",
+          "waarom zei jij dat me niet verteld?",
+          "waarom zei jij niet tegen me gezegd?",
+          "waarom zei jij niet tegen mij gezegd?",
+          "waarom zei jij me niet gezegd?",
+          "waarom zei jij mij niet gezegd?",
+          "waarom zei jij niet tegen me?",
+          "waarom zei jij niet tegen mij?",
+          "waarom zei jij me niet verteld?"
+        ],
+        "uitleg": "{ar|ش} voor {ar|ليا}.",
+        "tr": "ʿlāš ma qəltīš liya?",
+        "woord": "da-j1-p4-l38-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-aan-wie",
+        "bron": "Ik heb hem het geld gegeven.",
+        "antwoorden": [
+          "عطيت ليه الفلوس",
+          "عطيت ليه فلوس",
+          "عطيتو الفلوس",
+          "عطيتو فلوس",
+          "أنا عطيت ليه الفلوس",
+          "أنا عطيت ليه فلوس",
+          "أنا عطيتو الفلوس",
+          "أنا عطيتو فلوس"
+        ],
+        "uitleg": "*ʿṭīt lih l-flūs*.",
+        "woord": "da-j1-p4-l38-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-aan-wie",
+        "bron": "Doe de groeten aan je moeder.",
+        "antwoorden": [
+          "سلم على مك",
+          "سلم على يماك",
+          "سلم على الواليدة",
+          "سلمي على مك",
+          "سلمي على يماك",
+          "سلمي على الواليدة"
+        ],
+        "uitleg": "*səlləm ʿla mmək*.",
+        "woord": "da-j1-p4-l38-w15"
+      }
+    ]
+  }
+}

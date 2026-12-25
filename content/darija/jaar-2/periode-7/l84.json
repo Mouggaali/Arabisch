@@ -1,0 +1,985 @@
+{
+  "id": "da-j2-p7-l84",
+  "code": "L84",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Project: interview",
+  "thema": "Een Darija-spreker interviewen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een interview voorbereiden met open vragen.",
+    "doorvragen en verduidelijking vragen.",
+    "verslag doen van wat iemand vertelde."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p7-l84-w01",
+      "ar": "كانسجل",
+      "tr": "kansəjjəl",
+      "nl": [
+        "ik neem op, ik noteer"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l84-w02",
+      "ar": "تسجيل",
+      "tr": "təsjīl",
+      "nl": [
+        "opname"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l84-w03",
+      "ar": "واش ممكن نسجلك؟",
+      "tr": "wāš mumkin nsəjjlək?",
+      "nl": [
+        "mag ik u opnemen?"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l84-w04",
+      "ar": "شكرا على وقتك",
+      "tr": "šukran ʿla wəqtək",
+      "nl": [
+        "bedankt voor uw tijd"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l84-w05",
+      "ar": "تقدر توضح ليا؟",
+      "tr": "təqdər twəḍḍəḥ liya?",
+      "nl": [
+        "kunt u dat verduidelijken?"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l84-w06",
+      "ar": "من جهتو",
+      "tr": "mən jihtu",
+      "nl": [
+        "wat hem betreft"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l84-w07",
+      "ar": "حكا ليا",
+      "tr": "ḥka liya",
+      "nl": [
+        "hij vertelde me"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l84-w08",
+      "ar": "كانلخص",
+      "tr": "kanləxxəṣ",
+      "nl": [
+        "ik vat samen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l84-w09",
+      "ar": "ملخص",
+      "tr": "mulaxxaṣ",
+      "nl": [
+        "samenvatting"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l84-w10",
+      "ar": "تفاصيل",
+      "tr": "tafāṣīl",
+      "nl": [
+        "details"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l84-w11",
+      "ar": "صراحة",
+      "tr": "ṣarāḥa",
+      "nl": [
+        "eerlijk gezegd"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "بصراحة"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l84-w12",
+      "ar": "كانركز",
+      "tr": "kanrəkkəz",
+      "nl": [
+        "ik concentreer me"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l84-w13",
+      "ar": "ضيف ديالنا",
+      "tr": "ḍīf dyālna",
+      "nl": [
+        "onze gast"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l84-w14",
+      "ar": "مرحلة",
+      "tr": "mərḥala",
+      "nl": [
+        "fase, periode"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l84-w15",
+      "ar": "خلاصة",
+      "tr": "xulāṣa",
+      "nl": [
+        "conclusie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Een goed interview: open vragen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Gesloten: ja of nee",
+            "Open: een verhaal"
+          ],
+          "rijen": [
+            [
+              "واش كنتي كاتقرا؟|wāš kunti katqra?",
+              "كيفاش كانت المدرسة؟|kīfāš kānət l-mədrāsa?"
+            ],
+            [
+              "واش عجباتك هولندا؟|wāš ʿəjbātək hulanda?",
+              "شنو عجبك ف الأول؟|šnu ʿəjbək f l-ʾuwwəl?"
+            ],
+            [
+              "واش كان صعيب؟|wāš kān ṣʿīb?",
+              "عاود ليا على هاد المرحلة|ʿāwəd liya ʿla had l-mərḥala"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Met {ar|واش} krijg je één woord. Met {ar|كيفاش}, {ar|شنو} en {ar|علاش} krijg je een **verhaal**. En {ar|عاود ليا على…} (*vertel me over…*) is de beste vraag van allemaal, want het is er geen."
+        }
+      ]
+    },
+    {
+      "titel": "Doorvragen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ومن بعد، شنو وقع؟",
+              "tr": "u mən bəʿd, šnu wqəʿ?",
+              "nl": "En toen, wat gebeurde er?"
+            },
+            {
+              "ar": "شنو كاتقصد بصعيب؟",
+              "tr": "šnu katqṣəd b-ṣʿīb?",
+              "nl": "Wat bedoelt u met 'zwaar'?"
+            },
+            {
+              "ar": "كيفاش حسيتي ديك الساعة؟",
+              "tr": "kīfāš ḥəssīti dīk s-sāʿa?",
+              "nl": "Hoe voelde u zich toen?"
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "De mooiste antwoorden komen op de **tweede** vraag. Iemand noemt een los woord (*het was zwaar*) en gaat verder. Pak dat woord op en vraag ernaar. Zo hoort de ander dat je echt luistert."
+        }
+      ]
+    },
+    {
+      "titel": "Verslag doen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "على حساب ما قال، هداك الوقت كان زوين.",
+              "tr": "ʿla ḥsāb ma qāl, hadāk l-wəqt kān zwīn.",
+              "nl": "Volgens hem was dat een mooie tijd."
+            },
+            {
+              "ar": "حكا ليا بلي خدم ف المينا عشرين عام.",
+              "tr": "ḥka liya bəlli xdəm f l-mīna ʿəšrīn ʿām.",
+              "nl": "Hij vertelde me dat hij twintig jaar in de haven had gewerkt."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Deel van je verslag",
+            "Zinnetje"
+          ],
+          "rijen": [
+            [
+              "wie",
+              "هضرت مع…|hḍərt mʿa…"
+            ],
+            [
+              "wat hij vertelde",
+              "حكا ليا بلي…|ḥka liya bəlli…"
+            ],
+            [
+              "wat hij vond",
+              "على حساب ما قال…|ʿla ḥsāb ma qāl…"
+            ],
+            [
+              "wat jij onthoudt",
+              "الخلاصة هي…|l-xulāṣa hiya…"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In een verslag moet de lezer steeds weten **wie** iets vindt: hij of jij. Met {ar|على حساب ما قال} leg je de mening bij hem neer. Zo blijf je eerlijk."
+        }
+      ]
+    },
+    {
+      "titel": "Een kort interview",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم أ الحاجة. واش ممكن نسجلك؟",
+              "tr": "s-salāmu ʿlīkum a l-ḥājja. wāš mumkin nsəjjlək?",
+              "nl": "Goedendag mevrouw. Mag ik u opnemen?"
+            },
+            {
+              "ar": "ممكن أ بنتي، سجلي.",
+              "tr": "mumkin a bənti, səjjli.",
+              "nl": "Dat mag, meisje, neem maar op."
+            },
+            {
+              "ar": "عاودي ليا على الطفولة ديالك.",
+              "tr": "ʿāwdi liya ʿla ṭ-ṭufūla dyālək.",
+              "nl": "Vertelt u me over uw jeugd."
+            },
+            {
+              "ar": "كبرت ف الجبل. كنا تسعود د الخوت ف بيت واحد.",
+              "tr": "kbərt f j-jbəl. kunna təsʿūd d l-xūt f bīt wāḥəd.",
+              "nl": "Ik ben opgegroeid in de bergen. We waren met negen kinderen in één kamer."
+            },
+            {
+              "ar": "وكيفاش كنتو كاتعيشو؟",
+              "tr": "u kīfāš kuntu katʿīšu?",
+              "nl": "En hoe leefden jullie?"
+            },
+            {
+              "ar": "الفلوس ما كانوش، ولكن الضحك كان ديما. الفلوس وسخ الدنيا.",
+              "tr": "l-flūs ma kānūš, walākin ḍ-ḍəḥk kān dīma. l-flūs wsəx d-dənya.",
+              "nl": "Geld was er niet, maar gelachen werd er altijd. Geld is niet alles."
+            },
+            {
+              "ar": "شكرا على وقتك أ الحاجة، الله يطول ف عمرك.",
+              "tr": "šukran ʿla wəqtək a l-ḥājja, ḷḷāh yṭəwwəl f ʿəmrək.",
+              "nl": "Bedankt voor uw tijd, mevrouw. Moge God u een lang leven geven."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|الحاج} en {ar|الحاجة} zijn beleefde woorden voor een oudere man of vrouw, ook als die nooit in Mekka was."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-interview",
+          "paren": [
+            {
+              "ar": "تسجيل",
+              "nl": "opname",
+              "woord": "da-j2-p7-l84-w02"
+            },
+            {
+              "ar": "تفاصيل",
+              "nl": "details",
+              "woord": "da-j2-p7-l84-w10"
+            },
+            {
+              "ar": "مرحلة",
+              "nl": "fase",
+              "woord": "da-j2-p7-l84-w14"
+            },
+            {
+              "ar": "خلاصة",
+              "nl": "conclusie",
+              "woord": "da-j2-p7-l84-w15"
+            },
+            {
+              "ar": "ملخص",
+              "nl": "samenvatting",
+              "woord": "da-j2-p7-l84-w09"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-interview",
+          "paren": [
+            {
+              "ar": "كانسجل",
+              "nl": "ik neem op",
+              "woord": "da-j2-p7-l84-w01"
+            },
+            {
+              "ar": "حكا ليا",
+              "nl": "hij vertelde me",
+              "woord": "da-j2-p7-l84-w07"
+            },
+            {
+              "ar": "صراحة",
+              "nl": "eerlijk gezegd",
+              "woord": "da-j2-p7-l84-w11"
+            },
+            {
+              "ar": "على حساب ما قال",
+              "nl": "volgens hem",
+              "woord": "da-j2-p6-l65-w16"
+            },
+            {
+              "ar": "كانركز",
+              "nl": "ik concentreer me",
+              "woord": "da-j2-p7-l84-w12"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-interview",
+          "tekst": "تقدر توضح ليا هاد النقطة؟",
+          "vraag": "Wat vraagt de interviewer?",
+          "opties": [
+            "om uitleg",
+            "om te stoppen",
+            "om harder te praten"
+          ],
+          "juist": 0,
+          "uitleg": "*twəḍḍəḥ*: verduidelijken."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-interview",
+          "vraag": "Wat vraag je altijd vóór je begint?",
+          "opties": [
+            "واش ممكن نسجلك؟",
+            "شكرا على وقتك",
+            "شنو هي الخلاصة؟"
+          ],
+          "juist": 0,
+          "uitleg": "Toestemming voor de opname.",
+          "woord": "da-j2-p7-l84-w03"
+        }
+      ]
+    },
+    {
+      "titel": "Vragen en verslaan",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-interview",
+          "vraag": "Welke vraag levert een verhaal op?",
+          "opties": [
+            "عاود ليا على أول نهار ف الخدمة",
+            "واش كنتي خدام؟",
+            "واش عجباتك الخدمة؟"
+          ],
+          "juist": 0,
+          "uitleg": "Een open vraag.",
+          "woord": "da-j2-p7-l84-w07"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-interview",
+          "vraag": "Iemand zegt: {ar|كانت مرحلة صعيبة}. Wat is een goede doorvraag?",
+          "opties": [
+            "علاش كانت صعيبة؟",
+            "واش عندك ولاد؟",
+            "شحال ف الساعة؟"
+          ],
+          "juist": 0,
+          "uitleg": "Pak het woord op.",
+          "woord": "da-j2-p7-l84-w14"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-interview",
+          "zin": "حكات ليا ___ تزوجات صغيرة.",
+          "nl": "Ze vertelde me dat ze jong trouwde.",
+          "antwoord": [
+            "بلي"
+          ],
+          "uitleg": "Doorvertellen: {ar|بلي}.",
+          "woordbank": [
+            "بلي",
+            "واش",
+            "باش"
+          ],
+          "woord": "da-j2-p7-l84-w07"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-interview",
+          "zin": "على ___ ما قالت، كانت أحسن أيام.",
+          "nl": "Volgens haar waren het de mooiste dagen.",
+          "antwoord": [
+            "حساب"
+          ],
+          "uitleg": "{ar|على حساب ما قالت}.",
+          "woordbank": [
+            "حساب",
+            "ود",
+            "قد"
+          ],
+          "woord": "da-j2-p6-l65-w16"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-interview",
+          "instructie": "Hij zegt het, jij doet verslag met *hij*:",
+          "rijen": [
+            {
+              "label": "كبرت ف الدوار",
+              "antwoord": "كبر ف الدوار",
+              "tr": "kbər f d-duwwār"
+            },
+            {
+              "label": "خدمت ف المينا",
+              "antwoord": "خدم ف المينا",
+              "tr": "xdəm f l-mīna"
+            },
+            {
+              "label": "ما ندمتش",
+              "antwoord": "ما ندمش",
+              "tr": "ma ndəmš"
+            }
+          ],
+          "uitleg": "De persoon verandert, de tijd blijft."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-interview",
+          "tekst": "صراحة، ف الأول ما عجبني حتى حاجة",
+          "vraag": "Hoe was het begin volgens deze persoon?",
+          "opties": [
+            "Niets beviel hem.",
+            "Alles beviel hem.",
+            "Hij herinnert het zich niet."
+          ],
+          "juist": 0,
+          "uitleg": "*ma ʿjəbni ḥtta ḥāja*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-interview",
+          "nl": "Vertel me over de eerste dag dat je hier kwam.",
+          "woorden": [
+            "عاود",
+            "ليا",
+            "على",
+            "أول",
+            "نهار",
+            "جيتي",
+            "فيه",
+            "لهنا."
+          ],
+          "uitleg": "{ar|نهار … فيه}: de dag waarop."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-interview",
+          "nl": "Hij vertelde me dat hij de zee miste.",
+          "woorden": [
+            "حكا",
+            "ليا",
+            "بلي",
+            "توحش",
+            "البحر."
+          ],
+          "uitleg": "{ar|بلي} + zin."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-interview",
+          "tekst": "سجلت الهضرة كلها، ولكن نسيت نسولها على سميتها!",
+          "vraag": "Wat vergat de interviewer?",
+          "opties": [
+            "naar haar naam te vragen",
+            "het gesprek op te nemen",
+            "haar te bedanken"
+          ],
+          "juist": 0,
+          "uitleg": "*nsəwwəlha ʿla smītha*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-interview",
+          "bron": "صراحة، عمري ما هضرت على هادشي مع شي واحد.",
+          "antwoorden": [
+            "eerlijk gezegd, heb ik hier nooit met iemand over gepraat",
+            "eerlijk gezegd, heb ik hier nog nooit met iemand over gepraat",
+            "eerlijk gezegd, heb ik daar nooit met iemand over gepraat",
+            "eerlijk gezegd, heb ik daar nog nooit met iemand over gepraat",
+            "eerlijk gezegd heb ik hier nooit met iemand over gepraat",
+            "eerlijk gezegd heb ik hier nog nooit met iemand over gepraat",
+            "eerlijk gezegd heb ik daar nooit met iemand over gepraat",
+            "eerlijk gezegd heb ik daar nog nooit met iemand over gepraat",
+            "eerlijk gezegd, heb ik hier nooit met iemand over gesproken",
+            "eerlijk gezegd, heb ik hier nog nooit met iemand over gesproken",
+            "eerlijk gezegd, heb ik daar nog nooit met iemand over gesproken",
+            "eerlijk gezegd heb ik hier nooit met iemand over gesproken",
+            "eerlijk gezegd heb ik hier nog nooit met iemand over gesproken",
+            "eerlijk gezegd heb ik daar nog nooit met iemand over gesproken"
+          ],
+          "uitleg": "Dan weet je dat je goed luistert.",
+          "tr": "ṣarāḥa, ʿəmmri ma hḍərt ʿla hādši mʿa ši wāḥəd.",
+          "woord": "da-j2-p7-l84-w11"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-interview",
+          "bron": "الخلاصة هي بلي العائلة هي كلشي.",
+          "antwoorden": [
+            "de conclusie is dat familie alles is",
+            "de conclusie is dat de familie alles is",
+            "de conclusie is dat het gezin alles is"
+          ],
+          "uitleg": "{ar|بلي}: dat.",
+          "tr": "l-xulāṣa hiya bəlli l-ʿāʾila hiya kulši.",
+          "woord": "da-j2-p7-l84-w15"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-interview",
+          "bron": "Mag ik u opnemen? (tegen een man)",
+          "antwoorden": [
+            "واش ممكن نسجلك",
+            "واش نقدر نسجلك",
+            "واش يمكن ليا نسجلك"
+          ],
+          "uitleg": "*wāš mumkin nsəjjlək?*",
+          "woord": "da-j2-p7-l84-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-interview",
+          "bron": "Bedankt voor uw tijd.",
+          "antwoorden": [
+            "شكرا على وقتك",
+            "شكرا على الوقت ديالك"
+          ],
+          "uitleg": "*šukran ʿla wəqtək*.",
+          "woord": "da-j2-p7-l84-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-interview",
+          "bron": "Hij vertelde me dat hij arm was.",
+          "antwoorden": [
+            "حكا ليا بلي كان فقير",
+            "حكا ليا بلي كان مسكين",
+            "حكا ليا بلي هو كان فقير",
+            "حكا ليا بلي هو كان مسكين",
+            "حكا ليا باللي كان فقير",
+            "حكا ليا باللي كان مسكين",
+            "حكا ليا باللي هو كان فقير",
+            "حكا ليا باللي هو كان مسكين",
+            "حكى ليا بلي كان فقير",
+            "حكى ليا بلي كان مسكين",
+            "حكى ليا بلي هو كان فقير",
+            "حكى ليا بلي هو كان مسكين",
+            "حكى ليا باللي كان فقير",
+            "حكى ليا باللي كان مسكين",
+            "حكى ليا باللي هو كان فقير",
+            "حكى ليا باللي هو كان مسكين",
+            "عاود ليا بلي كان فقير",
+            "عاود ليا بلي كان مسكين",
+            "عاود ليا بلي هو كان فقير",
+            "عاود ليا بلي هو كان مسكين",
+            "عاود ليا باللي كان فقير",
+            "عاود ليا باللي كان مسكين",
+            "عاود ليا باللي هو كان فقير",
+            "عاود ليا باللي هو كان مسكين"
+          ],
+          "uitleg": "*ḥka liya bəlli kān fqīr*.",
+          "woord": "da-j2-p7-l84-w07"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-interview",
+          "opdracht": "Het project: interview een Darija-spreker (familie, buur, collega of online), minstens vijf minuten. Bereid acht open vragen voor. Doe daarna hardop verslag in twee minuten: wie, wat, hoe voelde het, en jouw conclusie. Heb je niemand? Speel beide rollen.",
+          "model": [
+            {
+              "ar": "هضرت مع سي محمد، اللي عندو سبعة وسبعين عام. حكا ليا بلي جا بوحدو.",
+              "tr": "hḍərt mʿa Si Muḥəmməd, lli ʿəndu səbʿa u səbʿīn ʿām. ḥka liya bəlli ja b-wəḥdu.",
+              "nl": "Ik sprak met meneer Mohammed, die zevenenzeventig is. Hij vertelde me dat hij alleen kwam."
+            },
+            {
+              "ar": "الخلاصة ديالي: الناس الكبار عندهم بزاف ما يعاودو، خاصنا غير نسولوهم.",
+              "tr": "l-xulāṣa dyāli: n-nās l-kbār ʿəndhum bəzzāf ma yʿāwdu, xəṣṣna ġīr nsəwwlūhum.",
+              "nl": "Mijn conclusie: oude mensen hebben veel te vertellen, we moeten het ze alleen vragen."
+            }
+          ],
+          "checklist": [
+            "Ik stelde minstens acht open vragen.",
+            "Ik vroeg minstens drie keer door.",
+            "Mijn verslag gebruikte *ḥka liya bəlli* en *ʿla ḥsāb ma qāl*.",
+            "Ik gaf een eigen conclusie."
+          ],
+          "uitleg": "Bewaar de opname. Over een jaar luister je hem terug en versta je twee keer zoveel."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-interview",
+        "paren": [
+          {
+            "ar": "شكرا على وقتك",
+            "nl": "bedankt voor uw tijd",
+            "woord": "da-j2-p7-l84-w04"
+          },
+          {
+            "ar": "تقدر توضح ليا؟",
+            "nl": "kunt u dat verduidelijken?",
+            "woord": "da-j2-p7-l84-w05"
+          },
+          {
+            "ar": "ضيف ديالنا",
+            "nl": "onze gast",
+            "woord": "da-j2-p7-l84-w13"
+          },
+          {
+            "ar": "كانلخص",
+            "nl": "ik vat samen",
+            "woord": "da-j2-p7-l84-w08"
+          },
+          {
+            "ar": "تفاصيل",
+            "nl": "details",
+            "woord": "da-j2-p7-l84-w10"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-interview",
+        "vraag": "Waarmee begint een open vraag?",
+        "opties": [
+          "كيفاش",
+          "واش",
+          "ياك"
+        ],
+        "juist": 0,
+        "uitleg": "*Hoe*: een verhaal.",
+        "woord": "da-j1-p2-l24-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-interview",
+        "vraag": "Hoe laat je zien dat een mening van de ander is?",
+        "opties": [
+          "على حساب ما قال",
+          "ف نظري",
+          "كانضن بلي"
+        ],
+        "juist": 0,
+        "uitleg": "*Volgens hem*.",
+        "woord": "da-j2-p6-l65-w16"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-interview",
+        "vraag": "Ze zegt: {ar|أنا ما ندمتش}. Wat schrijf je op?",
+        "opties": [
+          "قالت بلي ما ندماتش",
+          "قالت بلي ما ندمتش",
+          "قالت بلي ما ندمش"
+        ],
+        "juist": 0,
+        "uitleg": "Zij: *ndmāt*.",
+        "woord": "da-j2-p6-l62-w16"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-interview",
+        "vraag": "Wie noem je {ar|الحاجة}?",
+        "opties": [
+          "een oudere vrouw",
+          "een jong meisje",
+          "een lerares"
+        ],
+        "juist": 0,
+        "uitleg": "Beleefd, ook zonder pelgrimstocht."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-interview",
+        "tekst": "كبرت بلا با، ومي خدمات علينا",
+        "vraag": "Wat hoor je over zijn jeugd?",
+        "opties": [
+          "Hij groeide op zonder vader.",
+          "Hij groeide op zonder moeder.",
+          "Zijn vader werkte veel."
+        ],
+        "juist": 0,
+        "uitleg": "*bla bba*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-interview",
+        "tekst": "عاود ليا بالتفاصيل",
+        "vraag": "Wat wil de interviewer?",
+        "opties": [
+          "alle details",
+          "een samenvatting",
+          "een foto"
+        ],
+        "juist": 0,
+        "uitleg": "*b t-tafāṣīl*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-interview",
+        "zin": "شنو ___ بالوقت الصعيب؟",
+        "nl": "Wat bedoelt u met 'de moeilijke tijd'?",
+        "antwoord": [
+          "كاتقصد"
+        ],
+        "uitleg": "Bedoelen.",
+        "woordbank": [
+          "كاتقصد",
+          "كاتسجل",
+          "كاتلخص"
+        ],
+        "woord": "da-j2-p6-l72-w10"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-interview",
+        "zin": "هضرت مع مرا ___ عندها تمنين عام.",
+        "nl": "Ik sprak met een vrouw van tachtig.",
+        "antwoord": [
+          "اللي"
+        ],
+        "uitleg": "Bijzin.",
+        "woordbank": [
+          "اللي",
+          "بلي",
+          "باش"
+        ]
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-interview",
+        "nl": "Volgens haar was het leven vroeger beter.",
+        "woorden": [
+          "على",
+          "حساب",
+          "ما",
+          "قالت،",
+          "الحياة",
+          "كانت",
+          "حسن",
+          "شحال",
+          "هادي."
+        ],
+        "uitleg": "{ar|حسن}: beter.",
+        "ook": [
+          [
+            "على",
+            "حساب",
+            "ما",
+            "قالت،",
+            "شحال",
+            "هادي",
+            "الحياة",
+            "كانت",
+            "حسن."
+          ],
+          [
+            "على",
+            "حساب",
+            "ما",
+            "قالت،",
+            "الحياة",
+            "شحال",
+            "هادي",
+            "كانت",
+            "حسن."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-interview",
+        "bron": "هادي مرحلة ما كايهضرش عليها بزاف.",
+        "antwoorden": [
+          "dit is een periode waar hij niet veel over praat",
+          "dit is een periode waar hij niet veel over spreekt",
+          "dit is een periode waar hij niet vaak over praat",
+          "dit is een periode waar hij niet vaak over spreekt",
+          "dit is een fase waar hij niet veel over praat",
+          "dit is een fase waar hij niet veel over spreekt",
+          "dit is een fase waar hij niet vaak over praat",
+          "dit is een fase waar hij niet vaak over spreekt",
+          "dit is een tijd waar hij niet veel over praat",
+          "dit is een tijd waar hij niet veel over spreekt",
+          "dit is een tijd waar hij niet vaak over praat",
+          "dit is een tijd waar hij niet vaak over spreekt",
+          "dat is een periode waar hij niet veel over praat",
+          "dat is een periode waar hij niet veel over spreekt",
+          "dat is een periode waar hij niet vaak over praat",
+          "dat is een periode waar hij niet vaak over spreekt",
+          "dat is een fase waar hij niet veel over praat",
+          "dat is een fase waar hij niet veel over spreekt",
+          "dat is een fase waar hij niet vaak over praat",
+          "dat is een fase waar hij niet vaak over spreekt",
+          "dat is een tijd waar hij niet veel over praat",
+          "dat is een tijd waar hij niet veel over spreekt",
+          "dat is een tijd waar hij niet vaak over praat",
+          "dat is een tijd waar hij niet vaak over spreekt",
+          "dit is een periode waarover hij niet veel praat",
+          "dit is een periode waarover hij niet veel spreekt",
+          "dit is een periode waarover hij niet vaak praat",
+          "dit is een periode waarover hij niet vaak spreekt",
+          "dit is een fase waarover hij niet veel praat",
+          "dit is een fase waarover hij niet veel spreekt",
+          "dit is een fase waarover hij niet vaak praat",
+          "dit is een fase waarover hij niet vaak spreekt",
+          "dit is een tijd waarover hij niet veel praat",
+          "dit is een tijd waarover hij niet veel spreekt",
+          "dit is een tijd waarover hij niet vaak praat",
+          "dit is een tijd waarover hij niet vaak spreekt",
+          "dat is een periode waarover hij niet veel praat",
+          "dat is een periode waarover hij niet veel spreekt",
+          "dat is een periode waarover hij niet vaak praat",
+          "dat is een periode waarover hij niet vaak spreekt",
+          "dat is een fase waarover hij niet veel praat",
+          "dat is een fase waarover hij niet veel spreekt",
+          "dat is een fase waarover hij niet vaak praat",
+          "dat is een fase waarover hij niet vaak spreekt",
+          "dat is een tijd waarover hij niet veel praat",
+          "dat is een tijd waarover hij niet veel spreekt",
+          "dat is een tijd waarover hij niet vaak praat",
+          "dat is een tijd waarover hij niet vaak spreekt"
+        ],
+        "uitleg": "{ar|عليها} wijst terug.",
+        "tr": "hādi mərḥala ma kayhḍərš ʿlīha bəzzāf.",
+        "woord": "da-j2-p7-l84-w14"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-interview",
+        "bron": "En toen, wat gebeurde er?",
+        "antwoorden": [
+          "ومن بعد، شنو وقع",
+          "ومن بعد، شنو طرا",
+          "ومن بعد، اش وقع",
+          "ومن بعد شنو وقع",
+          "ومن بعد شنو طرا",
+          "ومن بعد اش وقع",
+          "من بعد، شنو وقع",
+          "من بعد، شنو طرا",
+          "من بعد، اش وقع",
+          "من بعد شنو وقع",
+          "من بعد شنو طرا",
+          "من بعد اش وقع"
+        ],
+        "uitleg": "*u mən bəʿd, šnu wqəʿ?*",
+        "woord": "da-j1-p2-l18-w22"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-interview",
+        "bron": "Volgens hem is het goed.",
+        "antwoorden": [
+          "على حساب ما قال، مزيان",
+          "على حساب ما قال، هادشي مزيان",
+          "على حساب ما قال، هو مزيان",
+          "على حساب ما قال مزيان",
+          "على حساب ما قال هادشي مزيان",
+          "على حساب ما قال هو مزيان",
+          "على حساب ما كايقول، مزيان",
+          "على حساب ما كايقول، هادشي مزيان",
+          "على حساب ما كايقول، هو مزيان",
+          "على حساب ما كايقول مزيان",
+          "على حساب ما كايقول هادشي مزيان",
+          "على حساب ما كايقول هو مزيان"
+        ],
+        "uitleg": "*ʿla ḥsāb ma qāl, məzyān*.",
+        "woord": "da-j2-p6-l65-w16"
+      }
+    ]
+  }
+}

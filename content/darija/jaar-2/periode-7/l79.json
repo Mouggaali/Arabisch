@@ -1,0 +1,1012 @@
+{
+  "id": "da-j2-p7-l79",
+  "code": "L79",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Sport en vrije tijd",
+  "thema": "Beginnen, blijven en worden",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "over hobby's en wedstrijden praten.",
+    "zeggen dat je iets begint, blijft doen of weer doet.",
+    "kort verslag doen van een wedstrijd."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p7-l79-w01",
+      "ar": "هواية",
+      "tr": "hiwāya",
+      "nl": [
+        "hobby"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w02",
+      "ar": "تيران",
+      "tr": "tirān",
+      "nl": [
+        "sportveld"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*terrain*)."
+    },
+    {
+      "id": "da-j2-p7-l79-w03",
+      "ar": "حكم",
+      "tr": "ḥakam",
+      "nl": [
+        "scheidsrechter"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w04",
+      "ar": "لاعب",
+      "tr": "lāʿib",
+      "nl": [
+        "speler"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w05",
+      "ar": "مدرب",
+      "tr": "mudərrib",
+      "nl": [
+        "trainer"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w06",
+      "ar": "مشجعين",
+      "tr": "mušəjjiʿīn",
+      "nl": [
+        "supporters"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l79-w07",
+      "ar": "بيت د الماتش",
+      "tr": "bīt d l-mātš",
+      "nl": [
+        "doelpunt"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "هدف"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l79-w08",
+      "ar": "ماركا",
+      "tr": "mārka",
+      "nl": [
+        "hij scoorde"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Uit het Frans (*marquer*)."
+    },
+    {
+      "id": "da-j2-p7-l79-w09",
+      "ar": "تعادلنا",
+      "tr": "tʿādəlna",
+      "nl": [
+        "we speelden gelijk"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w10",
+      "ar": "خسارة",
+      "tr": "xsāra",
+      "nl": [
+        "verlies",
+        "wat jammer"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w11",
+      "ar": "كاس العالم",
+      "tr": "kās l-ʿālam",
+      "nl": [
+        "het wereldkampioenschap"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l79-w12",
+      "ar": "كانتريني",
+      "tr": "kantrini",
+      "nl": [
+        "ik train"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Uit het Frans (*s'entraîner*)."
+    },
+    {
+      "id": "da-j2-p7-l79-w13",
+      "ar": "لاصال",
+      "tr": "la-ṣāl",
+      "nl": [
+        "de sportschool"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*la salle*)."
+    },
+    {
+      "id": "da-j2-p7-l79-w14",
+      "ar": "كانعوم",
+      "tr": "kanʿūm",
+      "nl": [
+        "ik zwem"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w15",
+      "ar": "كانتسابق",
+      "tr": "kantsābəq",
+      "nl": [
+        "ik doe een wedstrijdje"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w16",
+      "ar": "كانصيد",
+      "tr": "kanṣīd",
+      "nl": [
+        "ik vis, ik jaag"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w17",
+      "ar": "كارطة",
+      "tr": "karṭa",
+      "nl": [
+        "kaartspel"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w18",
+      "ar": "كانرسم",
+      "tr": "kanrsəm",
+      "nl": [
+        "ik teken"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w19",
+      "ar": "كانجمع",
+      "tr": "kanjməʿ",
+      "nl": [
+        "ik verzamel, ik ruim op"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l79-w20",
+      "ar": "وقت الفراغ",
+      "tr": "wəqt l-farāġ",
+      "nl": [
+        "vrije tijd"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l79-w21",
+      "ar": "رجع كايلعب",
+      "tr": "rjəʿ kayləʿb",
+      "nl": [
+        "hij speelt weer"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l79-w22",
+      "ar": "كانشجع",
+      "tr": "kanšəjjəʿ",
+      "nl": [
+        "ik moedig aan, ik ben supporter van"
+      ],
+      "soort": "werkwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Beginnen, blijven, worden: twee werkwoorden samen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بديت كانتريني ف يناير.",
+              "tr": "bdīt kantrini f yannāyər.",
+              "nl": "Ik begon in januari te trainen."
+            },
+            {
+              "ar": "بقينا كانلعبو حتى ظلام الحال.",
+              "tr": "bqīna kanləʿbu ḥtta ḍlām l-ḥāl.",
+              "nl": "We bleven spelen tot het donker werd."
+            },
+            {
+              "ar": "وليت كانجري كل صباح.",
+              "tr": "wəllīt kanjri kul ṣbāḥ.",
+              "nl": "Ik ben elke ochtend gaan hardlopen."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Werkwoord 1",
+            "+ ka-vorm",
+            "Betekenis"
+          ],
+          "rijen": [
+            [
+              "بدا|bda",
+              "بدا كايعوم|bda kayʿūm",
+              "hij begon te zwemmen"
+            ],
+            [
+              "بقا|bqa",
+              "بقا كايعوم|bqa kayʿūm",
+              "hij bleef zwemmen"
+            ],
+            [
+              "ولى|wəlla",
+              "ولى كايعوم|wəlla kayʿūm",
+              "hij is gaan zwemmen (nieuw)"
+            ],
+            [
+              "رجع|rjəʿ",
+              "رجع كايعوم|rjəʿ kayʿūm",
+              "hij zwemt weer"
+            ],
+            [
+              "حبس|ḥbəs",
+              "ما بقاش كايعوم|ma bqāš kayʿūm",
+              "hij zwemt niet meer"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Het eerste werkwoord zegt **in welke fase** de handeling zit, het tweede wat er gebeurt. Omdat de handeling loopt of herhaald wordt, staat het tweede in de *ka-*vorm. Zo heb je met vijf kleine werkwoorden de hele levensloop van een hobby."
+        }
+      ]
+    },
+    {
+      "titel": "Beide werkwoorden dezelfde persoon",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بداو كايغنيو.",
+              "tr": "bdāw kayġənniw.",
+              "nl": "Ze begonnen te zingen."
+            },
+            {
+              "ar": "واش مازال ما وليتي كاتفهم؟",
+              "tr": "wāš māzāl ma wəllīti katfhəm?",
+              "nl": "Begin je het nog steeds niet te begrijpen?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "In de toekomst wordt alles kaal: {ar|غادي نبدا نتريني} (*ik ga beginnen met trainen*)."
+        },
+        {
+          "type": "waarom",
+          "md": "Het Darija heeft geen *te*. In het Nederlands zegt *te trainen* niet wie er traint. In het Darija kan dat niet: elk werkwoord heeft zijn eigen persoon. *Ik begon ik-train.*"
+        }
+      ]
+    },
+    {
+      "titel": "Praten over een wedstrijd",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شحال ف الماتش؟ — جوج لواحد.",
+              "tr": "šḥāl f l-mātš? — jūj l-wāḥəd.",
+              "nl": "Wat is de stand? — Twee-één."
+            },
+            {
+              "ar": "ربحنا ف الدقيقة اللخرة!",
+              "tr": "rbəḥna f d-dqīqa l-lxra!",
+              "nl": "We wonnen in de laatste minuut!"
+            },
+            {
+              "ar": "خسارة! الحكم ما شافش.",
+              "tr": "xsāra! l-ḥakam ma šāfš.",
+              "nl": "Wat jammer! De scheidsrechter zag het niet."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|خسارة} is letterlijk *verlies*, maar iedereen gebruikt het voor *wat zonde*: een gemiste trein, een gevallen taart. Eén woord uit het stadion dat de hele week van pas komt."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: de halve finale",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شفتي الماتش البارح؟",
+              "tr": "šəfti l-mātš l-bārəḥ?",
+              "nl": "Heb je de wedstrijd gisteren gezien?"
+            },
+            {
+              "ar": "إييه! ملي ماركا اللاعب، بدينا كانغوتو كاملين!",
+              "tr": "iyyeh! məlli mārka l-lāʿib, bdīna kanġəwwtu kāmlīn!",
+              "nl": "Ja! Toen die speler scoorde, begonnen we allemaal te schreeuwen!"
+            },
+            {
+              "ar": "أنا نعست بين الشوطين…",
+              "tr": "āna nʿəst bīn š-šūṭayn…",
+              "nl": "Ik viel in slaap in de rust…"
+            },
+            {
+              "ar": "ما يمكنش! بقا الجمهور كايغني حتى الصباح.",
+              "tr": "ma yəmkənš! bqa l-jumhūr kayġənni ḥtta ṣ-ṣbāḥ.",
+              "nl": "Dat kan niet! Het publiek bleef tot de ochtend zingen."
+            },
+            {
+              "ar": "من نهار تزاد ولدي، وليت كاننعس مع الدجاج.",
+              "tr": "mən nhār tzād wəldi, wəllīt kannʿəs mʿa d-djāj.",
+              "nl": "Sinds mijn zoon geboren is, ga ik met de kippen op stok."
+            },
+            {
+              "ar": "خسارة! المرة الجاية نشوفوه ف القهوة.",
+              "tr": "xsāra! l-mərra j-jāya nšūfūh f l-qəhwa.",
+              "nl": "Zonde! De volgende keer kijken we in het café."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Bij een belangrijke wedstrijd is het hele café vol en de straat leeg. Wil je Darija leren? Ga daar zitten."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-sport",
+          "paren": [
+            {
+              "ar": "هواية",
+              "nl": "hobby",
+              "woord": "da-j2-p7-l79-w01"
+            },
+            {
+              "ar": "تيران",
+              "nl": "sportveld",
+              "woord": "da-j2-p7-l79-w02"
+            },
+            {
+              "ar": "حكم",
+              "nl": "scheidsrechter",
+              "woord": "da-j2-p7-l79-w03"
+            },
+            {
+              "ar": "لاعب",
+              "nl": "speler",
+              "woord": "da-j2-p7-l79-w04"
+            },
+            {
+              "ar": "جمهور",
+              "nl": "publiek",
+              "woord": "da-j2-p5-l60-w11"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-sport",
+          "paren": [
+            {
+              "ar": "كانعوم",
+              "nl": "ik zwem",
+              "woord": "da-j2-p7-l79-w14"
+            },
+            {
+              "ar": "كانرسم",
+              "nl": "ik teken",
+              "woord": "da-j2-p7-l79-w18"
+            },
+            {
+              "ar": "كانصيد",
+              "nl": "ik vis",
+              "woord": "da-j2-p7-l79-w16"
+            },
+            {
+              "ar": "كانتريني",
+              "nl": "ik train",
+              "woord": "da-j2-p7-l79-w12"
+            },
+            {
+              "ar": "كانشجع",
+              "nl": "ik moedig aan",
+              "woord": "da-j2-p7-l79-w22"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-sport",
+          "tekst": "خسارة!",
+          "vraag": "Wat voelt deze persoon?",
+          "opties": [
+            "spijt: wat jammer",
+            "blijdschap",
+            "angst"
+          ],
+          "juist": 0,
+          "uitleg": "*Wat zonde!*"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-sport",
+          "vraag": "Waar train je met gewichten?",
+          "opties": [
+            "لاصال",
+            "التيران",
+            "البحر"
+          ],
+          "juist": 0,
+          "uitleg": "De sportschool.",
+          "woord": "da-j2-p7-l79-w13"
+        }
+      ]
+    },
+    {
+      "titel": "De fase van een hobby",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-sport",
+          "zin": "___ كانتعلم العوم ملي كان عندي ست سنين.",
+          "nl": "Ik begon te leren zwemmen toen ik zes was.",
+          "antwoord": [
+            "بديت"
+          ],
+          "uitleg": "Beginnen.",
+          "woordbank": [
+            "بديت",
+            "بقيت",
+            "رجعت"
+          ],
+          "woord": "da-j2-p7-l79-w14"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-sport",
+          "zin": "بقاو ___ حتى نص الليل.",
+          "nl": "Ze bleven kaarten tot middernacht.",
+          "antwoord": [
+            "كايلعبو"
+          ],
+          "uitleg": "Na {ar|بقى}: *ka-*.",
+          "woordbank": [
+            "كايلعبو",
+            "لعبو",
+            "يلعبو"
+          ],
+          "woord": "da-j2-p7-l79-w17"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-sport",
+          "zin": "من بعد المرض، ___ كايجري.",
+          "nl": "Na zijn ziekte loopt hij weer hard.",
+          "antwoord": [
+            "رجع"
+          ],
+          "uitleg": "Weer: {ar|رجع}.",
+          "woordbank": [
+            "رجع",
+            "بقا",
+            "حبس"
+          ],
+          "woord": "da-j2-p7-l79-w21"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-sport",
+          "vraag": "Wat betekent {ar|ولات كاترسم مزيان}?",
+          "opties": [
+            "Ze is goed gaan tekenen.",
+            "Ze tekent niet meer.",
+            "Ze tekende vroeger goed."
+          ],
+          "juist": 0,
+          "uitleg": "{ar|ولى}: worden, iets nieuws.",
+          "woord": "da-j2-p7-l79-w18"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-sport",
+          "vraag": "Hoe zeg je \"ik zwem niet meer\"?",
+          "opties": [
+            "ما بقيتش كانعوم",
+            "ما بديتش كانعوم",
+            "ما رجعتش كانعوم"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|ما بقاش}: niet meer.",
+          "woord": "da-j2-p7-l79-w14"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-sport",
+          "instructie": "Vervoeg in het heden: {ar|عام} (zwemmen)",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "كانعوم",
+              "tr": "kanʿūm"
+            },
+            {
+              "label": "jij (vrouw)",
+              "antwoord": "كاتعومي",
+              "tr": "katʿūmi"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "كايعومو",
+              "tr": "kayʿūmu"
+            }
+          ],
+          "uitleg": "*kanʿūm, katʿūmi, kayʿūmu*."
+        }
+      ]
+    },
+    {
+      "titel": "De wedstrijd",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-sport",
+          "nl": "Het publiek begon te zingen toen ze scoorden.",
+          "woorden": [
+            "الجمهور",
+            "بدا",
+            "كايغني",
+            "ملي",
+            "ماركاو."
+          ],
+          "uitleg": "{ar|بدا} + *ka-*.",
+          "ook": [
+            [
+              "ملي",
+              "ماركاو،",
+              "الجمهور",
+              "بدا",
+              "كايغني."
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-sport",
+          "nl": "We speelden gelijk, niemand won.",
+          "woorden": [
+            "تعادلنا،",
+            "حتى",
+            "واحد",
+            "ما",
+            "ربح."
+          ],
+          "uitleg": "{ar|حتى واحد ما}.",
+          "ook": [
+            [
+              "حتى",
+              "واحد",
+              "ما",
+              "ربح",
+              "تعادلنا،"
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-sport",
+          "tekst": "ربحو تلاتة لزيرو",
+          "vraag": "Wat was de uitslag?",
+          "opties": [
+            "3-0",
+            "3-2",
+            "0-3"
+          ],
+          "juist": 0,
+          "uitleg": "*tlāta l-zīru*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-sport",
+          "bron": "ف وقت الفراغ كانجمع التصاور القدام.",
+          "antwoorden": [
+            "in mijn vrije tijd verzamel ik oude foto's",
+            "ik verzamel in mijn vrije tijd oude foto's",
+            "ik verzamel oude foto's in mijn vrije tijd"
+          ],
+          "uitleg": "{ar|كانجمع}: verzamelen.",
+          "tr": "f wəqt l-farāġ kanjməʿ t-tṣāwər l-qdām.",
+          "woord": "da-j2-p7-l79-w19"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-sport",
+          "bron": "المدرب بقا كايغوت طول الماتش.",
+          "antwoorden": [
+            "de trainer bleef de hele wedstrijd schreeuwen",
+            "de trainer bleef de hele wedstrijd roepen",
+            "de trainer schreeuwde de hele wedstrijd",
+            "de trainer schreeuwde de hele wedstrijd door"
+          ],
+          "uitleg": "{ar|طول}: de hele.",
+          "tr": "l-mudərrib bqa kayġəwwət ṭūl l-mātš.",
+          "woord": "da-j2-p7-l79-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-sport",
+          "bron": "Ik begon te lachen.",
+          "antwoorden": [
+            "بديت كانضحك",
+            "بديت نضحك",
+            "أنا بديت كانضحك",
+            "أنا بديت نضحك"
+          ],
+          "uitleg": "*bdīt kanḍḥək*.",
+          "woord": "da-j1-p2-l20-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-sport",
+          "bron": "Wat is je hobby? (tegen een man)",
+          "antwoorden": [
+            "شنو الهواية ديالك",
+            "شنو هوايتك",
+            "شنو هي الهواية ديالك",
+            "شنو هي هوايتك",
+            "آش هي الهواية ديالك",
+            "آش هي هوايتك"
+          ],
+          "uitleg": "*šnu hiya l-hiwāya dyālək?*",
+          "woord": "da-j2-p7-l79-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-sport",
+          "bron": "Wij wonnen.",
+          "antwoorden": [
+            "ربحنا",
+            "حنا ربحنا"
+          ],
+          "uitleg": "*rbəḥna*.",
+          "woord": "da-j1-p3-l26-w10"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-sport",
+          "opdracht": "Vertel hardop de levensloop van een hobby of sport: wanneer begon je, hoelang bleef je het doen, stopte je, en begon je weer? Doe daarna een minuut verslag van een (verzonnen) wedstrijd.",
+          "model": [
+            {
+              "ar": "بديت كانلعب الكورة ف الدرب، ومن بعد وليت كانتريني مع فريق.",
+              "tr": "bdīt kanləʿb l-kūra f d-dərb, u mən bəʿd wəllīt kantrini mʿa farīq.",
+              "nl": "Ik begon in de straat te voetballen en ging later bij een club trainen."
+            },
+            {
+              "ar": "دابا اللاعب خدا الكورة… داز على الأول… وماركا!",
+              "tr": "dāba l-lāʿib xda l-kūra… dāz ʿla l-ʾuwwəl… u mārka!",
+              "nl": "Nu heeft de speler de bal… hij gaat langs de eerste… en scoort!"
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *bda, bqa* en *wəlla* met een *ka-*vorm.",
+            "Beide werkwoorden hadden dezelfde persoon.",
+            "Ik gebruikte *ma bqītš* of *rjəʿt*.",
+            "Mijn verslag had een begin en een eindstand."
+          ],
+          "uitleg": "Zet het geluid van een voetbalwedstrijd uit en doe zelf het commentaar."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-sport",
+        "paren": [
+          {
+            "ar": "وقت الفراغ",
+            "nl": "vrije tijd",
+            "woord": "da-j2-p7-l79-w20"
+          },
+          {
+            "ar": "كاس العالم",
+            "nl": "het wereldkampioenschap",
+            "woord": "da-j2-p7-l79-w11"
+          },
+          {
+            "ar": "مدرب",
+            "nl": "trainer",
+            "woord": "da-j2-p7-l79-w05"
+          },
+          {
+            "ar": "تعادلنا",
+            "nl": "we speelden gelijk",
+            "woord": "da-j2-p7-l79-w09"
+          },
+          {
+            "ar": "كارطة",
+            "nl": "kaartspel",
+            "woord": "da-j2-p7-l79-w17"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-sport",
+        "vraag": "Welke vorm krijgt het tweede werkwoord na {ar|بدا} in het verleden?",
+        "opties": [
+          "de *ka-*vorm",
+          "de verleden tijd",
+          "*ġādi*"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|بديت كانتريني}.",
+        "woord": "da-j2-p7-l79-w12"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-sport",
+        "vraag": "Wat betekent {ar|بقا كايشوف فيا}?",
+        "opties": [
+          "Hij bleef naar me kijken.",
+          "Hij begon naar me te kijken.",
+          "Hij kijkt niet meer naar me."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|بقى}: blijven."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-sport",
+        "vraag": "Wat betekent {ar|رجعو كايهضرو}?",
+        "opties": [
+          "Ze praten weer met elkaar.",
+          "Ze kwamen praten.",
+          "Ze praten niet meer."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|رجع} + *ka-*: weer.",
+        "woord": "da-j2-p7-l79-w21"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-sport",
+        "vraag": "De stand is 2-2. Wat zeg je?",
+        "opties": [
+          "تعادلنا",
+          "ربحنا",
+          "خسرنا"
+        ],
+        "juist": 0,
+        "uitleg": "Gelijkspel.",
+        "woord": "da-j2-p7-l79-w09"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-sport",
+        "tekst": "الحكم بدا الماتش معطل حيت صبات الشتا",
+        "vraag": "Waarom begon de wedstrijd laat?",
+        "opties": [
+          "door de regen",
+          "door het publiek",
+          "door de scheidsrechter"
+        ],
+        "juist": 0,
+        "uitleg": "*ḥīt ṣəbbāt š-šta*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-sport",
+        "tekst": "ولات كاتمشي للاصال كل نهار",
+        "vraag": "Wat is er veranderd?",
+        "opties": [
+          "Ze gaat nu elke dag naar de sportschool.",
+          "Ze gaat niet meer naar de sportschool.",
+          "Ze werkt in de sportschool."
+        ],
+        "juist": 0,
+        "uitleg": "*wəllāt*: nieuwe gewoonte."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-sport",
+        "zin": "بدات الدرية ___.",
+        "nl": "Het meisje begon te huilen.",
+        "antwoord": [
+          "كاتبكي"
+        ],
+        "uitleg": "Zij + *ka-*.",
+        "woordbank": [
+          "كاتبكي",
+          "بكات",
+          "كايبكي"
+        ]
+      },
+      {
+        "type": "invullen",
+        "tag": "da-sport",
+        "zin": "غادي نبدا ___ العام الجاي.",
+        "nl": "Ik ga volgend jaar beginnen met trainen.",
+        "antwoord": [
+          "نتريني"
+        ],
+        "uitleg": "Toekomst: alles kaal, ik.",
+        "woordbank": [
+          "نتريني",
+          "تريني",
+          "يتريني"
+        ],
+        "woord": "da-j2-p7-l79-w12"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-sport",
+        "instructie": "Zet {ar|خسر} (verliezen) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "خسرت",
+            "tr": "xsərt"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "خسرو",
+            "tr": "xəsru"
+          },
+          {
+            "label": "wij",
+            "antwoord": "خسرنا",
+            "tr": "xsərna"
+          }
+        ],
+        "uitleg": "*xsərt, xəsru, xsərna*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-sport",
+        "nl": "Mijn vader ging elke zondag vissen.",
+        "woorden": [
+          "با",
+          "كان",
+          "كايصيد",
+          "الحوت",
+          "كل",
+          "نهار",
+          "الحد."
+        ],
+        "uitleg": "Gewoonte van vroeger.",
+        "ook": [
+          [
+            "با",
+            "كان",
+            "كل",
+            "نهار",
+            "الحد",
+            "كايصيد",
+            "الحوت."
+          ],
+          [
+            "كل",
+            "نهار",
+            "الحد",
+            "با",
+            "كان",
+            "كايصيد",
+            "الحوت."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-sport",
+        "bron": "بقينا كانضحكو حتى بكينا.",
+        "antwoorden": [
+          "we bleven lachen tot we huilden",
+          "we bleven lachen tot we moesten huilen",
+          "we bleven lachen tot we ervan huilden",
+          "we bleven lachen tot wij huilden",
+          "we bleven lachen tot wij moesten huilen",
+          "we bleven lachen tot wij ervan huilden",
+          "wij bleven lachen tot we huilden",
+          "wij bleven lachen tot we moesten huilen",
+          "wij bleven lachen tot we ervan huilden",
+          "wij bleven lachen tot wij huilden",
+          "wij bleven lachen tot wij moesten huilen",
+          "wij bleven lachen tot wij ervan huilden",
+          "we lachten tot we huilden",
+          "we lachten tot we moesten huilen",
+          "we lachten tot we ervan huilden",
+          "we lachten tot wij huilden",
+          "we lachten tot wij moesten huilen",
+          "we lachten tot wij ervan huilden",
+          "wij lachten tot we huilden",
+          "wij lachten tot we moesten huilen",
+          "wij lachten tot we ervan huilden",
+          "wij lachten tot wij huilden",
+          "wij lachten tot wij moesten huilen",
+          "wij lachten tot wij ervan huilden"
+        ],
+        "uitleg": "{ar|حتى} + verleden.",
+        "tr": "bqīna kanḍəḥku ḥtta bkīna.",
+        "woord": "da-j1-p2-l20-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-sport",
+        "bron": "Zij begonnen te spelen.",
+        "antwoorden": [
+          "بداو كايلعبو",
+          "بداو يلعبو",
+          "هوما بداو كايلعبو",
+          "هوما بداو يلعبو"
+        ],
+        "uitleg": "*bdāw kayləʿbu*.",
+        "woord": "da-j1-p2-l19-w01"
+      }
+    ]
+  }
+}

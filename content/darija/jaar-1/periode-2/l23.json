@@ -1,0 +1,1152 @@
+{
+  "id": "da-j1-p2-l23",
+  "code": "L23",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Hoe laat is het?",
+  "thema": "Klok, dagen en afspraken",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "vragen en zeggen hoe laat het is.",
+    "de dagen van de week gebruiken.",
+    "een tijd en een plek afspreken."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p2-l23-w01",
+      "ar": "شحال هادي ف الساعة؟",
+      "tr": "šḥāl hādi f s-sāʿa?",
+      "nl": [
+        "hoe laat is het?"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "شحال الساعة",
+        "شحال ف الساعة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w02",
+      "ar": "ساعة",
+      "tr": "sāʿa",
+      "nl": [
+        "uur",
+        "klok"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "ساعا"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w03",
+      "ar": "دقيقة",
+      "tr": "dqīqa",
+      "nl": [
+        "minuut"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Meer minuten: {ar|دقايق} (*dqāyəq*)."
+    },
+    {
+      "id": "da-j1-p2-l23-w04",
+      "ar": "ونص",
+      "tr": "u nəṣṣ",
+      "nl": [
+        "half (… en een half)"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l23-w05",
+      "ar": "وربع",
+      "tr": "u rbəʿ",
+      "nl": [
+        "kwart over"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "وروبع"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w06",
+      "ar": "قل ربع",
+      "tr": "qəll rbəʿ",
+      "nl": [
+        "kwart voor"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *min een kwart*.",
+      "alt": [
+        "قل روبع",
+        "لاروب"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w07",
+      "ar": "الاتنين",
+      "tr": "l-tnīn",
+      "nl": [
+        "maandag"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "التنين",
+        "الإثنين"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w08",
+      "ar": "التلات",
+      "tr": "t-tlāt",
+      "nl": [
+        "dinsdag"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "الثلاثاء",
+        "التلاتة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w09",
+      "ar": "الاربع",
+      "tr": "l-arbəʿ",
+      "nl": [
+        "woensdag"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "الأربعاء",
+        "لاربع"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w10",
+      "ar": "الخميس",
+      "tr": "l-xmīs",
+      "nl": [
+        "donderdag"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l23-w11",
+      "ar": "الجمعة",
+      "tr": "j-jəmʿa",
+      "nl": [
+        "vrijdag"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l23-w12",
+      "ar": "السبت",
+      "tr": "s-səbt",
+      "nl": [
+        "zaterdag"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l23-w13",
+      "ar": "الحد",
+      "tr": "l-ḥədd",
+      "nl": [
+        "zondag"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "الأحد"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w14",
+      "ar": "غدا",
+      "tr": "ġədda",
+      "nl": [
+        "morgen"
+      ],
+      "soort": "bijwoord",
+      "notitie": "Niet verwarren met {ar|الغدا} (*l-ġda*), het middageten.",
+      "alt": [
+        "غدّا"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w15",
+      "ar": "البارح",
+      "tr": "l-bārəḥ",
+      "nl": [
+        "gisteren"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p2-l23-w16",
+      "ar": "الضهر",
+      "tr": "ḍ-ḍhər",
+      "nl": [
+        "twaalf uur 's middags, het middaguur"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "الظهر"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w17",
+      "ar": "نهار",
+      "tr": "nhār",
+      "nl": [
+        "dag"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|نهار الجمعة} (*nhār j-jəmʿa*), (op) vrijdag."
+    },
+    {
+      "id": "da-j1-p2-l23-w18",
+      "ar": "الويكاند",
+      "tr": "l-wikānd",
+      "nl": [
+        "het weekend"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "الويكند"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w19",
+      "ar": "عطلة",
+      "tr": "ʿuṭla",
+      "nl": [
+        "vakantie, vrije dag"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l23-w20",
+      "ar": "قبل",
+      "tr": "qbəl",
+      "nl": [
+        "voor (tijd), eerder"
+      ],
+      "soort": "voorzetsel",
+      "notitie": "*Voor* + tijd of ding: {ar|قبل من} (*qbəl mən*) hoor je ook."
+    },
+    {
+      "id": "da-j1-p2-l23-w21",
+      "ar": "حتى ل",
+      "tr": "ḥtta l",
+      "nl": [
+        "tot"
+      ],
+      "soort": "voorzetsel",
+      "alt": [
+        "حتال"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l23-w22",
+      "ar": "نيشان",
+      "tr": "nīšān",
+      "nl": [
+        "precies",
+        "rechtdoor"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p2-l23-w23",
+      "ar": "تقريبا",
+      "tr": "təqrībən",
+      "nl": [
+        "ongeveer"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p2-l23-w24",
+      "ar": "نتلاقاو",
+      "tr": "nətlāqāw",
+      "nl": [
+        "we zien elkaar, laten we afspreken"
+      ],
+      "soort": "werkwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Hoe laat is het?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شحال هادي ف الساعة؟",
+              "tr": "šḥāl hādi f s-sāʿa?",
+              "nl": "Hoe laat is het?"
+            },
+            {
+              "ar": "هادي التلاتة.",
+              "tr": "hādi t-tlāta.",
+              "nl": "Het is drie uur."
+            },
+            {
+              "ar": "هادي الجوج نيشان.",
+              "tr": "hādi j-jūj nīšān.",
+              "nl": "Het is precies twee uur."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Je zegt {ar|هادي} (*dit is*) en dan het getal **met lidwoord**. Eén uur is {ar|الوحدة} (*l-wəḥda*), twee uur {ar|الجوج} (*j-jūj*), twaalf uur {ar|الطناش} (*ṭ-ṭnāš*). In snelle spraak hoor je ook {ar|هادي جوج}, zonder lidwoord."
+        },
+        {
+          "type": "waarom",
+          "md": "Waarom {ar|هادي} en niet {ar|هادا}? Omdat {ar|ساعة} (*uur*) vrouwelijk is, ook als je het woord niet uitspreekt. Daarom is één uur ook {ar|الوحدة} en niet {ar|الواحد}."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|شحال هادي} zonder *f s-sāʿa* betekent iets anders: *hoe lang geleden?*"
+        }
+      ]
+    },
+    {
+      "titel": "Half drie is twee en een half",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هادي الجوج ونص.",
+              "tr": "hādi j-jūj u nəṣṣ.",
+              "nl": "Het is half drie."
+            },
+            {
+              "ar": "هادي الربعة وربع.",
+              "tr": "hādi r-rəbʿa u rbəʿ.",
+              "nl": "Het is kwart over vier."
+            },
+            {
+              "ar": "هادي الخمسة قل ربع.",
+              "tr": "hādi l-xəmsa qəll rbəʿ.",
+              "nl": "Het is kwart voor vijf."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Klok",
+            "Darija",
+            "Letterlijk"
+          ],
+          "rijen": [
+            [
+              "2.00",
+              "الجوج|j-jūj",
+              "de twee"
+            ],
+            [
+              "2.15",
+              "الجوج وربع|j-jūj u rbəʿ",
+              "twee en een kwart"
+            ],
+            [
+              "2.30",
+              "الجوج ونص|j-jūj u nəṣṣ",
+              "twee en een half"
+            ],
+            [
+              "2.45",
+              "التلاتة قل ربع|t-tlāta qəll rbəʿ",
+              "drie min een kwart"
+            ],
+            [
+              "2.10",
+              "الجوج وعشرة|j-jūj u ʿəšra",
+              "twee en tien"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Hier gaat het bij Nederlanders vaak mis! Wij kijken bij *half drie* vooruit naar drie. Het Darija telt op vanaf het uur dat al geslagen heeft: *twee en een half*. Bij *kwart voor* tellen beide talen terug."
+        },
+        {
+          "type": "letop",
+          "md": "Hoor je {ar|التلاتة ونص}, dan is het dus **half vier**. Kom je op half drie, dan ben je een uur te vroeg."
+        }
+      ]
+    },
+    {
+      "titel": "Dagen en afspraken",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "نتلاقاو نهار الخميس مع الستة.",
+              "tr": "nətlāqāw nhār l-xmīs mʿa s-sətta.",
+              "nl": "We zien elkaar donderdag om zes uur."
+            },
+            {
+              "ar": "كانخدم من الاتنين حتى للجمعة.",
+              "tr": "kanxdəm mən l-tnīn ḥtta l-j-jəmʿa.",
+              "nl": "Ik werk van maandag tot en met vrijdag."
+            },
+            {
+              "ar": "غدا عندي عطلة.",
+              "tr": "ġədda ʿəndi ʿuṭla.",
+              "nl": "Morgen heb ik vrij."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Om* + tijd is {ar|مع} (*mʿa*, met) of {ar|ف}. Een dag zet je er gewoon bij, vaak met {ar|نهار} ervoor. *Van … tot* is {ar|من … حتى ل}."
+        },
+        {
+          "type": "waarom",
+          "md": "De week telt vanaf zondag, *de eerste*: in *l-tnīn* (maandag) hoor je *twee*, in *t-tlāt* drie, in *l-arbəʿ* vier en in *l-xmīs* vijf. Vrijdag is de dag van *jəmʿ*, het samenkomen in de moskee. Dezelfde klanken zitten in {ar|مجموعين}, samen."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|غدا} (*ġədda*, morgen) en {ar|الغدا} (*l-ġda*, het middageten) schrijf je bijna gelijk. Het lidwoord maakt het verschil."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: een afspraak maken",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "واش عندك الوقت نهار السبت؟",
+              "tr": "wāš ʿəndək l-wəqt nhār s-səbt?",
+              "nl": "Heb je zaterdag tijd?"
+            },
+            {
+              "ar": "السبت كانخدم حتى للجوج.",
+              "tr": "s-səbt kanxdəm ḥtta l-j-jūj.",
+              "nl": "Zaterdag werk ik tot twee uur."
+            },
+            {
+              "ar": "واخا، نتلاقاو مع التلاتة ونص؟",
+              "tr": "wāxxa, nətlāqāw mʿa t-tlāta u nəṣṣ?",
+              "nl": "Oké, zullen we om half vier afspreken?"
+            },
+            {
+              "ar": "مزيان. فين؟",
+              "tr": "məzyān. fīn?",
+              "nl": "Goed. Waar?"
+            },
+            {
+              "ar": "ف القهوة، حدا المحطة.",
+              "tr": "f l-qəhwa, ḥda l-məḥəṭṭa.",
+              "nl": "In het café, naast het station."
+            },
+            {
+              "ar": "واخا، التلاتة ونص نيشان!",
+              "tr": "wāxxa, t-tlāta u nəṣṣ nīšān!",
+              "nl": "Oké, precies half vier!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-tijd",
+          "paren": [
+            {
+              "ar": "الاتنين",
+              "nl": "maandag",
+              "woord": "da-j1-p2-l23-w07"
+            },
+            {
+              "ar": "التلات",
+              "nl": "dinsdag",
+              "woord": "da-j1-p2-l23-w08"
+            },
+            {
+              "ar": "الاربع",
+              "nl": "woensdag",
+              "woord": "da-j1-p2-l23-w09"
+            },
+            {
+              "ar": "الخميس",
+              "nl": "donderdag",
+              "woord": "da-j1-p2-l23-w10"
+            },
+            {
+              "ar": "الجمعة",
+              "nl": "vrijdag",
+              "woord": "da-j1-p2-l23-w11"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-tijd",
+          "paren": [
+            {
+              "ar": "السبت",
+              "nl": "zaterdag",
+              "woord": "da-j1-p2-l23-w12"
+            },
+            {
+              "ar": "الحد",
+              "nl": "zondag",
+              "woord": "da-j1-p2-l23-w13"
+            },
+            {
+              "ar": "غدا",
+              "nl": "morgen",
+              "woord": "da-j1-p2-l23-w14"
+            },
+            {
+              "ar": "البارح",
+              "nl": "gisteren",
+              "woord": "da-j1-p2-l23-w15"
+            },
+            {
+              "ar": "عطلة",
+              "nl": "vakantie",
+              "woord": "da-j1-p2-l23-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "نيشان",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "precies",
+            "ongeveer",
+            "tot"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|نيشان} (*nīšān*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-tijd",
+          "vraag": "Vandaag is het {ar|الجمعة}. Welke dag is het {ar|غدا}?",
+          "opties": [
+            "السبت",
+            "الخميس",
+            "الحد"
+          ],
+          "juist": 0,
+          "uitleg": "Na vrijdag komt zaterdag.",
+          "woord": "da-j1-p2-l23-w12"
+        }
+      ]
+    },
+    {
+      "titel": "Klokkijken",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-tijd",
+          "vraag": "Hoe laat is het: {ar|هادي الجوج ونص}?",
+          "opties": [
+            "half drie",
+            "half twee",
+            "twee uur"
+          ],
+          "juist": 0,
+          "uitleg": "*Twee en een half* is half drie.",
+          "woord": "da-j1-p2-l23-w04"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-tijd",
+          "vraag": "Het is half acht. Wat zeg je?",
+          "opties": [
+            "السبعة ونص",
+            "التمنية ونص",
+            "التمنية قل ربع"
+          ],
+          "juist": 0,
+          "uitleg": "*Zeven en een half*.",
+          "woord": "da-j1-p2-l23-w04"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-tijd",
+          "tekst": "هادي التسعود وربع",
+          "vraag": "Hoe laat is het?",
+          "opties": [
+            "kwart over negen",
+            "kwart voor negen",
+            "half negen"
+          ],
+          "juist": 0,
+          "uitleg": "*u rbəʿ*: en een kwart."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-tijd",
+          "tekst": "هادي العشرة قل ربع",
+          "vraag": "Hoe laat is het?",
+          "opties": [
+            "kwart voor tien",
+            "kwart over tien",
+            "half tien"
+          ],
+          "juist": 0,
+          "uitleg": "*qəll rbəʿ*: min een kwart."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-tijd",
+          "zin": "هادي الخمسة ___.",
+          "nl": "Het is half zes.",
+          "antwoord": [
+            "ونص"
+          ],
+          "uitleg": "*Vijf en een half* is half zes.",
+          "woordbank": [
+            "ونص",
+            "وربع",
+            "قل ربع"
+          ],
+          "woord": "da-j1-p2-l23-w04"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-tijd",
+          "instructie": "Schrijf de tijd (zonder {ar|هادي}):",
+          "rijen": [
+            {
+              "label": "1.00",
+              "antwoord": "الوحدة",
+              "tr": "l-wəḥda"
+            },
+            {
+              "label": "4.30",
+              "antwoord": "الربعة ونص",
+              "tr": "r-rəbʿa u nəṣṣ"
+            },
+            {
+              "label": "6.15",
+              "antwoord": "الستة وربع",
+              "tr": "s-sətta u rbəʿ"
+            }
+          ],
+          "uitleg": "Uur met lidwoord, dan het deel."
+        }
+      ]
+    },
+    {
+      "titel": "Afspreken",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-tijd",
+          "zin": "نتلاقاو ___ التمنية.",
+          "nl": "We spreken om acht uur af.",
+          "antwoord": [
+            "مع"
+          ],
+          "uitleg": "*Om* een tijd: {ar|مع}.",
+          "woordbank": [
+            "مع",
+            "من",
+            "تحت"
+          ],
+          "woord": "da-j1-p2-l23-w24"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-tijd",
+          "zin": "كانخدم من التسعود ___ الخمسة.",
+          "nl": "Ik werk van negen tot vijf.",
+          "antwoord": [
+            "حتى ل"
+          ],
+          "uitleg": "*Tot* is {ar|حتى ل}.",
+          "woordbank": [
+            "حتى ل",
+            "مع",
+            "قبل"
+          ],
+          "woord": "da-j1-p2-l23-w21"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-tijd",
+          "nl": "Donderdag heb ik een afspraak om tien uur.",
+          "woorden": [
+            "نهار",
+            "الخميس",
+            "عندي",
+            "موعد",
+            "مع",
+            "العشرة."
+          ],
+          "uitleg": "Dag, wat, tijd.",
+          "ook": [
+            [
+              "عندي",
+              "موعد",
+              "نهار",
+              "الخميس",
+              "مع",
+              "العشرة."
+            ],
+            [
+              "عندي",
+              "موعد",
+              "مع",
+              "العشرة.",
+              "نهار",
+              "الخميس"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-tijd",
+          "nl": "Hoe laat is het, alsjeblieft?",
+          "woorden": [
+            "شحال",
+            "هادي",
+            "ف",
+            "الساعة،",
+            "عافاك؟"
+          ],
+          "uitleg": "De vaste vraag, met {ar|عافاك}."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-tijd",
+          "bron": "الحانوت كايحل مع التسعود.",
+          "antwoorden": [
+            "het winkeltje opent om negen uur",
+            "het winkeltje opent om negen uur open",
+            "het winkeltje opent om 9 uur",
+            "het winkeltje opent om 9 uur open",
+            "het winkeltje gaat open om negen uur",
+            "het winkeltje gaat open om negen uur open",
+            "het winkeltje gaat open om 9 uur",
+            "het winkeltje gaat open om 9 uur open",
+            "het winkeltje gaat om negen uur",
+            "het winkeltje gaat om negen uur open",
+            "het winkeltje gaat om 9 uur",
+            "het winkeltje gaat om 9 uur open",
+            "de winkel opent om negen uur",
+            "de winkel opent om negen uur open",
+            "de winkel opent om 9 uur",
+            "de winkel opent om 9 uur open",
+            "de winkel gaat open om negen uur",
+            "de winkel gaat open om negen uur open",
+            "de winkel gaat open om 9 uur",
+            "de winkel gaat open om 9 uur open",
+            "de winkel gaat om negen uur",
+            "de winkel gaat om negen uur open",
+            "de winkel gaat om 9 uur",
+            "de winkel gaat om 9 uur open"
+          ],
+          "uitleg": "{ar|كايحل} is *opent*; het werkwoord staat in de trainer.",
+          "tr": "l-ḥānūt kayḥəll mʿa t-təsʿūd.",
+          "woord": "da-j1-p2-l23-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-tijd",
+          "bron": "ف الويكاند كاننوض معطل.",
+          "antwoorden": [
+            "in het weekend sta ik laat op",
+            "ik sta in het weekend laat op"
+          ],
+          "uitleg": "{ar|ف الويكاند}: in het weekend.",
+          "tr": "f l-wikānd kannūḍ mʿəṭṭəl.",
+          "woord": "da-j1-p2-l23-w18"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-tijd",
+          "bron": "Hoe laat is het?",
+          "antwoorden": [
+            "شحال هادي ف الساعة",
+            "شحال الساعة",
+            "شحال هادي فالساعة",
+            "شحال ف الساعة"
+          ],
+          "uitleg": "*šḥāl hādi f s-sāʿa?*",
+          "woord": "da-j1-p2-l23-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-tijd",
+          "bron": "Het is drie uur.",
+          "antwoorden": [
+            "التلاتة",
+            "تلاتة",
+            "هادي التلاتة",
+            "هادي تلاتة"
+          ],
+          "uitleg": "*hādi t-tlāta*.",
+          "woord": "da-j1-p1-l09-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-tijd",
+          "bron": "Morgen heb ik vrij.",
+          "antwoorden": [
+            "غدا عندي عطلة",
+            "غدا عندي العطلة"
+          ],
+          "uitleg": "*ġədda ʿəndi ʿuṭla*.",
+          "woord": "da-j1-p2-l23-w19"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-tijd",
+          "opdracht": "Vertel hardop hoe je week eruitziet: wat je op vijf verschillende dagen doet, met minstens drie kloktijden. Stel daarna een afspraak voor.",
+          "model": [
+            {
+              "ar": "من الاتنين حتى للخميس كانخدم. كانخرج مع التمنية وكانرجع مع الستة ونص.",
+              "tr": "mən l-tnīn ḥtta l-l-xmīs kanxdəm. kanxrəj mʿa t-tmənya u kanrjəʿ mʿa s-sətta u nəṣṣ.",
+              "nl": "Van maandag tot en met donderdag werk ik. Ik ga om acht uur weg en kom om half zeven terug."
+            },
+            {
+              "ar": "نهار الحد كاناكلو مع العائلة. واش نتلاقاو نهار السبت مع الجوج؟",
+              "tr": "nhār l-ḥədd kanāklu mʿa l-ʿāʾila. wāš nətlāqāw nhār s-səbt mʿa j-jūj?",
+              "nl": "Zondag eten we met de familie. Zullen we zaterdag om twee uur afspreken?"
+            }
+          ],
+          "checklist": [
+            "Ik noemde vijf dagen.",
+            "Ik noemde drie kloktijden, waarvan één met *u nəṣṣ*.",
+            "Ik gebruikte *mən … ḥtta l*.",
+            "Ik stelde een dag en tijd voor met *nətlāqāw*."
+          ],
+          "uitleg": "Zeg een week lang elke keer dat je op de klok kijkt de tijd in het Darija."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-tijd",
+        "paren": [
+          {
+            "ar": "التلات",
+            "nl": "dinsdag",
+            "woord": "da-j1-p2-l23-w08"
+          },
+          {
+            "ar": "الحد",
+            "nl": "zondag",
+            "woord": "da-j1-p2-l23-w13"
+          },
+          {
+            "ar": "دقيقة",
+            "nl": "minuut",
+            "woord": "da-j1-p2-l23-w03"
+          },
+          {
+            "ar": "قبل",
+            "nl": "voor (tijd)",
+            "woord": "da-j1-p2-l23-w20"
+          },
+          {
+            "ar": "الضهر",
+            "nl": "het middaguur",
+            "woord": "da-j1-p2-l23-w16"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|تقريبا}?",
+        "opties": [
+          "ongeveer",
+          "precies",
+          "gisteren"
+        ],
+        "juist": 0,
+        "uitleg": "*təqrībən* is *ongeveer*.",
+        "woord": "da-j1-p2-l23-w23"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-tijd",
+        "vraag": "Hoe laat is het: {ar|الستة ونص}?",
+        "opties": [
+          "half zeven",
+          "half zes",
+          "kwart over zes"
+        ],
+        "juist": 0,
+        "uitleg": "*Zes en een half*.",
+        "woord": "da-j1-p2-l23-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-tijd",
+        "vraag": "Het is kwart voor twaalf. Wat zeg je?",
+        "opties": [
+          "الطناش قل ربع",
+          "الحضاش وربع",
+          "الطناش وربع"
+        ],
+        "juist": 0,
+        "uitleg": "*Twaalf min een kwart*.",
+        "woord": "da-j1-p2-l23-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-tijd",
+        "vraag": "Welke dag komt na {ar|الاربع}?",
+        "opties": [
+          "الخميس",
+          "التلات",
+          "الجمعة"
+        ],
+        "juist": 0,
+        "uitleg": "Woensdag, donderdag.",
+        "woord": "da-j1-p2-l23-w10"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-tijd",
+        "tekst": "نتلاقاو نهار الاتنين مع الربعة",
+        "vraag": "Wat is de afspraak?",
+        "opties": [
+          "maandag om vier uur",
+          "maandag om half vier",
+          "dinsdag om vier uur"
+        ],
+        "juist": 0,
+        "uitleg": "*l-tnīn … r-rəbʿa*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-tijd",
+        "tekst": "البارح",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "gisteren",
+          "morgen",
+          "vandaag"
+        ],
+        "juist": 0,
+        "uitleg": "Je hoorde {ar|البارح} (*l-bārəḥ*)."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-tijd",
+        "zin": "كانفطر مع السبعة ___.",
+        "nl": "Ik ontbijt om kwart over zeven.",
+        "antwoord": [
+          "وربع"
+        ],
+        "uitleg": "*Zeven en een kwart*.",
+        "woordbank": [
+          "وربع",
+          "ونص",
+          "قل ربع"
+        ],
+        "woord": "da-j1-p2-l23-w05"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-tijd",
+        "instructie": "Schrijf de tijd (zonder {ar|هادي}):",
+        "rijen": [
+          {
+            "label": "3.00",
+            "antwoord": "التلاتة",
+            "tr": "t-tlāta"
+          },
+          {
+            "label": "8.30",
+            "antwoord": "التمنية ونص",
+            "tr": "t-tmənya u nəṣṣ"
+          },
+          {
+            "label": "9.45",
+            "antwoord": "العشرة قل ربع",
+            "tr": "l-ʿəšra qəll rbəʿ"
+          }
+        ],
+        "uitleg": "Uur met lidwoord."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-tijd",
+        "nl": "Vrijdag eten we couscous bij mijn oma.",
+        "woorden": [
+          "نهار",
+          "الجمعة",
+          "كاناكلو",
+          "الكسكسو",
+          "عند",
+          "جداتي."
+        ],
+        "uitleg": "Dag vooraan; het werkwoord schuift niet.",
+        "ook": [
+          [
+            "كاناكلو",
+            "الكسكسو",
+            "نهار",
+            "الجمعة",
+            "عند",
+            "جداتي."
+          ],
+          [
+            "كاناكلو",
+            "الكسكسو",
+            "عند",
+            "جداتي.",
+            "نهار",
+            "الجمعة"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-tijd",
+        "bron": "المدرسة من التمنية حتى للطناش.",
+        "antwoorden": [
+          "de school is van acht tot twaalf",
+          "de school is van acht tot twaalf uur",
+          "de school is van acht tot 12",
+          "de school is van acht tot 12 uur",
+          "de school is van acht uur tot twaalf",
+          "de school is van acht uur tot twaalf uur",
+          "de school is van acht uur tot 12",
+          "de school is van acht uur tot 12 uur",
+          "de school is van 8 tot twaalf",
+          "de school is van 8 tot twaalf uur",
+          "de school is van 8 tot 12",
+          "de school is van 8 tot 12 uur",
+          "de school is van 8 uur tot twaalf",
+          "de school is van 8 uur tot twaalf uur",
+          "de school is van 8 uur tot 12",
+          "de school is van 8 uur tot 12 uur",
+          "de school duurt van acht tot twaalf",
+          "de school duurt van acht tot twaalf uur",
+          "de school duurt van acht tot 12",
+          "de school duurt van acht tot 12 uur",
+          "de school duurt van acht uur tot twaalf",
+          "de school duurt van acht uur tot twaalf uur",
+          "de school duurt van acht uur tot 12",
+          "de school duurt van acht uur tot 12 uur",
+          "de school duurt van 8 tot twaalf",
+          "de school duurt van 8 tot twaalf uur",
+          "de school duurt van 8 tot 12",
+          "de school duurt van 8 tot 12 uur",
+          "de school duurt van 8 uur tot twaalf",
+          "de school duurt van 8 uur tot twaalf uur",
+          "de school duurt van 8 uur tot 12",
+          "de school duurt van 8 uur tot 12 uur",
+          "school is van acht tot twaalf",
+          "school is van acht tot twaalf uur",
+          "school is van acht tot 12",
+          "school is van acht tot 12 uur",
+          "school is van acht uur tot twaalf",
+          "school is van acht uur tot twaalf uur",
+          "school is van acht uur tot 12",
+          "school is van acht uur tot 12 uur",
+          "school is van 8 tot twaalf",
+          "school is van 8 tot twaalf uur",
+          "school is van 8 tot 12",
+          "school is van 8 tot 12 uur",
+          "school is van 8 uur tot twaalf",
+          "school is van 8 uur tot twaalf uur",
+          "school is van 8 uur tot 12",
+          "school is van 8 uur tot 12 uur",
+          "school duurt van acht tot twaalf",
+          "school duurt van acht tot twaalf uur",
+          "school duurt van acht tot 12",
+          "school duurt van acht tot 12 uur",
+          "school duurt van acht uur tot twaalf",
+          "school duurt van acht uur tot twaalf uur",
+          "school duurt van acht uur tot 12",
+          "school duurt van acht uur tot 12 uur",
+          "school duurt van 8 tot twaalf",
+          "school duurt van 8 tot twaalf uur",
+          "school duurt van 8 tot 12",
+          "school duurt van 8 tot 12 uur",
+          "school duurt van 8 uur tot twaalf",
+          "school duurt van 8 uur tot twaalf uur",
+          "school duurt van 8 uur tot 12",
+          "school duurt van 8 uur tot 12 uur"
+        ],
+        "uitleg": "{ar|من … حتى ل}: van … tot.",
+        "tr": "l-mədrāsa mən t-tmənya ḥtta l-ṭ-ṭnāš.",
+        "woord": "da-j1-p2-l23-w21"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-tijd",
+        "bron": "Het is half drie.",
+        "antwoorden": [
+          "الجوج ونص",
+          "جوج ونص",
+          "هادي الجوج ونص",
+          "هادي جوج ونص"
+        ],
+        "uitleg": "*hādi j-jūj u nəṣṣ*.",
+        "woord": "da-j1-p2-l23-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-tijd",
+        "bron": "We zien elkaar morgen.",
+        "antwoorden": [
+          "نتلاقاو غدا",
+          "غدا نتلاقاو"
+        ],
+        "uitleg": "*nətlāqāw ġədda*.",
+        "woord": "da-j1-p2-l23-w24"
+      }
+    ]
+  }
+}

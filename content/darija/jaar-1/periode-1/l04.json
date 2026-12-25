@@ -1,0 +1,1024 @@
+{
+  "id": "da-j1-p1-l04",
+  "code": "L04",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Zijn zonder \"zijn\"",
+  "thema": "Zeggen wie, wat of waar iemand is",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen wie of wat iemand is, zonder een woord voor *zijn*.",
+    "beroepen en rollen mannelijk en vrouwelijk maken.",
+    "een ja/nee-vraag stellen met mijn stem."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l04-w01",
+      "ar": "طالب",
+      "tr": "ṭālib",
+      "nl": [
+        "student"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w02",
+      "ar": "طالبة",
+      "tr": "ṭāliba",
+      "nl": [
+        "studente"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w03",
+      "ar": "أستاذ",
+      "tr": "ustād",
+      "nl": [
+        "leraar"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w04",
+      "ar": "أستاذة",
+      "tr": "ustāda",
+      "nl": [
+        "lerares"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w05",
+      "ar": "طبيب",
+      "tr": "ṭbīb",
+      "nl": [
+        "dokter (man)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w06",
+      "ar": "طبيبة",
+      "tr": "ṭbība",
+      "nl": [
+        "dokter (vrouw)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w07",
+      "ar": "خدام",
+      "tr": "xəddām",
+      "nl": [
+        "aan het werk (over een man)",
+        "heeft werk"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w08",
+      "ar": "خدامة",
+      "tr": "xəddāma",
+      "nl": [
+        "aan het werk (over een vrouw)"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w09",
+      "ar": "راجل",
+      "tr": "rājəl",
+      "nl": [
+        "man"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w10",
+      "ar": "مرا",
+      "tr": "mra",
+      "nl": [
+        "vrouw"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "مرأة"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l04-w11",
+      "ar": "ولد",
+      "tr": "wəld",
+      "nl": [
+        "jongen",
+        "zoon"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w12",
+      "ar": "بنت",
+      "tr": "bənt",
+      "nl": [
+        "meisje",
+        "dochter"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w13",
+      "ar": "مشغول",
+      "tr": "məšġūl",
+      "nl": [
+        "druk, bezet (over een man)"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w14",
+      "ar": "مشغولة",
+      "tr": "məšġūla",
+      "nl": [
+        "druk, bezet (over een vrouw)"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w15",
+      "ar": "جار",
+      "tr": "jār",
+      "nl": [
+        "buurman"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w16",
+      "ar": "جارة",
+      "tr": "jāra",
+      "nl": [
+        "buurvrouw"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w17",
+      "ar": "هنا",
+      "tr": "hna",
+      "nl": [
+        "hier"
+      ],
+      "soort": "bijwoord",
+      "notitie": "Let op de *h*: {ar|حنا} (*ḥna*, wij) heeft een hese ḥ.",
+      "alt": [
+        "هنايا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l04-w18",
+      "ar": "تما",
+      "tr": "təmma",
+      "nl": [
+        "daar"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w19",
+      "ar": "دابا",
+      "tr": "dāba",
+      "nl": [
+        "nu"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w20",
+      "ar": "اليوم",
+      "tr": "l-yūm",
+      "nl": [
+        "vandaag"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p1-l04-w21",
+      "ar": "مزيان",
+      "tr": "məzyān",
+      "nl": [
+        "goed, mooi"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Als antwoord: *prima!*"
+    },
+    {
+      "id": "da-j1-p1-l04-w22",
+      "ar": "و",
+      "tr": "u",
+      "nl": [
+        "en"
+      ],
+      "soort": "voegwoord",
+      "notitie": "Vast aan het volgende woord geschreven: {ar|ونتا}."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Een zin zonder \"zijn\"",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أنا طالب.",
+              "tr": "āna ṭālib.",
+              "nl": "Ik ben student."
+            },
+            {
+              "ar": "هي أستاذة.",
+              "tr": "hiya ustāda.",
+              "nl": "Zij is lerares."
+            },
+            {
+              "ar": "هو مشغول دابا.",
+              "tr": "huwa məšġūl dāba.",
+              "nl": "Hij is nu druk."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Het Darija heeft in de tegenwoordige tijd **geen woord voor ben, bent of is**. Je zet de persoon en de informatie gewoon naast elkaar:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie?",
+            "Wat of hoe?",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "أنا|āna",
+              "طالب|ṭālib",
+              "Ik ben student."
+            ],
+            [
+              "نتي|nti",
+              "أستاذة|ustāda",
+              "Jij bent lerares."
+            ],
+            [
+              "كريم|Karīm",
+              "طبيب|ṭbīb",
+              "Karim is dokter."
+            ],
+            [
+              "هي|hiya",
+              "هنا|hna",
+              "Zij is hier."
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "\"Zijn\" voegt in het Nederlands geen betekenis toe: uit \"ik student\" begrijp je ook wat er bedoeld wordt. Het Darija laat het daarom weg. Je kende dit patroon al: *āna Karīm*, *āna mən fās*, *āna sākən f kāza*. Het is steeds dezelfde zin."
+        },
+        {
+          "type": "letop",
+          "md": "Zoek niet naar een vertaling van *is*. De meest gemaakte beginnersfout is {ar|هو} invullen op die plek. {ar|كريم طبيب} is al een volledige zin."
+        }
+      ]
+    },
+    {
+      "titel": "Beroepen en rollen: met of zonder ‑a",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هو طبيب وهي طبيبة.",
+              "tr": "huwa ṭbīb u hiya ṭbība.",
+              "nl": "Hij is dokter en zij is dokter."
+            },
+            {
+              "ar": "سلمى خدامة اليوم.",
+              "tr": "Salma xəddāma l-yūm.",
+              "nl": "Salma is vandaag aan het werk."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Wat je over iemand zegt, past zich aan die persoon aan. Een vrouw krijgt **‑a**, in schrift {ar|ة}:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Man",
+            "Vrouw",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "طالب|ṭālib",
+              "طالبة|ṭāliba",
+              "student / studente"
+            ],
+            [
+              "أستاذ|ustād",
+              "أستاذة|ustāda",
+              "leraar / lerares"
+            ],
+            [
+              "جار|jār",
+              "جارة|jāra",
+              "buurman / buurvrouw"
+            ],
+            [
+              "خدام|xəddām",
+              "خدامة|xəddāma",
+              "aan het werk"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In een zin zonder werkwoord is de uitgang de lijm: aan *‑a* hoor je dat het woord bij de vrouw hoort. Daarom mag je hem nooit weglaten."
+        },
+        {
+          "type": "letop",
+          "md": "Er zijn paren die je apart leert, net als in het Nederlands: {ar|راجل} (*rājəl*, man) en {ar|مرا} (*mra*, vrouw), {ar|ولد} (*wəld*) en {ar|بنت} (*bənt*). Ook heeft het Darija geen woord voor \"een\" nodig: *āna ṭālib* is \"ik ben (een) student\"."
+        }
+      ]
+    },
+    {
+      "titel": "Vragen met je stem",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "نتا طالب؟",
+              "tr": "nta ṭālib?",
+              "nl": "Ben jij student?"
+            },
+            {
+              "ar": "يوسف هنا؟",
+              "tr": "Yūsəf hna?",
+              "nl": "Is Youssef hier?"
+            },
+            {
+              "ar": "لا، هو خدام دابا.",
+              "tr": "la, huwa xəddām dāba.",
+              "nl": "Nee, hij is nu aan het werk."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Een vraag met ja of nee als antwoord maak je door je **stem omhoog** te laten gaan. De volgorde blijft precies hetzelfde als in een gewone zin."
+        },
+        {
+          "type": "waarom",
+          "md": "In het Nederlands draaien we de volgorde om: *jij bent* wordt *ben jij*. Zonder werkwoord valt er niets om te draaien, dus doet je stem al het werk."
+        },
+        {
+          "type": "letop",
+          "md": "In les 8 leer je een woordje dat je vóór de vraag kunt zetten. Verplicht is dat niet."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: wie is dat?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شكون هي؟",
+              "tr": "škūn hiya?",
+              "nl": "Wie is zij?"
+            },
+            {
+              "ar": "هي ليلى، جارة سلمى.",
+              "tr": "hiya Layla, jārət Salma.",
+              "nl": "Dat is Layla, de buurvrouw van Salma."
+            },
+            {
+              "ar": "هي طالبة؟",
+              "tr": "hiya ṭāliba?",
+              "nl": "Is ze studente?"
+            },
+            {
+              "ar": "لا، هي طبيبة. خدامة ف الرباط.",
+              "tr": "la, hiya ṭbība. xəddāma f r-rbāṭ.",
+              "nl": "Nee, ze is dokter. Ze werkt in Rabat."
+            },
+            {
+              "ar": "مزيان!",
+              "tr": "məzyān!",
+              "nl": "Mooi!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "In {ar|جارة سلمى} hoor je een *t*: *jārət Salma*. De ة wordt een t als er meteen een bezitter achter komt. Je hoeft dat nu alleen te herkennen."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "راجل",
+              "nl": "man",
+              "woord": "da-j1-p1-l04-w09"
+            },
+            {
+              "ar": "مرا",
+              "nl": "vrouw",
+              "woord": "da-j1-p1-l04-w10"
+            },
+            {
+              "ar": "ولد",
+              "nl": "jongen",
+              "woord": "da-j1-p1-l04-w11"
+            },
+            {
+              "ar": "بنت",
+              "nl": "meisje",
+              "woord": "da-j1-p1-l04-w12"
+            },
+            {
+              "ar": "جار",
+              "nl": "buurman",
+              "woord": "da-j1-p1-l04-w15"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "هنا",
+              "nl": "hier",
+              "woord": "da-j1-p1-l04-w17"
+            },
+            {
+              "ar": "تما",
+              "nl": "daar",
+              "woord": "da-j1-p1-l04-w18"
+            },
+            {
+              "ar": "دابا",
+              "nl": "nu",
+              "woord": "da-j1-p1-l04-w19"
+            },
+            {
+              "ar": "اليوم",
+              "nl": "vandaag",
+              "woord": "da-j1-p1-l04-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat betekent {ar|خدام}?",
+          "opties": [
+            "aan het werk",
+            "student",
+            "druk"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|خدام} komt van *werken*.",
+          "woord": "da-j1-p1-l04-w07"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "مشغول",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "druk, bezet",
+            "aan het werk",
+            "goed"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|مشغول} (*məšġūl*)."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "بنت",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "meisje",
+            "jongen",
+            "vrouw"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|بنت} (*bənt*)."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen zonder \"zijn\"",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-zijn",
+          "vraag": "Hoe zeg je \"Karim is dokter\"?",
+          "opties": [
+            "كريم طبيب",
+            "كريم من طبيب",
+            "طبيب شكون كريم"
+          ],
+          "juist": 0,
+          "uitleg": "Persoon + informatie, zonder *is*.",
+          "woord": "da-j1-p1-l04-w05"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-zijn",
+          "nl": "Hij is nu aan het werk.",
+          "woorden": [
+            "هو",
+            "خدام",
+            "دابا."
+          ],
+          "uitleg": "Persoon, informatie, tijd.",
+          "ook": [
+            [
+              "دابا.",
+              "هو",
+              "خدام"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-zijn",
+          "nl": "Zij is vandaag hier.",
+          "woorden": [
+            "هي",
+            "هنا",
+            "اليوم."
+          ],
+          "uitleg": "Ook een plaats kan het tweede deel zijn.",
+          "ook": [
+            [
+              "هي",
+              "اليوم.",
+              "هنا"
+            ],
+            [
+              "اليوم.",
+              "هي",
+              "هنا"
+            ]
+          ]
+        },
+        {
+          "type": "invullen",
+          "tag": "da-zijn",
+          "zin": "أنا ___.",
+          "nl": "Ik ben studente.",
+          "antwoord": [
+            "طالبة"
+          ],
+          "uitleg": "\"Studente\" is een vrouw: *-a*.",
+          "woordbank": [
+            "طالبة",
+            "طالب",
+            "أستاذة"
+          ],
+          "woord": "da-j1-p1-l04-w02"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-zijn",
+          "vraag": "Wat betekent {ar|هو هنا؟}",
+          "opties": [
+            "Is hij hier?",
+            "Hij is hier.",
+            "Wie is hier?"
+          ],
+          "juist": 0,
+          "uitleg": "Het vraagteken (je stem omhoog) maakt er een vraag van.",
+          "woord": "da-j1-p1-l04-w17"
+        }
+      ]
+    },
+    {
+      "titel": "Mannelijk en vrouwelijk",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-geslacht",
+          "instructie": "Geef de vorm voor een vrouw:",
+          "rijen": [
+            {
+              "label": "أستاذ",
+              "antwoord": "أستاذة",
+              "tr": "ustāda"
+            },
+            {
+              "label": "جار",
+              "antwoord": "جارة",
+              "tr": "jāra"
+            },
+            {
+              "label": "مشغول",
+              "antwoord": "مشغولة",
+              "tr": "məšġūla"
+            },
+            {
+              "label": "طبيب",
+              "antwoord": "طبيبة",
+              "tr": "ṭbība"
+            }
+          ],
+          "uitleg": "Zet *-a* ({ar|ة}) achter het woord."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-geslacht",
+          "zin": "سلمى ___ دابا.",
+          "nl": "Salma is nu druk.",
+          "antwoord": [
+            "مشغولة"
+          ],
+          "uitleg": "Salma is een vrouw: *məšġūla*.",
+          "woordbank": [
+            "مشغولة",
+            "مشغول",
+            "خدام"
+          ],
+          "woord": "da-j1-p1-l04-w14"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-geslacht",
+          "zin": "يوسف ___.",
+          "nl": "Youssef is leraar.",
+          "antwoord": [
+            "أستاذ"
+          ],
+          "uitleg": "Youssef is een man: *ustād*.",
+          "woordbank": [
+            "أستاذ",
+            "أستاذة",
+            "طالبة"
+          ],
+          "woord": "da-j1-p1-l04-w03"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-geslacht",
+          "tekst": "أنا خدامة اليوم",
+          "vraag": "Wie spreekt hier?",
+          "opties": [
+            "een vrouw",
+            "een man",
+            "een groep"
+          ],
+          "juist": 0,
+          "uitleg": "*xəddāma* eindigt op *-a*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-zijn",
+          "bron": "هي طبيبة ف فاس.",
+          "antwoorden": [
+            "zij is dokter in fes",
+            "zij is dokter in fez",
+            "zij is arts in fes",
+            "zij is arts in fez",
+            "ze is dokter in fes",
+            "ze is dokter in fez",
+            "ze is arts in fes",
+            "ze is arts in fez"
+          ],
+          "uitleg": "Geen woord voor *is*.",
+          "tr": "hiya ṭbība f fās.",
+          "woord": "da-j1-p1-l04-w06"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-zijn",
+          "bron": "نتا طالب؟",
+          "antwoorden": [
+            "ben jij student?",
+            "ben jij een student?",
+            "ben je student?",
+            "ben je een student?"
+          ],
+          "uitleg": "Een vraag zonder andere volgorde.",
+          "tr": "nta ṭālib?",
+          "woord": "da-j1-p1-l04-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-zijn",
+          "bron": "Ik ben hier.",
+          "antwoorden": [
+            "أنا هنا",
+            "أنا هنايا"
+          ],
+          "uitleg": "*āna hna*.",
+          "woord": "da-j1-p1-l04-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-zijn",
+          "bron": "Hij is leraar.",
+          "antwoorden": [
+            "هو أستاذ"
+          ],
+          "uitleg": "*huwa ustād*.",
+          "woord": "da-j1-p1-l04-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-geslacht",
+          "bron": "Zij is nu aan het werk.",
+          "antwoorden": [
+            "هي خدامة دابا"
+          ],
+          "uitleg": "*hiya xəddāma dāba*.",
+          "woord": "da-j1-p1-l04-w08"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Vertel in vijf korte zinnen over jezelf en één bekende: naam, herkomst, woonplaats en wat jullie zijn of doen.",
+          "model": [
+            {
+              "ar": "أنا سميتي كريم. أنا طالب، ساكن ف هولندا.",
+              "tr": "āna smiyti Karīm. āna ṭālib, sākən f hulanda.",
+              "nl": "Ik heet Karim. Ik ben student en woon in Nederland."
+            },
+            {
+              "ar": "جارتي سميتها نادية. هي أستاذة وهي مشغولة بزاف.",
+              "tr": "jārti smiytha Nādya. hiya ustāda u hiya məšġūla bəzzāf.",
+              "nl": "Mijn buurvrouw heet Nadia. Ze is lerares en ze is heel druk."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte geen woord voor *zijn*.",
+            "Ik zei *-a* bij een vrouw.",
+            "Ik noemde een woonplaats met *f*.",
+            "Ik verbond twee zinnen met *u*."
+          ],
+          "uitleg": "{ar|بزاف} (*bəzzāf*, heel) krijg je in les 5."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "أستاذة",
+            "nl": "lerares",
+            "woord": "da-j1-p1-l04-w04"
+          },
+          {
+            "ar": "جارة",
+            "nl": "buurvrouw",
+            "woord": "da-j1-p1-l04-w16"
+          },
+          {
+            "ar": "مزيان",
+            "nl": "goed, mooi",
+            "woord": "da-j1-p1-l04-w21"
+          },
+          {
+            "ar": "تما",
+            "nl": "daar",
+            "woord": "da-j1-p1-l04-w18"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|دابا}?",
+        "opties": [
+          "nu",
+          "vandaag",
+          "hier"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|دابا} is *nu*, {ar|اليوم} is *vandaag*.",
+        "woord": "da-j1-p1-l04-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-zijn",
+        "vraag": "Welke zin betekent \"Ik ben student\"?",
+        "opties": [
+          "أنا طالب",
+          "أنا هو طالب",
+          "أنا من طالب"
+        ],
+        "juist": 0,
+        "uitleg": "Er komt niets tussen.",
+        "woord": "da-j1-p1-l04-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geslacht",
+        "vraag": "Nadia is druk. Welk woord hoort erbij?",
+        "opties": [
+          "مشغولة",
+          "مشغول",
+          "مشغولي"
+        ],
+        "juist": 0,
+        "uitleg": "Vrouwelijk: *-a*.",
+        "woord": "da-j1-p1-l04-w14"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-zijn",
+        "vraag": "Hoe maak je van {ar|هو هنا} een vraag?",
+        "opties": [
+          "Je stem gaat omhoog.",
+          "Je draait de woorden om.",
+          "Je voegt een woord voor *is* toe."
+        ],
+        "juist": 0,
+        "uitleg": "De volgorde blijft gelijk."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-woorden",
+        "tekst": "راجل",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "man",
+          "vrouw",
+          "jongen"
+        ],
+        "juist": 0,
+        "uitleg": "Je hoorde {ar|راجل} (*rājəl*)."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-geslacht",
+        "tekst": "هي طالبة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Zij is studente.",
+          "Hij is student.",
+          "Zij is lerares."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|طالبة} met *-a*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-geslacht",
+        "zin": "كريم ___ وسلمى طالبة.",
+        "nl": "Karim is student en Salma is studente.",
+        "antwoord": [
+          "طالب"
+        ],
+        "uitleg": "Karim is een man.",
+        "woordbank": [
+          "طالب",
+          "طالبة",
+          "أستاذة"
+        ],
+        "woord": "da-j1-p1-l04-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-geslacht",
+        "instructie": "Geef de vorm voor een vrouw:",
+        "rijen": [
+          {
+            "label": "طالب",
+            "antwoord": "طالبة",
+            "tr": "ṭāliba"
+          },
+          {
+            "label": "خدام",
+            "antwoord": "خدامة",
+            "tr": "xəddāma"
+          },
+          {
+            "label": "أستاذ",
+            "antwoord": "أستاذة",
+            "tr": "ustāda"
+          }
+        ],
+        "uitleg": "Met *-a*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-zijn",
+        "nl": "Zij is dokter en hij is leraar.",
+        "woorden": [
+          "هي",
+          "طبيبة",
+          "وهو",
+          "أستاذ."
+        ],
+        "uitleg": "Twee zinnen zonder *zijn*, verbonden met {ar|و}.",
+        "ook": [
+          [
+            "وهو",
+            "أستاذ.",
+            "هي",
+            "طبيبة"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-zijn",
+        "bron": "هو مشغول اليوم.",
+        "antwoorden": [
+          "hij is vandaag druk",
+          "hij is druk vandaag",
+          "hij is vandaag bezet",
+          "hij is bezet vandaag",
+          "hij heeft het vandaag druk",
+          "hij heeft het druk vandaag"
+        ],
+        "uitleg": "{ar|مشغول} is *druk*.",
+        "tr": "huwa məšġūl l-yūm.",
+        "woord": "da-j1-p1-l04-w13"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-zijn",
+        "bron": "Zij is lerares.",
+        "antwoorden": [
+          "هي أستاذة"
+        ],
+        "uitleg": "*hiya ustāda*.",
+        "woord": "da-j1-p1-l04-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-zijn",
+        "bron": "Ik ben nu hier.",
+        "antwoorden": [
+          "أنا هنا دابا",
+          "أنا دابا هنا",
+          "دابا أنا هنا"
+        ],
+        "uitleg": "*āna hna dāba*.",
+        "woord": "da-j1-p1-l04-w19"
+      }
+    ]
+  }
+}

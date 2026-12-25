@@ -1,0 +1,979 @@
+{
+  "id": "da-j1-p1-l05",
+  "code": "L05",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Wij, jullie, zij",
+  "thema": "Over een groep praten",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "over een groep praten met *wij*, *jullie* en *zij*.",
+    "een groep beschrijven met de uitgang *-īn*.",
+    "zeggen dat iets heel erg of een beetje zo is."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l05-w01",
+      "ar": "حنا",
+      "tr": "ḥna",
+      "nl": [
+        "wij"
+      ],
+      "soort": "voornaamwoord",
+      "notitie": "Met een hese ḥ; {ar|هنا} (*hna*) is *hier*.",
+      "alt": [
+        "احنا",
+        "أحنا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l05-w02",
+      "ar": "نتوما",
+      "tr": "ntuma",
+      "nl": [
+        "jullie"
+      ],
+      "soort": "voornaamwoord",
+      "notitie": "Voor mannen, vrouwen en gemengde groepen.",
+      "alt": [
+        "أنتوما"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l05-w03",
+      "ar": "هوما",
+      "tr": "huma",
+      "nl": [
+        "zij (meer personen)"
+      ],
+      "soort": "voornaamwoord",
+      "alt": [
+        "هما"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l05-w04",
+      "ar": "ساكنين",
+      "tr": "sāknīn",
+      "nl": [
+        "wonen (over een groep)"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l05-w05",
+      "ar": "خدامين",
+      "tr": "xəddāmīn",
+      "nl": [
+        "aan het werk (over een groep)"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l05-w06",
+      "ar": "مشغولين",
+      "tr": "məšġūlīn",
+      "nl": [
+        "druk, bezet (over een groep)"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l05-w07",
+      "ar": "عيان",
+      "tr": "ʿəyyān",
+      "nl": [
+        "moe"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|عيانة} (*ʿəyyāna*). Groep: {ar|عيانين} (*ʿəyyānīn*)."
+    },
+    {
+      "id": "da-j1-p1-l05-w08",
+      "ar": "فرحان",
+      "tr": "fərḥān",
+      "nl": [
+        "blij"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|فرحانة} (*fərḥāna*). Groep: {ar|فرحانين} (*fərḥānīn*)."
+    },
+    {
+      "id": "da-j1-p1-l05-w09",
+      "ar": "واجد",
+      "tr": "wājəd",
+      "nl": [
+        "klaar (om te gaan)"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|واجدة} (*wājda*). Groep: {ar|واجدين} (*wājdīn*)."
+    },
+    {
+      "id": "da-j1-p1-l05-w10",
+      "ar": "كاملين",
+      "tr": "kāmlīn",
+      "nl": [
+        "allemaal"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l05-w11",
+      "ar": "مغاربة",
+      "tr": "mġārba",
+      "nl": [
+        "Marokkanen"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Eén Marokkaan: {ar|مغربي}. Dit meervoud leer je apart."
+    },
+    {
+      "id": "da-j1-p1-l05-w12",
+      "ar": "هولنديين",
+      "tr": "hulandiyyīn",
+      "nl": [
+        "Nederlanders"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l05-w13",
+      "ar": "طلبة",
+      "tr": "ṭəlba",
+      "nl": [
+        "studenten"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Eén student: {ar|طالب}."
+    },
+    {
+      "id": "da-j1-p1-l05-w14",
+      "ar": "صحاب",
+      "tr": "ṣḥāb",
+      "nl": [
+        "vrienden"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|صحابي} (*ṣḥābi*) is *mijn vrienden*."
+    },
+    {
+      "id": "da-j1-p1-l05-w15",
+      "ar": "الناس",
+      "tr": "n-nās",
+      "nl": [
+        "de mensen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l05-w16",
+      "ar": "مع",
+      "tr": "mʿa",
+      "nl": [
+        "met"
+      ],
+      "soort": "voorzetsel",
+      "alt": [
+        "معا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l05-w17",
+      "ar": "بزاف",
+      "tr": "bəzzāf",
+      "nl": [
+        "heel, erg",
+        "veel"
+      ],
+      "soort": "bijwoord",
+      "notitie": "Staat achter het woord: {ar|عيان بزاف} (heel moe).",
+      "alt": [
+        "بالزاف"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l05-w18",
+      "ar": "شوية",
+      "tr": "šwiyya",
+      "nl": [
+        "een beetje"
+      ],
+      "soort": "bijwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Wij, jullie en zij",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "حنا من هولندا.",
+              "tr": "ḥna mən hulanda.",
+              "nl": "Wij komen uit Nederland."
+            },
+            {
+              "ar": "نتوما طلبة؟",
+              "tr": "ntuma ṭəlba?",
+              "nl": "Zijn jullie studenten?"
+            },
+            {
+              "ar": "هوما صحابي.",
+              "tr": "huma ṣḥābi.",
+              "nl": "Zij zijn mijn vrienden."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Met deze drie heb je alle voornaamwoorden compleet. Hier staan ze naast de vormen die je al kende:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Eén persoon",
+            "Nederlands",
+            "Groep",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "أنا|āna",
+              "ik",
+              "حنا|ḥna",
+              "wij"
+            ],
+            [
+              "نتا / نتي|nta / nti",
+              "jij",
+              "نتوما|ntuma",
+              "jullie"
+            ],
+            [
+              "هو / هي|huwa / hiya",
+              "hij / zij",
+              "هوما|huma",
+              "zij"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In het meervoud vervalt het verschil tussen man en vrouw. Of je nu tegen drie vrouwen of drie mannen praat, het is altijd {ar|نتوما}. Dat scheelt: er zijn maar **acht** vormen om te onthouden, en in de trainer zie je precies die acht terug."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|حنا} (*ḥna*, wij) en {ar|هنا} (*hna*, hier) verschillen alleen in de eerste klank. De ḥ komt diep uit je keel, alsof je op een bril ademt. {ar|حنا هنا} is *wij zijn hier*."
+        }
+      ]
+    },
+    {
+      "titel": "Een groep beschrijven: de uitgang ‑īn",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "حنا ساكنين ف بلجيكا.",
+              "tr": "ḥna sāknīn f bəljīka.",
+              "nl": "Wij wonen in België."
+            },
+            {
+              "ar": "هوما مشغولين اليوم.",
+              "tr": "huma məšġūlīn l-yūm.",
+              "nl": "Zij zijn vandaag druk."
+            },
+            {
+              "ar": "نتوما واجدين؟",
+              "tr": "ntuma wājdīn?",
+              "nl": "Zijn jullie klaar?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Uit les 1 ken je {ar|كي دايرين؟} voor een groep. Dezelfde **‑īn** zet je achter de meeste woorden die zeggen hoe iemand is:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Man",
+            "Vrouw (-a)",
+            "Groep (-īn)",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "ساكن|sākən",
+              "ساكنة|sākna",
+              "ساكنين|sāknīn",
+              "woont / wonen"
+            ],
+            [
+              "خدام|xəddām",
+              "خدامة|xəddāma",
+              "خدامين|xəddāmīn",
+              "aan het werk"
+            ],
+            [
+              "عيان|ʿəyyān",
+              "عيانة|ʿəyyāna",
+              "عيانين|ʿəyyānīn",
+              "moe"
+            ],
+            [
+              "هولندي|hulandi",
+              "هولندية|hulandiyya",
+              "هولنديين|hulandiyyīn",
+              "Nederlands"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Het systeem heeft drie vakjes: niets, *‑a* en *‑īn*. Je kiest het vakje door te kijken **over wie** de zin gaat. Ook hier valt de korte ə weg als er een klinker volgt: *sākən → sāknīn*, net als bij *sākna*."
+        },
+        {
+          "type": "letop",
+          "md": "Niet elk meervoud gaat zo. {ar|مغربي} wordt {ar|مغاربة} (*mġārba*) en {ar|طالب} wordt {ar|طلبة} (*ṭəlba*). Het woord verandert dan van binnen, zoals bij ons *stad – steden*. Zulke meervouden leer je per woord."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: op bezoek",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سلام! كي دايرين؟",
+              "tr": "slām! ki dāyrīn?",
+              "nl": "Hoi! Hoe gaat het met jullie?"
+            },
+            {
+              "ar": "لاباس، الحمد لله. عيانين شوية.",
+              "tr": "lābās, l-ḥəmdu li-llāh. ʿəyyānīn šwiyya.",
+              "nl": "Goed, godzijdank. Een beetje moe."
+            },
+            {
+              "ar": "شكون هوما؟",
+              "tr": "škūn huma?",
+              "nl": "Wie zijn zij?"
+            },
+            {
+              "ar": "هوما صحابي، طلبة من فاس.",
+              "tr": "huma ṣḥābi, ṭəlba mən fās.",
+              "nl": "Dat zijn mijn vrienden, studenten uit Fes."
+            },
+            {
+              "ar": "مرحبا! حنا فرحانين بزاف.",
+              "tr": "mərḥba! ḥna fərḥānīn bəzzāf.",
+              "nl": "Welkom! Wij zijn heel blij."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|بزاف} en {ar|شوية} staan **achter** het woord waar ze bij horen: *moe een beetje*, *blij heel*."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "حنا",
+              "nl": "wij",
+              "woord": "da-j1-p1-l05-w01"
+            },
+            {
+              "ar": "نتوما",
+              "nl": "jullie",
+              "woord": "da-j1-p1-l05-w02"
+            },
+            {
+              "ar": "هوما",
+              "nl": "zij (meer personen)",
+              "woord": "da-j1-p1-l05-w03"
+            },
+            {
+              "ar": "مع",
+              "nl": "met",
+              "woord": "da-j1-p1-l05-w16"
+            },
+            {
+              "ar": "كاملين",
+              "nl": "allemaal",
+              "woord": "da-j1-p1-l05-w10"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "عيان",
+              "nl": "moe",
+              "woord": "da-j1-p1-l05-w07"
+            },
+            {
+              "ar": "فرحان",
+              "nl": "blij",
+              "woord": "da-j1-p1-l05-w08"
+            },
+            {
+              "ar": "واجد",
+              "nl": "klaar",
+              "woord": "da-j1-p1-l05-w09"
+            },
+            {
+              "ar": "بزاف",
+              "nl": "heel, erg",
+              "woord": "da-j1-p1-l05-w17"
+            },
+            {
+              "ar": "شوية",
+              "nl": "een beetje",
+              "woord": "da-j1-p1-l05-w18"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "صحاب",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "vrienden",
+            "studenten",
+            "mensen"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|صحاب} (*ṣḥāb*)."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-voornaamwoorden",
+          "tekst": "حنا",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "wij",
+            "hier",
+            "zij"
+          ],
+          "juist": 0,
+          "uitleg": "Met de hese ḥ: {ar|حنا} (*ḥna*, wij)."
+        }
+      ]
+    },
+    {
+      "titel": "Wij, jullie, zij",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-voornaamwoorden",
+          "vraag": "Je praat tegen twee vriendinnen. Welk woord gebruik je voor \"jullie\"?",
+          "opties": [
+            "نتوما",
+            "نتي",
+            "هوما"
+          ],
+          "juist": 0,
+          "uitleg": "Voor elke groep waar je **tegen** praat: {ar|نتوما}.",
+          "woord": "da-j1-p1-l05-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-voornaamwoorden",
+          "zin": "___ من بلجيكا وساكنين ف هولندا.",
+          "nl": "Wij komen uit België en wonen in Nederland.",
+          "antwoord": [
+            "حنا"
+          ],
+          "uitleg": "*Wij* is {ar|حنا} met ح. {ar|هنا} is *hier*.",
+          "woordbank": [
+            "حنا",
+            "هنا",
+            "أنا"
+          ],
+          "woord": "da-j1-p1-l05-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-voornaamwoorden",
+          "zin": "شكون ___؟ هوما صحابي.",
+          "nl": "Wie zijn zij? Dat zijn mijn vrienden.",
+          "antwoord": [
+            "هوما"
+          ],
+          "uitleg": "Meer personen over wie je praat: {ar|هوما}.",
+          "woordbank": [
+            "هوما",
+            "هو",
+            "نتوما"
+          ],
+          "woord": "da-j1-p1-l05-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-voornaamwoorden",
+          "vraag": "Wat betekent {ar|حنا هنا}?",
+          "opties": [
+            "Wij zijn hier.",
+            "Wij zijn wij.",
+            "Hier is hij."
+          ],
+          "juist": 0,
+          "uitleg": "*ḥna hna*: twee woorden die maar één klank verschillen.",
+          "woord": "da-j1-p1-l05-w01"
+        }
+      ]
+    },
+    {
+      "titel": "De uitgang -īn",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-meervoud",
+          "instructie": "Geef de vorm voor een groep:",
+          "rijen": [
+            {
+              "label": "خدام",
+              "antwoord": "خدامين",
+              "tr": "xəddāmīn"
+            },
+            {
+              "label": "عيان",
+              "antwoord": "عيانين",
+              "tr": "ʿəyyānīn"
+            },
+            {
+              "label": "ساكن",
+              "antwoord": "ساكنين",
+              "tr": "sāknīn"
+            },
+            {
+              "label": "هولندي",
+              "antwoord": "هولنديين",
+              "tr": "hulandiyyīn"
+            }
+          ],
+          "uitleg": "Zet *-īn* ({ar|ين}) achter het woord."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-meervoud",
+          "instructie": "Vul aan met \"moe\":",
+          "rijen": [
+            {
+              "label": "هو",
+              "antwoord": "عيان",
+              "tr": "ʿəyyān"
+            },
+            {
+              "label": "هي",
+              "antwoord": "عيانة",
+              "tr": "ʿəyyāna"
+            },
+            {
+              "label": "هوما",
+              "antwoord": "عيانين",
+              "tr": "ʿəyyānīn"
+            }
+          ],
+          "uitleg": "Niets, *-a* of *-īn*: kijk over wie het gaat."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-meervoud",
+          "zin": "نتوما ___ اليوم؟",
+          "nl": "Zijn jullie vandaag druk?",
+          "antwoord": [
+            "مشغولين"
+          ],
+          "uitleg": "Bij {ar|نتوما} hoort *-īn*.",
+          "woordbank": [
+            "مشغولين",
+            "مشغول",
+            "مشغولة"
+          ],
+          "woord": "da-j1-p1-l05-w06"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-meervoud",
+          "zin": "سلمى ونادية ___ ف الرباط.",
+          "nl": "Salma en Nadia wonen in Rabat.",
+          "antwoord": [
+            "ساكنين"
+          ],
+          "uitleg": "Twee personen is een groep: *sāknīn*.",
+          "woordbank": [
+            "ساكنين",
+            "ساكنة",
+            "ساكن"
+          ],
+          "woord": "da-j1-p1-l05-w04"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-meervoud",
+          "nl": "Wij zijn vandaag heel moe.",
+          "woorden": [
+            "حنا",
+            "عيانين",
+            "بزاف",
+            "اليوم."
+          ],
+          "uitleg": "{ar|بزاف} staat achter *moe*.",
+          "ook": [
+            [
+              "اليوم.",
+              "حنا",
+              "عيانين",
+              "بزاف"
+            ],
+            [
+              "حنا",
+              "اليوم.",
+              "عيانين",
+              "بزاف"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-meervoud",
+          "bron": "هوما خدامين ف كازا.",
+          "antwoorden": [
+            "zij werken in casablanca",
+            "zij werken in casa",
+            "zij zijn aan het werk in casablanca",
+            "zij zijn aan het werk in casa",
+            "ze werken in casablanca",
+            "ze werken in casa",
+            "ze zijn aan het werk in casablanca",
+            "ze zijn aan het werk in casa"
+          ],
+          "uitleg": "*-īn* hoort bij de groep.",
+          "tr": "huma xəddāmīn f kāza.",
+          "woord": "da-j1-p1-l05-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-gesprek",
+          "bron": "حنا مع صحاب من فاس.",
+          "antwoorden": [
+            "wij zijn met vrienden uit fes",
+            "wij zijn bij vrienden uit fes",
+            "we zijn met vrienden uit fes",
+            "we zijn bij vrienden uit fes"
+          ],
+          "uitleg": "{ar|مع} is *met*.",
+          "tr": "ḥna mʿa ṣḥāb mən fās.",
+          "woord": "da-j1-p1-l05-w16"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-voornaamwoorden",
+          "bron": "Zijn jullie studenten?",
+          "antwoorden": [
+            "واش نتوما طلبة",
+            "واش أنتوما طلبة",
+            "نتوما طلبة",
+            "أنتوما طلبة"
+          ],
+          "uitleg": "*ntuma ṭəlba?*",
+          "woord": "da-j1-p1-l05-w13"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-meervoud",
+          "bron": "Zij (meer personen) zijn blij.",
+          "antwoorden": [
+            "هوما فرحانين",
+            "هما فرحانين"
+          ],
+          "uitleg": "*huma fərḥānīn*.",
+          "woord": "da-j1-p1-l05-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-meervoud",
+          "bron": "Wij wonen in Nederland.",
+          "antwoorden": [
+            "حنا ساكنين ف هولندا",
+            "حنا ساكنين في هولندا",
+            "حنا ساكنين فهولندا",
+            "احنا ساكنين ف هولندا",
+            "احنا ساكنين في هولندا",
+            "احنا ساكنين فهولندا"
+          ],
+          "uitleg": "*ḥna sāknīn f hulanda*.",
+          "woord": "da-j1-p1-l05-w04"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Vertel hardop over jou en je vrienden of familie als groep: waar jullie vandaan komen, waar jullie wonen en hoe jullie je voelen.",
+          "model": [
+            {
+              "ar": "حنا من هولندا، ساكنين ف مدينة صغيرة. حنا فرحانين بزاف.",
+              "tr": "ḥna mən hulanda, sāknīn f mdīna ṣġīra. ḥna fərḥānīn bəzzāf.",
+              "nl": "Wij komen uit Nederland en wonen in een kleine stad. We zijn heel blij."
+            },
+            {
+              "ar": "صحابي مشغولين اليوم. هوما خدامين.",
+              "tr": "ṣḥābi məšġūlīn l-yūm. huma xəddāmīn.",
+              "nl": "Mijn vrienden zijn vandaag druk. Ze zijn aan het werk."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *ḥna* met een hese ḥ.",
+            "Ik zette *-īn* achter de woorden over de groep.",
+            "Ik vertelde ook iets over *huma*.",
+            "Ik gebruikte *bəzzāf* of *šwiyya*."
+          ],
+          "uitleg": "{ar|صغيرة} (*ṣġīra*, klein) leer je in les 7."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "الناس",
+            "nl": "de mensen",
+            "woord": "da-j1-p1-l05-w15"
+          },
+          {
+            "ar": "مغاربة",
+            "nl": "Marokkanen",
+            "woord": "da-j1-p1-l05-w11"
+          },
+          {
+            "ar": "هوما",
+            "nl": "zij (meer personen)",
+            "woord": "da-j1-p1-l05-w03"
+          },
+          {
+            "ar": "مع",
+            "nl": "met",
+            "woord": "da-j1-p1-l05-w16"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|عيان بزاف}?",
+        "opties": [
+          "heel moe",
+          "een beetje moe",
+          "heel blij"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|بزاف} is *heel*, {ar|شوية} *een beetje*.",
+        "woord": "da-j1-p1-l05-w17"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-voornaamwoorden",
+        "vraag": "Welk rijtje betekent \"wij – jullie – zij\"?",
+        "opties": [
+          "حنا – نتوما – هوما",
+          "هوما – حنا – نتوما",
+          "أنا – نتا – هو"
+        ],
+        "juist": 0,
+        "uitleg": "Het tweede deel van de tabel uit deze les."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-meervoud",
+        "vraag": "Wat past: \"huma … \" (klaar)?",
+        "opties": [
+          "واجدين",
+          "واجد",
+          "واجدة"
+        ],
+        "juist": 0,
+        "uitleg": "Groep: *-īn*.",
+        "woord": "da-j1-p1-l05-w09"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-meervoud",
+        "vraag": "Wat is het meervoud van {ar|طالب}?",
+        "opties": [
+          "طلبة",
+          "طالبة",
+          "طالبين"
+        ],
+        "juist": 0,
+        "uitleg": "Dit meervoud verandert van binnen: *ṭəlba*. {ar|طالبة} is één studente.",
+        "woord": "da-j1-p1-l05-w13"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-meervoud",
+        "tekst": "هوما ساكنين ف طنجة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Zij wonen in Tanger.",
+          "Hij woont in Tanger.",
+          "Wij wonen in Tanger."
+        ],
+        "juist": 0,
+        "uitleg": "*huma* en *-īn*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-woorden",
+        "tekst": "شوية",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "een beetje",
+          "heel veel",
+          "allemaal"
+        ],
+        "juist": 0,
+        "uitleg": "Je hoorde {ar|شوية} (*šwiyya*)."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-voornaamwoorden",
+        "zin": "___ طلبة؟ لا، حنا خدامين.",
+        "nl": "Zijn jullie studenten? Nee, wij werken.",
+        "antwoord": [
+          "نتوما"
+        ],
+        "uitleg": "De vraag gaat naar een groep.",
+        "woordbank": [
+          "نتوما",
+          "حنا",
+          "نتا"
+        ],
+        "woord": "da-j1-p1-l05-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-meervoud",
+        "instructie": "Geef de vorm voor een groep:",
+        "rijen": [
+          {
+            "label": "مشغول",
+            "antwoord": "مشغولين",
+            "tr": "məšġūlīn"
+          },
+          {
+            "label": "فرحان",
+            "antwoord": "فرحانين",
+            "tr": "fərḥānīn"
+          },
+          {
+            "label": "واجد",
+            "antwoord": "واجدين",
+            "tr": "wājdīn"
+          }
+        ],
+        "uitleg": "Met *-īn*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-meervoud",
+        "nl": "Zij komen uit Marokko, maar ze wonen in België.",
+        "woorden": [
+          "هوما",
+          "من",
+          "المغرب،",
+          "ولكن",
+          "ساكنين",
+          "ف",
+          "بلجيكا."
+        ],
+        "uitleg": "*mən* – *walākin* – *f*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-voornaamwoorden",
+        "bron": "حنا هولنديين.",
+        "antwoorden": [
+          "wij zijn nederlanders",
+          "we zijn nederlanders",
+          "wij zijn nederlands",
+          "we zijn nederlands"
+        ],
+        "uitleg": "Groep op *-īn*.",
+        "tr": "ḥna hulandiyyīn.",
+        "woord": "da-j1-p1-l05-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-meervoud",
+        "bron": "Wij zijn moe.",
+        "antwoorden": [
+          "حنا عيانين",
+          "احنا عيانين"
+        ],
+        "uitleg": "*ḥna ʿəyyānīn*.",
+        "woord": "da-j1-p1-l05-w07"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-voornaamwoorden",
+        "bron": "Wie zijn zij? (meer personen)",
+        "antwoorden": [
+          "شكون هوما",
+          "شكون هما"
+        ],
+        "uitleg": "*škūn huma?*",
+        "woord": "da-j1-p1-l05-w03"
+      }
+    ]
+  }
+}

@@ -4,6 +4,8 @@
 // Werkwoorden waarvan de derde wortelletter ت of ن is, hebben assimilatie (سَكَنّا) en
 // moeten daarom ook een expliciete tabel krijgen.
 
+import * as darija from './conjugate-darija.js';
+
 const A = 'َ'; // fatḥa
 const U = 'ُ'; // ḍamma
 const I = 'ِ'; // kasra
@@ -12,7 +14,7 @@ const SH = 'ّ'; // shadda
 const VOWEL = { a: A, u: U, i: I };
 
 /** De 13 persoonsvormen in de volgorde van de tabellen in deze cursus. */
-export const PERSONS = [
+const FUSHA_PERSONS = [
   { id: 'ana', ar: 'أَنا', tr: 'ana', nl: 'ik', groep: 'enkelvoud' },
   { id: 'anta', ar: 'أَنْتَ', tr: 'anta', nl: 'jij (m)', groep: 'enkelvoud' },
   { id: 'anti', ar: 'أَنْتِ', tr: 'anti', nl: 'jij (v)', groep: 'enkelvoud' },
@@ -97,6 +99,7 @@ const DERIVED = {
  * @returns {Array<{person, ar, tr}>}
  */
 export function conjugate(verb, tijd) {
+  if (active === darija) return darija.conjugate(verb, tijd);
   if (!TENSES[tijd]) throw new Error(`Onbekende tijd of wijs: ${tijd}`);
   if (verb.vormen && verb.vormen[tijd]) {
     // Een ontbrekende persoon geeft een lege vorm; de trainer slaat die over (bijv. de gebiedende wijs: alleen 2e personen).
@@ -161,10 +164,20 @@ function imperative(f, verb) {
   return { ...f, ar, tr };
 }
 
-export const TENSES = {
+const FUSHA_TENSES = {
   madi: { naam: 'Māḍī (verleden tijd)', kort: 'Māḍī' },
   mudari: { naam: 'Muḍāriʿ (tegenwoordige tijd)', kort: 'Muḍāriʿ' },
   mansub: { naam: 'Manṣūb (aanvoegende wijs, na أَنْ / لَنْ)', kort: 'Manṣūb', partikel: 'لَنْ', les: 'L50' },
   majzum: { naam: 'Majzūm (verkorte wijs, na لَمْ)', kort: 'Majzūm', partikel: 'لَمْ', les: 'L51' },
   amr: { naam: 'Gebiedende wijs (amr)', kort: 'Gebiedend', les: 'L52 en L89' },
 };
+
+// PERSONS en TENSES horen bij de open cursus; app.js kiest die bij het opstarten (importeurs zien de nieuwe waarde).
+let active = null;
+export let PERSONS = FUSHA_PERSONS;
+export let TENSES = FUSHA_TENSES;
+export function setConjugation(cursus) {
+  active = cursus === 'darija' ? darija : null;
+  PERSONS = active ? darija.PERSONS : FUSHA_PERSONS;
+  TENSES = active ? darija.TENSES : FUSHA_TENSES;
+}

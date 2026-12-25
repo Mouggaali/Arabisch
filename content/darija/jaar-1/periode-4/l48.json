@@ -1,0 +1,995 @@
+{
+  "id": "da-j1-p4-l48",
+  "code": "L48",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Mijn verhaal",
+  "thema": "Twee minuten over mezelf vertellen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "mijn verhaal vertellen in vier delen.",
+    "achtergrond en gebeurtenissen uit elkaar houden.",
+    "zeggen wat iets voor mij betekent."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p4-l48-w01",
+      "ar": "أصلي",
+      "tr": "ʾəṣli",
+      "nl": [
+        "mijn afkomst",
+        "ik kom oorspronkelijk"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|أصلي من الناظور} (*ʾəṣli mən n-Nāḍūr*): ik kom oorspronkelijk uit Nador."
+    },
+    {
+      "id": "da-j1-p4-l48-w02",
+      "ar": "كبرت",
+      "tr": "kbərt",
+      "nl": [
+        "ik groeide op"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l48-w03",
+      "ar": "هاجرو",
+      "tr": "hājru",
+      "nl": [
+        "zij emigreerden"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l48-w04",
+      "ar": "قررت",
+      "tr": "qərrərt",
+      "nl": [
+        "ik besloot"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l48-w05",
+      "ar": "وليت",
+      "tr": "wəllīt",
+      "nl": [
+        "ik werd"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l48-w06",
+      "ar": "تزوجت",
+      "tr": "tzəwwəjt",
+      "nl": [
+        "ik trouwde"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l48-w07",
+      "ar": "ف اللول",
+      "tr": "f l-ləwwəl",
+      "nl": [
+        "in het begin"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "ف الأول",
+        "فاللول"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l48-w08",
+      "ar": "من تما",
+      "tr": "mən təmma",
+      "nl": [
+        "vanaf toen, sindsdien"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p4-l48-w09",
+      "ar": "الحاصول",
+      "tr": "l-ḥāṣūl",
+      "nl": [
+        "kortom"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p4-l48-w10",
+      "ar": "بالنسبة ليا",
+      "tr": "b n-nisba liya",
+      "nl": [
+        "wat mij betreft, voor mij"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "بالنسبة لي"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l48-w11",
+      "ar": "ف نفس الوقت",
+      "tr": "f nəfs l-wəqt",
+      "nl": [
+        "tegelijkertijd"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p4-l48-w12",
+      "ar": "لغة",
+      "tr": "luġa",
+      "nl": [
+        "taal"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l48-w13",
+      "ar": "ذكريات",
+      "tr": "dikrayāt",
+      "nl": [
+        "herinneringen"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j1-p4-l48-w14",
+      "ar": "تقاليد",
+      "tr": "taqālīd",
+      "nl": [
+        "tradities"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j1-p4-l48-w15",
+      "ar": "جيل",
+      "tr": "jīl",
+      "nl": [
+        "generatie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l48-w16",
+      "ar": "غربة",
+      "tr": "ġurba",
+      "nl": [
+        "het leven in den vreemde"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Ook het heimwee dat erbij hoort."
+    },
+    {
+      "id": "da-j1-p4-l48-w17",
+      "ar": "فخور",
+      "tr": "fxūr",
+      "nl": [
+        "trots"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouwelijk: {ar|فخورة} (*fxūra*)."
+    },
+    {
+      "id": "da-j1-p4-l48-w18",
+      "ar": "كانحلم",
+      "tr": "kanḥləm",
+      "nl": [
+        "ik droom"
+      ],
+      "soort": "werkwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Een verhaal heeft een skelet",
+      "blokken": [
+        {
+          "type": "tekst",
+          "md": "Een goed verhaal over jezelf heeft vier delen. Elk deel heeft zijn eigen tijd en zijn eigen startwoorden:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Deel",
+            "Startwoord",
+            "Tijd"
+          ],
+          "rijen": [
+            [
+              "1 afkomst",
+              "أصلي من…|ʾəṣli mən…",
+              "geen werkwoord"
+            ],
+            [
+              "2 vroeger",
+              "ملي كنت صغير|məlli kunt ṣġīr",
+              "kunt + ka-"
+            ],
+            [
+              "3 wat er gebeurde",
+              "واحد النهار، ف اللخر|wāḥəd n-nhār, f l-ləxxər",
+              "verleden tijd"
+            ],
+            [
+              "4 nu en straks",
+              "دابا، العام الجاي|dāba, l-ʿām j-jāy",
+              "ka-, ġādi"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Een luisteraar wil steeds weten **waar** en **wanneer** hij is. De startwoorden zijn de wegwijzers. Met een duidelijke wegwijzer mag je daarna best een foutje maken: iedereen volgt je nog."
+        }
+      ]
+    },
+    {
+      "titel": "Achtergrond en gebeurtenis",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كنت كانقرا ف الجامعة، وواحد النهار تلاقيت مع مراتي.",
+              "tr": "kunt kanqra f j-jāmiʿa, u wāḥəd n-nhār tlāqīt mʿa mrāti.",
+              "nl": "Ik studeerde aan de universiteit en op een dag ontmoette ik mijn vrouw."
+            },
+            {
+              "ar": "كنا ساكنين ف القرية، ومن بعد هاجرو الواليدين لهولندا.",
+              "tr": "kunna sāknīn f l-qərya, u mən bəʿd hājru l-wālidīn l-hulanda.",
+              "nl": "We woonden in het dorp en daarna emigreerden mijn ouders naar Nederland."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Achtergrond (duurde)",
+            "Gebeurtenis (één keer)"
+          ],
+          "rijen": [
+            [
+              "كنت كانقرا|kunt kanqra",
+              "تلاقيت معاها|tlāqīt mʿāha"
+            ],
+            [
+              "كنا ساكنين|kunna sāknīn",
+              "هاجرو|hājru"
+            ],
+            [
+              "كان كايخدم|kān kayxdəm",
+              "ولى معلم|wəlla mʿəlləm"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Denk aan een film. De achtergrond is het decor dat blijft staan: *kunt* + *ka-* of een deelwoord. De gebeurtenissen zijn wat er beweegt: de gewone verleden tijd. Een verhaal met alleen gebeurtenissen klinkt als een lijstje."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|وليت} (*ik werd*) is een handig scharnier tussen vroeger en nu: {ar|وليت كانفهم كلشي} (*nu begrijp ik ineens alles*, letterlijk *ik werd ik begrijp alles*)."
+        }
+      ]
+    },
+    {
+      "titel": "Je mening en je gevoel",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بالنسبة ليا، اللغة مهمة بزاف.",
+              "tr": "b n-nisba liya, l-luġa muhimma bəzzāf.",
+              "nl": "Voor mij is de taal heel belangrijk."
+            },
+            {
+              "ar": "أنا فخورة بالعائلة ديالي.",
+              "tr": "āna fxūra b l-ʿāʾila dyāli.",
+              "nl": "Ik ben trots op mijn familie."
+            },
+            {
+              "ar": "الحاصول، الغربة صعيبة ولكن زوينة.",
+              "tr": "l-ḥāṣūl, l-ġurba ṣʿība walākin zwīna.",
+              "nl": "Kortom, leven in den vreemde is moeilijk maar mooi."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Sluit je verhaal af met wat het **voor jou** betekent. {ar|بالنسبة ليا} opent je mening, {ar|الحاصول} rondt af."
+        },
+        {
+          "type": "waarom",
+          "md": "Feiten vertellen kan iedereen. Juist die laatste zin blijft hangen, en geeft de ander iets om op te reageren. Zo wordt een verhaal een gesprek."
+        }
+      ]
+    },
+    {
+      "titel": "Een verhaal van twee minuten",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سميتي ياسين. أصلي من الناظور، ولكن تزاديت ف روتردام.",
+              "tr": "smiyti Yāsīn. ʾəṣli mən n-Nāḍūr, walākin tzādīt f Rotərdam.",
+              "nl": "Ik heet Yassine. Mijn familie komt uit Nador, maar ik ben in Rotterdam geboren."
+            },
+            {
+              "ar": "جدي هاجر لهولندا هادي خمسين عام. كان كايخدم ف معمل.",
+              "tr": "jəddi hājər l-hulanda hādi xəmsīn ʿām. kān kayxdəm f məʿməl.",
+              "nl": "Mijn opa emigreerde vijftig jaar geleden naar Nederland. Hij werkte in een fabriek."
+            },
+            {
+              "ar": "ملي كنت صغير، كنا كانمشيو للمغرب كل صيف. عندي ذكريات زوينة.",
+              "tr": "məlli kunt ṣġīr, kunna kanmšiw l-l-məġrib kul ṣīf. ʿəndi dikrayāt zwīna.",
+              "nl": "Toen ik klein was, gingen we elke zomer naar Marokko. Ik heb mooie herinneringen."
+            },
+            {
+              "ar": "ف اللول ما كنتش كانفهم جداتي، وكنت كانحشم.",
+              "tr": "f l-ləwwəl ma kuntš kanfhəm jəddāti, u kunt kanḥšəm.",
+              "nl": "In het begin begreep ik mijn oma niet, en ik schaamde me."
+            },
+            {
+              "ar": "واحد النهار قررت نتعلم الدارجة. من تما كانقرا كل نهار.",
+              "tr": "wāḥəd n-nhār qərrərt nətʿəlləm d-dārija. mən təmma kanqra kul nhār.",
+              "nl": "Op een dag besloot ik Darija te leren. Sindsdien leer ik elke dag."
+            },
+            {
+              "ar": "الصيف الجاي غادي نمشي عندها وغادي نهضرو بزاف. أنا فرحان!",
+              "tr": "ṣ-ṣīf j-jāy ġādi nəmši ʿəndha u ġādi nhəḍru bəzzāf. āna fərḥān!",
+              "nl": "Volgende zomer ga ik naar haar toe en gaan we veel praten. Ik ben blij!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Zoek de vier delen op in dit verhaal: afkomst, vroeger, wat er gebeurde, nu en straks. Bouw daarna je eigen verhaal op dezelfde manier."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-verhaal",
+          "paren": [
+            {
+              "ar": "لغة",
+              "nl": "taal",
+              "woord": "da-j1-p4-l48-w12"
+            },
+            {
+              "ar": "ذكريات",
+              "nl": "herinneringen",
+              "woord": "da-j1-p4-l48-w13"
+            },
+            {
+              "ar": "تقاليد",
+              "nl": "tradities",
+              "woord": "da-j1-p4-l48-w14"
+            },
+            {
+              "ar": "جيل",
+              "nl": "generatie",
+              "woord": "da-j1-p4-l48-w15"
+            },
+            {
+              "ar": "فخور",
+              "nl": "trots",
+              "woord": "da-j1-p4-l48-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-verhaal",
+          "paren": [
+            {
+              "ar": "كبرت",
+              "nl": "ik groeide op",
+              "woord": "da-j1-p4-l48-w02"
+            },
+            {
+              "ar": "قررت",
+              "nl": "ik besloot",
+              "woord": "da-j1-p4-l48-w04"
+            },
+            {
+              "ar": "وليت",
+              "nl": "ik werd",
+              "woord": "da-j1-p4-l48-w05"
+            },
+            {
+              "ar": "تزوجت",
+              "nl": "ik trouwde",
+              "woord": "da-j1-p4-l48-w06"
+            },
+            {
+              "ar": "هاجرو",
+              "nl": "zij emigreerden",
+              "woord": "da-j1-p4-l48-w03"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-verhaal",
+          "tekst": "أصلي من الحسيمة",
+          "vraag": "Wat vertelt deze persoon?",
+          "opties": [
+            "waar hij oorspronkelijk vandaan komt",
+            "waar hij nu woont",
+            "waar hij werkt"
+          ],
+          "juist": 0,
+          "uitleg": "*ʾəṣli mən*: mijn afkomst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-verhaal",
+          "vraag": "Welk woord gebruik je om af te ronden?",
+          "opties": [
+            "الحاصول",
+            "ف اللول",
+            "ملي"
+          ],
+          "juist": 0,
+          "uitleg": "*Kortom*.",
+          "woord": "da-j1-p4-l48-w09"
+        }
+      ]
+    },
+    {
+      "titel": "Een verhaal begrijpen",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Waar groeide Layla op?",
+          "opties": [
+            "in België",
+            "in Oujda",
+            "in Frankrijk"
+          ],
+          "juist": 0,
+          "uitleg": "*kbərt f bəljīka*; haar familie komt uit Oujda.",
+          "ar": "سميتي ليلى. أصلي من وجدة، ولكن كبرت ف بلجيكا. ملي كنت صغيرة، كنت كانهضر غير الفرنسية. هادي عامين تزوجت ووليت كانتعلم الدارجة باش نهضر مع عائلة راجلي."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Welke taal sprak ze als kind?",
+          "opties": [
+            "alleen Frans",
+            "alleen Darija",
+            "Frans en Darija"
+          ],
+          "juist": 0,
+          "uitleg": "*kunt kanhḍər ġīr l-faransiyya*.",
+          "ar": "سميتي ليلى. أصلي من وجدة، ولكن كبرت ف بلجيكا. ملي كنت صغيرة، كنت كانهضر غير الفرنسية. هادي عامين تزوجت ووليت كانتعلم الدارجة باش نهضر مع عائلة راجلي."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Wanneer trouwde ze?",
+          "opties": [
+            "twee jaar geleden",
+            "vorige zomer",
+            "tien jaar geleden"
+          ],
+          "juist": 0,
+          "uitleg": "*hādi ʿāmayn*.",
+          "ar": "سميتي ليلى. أصلي من وجدة، ولكن كبرت ف بلجيكا. ملي كنت صغيرة، كنت كانهضر غير الفرنسية. هادي عامين تزوجت ووليت كانتعلم الدارجة باش نهضر مع عائلة راجلي."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Waarom leert ze Darija?",
+          "opties": [
+            "om met haar schoonfamilie te praten",
+            "om in Marokko te werken",
+            "omdat haar man geen Frans spreekt"
+          ],
+          "juist": 0,
+          "uitleg": "*bāš nəhḍər mʿa ʿāʾilt rājli*.",
+          "ar": "سميتي ليلى. أصلي من وجدة، ولكن كبرت ف بلجيكا. ملي كنت صغيرة، كنت كانهضر غير الفرنسية. هادي عامين تزوجت ووليت كانتعلم الدارجة باش نهضر مع عائلة راجلي."
+        }
+      ]
+    },
+    {
+      "titel": "Achtergrond of gebeurtenis?",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-verhaal",
+          "zin": "___ ساكنين ف القرية ملي تزاد خويا.",
+          "nl": "We woonden in het dorp toen mijn broer werd geboren.",
+          "antwoord": [
+            "كنا"
+          ],
+          "uitleg": "Achtergrond: *kunna* + deelwoord.",
+          "woordbank": [
+            "كنا",
+            "كان",
+            "غادي"
+          ],
+          "woord": "da-j1-p3-l28-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-verhaal",
+          "zin": "كنت كانخدم ف مطعم، وواحد النهار ___ نبدل حياتي.",
+          "nl": "Ik werkte in een restaurant en op een dag besloot ik mijn leven te veranderen.",
+          "antwoord": [
+            "قررت"
+          ],
+          "uitleg": "Eén gebeurtenis: verleden tijd.",
+          "woordbank": [
+            "قررت",
+            "كانقرر",
+            "غادي نقرر"
+          ],
+          "woord": "da-j1-p4-l48-w04"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-verhaal",
+          "vraag": "Welke zin is **achtergrond**?",
+          "opties": [
+            "كانت كاتخدم ف معمل",
+            "خدات التران",
+            "واحد النهار جات"
+          ],
+          "juist": 0,
+          "uitleg": "*Kānət* + *kat-*: het duurde."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-verhaal",
+          "instructie": "Zet {ar|ولى} (worden) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "وليت",
+              "tr": "wəllīt"
+            },
+            {
+              "label": "hij",
+              "antwoord": "ولى",
+              "tr": "wəlla"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "ولات",
+              "tr": "wəllāt"
+            }
+          ],
+          "uitleg": "*wəllīt, wəlla, wəllāt*."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-verhaal",
+          "nl": "In het begin was het moeilijk, maar nu begrijp ik alles.",
+          "woorden": [
+            "ف",
+            "اللول",
+            "كان",
+            "صعيب،",
+            "ولكن",
+            "دابا",
+            "كانفهم",
+            "كلشي."
+          ],
+          "uitleg": "Twee wegwijzers: {ar|ف اللول} en {ar|دابا}."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-verhaal",
+          "nl": "Mijn opa emigreerde vijftig jaar geleden naar België.",
+          "woorden": [
+            "جدي",
+            "هاجر",
+            "لبلجيكا",
+            "هادي",
+            "خمسين",
+            "عام."
+          ],
+          "uitleg": "Vanaf 11: {ar|عام}.",
+          "ook": [
+            [
+              "هادي",
+              "خمسين",
+              "عام.",
+              "جدي",
+              "هاجر",
+              "لبلجيكا"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-verhaal",
+          "bron": "أنا فخور بجدي حيت خدم بزاف.",
+          "antwoorden": [
+            "ik ben trots op mijn opa omdat hij veel heeft gewerkt",
+            "ik ben trots op mijn opa omdat hij hard heeft gewerkt",
+            "ik ben trots op mijn opa omdat hij veel gewerkt heeft",
+            "ik ben trots op mijn opa omdat hij hard gewerkt heeft",
+            "ik ben trots op mijn opa omdat hij veel werkte",
+            "ik ben trots op mijn opa omdat hij hard werkte",
+            "ik ben trots op mijn opa want hij heeft hard gewerkt",
+            "ik ben trots op mijn opa want hij heeft veel gewerkt",
+            "ik ben trots op mijn grootvader omdat hij veel heeft gewerkt",
+            "ik ben trots op mijn grootvader omdat hij hard heeft gewerkt",
+            "ik ben trots op mijn grootvader omdat hij veel gewerkt heeft",
+            "ik ben trots op mijn grootvader omdat hij hard gewerkt heeft",
+            "ik ben trots op mijn grootvader omdat hij veel werkte",
+            "ik ben trots op mijn grootvader omdat hij hard werkte",
+            "ik ben trots op mijn grootvader want hij heeft hard gewerkt",
+            "ik ben trots op mijn grootvader want hij heeft veel gewerkt"
+          ],
+          "uitleg": "Trots *op*: {ar|فخور ب}.",
+          "tr": "āna fxūr b-jəddi ḥīt xdəm bəzzāf.",
+          "woord": "da-j1-p4-l48-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-verhaal",
+          "bron": "بالنسبة ليا، التقاليد مهمة.",
+          "antwoorden": [
+            "voor mij, zijn de tradities belangrijk",
+            "voor mij, zijn tradities belangrijk",
+            "voor mij zijn de tradities belangrijk",
+            "voor mij zijn tradities belangrijk",
+            "wat mij betreft, zijn de tradities belangrijk",
+            "wat mij betreft, zijn tradities belangrijk",
+            "wat mij betreft zijn de tradities belangrijk",
+            "wat mij betreft zijn tradities belangrijk",
+            "wat mij betreft zijn de tradities belangrijk",
+            "wat mij betreft zijn tradities belangrijk",
+            "ik vind de tradities belangrijk",
+            "ik vind tradities belangrijk"
+          ],
+          "uitleg": "{ar|بالنسبة ليا}: je mening.",
+          "tr": "b n-nisba liya, t-taqālīd muhimma.",
+          "woord": "da-j1-p4-l48-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verhaal",
+          "bron": "Ik ben in Nederland geboren.",
+          "antwoorden": [
+            "تزاديت ف هولندا",
+            "أنا تزاديت ف هولندا"
+          ],
+          "uitleg": "*tzādīt f hulanda*.",
+          "woord": "da-j1-p1-l03-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verhaal",
+          "bron": "Ik besloot Darija te leren.",
+          "antwoorden": [
+            "قررت نتعلم الدارجة",
+            "قررت نتعلم دارجة",
+            "قررت نقرا الدارجة",
+            "قررت نقرا دارجة",
+            "أنا قررت نتعلم الدارجة",
+            "أنا قررت نتعلم دارجة",
+            "أنا قررت نقرا الدارجة",
+            "أنا قررت نقرا دارجة"
+          ],
+          "uitleg": "*qərrərt nətʿəlləm d-dārija*.",
+          "woord": "da-j1-p4-l48-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-verhaal",
+          "bron": "Ik ben trots. (een vrouw)",
+          "antwoorden": [
+            "فخورة",
+            "أنا فخورة"
+          ],
+          "uitleg": "*āna fxūra*.",
+          "woord": "da-j1-p4-l48-w17"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-verhaal",
+          "opdracht": "Vertel hardop twee minuten jouw verhaal, in vier delen: afkomst, vroeger, wat er gebeurde, nu en straks. Sluit af met wat het voor jou betekent. Neem het op.",
+          "model": [
+            {
+              "ar": "أصلي من هولندا. ملي كنت صغيرة، كان عندنا جيران مغاربة وكنت كاناكل عندهم.",
+              "tr": "ʾəṣli mən hulanda. məlli kunt ṣġīra, kān ʿəndna jīrān mġārba u kunt kanākul ʿəndhum.",
+              "nl": "Ik kom uit Nederland. Toen ik klein was, hadden we Marokkaanse buren en at ik vaak bij hen."
+            },
+            {
+              "ar": "ف اللخر قررت نتعلم اللغة ديالهم. الحاصول، ولات عندي عائلة تانية!",
+              "tr": "f l-ləxxər qərrərt nətʿəlləm l-luġa dyālhum. l-ḥāṣūl, wəllāt ʿəndi ʿāʾila tānya!",
+              "nl": "Uiteindelijk besloot ik hun taal te leren. Kortom, ik heb er een tweede familie bij gekregen!"
+            }
+          ],
+          "checklist": [
+            "Mijn verhaal had vier delen met een startwoord.",
+            "Ik gebruikte *kunt* + *ka-* voor de achtergrond.",
+            "Ik gebruikte de verleden tijd voor gebeurtenissen.",
+            "Ik keek vooruit met *ġādi*.",
+            "Ik praatte twee minuten zonder te stoppen."
+          ],
+          "uitleg": "Bewaar deze opname. Aan het eind van jaar 2 vertel je hetzelfde verhaal opnieuw, en dan hoor je hoever je gekomen bent."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-verhaal",
+        "paren": [
+          {
+            "ar": "أصلي",
+            "nl": "mijn afkomst",
+            "woord": "da-j1-p4-l48-w01"
+          },
+          {
+            "ar": "غربة",
+            "nl": "leven in den vreemde",
+            "woord": "da-j1-p4-l48-w16"
+          },
+          {
+            "ar": "من تما",
+            "nl": "sindsdien",
+            "woord": "da-j1-p4-l48-w08"
+          },
+          {
+            "ar": "كانحلم",
+            "nl": "ik droom",
+            "woord": "da-j1-p4-l48-w18"
+          },
+          {
+            "ar": "ف نفس الوقت",
+            "nl": "tegelijkertijd",
+            "woord": "da-j1-p4-l48-w11"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verhaal",
+        "vraag": "Welk startwoord hoort bij je jeugd?",
+        "opties": [
+          "ملي كنت صغير",
+          "العام الجاي",
+          "الحاصول"
+        ],
+        "juist": 0,
+        "uitleg": "*Toen ik klein was.*",
+        "woord": "da-j1-p3-l28-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verhaal",
+        "vraag": "Hoe zeg je \"Ik werkte (toen) in een winkel\" als achtergrond?",
+        "opties": [
+          "كنت كانخدم ف حانوت",
+          "غادي نخدم ف حانوت",
+          "كانخدم ف حانوت"
+        ],
+        "juist": 0,
+        "uitleg": "*Kunt* + *kan-*.",
+        "woord": "da-j1-p3-l28-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verhaal",
+        "vraag": "Wat betekent {ar|وليت أستاذة}?",
+        "opties": [
+          "Ik werd lerares.",
+          "Ik was lerares.",
+          "Ik ken een lerares."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|وليت}: ik werd.",
+        "woord": "da-j1-p4-l48-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waar komt de familie van Layla vandaan?",
+        "opties": [
+          "Oujda",
+          "België",
+          "Rabat"
+        ],
+        "juist": 0,
+        "uitleg": "*ʾəṣli mən Wəjda*.",
+        "ar": "سميتي ليلى. أصلي من وجدة، ولكن كبرت ف بلجيكا. ملي كنت صغيرة، كنت كانهضر غير الفرنسية. هادي عامين تزوجت ووليت كانتعلم الدارجة باش نهضر مع عائلة راجلي."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-verhaal",
+        "tekst": "كبرت ف طنجة ولكن دابا ساكنة ف مدريد",
+        "vraag": "Waar woont deze vrouw nu?",
+        "opties": [
+          "in Madrid",
+          "in Tanger",
+          "in Rabat"
+        ],
+        "juist": 0,
+        "uitleg": "*dāba sākna f Madrid*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-verhaal",
+        "tekst": "تزوجنا هادي عشرين عام",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "We zijn twintig jaar geleden getrouwd.",
+          "Ze zijn twintig jaar geleden getrouwd.",
+          "We trouwen over twintig jaar."
+        ],
+        "juist": 0,
+        "uitleg": "*-na*: wij; {ar|هادي}: geleden."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verhaal",
+        "zin": "قررت ___ لبلجيكا.",
+        "nl": "Ik besloot naar België te emigreren.",
+        "antwoord": [
+          "نهاجر"
+        ],
+        "uitleg": "Na *besluiten* de kale vorm.",
+        "woordbank": [
+          "نهاجر",
+          "كانهاجر",
+          "هاجرت"
+        ],
+        "woord": "da-j1-p4-l48-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verhaal",
+        "zin": "خرجت من المدرسة، و___ تما خدمت مع با.",
+        "nl": "Ik ging van school en sindsdien werkte ik met mijn vader.",
+        "antwoord": [
+          "من"
+        ],
+        "uitleg": "{ar|من تما}: vanaf toen.",
+        "woordbank": [
+          "من",
+          "ف",
+          "على"
+        ],
+        "woord": "da-j1-p4-l48-w08"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-verhaal",
+        "nl": "Voor mij is familie het belangrijkste.",
+        "woorden": [
+          "بالنسبة",
+          "ليا",
+          "العائلة",
+          "هي",
+          "أهم",
+          "حاجة."
+        ],
+        "uitleg": "{ar|أهم حاجة}: het belangrijkste ding.",
+        "ook": [
+          [
+            "العائلة",
+            "هي",
+            "أهم",
+            "حاجة.",
+            "بالنسبة",
+            "ليا"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-verhaal",
+        "bron": "كانحلم نرجع نسكن ف المغرب.",
+        "antwoorden": [
+          "ik droom ervan om weer in Marokko te gaan wonen",
+          "ik droom ervan om weer in Marokko te wonen",
+          "ik droom ervan om opnieuw in Marokko te gaan wonen",
+          "ik droom ervan om opnieuw in Marokko te wonen",
+          "ik droom ervan om terug in Marokko te gaan wonen",
+          "ik droom ervan om terug in Marokko te wonen",
+          "ik droom ervan weer in Marokko te gaan wonen",
+          "ik droom ervan weer in Marokko te wonen",
+          "ik droom ervan opnieuw in Marokko te gaan wonen",
+          "ik droom ervan opnieuw in Marokko te wonen",
+          "ik droom ervan terug in Marokko te gaan wonen",
+          "ik droom ervan terug in Marokko te wonen",
+          "ik droom ervan om terug te gaan en in Marokko te wonen",
+          "ik droom ervan terug te gaan en in Marokko te wonen",
+          "ik droom ervan om terug te keren en in Marokko te wonen",
+          "ik droom ervan terug te keren en in Marokko te wonen"
+        ],
+        "uitleg": "{ar|رجع} + werkwoord: weer gaan doen.",
+        "tr": "kanḥləm nərjəʿ nəskən f l-məġrib.",
+        "woord": "da-j1-p4-l48-w18"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verhaal",
+        "bron": "Ik groeide op in Rotterdam.",
+        "antwoorden": [
+          "كبرت ف روتردام",
+          "كبرت ف روطردام",
+          "تربيت ف روتردام",
+          "تربيت ف روطردام",
+          "أنا كبرت ف روتردام",
+          "أنا كبرت ف روطردام",
+          "أنا تربيت ف روتردام",
+          "أنا تربيت ف روطردام"
+        ],
+        "uitleg": "*kbərt f Rotərdam*.",
+        "woord": "da-j1-p4-l48-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verhaal",
+        "bron": "In het begin was het moeilijk.",
+        "antwoorden": [
+          "ف اللول كان صعيب",
+          "ف اللول كان صعيبة",
+          "ف اللول كانت صعيب",
+          "ف اللول كانت صعيبة",
+          "ف الأول كان صعيب",
+          "ف الأول كان صعيبة",
+          "ف الأول كانت صعيب",
+          "ف الأول كانت صعيبة"
+        ],
+        "uitleg": "*f l-ləwwəl kān ṣʿīb*.",
+        "woord": "da-j1-p4-l48-w07"
+      }
+    ]
+  }
+}

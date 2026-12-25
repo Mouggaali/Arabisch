@@ -1,0 +1,1012 @@
+{
+  "id": "da-j1-p2-l21",
+  "code": "L21",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Eten en drinken",
+  "thema": "Zeggen wat je wilt en lekker vindt",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen wat ik wil eten of drinken.",
+    "zeggen wat ik wel en niet lekker vind.",
+    "de namen van gewoon eten en drinken gebruiken."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p2-l21-w01",
+      "ar": "بغيت",
+      "tr": "bġīt",
+      "nl": [
+        "ik wil"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w02",
+      "ar": "كايعجبني",
+      "tr": "kayʿjəbni",
+      "nl": [
+        "ik vind het lekker, leuk of mooi (mannelijk ding)"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w03",
+      "ar": "كاتعجبني",
+      "tr": "katʿjəbni",
+      "nl": [
+        "ik vind het lekker, leuk of mooi (vrouwelijk ding)"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w04",
+      "ar": "طاجين",
+      "tr": "ṭājīn",
+      "nl": [
+        "tajine (stoofpot)"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "طجين"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l21-w05",
+      "ar": "كسكسو",
+      "tr": "ksəksu",
+      "nl": [
+        "couscous"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Traditioneel op vrijdag. Je hoort ook *səksu*.",
+      "alt": [
+        "سكسو",
+        "الكسكس"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l21-w06",
+      "ar": "حريرة",
+      "tr": "ḥrīra",
+      "nl": [
+        "harira (soep)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w07",
+      "ar": "دجاج",
+      "tr": "djāj",
+      "nl": [
+        "kip"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w08",
+      "ar": "بطاطا",
+      "tr": "bṭāṭa",
+      "nl": [
+        "aardappelen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w09",
+      "ar": "مطيشة",
+      "tr": "maṭīša",
+      "nl": [
+        "tomaten"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "ماطيشة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l21-w10",
+      "ar": "بصلة",
+      "tr": "bəṣla",
+      "nl": [
+        "ui, uien"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w11",
+      "ar": "خيزو",
+      "tr": "xizzu",
+      "nl": [
+        "wortels"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w12",
+      "ar": "زيتون",
+      "tr": "zītūn",
+      "nl": [
+        "olijven"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w13",
+      "ar": "زيت",
+      "tr": "zīt",
+      "nl": [
+        "olie"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|زيت العود} (*zīt l-ʿūd*) is olijfolie."
+    },
+    {
+      "id": "da-j1-p2-l21-w14",
+      "ar": "ملحة",
+      "tr": "məlḥa",
+      "nl": [
+        "zout"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w15",
+      "ar": "عسل",
+      "tr": "ʿsəl",
+      "nl": [
+        "honing"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w16",
+      "ar": "زبدة",
+      "tr": "zəbda",
+      "nl": [
+        "boter"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w17",
+      "ar": "بيضة",
+      "tr": "bīḍa",
+      "nl": [
+        "ei"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Meer eieren: {ar|بيض} (*bīḍ*). Klinkt net als *wit* voor een vrouwelijk woord."
+    },
+    {
+      "id": "da-j1-p2-l21-w18",
+      "ar": "تفاح",
+      "tr": "təffāḥ",
+      "nl": [
+        "appels"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w19",
+      "ar": "بنان",
+      "tr": "bānān",
+      "nl": [
+        "bananen"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "بانان"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l21-w20",
+      "ar": "دلاح",
+      "tr": "dəllāḥ",
+      "nl": [
+        "watermeloen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w21",
+      "ar": "عصير",
+      "tr": "ʿaṣīr",
+      "nl": [
+        "sap"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w22",
+      "ar": "بنين",
+      "tr": "bnīn",
+      "nl": [
+        "lekker"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Alleen voor eten en drinken."
+    },
+    {
+      "id": "da-j1-p2-l21-w23",
+      "ar": "حلو",
+      "tr": "ḥlu",
+      "nl": [
+        "zoet"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouwelijk: {ar|حلوة} (*ḥluwwa*)."
+    },
+    {
+      "id": "da-j1-p2-l21-w24",
+      "ar": "حار",
+      "tr": "ḥārr",
+      "nl": [
+        "pittig, scherp"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l21-w25",
+      "ar": "شبعان",
+      "tr": "šəbʿān",
+      "nl": [
+        "vol, verzadigd"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouw: {ar|شبعانة}. Zeg het als je echt genoeg hebt."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Ik wil: bġīt",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بغيت الما، عافاك.",
+              "tr": "bġīt l-ma, ʿāfāk.",
+              "nl": "Ik wil water, alsjeblieft."
+            },
+            {
+              "ar": "شنو بغيتي؟",
+              "tr": "šnu bġīti?",
+              "nl": "Wat wil je?"
+            },
+            {
+              "ar": "سلمى بغات الطاجين.",
+              "tr": "Salma bġāt ṭ-ṭājīn.",
+              "nl": "Salma wil tajine."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Willen* is een buitenbeentje: het heeft geen *ka-*, en de persoon staat **achteraan**."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Willen",
+            "Niet willen"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "بغيت|bġīt",
+              "ما بغيتش|ma bġītš"
+            ],
+            [
+              "jij (man en vrouw)",
+              "بغيتي|bġīti",
+              "ما بغيتيش|ma bġītīš"
+            ],
+            [
+              "hij",
+              "بغا|bġa",
+              "ما بغاش|ma bġāš"
+            ],
+            [
+              "zij",
+              "بغات|bġāt",
+              "ما بغاتش|ma bġātš"
+            ],
+            [
+              "wij",
+              "بغينا|bġīna",
+              "ما بغيناش|ma bġīnāš"
+            ],
+            [
+              "jullie",
+              "بغيتو|bġītu",
+              "ما بغيتوش|ma bġītūš"
+            ],
+            [
+              "zij (groep)",
+              "بغاو|bġāw",
+              "ما بغاوش|ma bġāwš"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|بغيت} is eigenlijk de **verleden tijd**: *ik kreeg zin in*. Als je zin gekregen hebt, wil je het nu. In les 25 leer je de verleden tijd, en dan herken je al deze uitgangen: *‑t, ‑ti, ‑a, ‑āt, ‑na, ‑tu, ‑āw*. Je leert ze hier dus alvast."
+        },
+        {
+          "type": "letop",
+          "md": "Met *ka-* verandert de betekenis: {ar|كانبغي القهوة} is *ik houd van koffie* (altijd), {ar|بغيت القهوة} is *ik wil koffie* (nu)."
+        }
+      ]
+    },
+    {
+      "titel": "Lekker vinden: het bevalt mij",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كايعجبني الكسكسو.",
+              "tr": "kayʿjəbni l-ksəksu.",
+              "nl": "Ik vind couscous lekker."
+            },
+            {
+              "ar": "كاتعجبني الحريرة.",
+              "tr": "katʿjəbni l-ḥrīra.",
+              "nl": "Ik vind harira lekker."
+            },
+            {
+              "ar": "واش كايعجبك أتاي؟",
+              "tr": "wāš kayʿəjbək atāy?",
+              "nl": "Vind je thee lekker?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Letterlijk zeg je *de couscous bevalt mij*. Het **eten** is dus wie het doet: mannelijk *kay-*, vrouwelijk *kat-*. De persoon die het lekker vindt, plakt achteraan: **‑ni** (mij), **‑k** (jou), **‑u** (hem), **‑ha** (haar)."
+        },
+        {
+          "type": "waarom",
+          "md": "Wij hebben ook zo'n omgekeerd werkwoord: *het smaakt mij, het spijt me*. Denk bij *kayʿjəbni* aan *het bevalt me*, dan klopt alles vanzelf."
+        },
+        {
+          "type": "letop",
+          "md": "Alleen bij een werkwoord is *mij* **‑ni** in plaats van *‑i*. Ontkennen gaat met de sandwich: {ar|ما كايعجبنيش الحوت} (*ik vind vis niet lekker*)."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: wat eten we vandaag?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو بغيتي تاكل اليوم؟",
+              "tr": "šnu bġīti tākul l-yūm?",
+              "nl": "Wat wil je vandaag eten?"
+            },
+            {
+              "ar": "بغيت الطاجين بالدجاج والزيتون.",
+              "tr": "bġīt ṭ-ṭājīn b-d-djāj u z-zītūn.",
+              "nl": "Ik wil tajine met kip en olijven."
+            },
+            {
+              "ar": "واش كايعجبك الحار؟",
+              "tr": "wāš kayʿəjbək l-ḥārr?",
+              "nl": "Houd je van pittig?"
+            },
+            {
+              "ar": "لا، ما كايعجبنيش بزاف.",
+              "tr": "la, ma kayʿjəbnīš bəzzāf.",
+              "nl": "Nee, niet zo erg."
+            },
+            {
+              "ar": "واخا. ومن بعد كاين الدلاح.",
+              "tr": "wāxxa. u mən bəʿd kāyn d-dəllāḥ.",
+              "nl": "Oké. En daarna is er watermeloen."
+            },
+            {
+              "ar": "مم، بنين!",
+              "tr": "mmm, bnīn!",
+              "nl": "Mmm, lekker!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Na {ar|بغيتي} staat het tweede werkwoord zonder *ka-*: {ar|بغيتي تاكل}. Dat leer je helemaal in les 34; onthoud nu alleen deze zin."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "دجاج",
+              "nl": "kip",
+              "woord": "da-j1-p2-l21-w07"
+            },
+            {
+              "ar": "بطاطا",
+              "nl": "aardappelen",
+              "woord": "da-j1-p2-l21-w08"
+            },
+            {
+              "ar": "مطيشة",
+              "nl": "tomaten",
+              "woord": "da-j1-p2-l21-w09"
+            },
+            {
+              "ar": "خيزو",
+              "nl": "wortels",
+              "woord": "da-j1-p2-l21-w11"
+            },
+            {
+              "ar": "بيضة",
+              "nl": "ei",
+              "woord": "da-j1-p2-l21-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "زيت",
+              "nl": "olie",
+              "woord": "da-j1-p2-l21-w13"
+            },
+            {
+              "ar": "ملحة",
+              "nl": "zout",
+              "woord": "da-j1-p2-l21-w14"
+            },
+            {
+              "ar": "عسل",
+              "nl": "honing",
+              "woord": "da-j1-p2-l21-w15"
+            },
+            {
+              "ar": "زبدة",
+              "nl": "boter",
+              "woord": "da-j1-p2-l21-w16"
+            },
+            {
+              "ar": "عصير",
+              "nl": "sap",
+              "woord": "da-j1-p2-l21-w21"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "حلو",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "zoet",
+            "pittig",
+            "lekker"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|حلو} (*ḥlu*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Je hebt genoeg gegeten. Wat zeg je?",
+          "opties": [
+            "أنا شبعان",
+            "أنا بنين",
+            "أنا حار"
+          ],
+          "juist": 0,
+          "uitleg": "*šəbʿān*: vol. {ar|بنين} zeg je alleen over eten.",
+          "woord": "da-j1-p2-l21-w25"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Op welke dag eten veel families couscous?",
+          "opties": [
+            "vrijdag",
+            "maandag",
+            "zondag"
+          ],
+          "juist": 0,
+          "uitleg": "Na het vrijdaggebed eet de familie samen.",
+          "woord": "da-j1-p2-l21-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Ik wil, jij wilt",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-willen",
+          "instructie": "Vervoeg \"willen\":",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "بغيت",
+              "tr": "bġīt"
+            },
+            {
+              "label": "jij",
+              "antwoord": "بغيتي",
+              "tr": "bġīti"
+            },
+            {
+              "label": "hij",
+              "antwoord": "بغا",
+              "tr": "bġa"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "بغات",
+              "tr": "bġāt"
+            },
+            {
+              "label": "wij",
+              "antwoord": "بغينا",
+              "tr": "bġīna"
+            }
+          ],
+          "uitleg": "De persoon staat achteraan."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-willen",
+          "zin": "كريم ___ البيض.",
+          "nl": "Karim wil eieren.",
+          "antwoord": [
+            "بغا"
+          ],
+          "uitleg": "Hij: *bġa*.",
+          "woordbank": [
+            "بغا",
+            "بغيت",
+            "بغات"
+          ],
+          "woord": "da-j1-p2-l21-w17"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-willen",
+          "zin": "الولاد ___ العصير.",
+          "nl": "De kinderen willen sap.",
+          "antwoord": [
+            "بغاو"
+          ],
+          "uitleg": "Zij (groep): *bġāw*.",
+          "woordbank": [
+            "بغاو",
+            "بغا",
+            "بغينا"
+          ],
+          "woord": "da-j1-p2-l21-w21"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-willen",
+          "vraag": "Wat is het verschil tussen {ar|بغيت أتاي} en {ar|كانبغي أتاي}?",
+          "opties": [
+            "*ik wil thee* en *ik houd van thee*",
+            "*ik houd van thee* en *ik wil thee*",
+            "Er is geen verschil."
+          ],
+          "juist": 0,
+          "uitleg": "Zonder *ka-* is het een wens van nu.",
+          "woord": "da-j1-p2-l21-w01"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-willen",
+          "tekst": "ما بغيتش السكر",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Ik wil geen suiker.",
+            "Ik wil suiker.",
+            "Jij wilt geen suiker."
+          ],
+          "juist": 0,
+          "uitleg": "*ma bġītš*."
+        }
+      ]
+    },
+    {
+      "titel": "Lekker of niet?",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-willen",
+          "zin": "___ الحريرة.",
+          "nl": "Ik vind harira lekker.",
+          "antwoord": [
+            "كاتعجبني"
+          ],
+          "uitleg": "{ar|حريرة} is vrouwelijk: *kat-*.",
+          "woordbank": [
+            "كاتعجبني",
+            "كايعجبني",
+            "كانعجبني"
+          ],
+          "woord": "da-j1-p2-l21-w03"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-willen",
+          "zin": "___ الدجاج.",
+          "nl": "Ik vind kip lekker.",
+          "antwoord": [
+            "كايعجبني"
+          ],
+          "uitleg": "{ar|دجاج} is mannelijk: *kay-*.",
+          "woordbank": [
+            "كايعجبني",
+            "كاتعجبني",
+            "بغا"
+          ],
+          "woord": "da-j1-p2-l21-w02"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-willen",
+          "nl": "Vind je tajine met olijven lekker?",
+          "woorden": [
+            "واش",
+            "كايعجبك",
+            "الطاجين",
+            "بالزيتون؟"
+          ],
+          "uitleg": "*Bevalt jou de tajine met de olijven?*"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-willen",
+          "nl": "Ik vind vis niet lekker, ik wil kip.",
+          "woorden": [
+            "ما",
+            "كايعجبنيش",
+            "الحوت،",
+            "بغيت",
+            "الدجاج."
+          ],
+          "uitleg": "Eerst de sandwich, dan de wens.",
+          "ook": [
+            [
+              "بغيت",
+              "الدجاج.",
+              "ما",
+              "كايعجبنيش",
+              "الحوت،"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-willen",
+          "bron": "شنو بغيتو؟",
+          "antwoorden": [
+            "wat willen jullie?"
+          ],
+          "uitleg": "*-tu* is *jullie*.",
+          "tr": "šnu bġītu?",
+          "woord": "da-j1-p2-l21-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-woorden",
+          "bron": "الماكلة بنينة ولكن حارة.",
+          "antwoorden": [
+            "het eten is lekker, maar pittig",
+            "het eten is lekker, maar scherp",
+            "het eten is lekker, maar heet",
+            "het eten is lekker maar pittig",
+            "het eten is lekker maar scherp",
+            "het eten is lekker maar heet"
+          ],
+          "uitleg": "{ar|ماكلة} is vrouwelijk.",
+          "tr": "l-mākla bnīna walākin ḥārra.",
+          "woord": "da-j1-p2-l21-w22"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-willen",
+          "bron": "Ik wil een appel.",
+          "antwoorden": [
+            "بغيت تفاحة",
+            "بغيت التفاح",
+            "بغيت تفاح",
+            "بغيت شي تفاحة"
+          ],
+          "uitleg": "*bġīt təffāḥa*. Eén appel is {ar|تفاحة}.",
+          "woord": "da-j1-p2-l21-w18"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-willen",
+          "bron": "Ik vind couscous lekker.",
+          "antwoorden": [
+            "كايعجبني الكسكسو",
+            "كايعجبني السكسو",
+            "كايعجبني كسكسو",
+            "كايعجبني الكسكس"
+          ],
+          "uitleg": "*kayʿjəbni l-ksəksu*.",
+          "woord": "da-j1-p2-l21-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-willen",
+          "bron": "Wat wil je?",
+          "antwoorden": [
+            "شنو بغيتي",
+            "آشنو بغيتي"
+          ],
+          "uitleg": "*šnu bġīti?*",
+          "woord": "da-j1-p2-l21-w01"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-willen",
+          "opdracht": "Vertel hardop wat je lekker vindt en wat niet (elk drie dingen). Zeg daarna wat je vandaag wilt eten en drinken.",
+          "model": [
+            {
+              "ar": "كايعجبني الطاجين وكاتعجبني الحريرة. ما كايعجبنيش البيض.",
+              "tr": "kayʿjəbni ṭ-ṭājīn u katʿjəbni l-ḥrīra. ma kayʿjəbnīš l-bīḍ.",
+              "nl": "Ik vind tajine en harira lekker. Ik vind eieren niet lekker."
+            },
+            {
+              "ar": "اليوم بغيت الكسكسو بالخضرة والعصير ديال الليمون.",
+              "tr": "l-yūm bġīt l-ksəksu b-l-xəḍra u l-ʿaṣīr dyāl l-līmūn.",
+              "nl": "Vandaag wil ik couscous met groente en sinaasappelsap."
+            }
+          ],
+          "checklist": [
+            "Ik noemde drie dingen die ik lekker vind.",
+            "Ik noemde drie dingen die ik niet lekker vind.",
+            "Ik koos *kay-* of *kat-* passend bij het eten.",
+            "Ik zei wat ik wil met *bġīt*."
+          ],
+          "uitleg": "Maak je boodschappenlijstje deze week in het Darija."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "بصلة",
+            "nl": "ui",
+            "woord": "da-j1-p2-l21-w10"
+          },
+          {
+            "ar": "زيتون",
+            "nl": "olijven",
+            "woord": "da-j1-p2-l21-w12"
+          },
+          {
+            "ar": "دلاح",
+            "nl": "watermeloen",
+            "woord": "da-j1-p2-l21-w20"
+          },
+          {
+            "ar": "حار",
+            "nl": "pittig",
+            "woord": "da-j1-p2-l21-w24"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat zeg je over lekker eten?",
+        "opties": [
+          "بنين",
+          "ظريف",
+          "شبعان"
+        ],
+        "juist": 0,
+        "uitleg": "*bnīn* is *lekker*.",
+        "woord": "da-j1-p2-l21-w22"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-willen",
+        "vraag": "Welke vorm is \"zij wil\"?",
+        "opties": [
+          "بغات",
+          "بغا",
+          "بغيتي"
+        ],
+        "juist": 0,
+        "uitleg": "Eén vrouw: *bġāt*.",
+        "woord": "da-j1-p2-l21-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-willen",
+        "vraag": "Waarom is het {ar|كاتعجبني القهوة} met *kat-*?",
+        "opties": [
+          "omdat *qəhwa* vrouwelijk is",
+          "omdat een vrouw spreekt",
+          "omdat het een vraag is"
+        ],
+        "juist": 0,
+        "uitleg": "Het ding bepaalt de vorm.",
+        "woord": "da-j1-p2-l21-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-willen",
+        "vraag": "Hoe zeg je \"Ik houd van muziek\" (altijd)?",
+        "opties": [
+          "كانبغي الموسيقى",
+          "بغيت الموسيقى",
+          "عندي الموسيقى"
+        ],
+        "juist": 0,
+        "uitleg": "Met *ka-* gaat het over altijd.",
+        "woord": "da-j1-p2-l20-w11"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-willen",
+        "tekst": "بغينا الخبز والزبدة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Wij willen brood en boter.",
+          "Zij willen brood en boter.",
+          "Wij willen brood en honing."
+        ],
+        "juist": 0,
+        "uitleg": "*bġīna* is *wij willen*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-willen",
+        "tekst": "واش كايعجبك العسل؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Vind je honing lekker?",
+          "Wil je honing?",
+          "Heb je honing?"
+        ],
+        "juist": 0,
+        "uitleg": "*kayʿəjbək*: het bevalt jou."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-willen",
+        "zin": "نتوما ___ أتاي ولا القهوة؟",
+        "nl": "Willen jullie thee of koffie?",
+        "antwoord": [
+          "بغيتو"
+        ],
+        "uitleg": "Jullie: *-tu*. {ar|ولا} (*wəlla*) is *of*.",
+        "woordbank": [
+          "بغيتو",
+          "بغيتي",
+          "بغاو"
+        ],
+        "woord": "da-j1-p2-l16-w19"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-willen",
+        "instructie": "Vervoeg \"willen\":",
+        "rijen": [
+          {
+            "label": "jij",
+            "antwoord": "بغيتي",
+            "tr": "bġīti"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "بغيتو",
+            "tr": "bġītu"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "بغاو",
+            "tr": "bġāw"
+          }
+        ],
+        "uitleg": "*-ti, -tu, -āw*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-willen",
+        "nl": "Mijn dochter wil geen groente.",
+        "woorden": [
+          "بنتي",
+          "ما",
+          "بغاتش",
+          "الخضرة."
+        ],
+        "uitleg": "Zij: *ma bġātš*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-willen",
+        "bron": "ما كايعجبنيش الحليب.",
+        "antwoorden": [
+          "ik vind melk niet lekker",
+          "ik houd niet van melk",
+          "ik hou niet van melk",
+          "ik lust geen melk"
+        ],
+        "uitleg": "*Melk bevalt mij niet.*",
+        "tr": "ma kayʿjəbnīš l-ḥlīb.",
+        "woord": "da-j1-p2-l21-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-willen",
+        "bron": "Ik wil water.",
+        "antwoorden": [
+          "بغيت الما",
+          "بغيت الماء"
+        ],
+        "uitleg": "*bġīt l-ma*.",
+        "woord": "da-j1-p2-l21-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-willen",
+        "bron": "Hij wil kip.",
+        "antwoorden": [
+          "بغا الدجاج",
+          "بغا دجاج",
+          "هو بغا الدجاج",
+          "هو بغا دجاج"
+        ],
+        "uitleg": "*bġa d-djāj*.",
+        "woord": "da-j1-p2-l21-w07"
+      }
+    ]
+  }
+}

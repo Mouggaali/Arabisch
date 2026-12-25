@@ -1,0 +1,816 @@
+{
+  "id": "da-j1-p4-h12",
+  "code": "H12",
+  "type": "herhaling",
+  "dialect": "darija",
+  "titel": "Herhaling jaar 1",
+  "thema": "Alles van jaar 1 in één les",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "alle werkwoordsvormen van dit jaar door elkaar gebruiken.",
+    "in elke situatie *niet* zeggen.",
+    "een gesprek van vijf minuten voeren."
+  ],
+  "woorden": [],
+  "woordenUitleg": "Een herhalingsles heeft geen nieuwe woorden. Neem deze les ruim de tijd: ze bereidt je voor op periodetoets 4 en op de niveau-evaluatie. Oefen vooraf je zwakke plekken.",
+  "grammatica": [
+    {
+      "titel": "Het hele jaar: het werkwoord op één pagina",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Vorm",
+            "Voorbeeld (schrijven)",
+            "Wanneer"
+          ],
+          "rijen": [
+            [
+              "ka- + …",
+              "كانكتب|kanktəb",
+              "nu, altijd"
+            ],
+            [
+              "uitgang",
+              "كتبت|ktəbt",
+              "voorbij"
+            ],
+            [
+              "kunt + ka-",
+              "كنت كانكتب|kunt kanktəb",
+              "vroeger altijd"
+            ],
+            [
+              "ġādi + kaal",
+              "غادي نكتب|ġādi nəktəb",
+              "straks"
+            ],
+            [
+              "kaal",
+              "بغيت نكتب|bġīt nəktəb",
+              "na wens, plan, doel"
+            ],
+            [
+              "stam",
+              "كتب|ktəb",
+              "opdracht"
+            ],
+            [
+              "deelwoord",
+              "گالس|gāləs",
+              "toestand nu"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Drie vragen brengen je altijd bij de goede vorm. Is het **voorbij**? Dan een uitgang. Is het **echt** aan de gang of een gewoonte? Dan *ka-*. Moet het **nog gebeuren**? Dan het kale werkwoord."
+        }
+      ]
+    },
+    {
+      "titel": "Het hele jaar: niet",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Wat",
+            "Voorbeeld",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "is niet",
+              "ماشي عيان|māši ʿəyyān",
+              "niet moe"
+            ],
+            [
+              "heeft niet",
+              "ما عندوش|ma ʿəndūš",
+              "hij heeft niet"
+            ],
+            [
+              "er is niet",
+              "ما كاينش|ma kāynš",
+              "er is geen"
+            ],
+            [
+              "doet niet",
+              "ما كايعرفش|ma kayʿrəfš",
+              "hij weet niet"
+            ],
+            [
+              "deed niet",
+              "ما عرفش|ma ʿrəfš",
+              "hij wist niet"
+            ],
+            [
+              "gaat niet",
+              "ما غاديش يعرف|ma ġādīš yəʿrəf",
+              "hij zal niet weten"
+            ],
+            [
+              "niemand, niets",
+              "ما شاف والو|ma šāf wālu",
+              "hij zag niets"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Eén keer *māši* voor wat iets **is**, en verder overal dezelfde sandwich om het eerste woord. Bij *wālu* en *ḥətta wāḥəd* valt de {ar|ش} weg, want het *niets* is al gezegd."
+        }
+      ]
+    },
+    {
+      "titel": "Een volledig gesprek",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم! شكون معايا؟",
+              "tr": "s-salāmu ʿlīkum! škun mʿāya?",
+              "nl": "Goedendag! Met wie spreek ik?"
+            },
+            {
+              "ar": "أنا سارة، صاحبة نادية. تلاقينا ف العرس، عقلتي عليا؟",
+              "tr": "āna Sāra, ṣāḥbət Nādya. tlāqīna f l-ʿərs, ʿqəlti ʿliya?",
+              "nl": "Ik ben Sara, een vriendin van Nadia. We ontmoetten elkaar op de bruiloft, weet je nog?"
+            },
+            {
+              "ar": "طبعا! تبارك الله، وليتي كاتهضري الدارجة مزيان!",
+              "tr": "ṭəbʿan! tbārk ḷḷāh, wəllīti kathəḍri d-dārija məzyān!",
+              "nl": "Natuurlijk! Knap hoor, je spreekt nu goed Darija!"
+            },
+            {
+              "ar": "الله يبارك فيك. كانقراها هادي عام.",
+              "tr": "ḷḷāh ybārək fīk. kanqrāha hādi ʿām.",
+              "nl": "Dank je. Ik leer het al een jaar."
+            },
+            {
+              "ar": "خاصك تجي عندنا باش نهضرو! واش مسالية السبت؟",
+              "tr": "xəṣṣək tji ʿəndna bāš nhəḍru! wāš msālya s-səbt?",
+              "nl": "Je moet bij ons komen om te praten! Ben je zaterdag vrij?"
+            },
+            {
+              "ar": "إييه، غادي نجي. شنو نجيب معايا؟",
+              "tr": "iyyəh, ġādi nji. šnu njīb mʿāya?",
+              "nl": "Ja, ik kom. Wat zal ik meenemen?"
+            },
+            {
+              "ar": "والو! غير راسك. مرحبا بيك!",
+              "tr": "wālu! ġīr rāsək. mərḥba bīk!",
+              "nl": "Niets! Alleen jezelf. Welkom!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Lees dit gesprek hardop en let op: verleden, heden, toekomst, moeten, om te en een aangehecht *‑ha*. Alles van dit jaar zit erin."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Gemengde woordenschat",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "جيران",
+              "nl": "buren",
+              "woord": "da-j1-p2-l14-w24"
+            },
+            {
+              "ar": "سبيطار",
+              "nl": "ziekenhuis",
+              "woord": "da-j1-p3-l32-w13"
+            },
+            {
+              "ar": "قياس",
+              "nl": "maat",
+              "woord": "da-j1-p4-l40-w17"
+            },
+            {
+              "ar": "ميساج",
+              "nl": "bericht",
+              "woord": "da-j1-p4-l45-w08"
+            },
+            {
+              "ar": "معمل",
+              "nl": "fabriek",
+              "woord": "da-j1-p4-l46-w02"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "ديما",
+              "nl": "altijd",
+              "woord": "da-j1-p2-l19-w09"
+            },
+            {
+              "ar": "دغيا",
+              "nl": "snel",
+              "woord": "da-j1-p2-l20-w20"
+            },
+            {
+              "ar": "باقي",
+              "nl": "nog",
+              "woord": "da-j1-p1-l12-w16"
+            },
+            {
+              "ar": "ضروري",
+              "nl": "noodzakelijk",
+              "woord": "da-j1-p3-l34-w08"
+            },
+            {
+              "ar": "للأسف",
+              "nl": "helaas",
+              "woord": "da-j1-p3-l27-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "النمرة ديالي طافية، صيفطي ليا ميساج",
+          "vraag": "Wat vraagt deze persoon?",
+          "opties": [
+            "een bericht te sturen",
+            "terug te bellen",
+            "langs te komen"
+          ],
+          "juist": 0,
+          "uitleg": "*ṣīfṭi liya misāj*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bezoek",
+          "vraag": "Iemand heeft een nieuwe jas. Wat zeg je?",
+          "opties": [
+            "بالصحة",
+            "الله يشافيك",
+            "على سلامتك"
+          ],
+          "juist": 0,
+          "uitleg": "Bij nieuwe kleren.",
+          "woord": "da-j1-p4-l47-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Alle vormen door elkaar",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-heden",
+          "instructie": "Vervoeg in het heden: {ar|شرب} (drinken)",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "كانشرب",
+              "tr": "kanšrəb"
+            },
+            {
+              "label": "jij (vrouw)",
+              "antwoord": "كاتشربي",
+              "tr": "katšərbi"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "كايشربو",
+              "tr": "kayšərbu"
+            }
+          ],
+          "uitleg": "*ka-* + persoonsletter."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-zwak",
+          "instructie": "Vervoeg in het verleden: {ar|شرا} (kopen)",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "شريت",
+              "tr": "šrīt"
+            },
+            {
+              "label": "hij",
+              "antwoord": "شرا",
+              "tr": "šra"
+            },
+            {
+              "label": "wij",
+              "antwoord": "شرينا",
+              "tr": "šrīna"
+            }
+          ],
+          "uitleg": "*šrīt, šra, šrīna*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-kaal",
+          "zin": "واش تقدر ___ ليا الباب؟",
+          "nl": "Kun je de deur voor me opendoen?",
+          "antwoord": [
+            "تحل"
+          ],
+          "uitleg": "Na *kunnen* de kale vorm.",
+          "woordbank": [
+            "تحل",
+            "كاتحل",
+            "حليتي"
+          ],
+          "woord": "da-j1-p3-l34-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-hem-haar",
+          "zin": "هاد التصويرة زوينة. فين ___؟",
+          "nl": "Deze foto is mooi. Waar heb je hem gevonden?",
+          "antwoord": [
+            "لقيتيها"
+          ],
+          "uitleg": "{ar|تصويرة} is vrouwelijk: *-ha*.",
+          "woordbank": [
+            "لقيتيها",
+            "لقيتيه",
+            "لقيتي ليها"
+          ],
+          "woord": "da-j1-p4-l37-w08"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-niet-verleden",
+          "zin": "أنا ___ الدرس، كان صعيب.",
+          "nl": "Ik begreep de les niet, hij was moeilijk.",
+          "antwoord": [
+            "ما فهمتش"
+          ],
+          "uitleg": "Voorbij: verleden tijd.",
+          "woordbank": [
+            "ما فهمتش",
+            "ما كانفهمش",
+            "ماشي فاهم"
+          ],
+          "woord": "da-j1-p4-l46-w13"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-vroeger",
+          "vraag": "Hoe zeg je \"Vroeger hadden we geen auto\"?",
+          "opties": [
+            "زمان ما كانتش عندنا طوموبيل",
+            "زمان ما عندناش طوموبيل",
+            "زمان ما غاديش عندنا طوموبيل"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|كان / كانت} krijgt de sandwich.",
+          "woord": "da-j1-p3-l28-w09"
+        }
+      ]
+    },
+    {
+      "titel": "Uit het leven",
+      "items": [
+        {
+          "type": "luisteren",
+          "tag": "da-prijzen",
+          "tekst": "كيلو د اللحم بمية وعشرة",
+          "vraag": "Hoeveel kost een kilo vlees?",
+          "opties": [
+            "110 dirham",
+            "120 dirham",
+            "100 dirham"
+          ],
+          "juist": 0,
+          "uitleg": "*myya u ʿəšra*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-chat",
+          "vraag": "Wat staat hier? **Ana f lkar, nwsl m3a stta.**",
+          "opties": [
+            "Ik zit in de bus, ik kom om zes uur aan.",
+            "Ik zit in de auto, ik kom om drie uur aan.",
+            "Ik zit in de bus, ik kom over zes dagen."
+          ],
+          "juist": 0,
+          "uitleg": "*āna f l-kār, nəwṣəl mʿa s-sətta*."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-dokter",
+          "nl": "Mijn buik doet pijn, ik moet naar de dokter.",
+          "woorden": [
+            "كاتضرني",
+            "كرشي،",
+            "خاصني",
+            "نمشي",
+            "عند",
+            "الطبيب."
+          ],
+          "uitleg": "{ar|كرش} is vrouwelijk."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-weg",
+          "nl": "Ga rechtdoor, het station is naast de bank.",
+          "woorden": [
+            "سير",
+            "نيشان،",
+            "المحطة",
+            "حدا",
+            "البنكة."
+          ],
+          "uitleg": "Opdracht en plaats."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-vergelijken",
+          "bron": "الجو ف المغرب حسن من هولندا.",
+          "antwoorden": [
+            "het weer in Marokko is beter dan in Nederland",
+            "het weer in Marokko is beter dan Nederland"
+          ],
+          "uitleg": "{ar|حسن من}: beter dan.",
+          "tr": "j-jəww f l-məġrib ḥsən mən hulanda.",
+          "woord": "da-j1-p4-l44-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-aan-wie",
+          "bron": "ما قلت ليها والو على الحفلة.",
+          "antwoorden": [
+            "ik heb haar niets over het feest verteld",
+            "ik heb haar niets verteld over het feest",
+            "ik heb haar niets over het feest gezegd",
+            "ik vertelde haar niets over het feest",
+            "ik zei haar niets over het feest",
+            "ik heb niets tegen haar gezegd over het feest",
+            "ik heb haar niets gezegd over het feest"
+          ],
+          "uitleg": "Bij {ar|والو} geen {ar|ش}.",
+          "tr": "ma qəlt līha wālu ʿla l-ḥəfla.",
+          "woord": "da-j1-p4-l38-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-aantallen",
+          "bron": "Ik heb drie kinderen.",
+          "antwoorden": [
+            "عندي تلاتة د الولاد",
+            "عندي تلاتة د الدراري",
+            "عندي تلاتة ديال الولاد",
+            "عندي تلاتة ديال الدراري",
+            "عندي تلت د الولاد",
+            "عندي تلت د الدراري",
+            "عندي تلت ديال الولاد",
+            "عندي تلت ديال الدراري"
+          ],
+          "uitleg": "*ʿəndi tlāta d l-wlād*.",
+          "woord": "da-j1-p1-l09-w16"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-toekomst",
+          "bron": "Morgen ga ik werken.",
+          "antwoorden": [
+            "غدا غادي نخدم",
+            "غدا غا نخدم",
+            "غدا أنا غادي نخدم",
+            "غدا أنا غا نخدم",
+            "غادي نخدم غدا",
+            "غا نخدم غدا",
+            "أنا غادي نخدم غدا",
+            "أنا غا نخدم غدا"
+          ],
+          "uitleg": "*ġədda ġādi nəxdəm*.",
+          "woord": "da-j1-p2-l23-w14"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-hem-haar",
+          "bron": "Ik ken haar niet.",
+          "antwoorden": [
+            "ما كانعرفهاش",
+            "ماكانعرفهاش",
+            "أنا ما كانعرفهاش",
+            "أنا ماكانعرفهاش"
+          ],
+          "uitleg": "*ma kanʿrəfhāš*.",
+          "woord": "da-j1-p4-l37-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Doe hardop een gesprek van vijf minuten met jezelf of een ander: begroeting, hoe het gaat, werk, familie, wat je dit weekend deed, plannen voor de zomer en het afscheid.",
+          "model": [
+            {
+              "ar": "لاباس؟ شنو درتي ف الويكاند؟ — مشيت للبحر مع الدراري. كان الجو زوين.",
+              "tr": "lābās? šnu dərti f l-wikānd? — mšīt l-l-bḥər mʿa d-drāri. kān j-jəww zwīn.",
+              "nl": "Alles goed? Wat heb je in het weekend gedaan? — Ik ging met de kinderen naar het strand. Het was mooi weer."
+            },
+            {
+              "ar": "وف الصيف؟ — غادي نسافرو، إن شاء الله. — مزيان! يالاه، نخليك. بسلامة!",
+              "tr": "u f ṣ-ṣīf? — ġādi nsāfru, n šāʾ ḷḷāh. — məzyān! yāḷḷāh, nxəllīk. b-slāma!",
+              "nl": "En in de zomer? — We gaan op reis, hopelijk. — Mooi! Nou, ik ga maar eens. Dag!"
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte verleden, heden en toekomst.",
+            "Ik stelde minstens zes vragen.",
+            "Ik gebruikte drie vaste wensen.",
+            "Ik ontkende op drie verschillende manieren.",
+            "Ik hield het vijf minuten vol."
+          ],
+          "uitleg": "Zoek voor de vakantie één vaste gesprekspartner en bel elke week tien minuten in het Darija. Daarmee verlies je niets van dit jaar."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "محلول",
+            "nl": "open",
+            "woord": "da-j1-p3-l27-w11"
+          },
+          {
+            "ar": "مشغول",
+            "nl": "bezet",
+            "woord": "da-j1-p1-l04-w13"
+          },
+          {
+            "ar": "مسالي",
+            "nl": "vrij",
+            "woord": "da-j1-p4-l45-w18"
+          },
+          {
+            "ar": "خاسر",
+            "nl": "kapot",
+            "woord": "da-j1-p3-l27-w09"
+          },
+          {
+            "ar": "طري",
+            "nl": "vers",
+            "woord": "da-j1-p4-l39-w25"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-klanken",
+        "vraag": "Welke zin gebruikt **geen** werkwoord?",
+        "opties": [
+          "أنا مغربية",
+          "كنت مغربي",
+          "وليت مغربي"
+        ],
+        "juist": 0,
+        "uitleg": "*Ik ben Marokkaanse*: geen *zijn* in het heden.",
+        "woord": "da-j1-p1-l03-w07"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verleden",
+        "vraag": "Welke vorm is \"wij werkten\"?",
+        "opties": [
+          "خدمنا",
+          "كانخدمو",
+          "خدمو"
+        ],
+        "juist": 0,
+        "uitleg": "*-na*: wij, voorbij."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kaal",
+        "vraag": "Na welk woord staat **geen** kaal werkwoord?",
+        "opties": [
+          "حيت",
+          "باش",
+          "غادي"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|حيت} krijgt een gewone zin.",
+        "woord": "da-j1-p1-l07-w24"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-ontkenning",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "هي ماشي مريضة",
+          "هي ما مريضة",
+          "هي ما كاتمريضة"
+        ],
+        "juist": 0,
+        "uitleg": "*Is niet*: {ar|ماشي}.",
+        "woord": "da-j1-p1-l12-w01"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-datum",
+        "tekst": "العرس نهار السبت، عشرين يوليوز",
+        "vraag": "Wanneer is de bruiloft?",
+        "opties": [
+          "zaterdag 20 juli",
+          "zaterdag 10 juli",
+          "zondag 20 juli"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿəšrīn yulyūz*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bezig",
+        "tekst": "مي گالسة ف الصالون وبا ناعس",
+        "vraag": "Wat doet de vader?",
+        "opties": [
+          "Hij slaapt.",
+          "Hij zit.",
+          "Hij kookt."
+        ],
+        "juist": 0,
+        "uitleg": "*ba nāʿəs*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verbinden",
+        "zin": "جيت معطل ___ التران فيه روطار.",
+        "nl": "Ik kwam te laat omdat de trein vertraging had.",
+        "antwoord": [
+          "حيت"
+        ],
+        "uitleg": "Een reden.",
+        "woordbank": [
+          "حيت",
+          "باش",
+          "ولكن"
+        ],
+        "woord": "da-j1-p4-l43-w19"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-aan-wie",
+        "zin": "عيط ___ جداتك، راها توحشاتك.",
+        "nl": "Bel je oma, ze mist je.",
+        "antwoord": [
+          "ل"
+        ],
+        "uitleg": "Bellen *naar*: {ar|ل}.",
+        "woordbank": [
+          "ل",
+          "على",
+          "مع"
+        ],
+        "woord": "da-j1-p4-l45-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-toekomst",
+        "instructie": "Zet {ar|شاف} (zien) in de toekomst:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "غادي نشوف",
+            "tr": "ġādi nšūf"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "غادي تشوف",
+            "tr": "ġādi tšūf"
+          },
+          {
+            "label": "wij",
+            "antwoord": "غادي نشوفو",
+            "tr": "ġādi nšūfu"
+          }
+        ],
+        "uitleg": "*ġādi nšūf, tšūf, nšūfu*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-zwak",
+        "instructie": "Zet {ar|جا} (komen) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "jij (man of vrouw)",
+            "antwoord": "جيتي",
+            "tr": "jīti"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "جات",
+            "tr": "jāt"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "جاو",
+            "tr": "jāw"
+          }
+        ],
+        "uitleg": "*jīti, jāt, jāw*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-souk",
+        "nl": "Dit overhemd is te duur, is er een goedkoper?",
+        "woorden": [
+          "هاد",
+          "القميجة",
+          "غالية،",
+          "واش",
+          "كاين",
+          "رخص",
+          "منها؟"
+        ],
+        "uitleg": "*Goedkoper dan deze*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-verhaal",
+        "bron": "ملي كنت صغير، كنا كانمشيو عند جدي كل جمعة.",
+        "antwoorden": [
+          "toen ik klein was, gingen we elke vrijdag naar mijn opa",
+          "toen ik klein was, gingen we elke vrijdag naar mijn grootvader",
+          "toen ik klein was, gingen wij elke vrijdag naar mijn opa",
+          "toen ik klein was, gingen wij elke vrijdag naar mijn grootvader",
+          "toen ik klein was gingen we elke vrijdag naar mijn opa",
+          "toen ik klein was gingen we elke vrijdag naar mijn grootvader",
+          "toen ik klein was gingen wij elke vrijdag naar mijn opa",
+          "toen ik klein was gingen wij elke vrijdag naar mijn grootvader"
+        ],
+        "uitleg": "Achtergrond: *kunna kan-*.",
+        "tr": "məlli kunt ṣġīr, kunna kanmšiw ʿənd jəddi kul jəmʿa.",
+        "woord": "da-j1-p3-l28-w08"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-gesprek",
+        "bron": "Ik begrijp Darija nu.",
+        "antwoorden": [
+          "كانفهم الدارجة دابا",
+          "كانفهم دارجة دابا",
+          "وليت كانفهم الدارجة دابا",
+          "وليت كانفهم دارجة دابا",
+          "أنا كانفهم الدارجة دابا",
+          "أنا كانفهم دارجة دابا",
+          "أنا وليت كانفهم الدارجة دابا",
+          "أنا وليت كانفهم دارجة دابا",
+          "دابا كانفهم الدارجة",
+          "دابا كانفهم دارجة",
+          "دابا وليت كانفهم الدارجة",
+          "دابا وليت كانفهم دارجة",
+          "دابا أنا كانفهم الدارجة",
+          "دابا أنا كانفهم دارجة",
+          "دابا أنا وليت كانفهم الدارجة",
+          "دابا أنا وليت كانفهم دارجة"
+        ],
+        "uitleg": "*dāba kanfhəm d-dārija*.",
+        "woord": "da-j1-p2-l20-w10"
+      }
+    ]
+  }
+}

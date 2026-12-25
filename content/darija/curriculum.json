@@ -1,0 +1,1550 @@
+{
+  "titel": "Darb · Marokkaans Darija",
+  "beschrijving": "Marokkaans Darija van nul tot B1, in 2 jaar. Alleen uitgewerkte lessen zijn te openen; de rest volgt blok voor blok.",
+  "gegenereerd": "Niet met de hand bewerken: gegenereerd door tools/build-curriculum.mjs uit leerplan-darija.md.",
+  "tags": {
+    "da-groeten": "Groeten en vaste antwoorden",
+    "da-aanspreken": "Man, vrouw of groep aanspreken",
+    "da-klanken": "Klanken van het Darija",
+    "da-woorden": "Woordenschat",
+    "da-gesprek": "Een gesprek voeren",
+    "vervoeging-heden": "Vervoeging: heden",
+    "vervoeging-verleden": "Vervoeging: verleden",
+    "vervoeging-toekomst": "Vervoeging: toekomst",
+    "vervoeging-kaal": "Vervoeging: kale vorm",
+    "vervoeging-gebiedend": "Gebiedende wijs",
+    "vervoeging-nietHeden": "Ontkenning in het heden",
+    "vervoeging-nietVerleden": "Ontkenning in het verleden",
+    "da-voornaamwoorden": "Voornaamwoorden",
+    "da-naam": "Je naam zeggen",
+    "da-herkomst": "Herkomst en nationaliteit",
+    "da-zijn": "Zinnen zonder ‘zijn’",
+    "da-geslacht": "Mannelijk en vrouwelijk",
+    "da-meervoud": "Wij, jullie, zij en meervoud op -īn",
+    "da-lidwoord": "Het lidwoord",
+    "da-bijvoeglijk": "Mensen en dingen beschrijven",
+    "da-aanwijzen": "Aanwijzen: dit en dat",
+    "da-vragen": "Vragen stellen",
+    "da-getallen": "Getallen",
+    "da-hebben": "Hebben: ʿəndi, ʿəndək …",
+    "da-familie": "Familie en bezit",
+    "da-ontkenning": "Ontkennen met māši en ma…š",
+    "da-gevoel": "Zeggen hoe je je voelt",
+    "da-dyal": "Bezit met dyāl",
+    "da-kayn": "Er is, er zijn: kāyn",
+    "da-plaats": "Zeggen waar iets is",
+    "da-kleuren": "Kleuren",
+    "da-prijzen": "Prijzen",
+    "da-heden": "Tegenwoordige tijd",
+    "da-niet-heden": "Tegenwoordige tijd ontkennen",
+    "da-dagelijks": "Je dag vertellen",
+    "da-willen": "Willen en lekker vinden",
+    "da-bestellen": "Bestellen en beleefd vragen",
+    "da-tijd": "Klok, dagen en dagdelen",
+    "da-lezen": "Een korte tekst begrijpen",
+    "da-luisteren": "Luisteren",
+    "da-verleden": "Verleden tijd",
+    "da-niet-verleden": "Verleden tijd ontkennen",
+    "da-vroeger": "Vroeger: was en had",
+    "da-vertellen": "Een gebeurtenis vertellen",
+    "da-zwak": "Werkwoorden op een klinker en holle werkwoorden",
+    "da-lichaam": "Lichaam en pijn",
+    "da-dokter": "Bij de dokter",
+    "da-toekomst": "Toekomst",
+    "da-kaal": "Kaal werkwoord na willen, kunnen en moeten",
+    "da-gebiedend": "Opdrachten en verboden",
+    "da-weg": "De weg en de taxi",
+    "da-hem-haar": "Mij, jou, hem, haar aan het werkwoord",
+    "da-aan-wie": "Aan wie: liya, līk, lih",
+    "da-souk": "Afdingen en hoeveelheden",
+    "da-vergelijken": "Vergelijken",
+    "da-kleding": "Kleding en maten",
+    "da-meervoudsvormen": "Meervoud: huizen, deuren, mannen",
+    "da-aantallen": "Aantallen en tweetallen",
+    "da-datum": "Leeftijd en datum",
+    "da-bezig": "Onderweg zijn en bezig zijn",
+    "da-weer": "Het weer en de seizoenen",
+    "da-chat": "Chatspelling lezen",
+    "da-bellen": "Bellen en afspreken",
+    "da-verbinden": "Zinnen verbinden: om te, omdat, daarom",
+    "da-werk": "Werk en studie",
+    "da-bezoek": "Vaste wensen en antwoorden",
+    "da-verhaal": "Mijn verhaal vertellen",
+    "da-bijzin": "Bijzinnen met lli",
+    "da-onbepaald": "Een zekere, een of andere",
+    "da-volgorde": "Een verhaal in volgorde",
+    "da-beschrijven": "Mensen precies beschrijven",
+    "da-recept": "Een recept uitleggen",
+    "da-verdubbeld": "Laten doen: de dubbele middelste letter",
+    "da-dubbel": "Werkwoorden als ḥəll, sədd, ḥəṭṭ",
+    "da-wonen": "Wonen en huren",
+    "da-lijdend": "Het is gebeurd: werkwoorden met t-",
+    "da-reparatie": "Een probleem laten oplossen",
+    "da-nog": "Al, nog, net en nog nooit",
+    "da-elkaar": "Elkaar en jezelf",
+    "da-karakter": "Karakter en gevoel",
+    "da-verteltijden": "Alle verteltijden samen",
+    "da-als": "Als: voorwaarden met ila",
+    "da-zou": "Als … zou: kūn",
+    "da-misschien": "Zeker en onzeker",
+    "da-mening": "Je mening geven",
+    "da-doorvertellen": "Doorvertellen wat iemand zei",
+    "da-loket": "Aan het loket: beleefd vragen",
+    "da-geld": "Bank, post en grote bedragen",
+    "da-naamwoord": "Naamwoorden van werkwoorden",
+    "da-solliciteren": "Solliciteren",
+    "da-toelaten": "Toelaten en verbieden",
+    "da-advies": "Advies over gezondheid en gewoontes",
+    "da-leenwoorden": "Frans en Spaans in het Darija",
+    "da-discussie": "Kleine woorden in een discussie",
+    "da-feesten": "Ramadan en feesten: wensen",
+    "da-bruiloft": "De bruiloft",
+    "da-geboorte-rouw": "Geboorte en rouw",
+    "da-hammam": "De hammam en verkleinwoorden",
+    "da-keuken": "De Marokkaanse keuken: zo … als en de meeste",
+    "da-platteland": "Stad en platteland vergelijken",
+    "da-sport": "Sport en vrije tijd: beginnen, blijven, worden",
+    "da-film": "Muziek, film en humor",
+    "da-nadruk": "Nadruk door iets voorop te zetten",
+    "da-migratie": "Migratie en familie: hoelang al",
+    "da-pech": "Verkeer en pech: oorzaak en gevolg",
+    "da-spreekwoorden": "Spreekwoorden",
+    "da-interview": "Een interview houden en verslaan",
+    "da-snel": "Snelle spreektaal: samentrekkingen",
+    "da-streek": "Streektaal",
+    "da-toon": "Beleefd of los: de goede toon",
+    "da-sociaal": "Sociale media en chatspelling",
+    "da-nieuws": "Nieuws en samenleving: formele woorden",
+    "da-milieu": "Het milieu en de toekomst: voorspellen",
+    "da-conflict": "Een conflict oplossen: verwijt en spijt",
+    "da-volksverhaal": "Een volksverhaal vertellen",
+    "da-examen-luisteren": "Examentraining luisteren",
+    "da-examen-spreken": "Examentraining spreken",
+    "da-examen-schrijven": "Examentraining lezen en schrijven",
+    "da-terugblik": "Terugblik en vooruitblik"
+  },
+  "jaren": [
+    {
+      "nr": 1,
+      "titel": "De basis van het gesprek",
+      "niveau": "Niveau A0 → A2−",
+      "periodes": [
+        {
+          "nr": 1,
+          "titel": "Ik en de ander",
+          "eenheden": [
+            {
+              "id": "da-j1-p1-l01",
+              "code": "L01",
+              "type": "les",
+              "titel": "Begroeten en afscheid",
+              "leerdoel": "iemand begroeten, vragen hoe het gaat en afscheid nemen",
+              "grammatica": "Vaste groeten met hun antwoord: لاباس؟ (lābās?). Klanken: ح، خ، ع، غ، ق en de doffe klinker ə",
+              "woorden": 18,
+              "accent": "LU, KO, SP",
+              "bestand": "jaar-1/periode-1/l01.json"
+            },
+            {
+              "id": "da-j1-p1-l02",
+              "code": "L02",
+              "type": "les",
+              "titel": "Kennismaken",
+              "leerdoel": "mijn naam zeggen en naar een naam vragen",
+              "grammatica": "Voornaamwoorden enkelvoud: أنا، نتا، نتي، هو، هي. سميتي / سميتك",
+              "woorden": 20,
+              "accent": "IV, NA, SP",
+              "bestand": "jaar-1/periode-1/l02.json"
+            },
+            {
+              "id": "da-j1-p1-l03",
+              "code": "L03",
+              "type": "les",
+              "titel": "Waar kom je vandaan?",
+              "leerdoel": "zeggen waar ik vandaan kom en waar ik woon",
+              "grammatica": "من + plaats. Herkomst op -i / -iyya: مغربي / مغربية",
+              "woorden": 20,
+              "accent": "IV, VV, NA",
+              "bestand": "jaar-1/periode-1/l03.json"
+            },
+            {
+              "id": "da-j1-p1-l04",
+              "code": "L04",
+              "type": "les",
+              "titel": "Zijn zonder \"zijn\"",
+              "leerdoel": "zeggen wie of wat iemand is",
+              "grammatica": "Geen werkwoord \"zijn\" in het heden: أنا طالب (āna ṭālib)",
+              "woorden": 22,
+              "accent": "ZO, NA, IV",
+              "bestand": "jaar-1/periode-1/l04.json"
+            },
+            {
+              "id": "da-j1-p1-h01",
+              "code": "H01",
+              "type": "herhaling",
+              "titel": "Herhaling blok 1",
+              "grammatica": "Groeten, voornaamwoorden, zin zonder \"zijn\"",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-1/h01.json"
+            },
+            {
+              "id": "da-j1-p1-l05",
+              "code": "L05",
+              "type": "les",
+              "titel": "Wij, jullie, zij",
+              "leerdoel": "over een groep praten",
+              "grammatica": "Voornaamwoorden meervoud: حنا، نتوما، هوما. Meervoud op -īn",
+              "woorden": 18,
+              "accent": "VV, IV, ZO",
+              "bestand": "jaar-1/periode-1/l05.json"
+            },
+            {
+              "id": "da-j1-p1-l06",
+              "code": "L06",
+              "type": "les",
+              "titel": "In de klas en thuis",
+              "leerdoel": "voorwerpen benoemen",
+              "grammatica": "Het lidwoord l- en de assimilatie: الباب (lbāb), الشمس (ššəms)",
+              "woorden": 24,
+              "accent": "IV, MK, LU",
+              "bestand": "jaar-1/periode-1/l06.json"
+            },
+            {
+              "id": "da-j1-p1-l07",
+              "code": "L07",
+              "type": "les",
+              "titel": "Mensen beschrijven",
+              "leerdoel": "zeggen hoe iemand eruitziet en is",
+              "grammatica": "Mannelijk en vrouwelijk op -a: كبير / كبيرة. Het bijvoeglijk naamwoord staat erachter",
+              "woorden": 24,
+              "accent": "VV, ZO, NA",
+              "bestand": "jaar-1/periode-1/l07.json"
+            },
+            {
+              "id": "da-j1-p1-l08",
+              "code": "L08",
+              "type": "les",
+              "titel": "Wat is dit?",
+              "leerdoel": "iets aanwijzen en ernaar vragen",
+              "grammatica": "هادا، هادي، هادو. Ja/nee-vragen met واش. شنو en شكون",
+              "woorden": 20,
+              "accent": "MK, ZO, AN",
+              "bestand": "jaar-1/periode-1/l08.json"
+            },
+            {
+              "id": "da-j1-p1-h02",
+              "code": "H02",
+              "type": "herhaling",
+              "titel": "Herhaling blok 2",
+              "grammatica": "Lidwoord, geslacht, aanwijzen",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-1/h02.json"
+            },
+            {
+              "id": "da-j1-p1-l09",
+              "code": "L09",
+              "type": "les",
+              "titel": "Getallen 0–10",
+              "leerdoel": "tellen en mijn telefoonnummer geven",
+              "grammatica": "Telwoorden 0–10. \"Twee\" is جوج (jūj)",
+              "woorden": 18,
+              "accent": "LU, KO, IV",
+              "bestand": "jaar-1/periode-1/l09.json"
+            },
+            {
+              "id": "da-j1-p1-l10",
+              "code": "L10",
+              "type": "les",
+              "titel": "Hebben",
+              "leerdoel": "zeggen wat ik heb",
+              "grammatica": "Geen werkwoord \"hebben\": عندي، عندك، عندو…",
+              "woorden": 20,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-1/l10.json"
+            },
+            {
+              "id": "da-j1-p1-l11",
+              "code": "L11",
+              "type": "les",
+              "titel": "Familie",
+              "leerdoel": "mijn familie voorstellen",
+              "grammatica": "Bezit aan het woord zelf: خويا، ختي، باك، دارنا",
+              "woorden": 25,
+              "accent": "VV, KO, SP",
+              "bestand": "jaar-1/periode-1/l11.json"
+            },
+            {
+              "id": "da-j1-p1-l12",
+              "code": "L12",
+              "type": "les",
+              "titel": "Hoe voel je je?",
+              "leerdoel": "een gevoel noemen en ontkennen",
+              "grammatica": "Ontkenning van een zin zonder werkwoord met ماشي. ما عنديش",
+              "woorden": 20,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-1/l12.json"
+            },
+            {
+              "id": "da-j1-p1-h03",
+              "code": "H03",
+              "type": "herhaling",
+              "titel": "Herhaling periode 1",
+              "grammatica": "Alle stof van periode 1",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-1/h03.json"
+            },
+            {
+              "id": "da-j1-p1-pt1",
+              "code": "PT1",
+              "type": "periodetoets",
+              "titel": "Periodetoets 1",
+              "bestand": "jaar-1/periode-1/pt1.json"
+            }
+          ]
+        },
+        {
+          "nr": 2,
+          "titel": "Mijn dag",
+          "eenheden": [
+            {
+              "id": "da-j1-p2-l13",
+              "code": "L13",
+              "type": "les",
+              "titel": "Van wie is het?",
+              "leerdoel": "zeggen van wie iets is",
+              "grammatica": "Bezit met ديال: ديالي، ديالك، ديال خويا. Wanneer ديال en wanneer een uitgang",
+              "woorden": 20,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-2/l13.json"
+            },
+            {
+              "id": "da-j1-p2-l14",
+              "code": "L14",
+              "type": "les",
+              "titel": "Het huis",
+              "leerdoel": "mijn huis beschrijven",
+              "grammatica": "كاين، كاينة، كاينين (\"er is, er zijn\") en ما كاينش",
+              "woorden": 24,
+              "accent": "IV, ZO, SP",
+              "bestand": "jaar-1/periode-2/l14.json"
+            },
+            {
+              "id": "da-j1-p2-l15",
+              "code": "L15",
+              "type": "les",
+              "titel": "Waar ligt het?",
+              "leerdoel": "zeggen waar iets is",
+              "grammatica": "Voorzetsels في، على، تحت، حدا، قدام، بين. فين؟",
+              "woorden": 22,
+              "accent": "IV, MK, ZO",
+              "bestand": "jaar-1/periode-2/l15.json"
+            },
+            {
+              "id": "da-j1-p2-l16",
+              "code": "L16",
+              "type": "les",
+              "titel": "Kleuren",
+              "leerdoel": "iets op kleur beschrijven",
+              "grammatica": "Kleuren: حمر / حمرة. Kleuren naar een ding genoemd: قهوي (van koffie)",
+              "woorden": 20,
+              "accent": "VV, KO, IV",
+              "bestand": "jaar-1/periode-2/l16.json"
+            },
+            {
+              "id": "da-j1-p2-h04",
+              "code": "H04",
+              "type": "herhaling",
+              "titel": "Herhaling blok 4",
+              "grammatica": "ديال, كاين, voorzetsels",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-2/h04.json"
+            },
+            {
+              "id": "da-j1-p2-l17",
+              "code": "L17",
+              "type": "les",
+              "titel": "Getallen 11–100 en prijzen",
+              "leerdoel": "naar een prijs vragen en hem verstaan",
+              "grammatica": "حضاش tot مية. Eenheid vóór tiental, net als in het Nederlands. بشحال؟",
+              "woorden": 22,
+              "accent": "LU, IV, NA",
+              "bestand": "jaar-1/periode-2/l17.json"
+            },
+            {
+              "id": "da-j1-p2-l18",
+              "code": "L18",
+              "type": "les",
+              "titel": "Dagelijks leven I",
+              "leerdoel": "vertellen wat ik elke dag doe",
+              "grammatica": "Tegenwoordige tijd enkelvoud: كانكتب، كاتكتب، كاتكتبي، كايكتب",
+              "woorden": 22,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-2/l18.json"
+            },
+            {
+              "id": "da-j1-p2-l19",
+              "code": "L19",
+              "type": "les",
+              "titel": "Dagelijks leven II",
+              "leerdoel": "over mijn gezin en vrienden vertellen",
+              "grammatica": "Tegenwoordige tijd meervoud: كانكتبو، كاتكتبو، كايكتبو. Waarom \"ik\" en \"wij\" allebei met n- beginnen",
+              "woorden": 20,
+              "accent": "VV, ZO, NA",
+              "bestand": "jaar-1/periode-2/l19.json"
+            },
+            {
+              "id": "da-j1-p2-l20",
+              "code": "L20",
+              "type": "les",
+              "titel": "Wat ik niet doe",
+              "leerdoel": "zeggen wat ik niet doe",
+              "grammatica": "Ontkenning om het werkwoord heen: ما كانشربش",
+              "woorden": 20,
+              "accent": "VV, IV, ZO",
+              "bestand": "jaar-1/periode-2/l20.json"
+            },
+            {
+              "id": "da-j1-p2-h05",
+              "code": "H05",
+              "type": "herhaling",
+              "titel": "Herhaling blok 5",
+              "grammatica": "Tegenwoordige tijd en ontkenning",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-2/h05.json"
+            },
+            {
+              "id": "da-j1-p2-l21",
+              "code": "L21",
+              "type": "les",
+              "titel": "Eten en drinken",
+              "leerdoel": "zeggen wat ik lekker vind en wil",
+              "grammatica": "بغيت (\"ik wil\") heeft de vorm van de verleden tijd. كايعجبني",
+              "woorden": 25,
+              "accent": "IV, NA, KO",
+              "bestand": "jaar-1/periode-2/l21.json"
+            },
+            {
+              "id": "da-j1-p2-l22",
+              "code": "L22",
+              "type": "les",
+              "titel": "In het café",
+              "leerdoel": "bestellen en beleefd vragen",
+              "grammatica": "عطيني، عافاك، الله يخليك",
+              "woorden": 22,
+              "accent": "ZO, LU, SP",
+              "bestand": "jaar-1/periode-2/l22.json"
+            },
+            {
+              "id": "da-j1-p2-l23",
+              "code": "L23",
+              "type": "les",
+              "titel": "Hoe laat is het?",
+              "leerdoel": "klokkijken en een tijd afspreken",
+              "grammatica": "هادي جوج، ونص، وربع، قل ربع. Dagen en dagdelen",
+              "woorden": 24,
+              "accent": "LU, IV, MK",
+              "bestand": "jaar-1/periode-2/l23.json"
+            },
+            {
+              "id": "da-j1-p2-l24",
+              "code": "L24",
+              "type": "les",
+              "titel": "Vragen stellen",
+              "leerdoel": "een gesprek op gang houden",
+              "grammatica": "Alle vraagwoorden: شنو، شكون، فين، منين، فوقاش، علاش، كيفاش، شحال",
+              "woorden": 20,
+              "accent": "MK, ZO, SP",
+              "bestand": "jaar-1/periode-2/l24.json"
+            },
+            {
+              "id": "da-j1-p2-h06",
+              "code": "H06",
+              "type": "herhaling",
+              "titel": "Herhaling periode 2",
+              "grammatica": "Alle stof van periode 1 en 2",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-2/h06.json"
+            },
+            {
+              "id": "da-j1-p2-pt2",
+              "code": "PT2",
+              "type": "periodetoets",
+              "titel": "Periodetoets 2",
+              "bestand": "jaar-1/periode-2/pt2.json"
+            },
+            {
+              "id": "da-j1-p2-ne1",
+              "code": "NE1",
+              "type": "evaluatie",
+              "titel": "Niveau-evaluatie A1",
+              "niveau": "A1",
+              "bestand": "jaar-1/periode-2/ne1.json"
+            }
+          ]
+        },
+        {
+          "nr": 3,
+          "titel": "Wat ik deed en ga doen",
+          "eenheden": [
+            {
+              "id": "da-j1-p3-l25",
+              "code": "L25",
+              "type": "les",
+              "titel": "Gisteren",
+              "leerdoel": "vertellen wat ik gisteren deed",
+              "grammatica": "Verleden tijd enkelvoud: كتبت، كتبتي، كتب، كتبات. \"Jij\" heeft één vorm voor man en vrouw",
+              "woorden": 22,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-3/l25.json"
+            },
+            {
+              "id": "da-j1-p3-l26",
+              "code": "L26",
+              "type": "les",
+              "titel": "Het weekend",
+              "leerdoel": "vertellen wat wij en zij deden",
+              "grammatica": "Verleden tijd meervoud: كتبنا، كتبتو، كتبو",
+              "woorden": 20,
+              "accent": "VV, ZO, AN",
+              "bestand": "jaar-1/periode-3/l26.json"
+            },
+            {
+              "id": "da-j1-p3-l27",
+              "code": "L27",
+              "type": "les",
+              "titel": "Het is niet gelukt",
+              "leerdoel": "zeggen wat er niet gebeurde",
+              "grammatica": "Ontkenning in het verleden: ما كتبتش. Zonder ش bij والو en حتى واحد",
+              "woorden": 20,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-3/l27.json"
+            },
+            {
+              "id": "da-j1-p3-l28",
+              "code": "L28",
+              "type": "les",
+              "titel": "Vroeger",
+              "leerdoel": "zeggen hoe iets was en wat ik had",
+              "grammatica": "كنت، كنتي، كان، كانت… كان عندي",
+              "woorden": 20,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-3/l28.json"
+            },
+            {
+              "id": "da-j1-p3-h07",
+              "code": "H07",
+              "type": "herhaling",
+              "titel": "Herhaling blok 7",
+              "grammatica": "Verleden tijd en كان",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-3/h07.json"
+            },
+            {
+              "id": "da-j1-p3-l29",
+              "code": "L29",
+              "type": "les",
+              "titel": "Gaan en komen",
+              "leerdoel": "vertellen waar ik heen ging",
+              "grammatica": "Werkwoorden op een klinker: مشا / مشيت, جا / جيت, خدا / خديت",
+              "woorden": 20,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-3/l29.json"
+            },
+            {
+              "id": "da-j1-p3-l30",
+              "code": "L30",
+              "type": "les",
+              "titel": "Zien en zeggen",
+              "leerdoel": "een gebeurtenis navertellen",
+              "grammatica": "Holle werkwoorden: شاف / شفت, قال / قلت, جاب / جبت",
+              "woorden": 20,
+              "accent": "VV, IV, AN",
+              "bestand": "jaar-1/periode-3/l30.json"
+            },
+            {
+              "id": "da-j1-p3-l31",
+              "code": "L31",
+              "type": "les",
+              "titel": "Het lichaam",
+              "leerdoel": "zeggen waar het pijn doet",
+              "grammatica": "كايضرني راسي. Lichaamsdelen met een bezitsuitgang",
+              "woorden": 25,
+              "accent": "KO, IV, LU",
+              "bestand": "jaar-1/periode-3/l31.json"
+            },
+            {
+              "id": "da-j1-p3-l32",
+              "code": "L32",
+              "type": "les",
+              "titel": "Bij de dokter",
+              "leerdoel": "klachten beschrijven en advies begrijpen",
+              "grammatica": "فيا (\"ik heb last van\"). خاصك + werkwoord",
+              "woorden": 22,
+              "accent": "LU, ZO, SP",
+              "bestand": "jaar-1/periode-3/l32.json"
+            },
+            {
+              "id": "da-j1-p3-h08",
+              "code": "H08",
+              "type": "herhaling",
+              "titel": "Herhaling blok 8",
+              "grammatica": "Zwakke werkwoorden",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-3/h08.json"
+            },
+            {
+              "id": "da-j1-p3-l33",
+              "code": "L33",
+              "type": "les",
+              "titel": "Plannen",
+              "leerdoel": "vertellen wat ik ga doen",
+              "grammatica": "Toekomst met غادي + werkwoord zonder كا. Ontkenning: ما غاديش",
+              "woorden": 20,
+              "accent": "VV, ZO, NA",
+              "bestand": "jaar-1/periode-3/l33.json"
+            },
+            {
+              "id": "da-j1-p3-l34",
+              "code": "L34",
+              "type": "les",
+              "titel": "Willen, kunnen, moeten",
+              "leerdoel": "een wens en een verplichting uitdrukken",
+              "grammatica": "بغيت، نقدر، خاصني + werkwoord zonder كا. Uitleg waarom كا wegvalt",
+              "woorden": 20,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-3/l34.json"
+            },
+            {
+              "id": "da-j1-p3-l35",
+              "code": "L35",
+              "type": "les",
+              "titel": "Doe dit, doe dat niet",
+              "leerdoel": "een opdracht geven en iets verbieden",
+              "grammatica": "Gebiedende wijs: سير، شوف، جيب. Verbod: ما تمشيش",
+              "woorden": 22,
+              "accent": "VV, MK, SP",
+              "bestand": "jaar-1/periode-3/l35.json"
+            },
+            {
+              "id": "da-j1-p3-l36",
+              "code": "L36",
+              "type": "les",
+              "titel": "De weg en de taxi",
+              "leerdoel": "de weg vragen en uitleggen",
+              "grammatica": "Gebiedende wijs in gebruik: دور على ليمن, سير نيشان",
+              "woorden": 22,
+              "accent": "LU, ZO, SP",
+              "bestand": "jaar-1/periode-3/l36.json"
+            },
+            {
+              "id": "da-j1-p3-h09",
+              "code": "H09",
+              "type": "herhaling",
+              "titel": "Herhaling periode 3",
+              "grammatica": "Verleden, toekomst en opdrachten",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-3/h09.json"
+            },
+            {
+              "id": "da-j1-p3-pt3",
+              "code": "PT3",
+              "type": "periodetoets",
+              "titel": "Periodetoets 3",
+              "bestand": "jaar-1/periode-3/pt3.json"
+            }
+          ]
+        },
+        {
+          "nr": 4,
+          "titel": "Onder de mensen",
+          "eenheden": [
+            {
+              "id": "da-j1-p4-l37",
+              "code": "L37",
+              "type": "les",
+              "titel": "Ik zie hem",
+              "leerdoel": "verwijzen zonder het woord te herhalen",
+              "grammatica": "Voornaamwoord aan het werkwoord: شفتو، شفتها، كانعرفك",
+              "woorden": 20,
+              "accent": "VV, IV, NA",
+              "bestand": "jaar-1/periode-4/l37.json"
+            },
+            {
+              "id": "da-j1-p4-l38",
+              "code": "L38",
+              "type": "les",
+              "titel": "Geven en vertellen",
+              "leerdoel": "zeggen aan wie ik iets geef of vertel",
+              "grammatica": "ليا، ليك، ليه، ليها: قلت ليه، عطيت ليها",
+              "woorden": 20,
+              "accent": "VV, ZO, NA",
+              "bestand": "jaar-1/periode-4/l38.json"
+            },
+            {
+              "id": "da-j1-p4-l39",
+              "code": "L39",
+              "type": "les",
+              "titel": "Op de souk",
+              "leerdoel": "afdingen en betalen",
+              "grammatica": "هاد + lidwoord: هاد القميجة. نقص شوية. Hoeveelheden en gewichten",
+              "woorden": 25,
+              "accent": "LU, NA, SP",
+              "bestand": "jaar-1/periode-4/l39.json"
+            },
+            {
+              "id": "da-j1-p4-l40",
+              "code": "L40",
+              "type": "les",
+              "titel": "Kleding en maten",
+              "leerdoel": "kleding passen en kopen",
+              "grammatica": "Meer en minder: كبر من، صغر من، حسن من",
+              "woorden": 24,
+              "accent": "VV, KO, ZO",
+              "bestand": "jaar-1/periode-4/l40.json"
+            },
+            {
+              "id": "da-j1-p4-h10",
+              "code": "H10",
+              "type": "herhaling",
+              "titel": "Herhaling blok 10",
+              "grammatica": "Aangehechte voornaamwoorden, vergelijken",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-4/h10.json"
+            },
+            {
+              "id": "da-j1-p4-l41",
+              "code": "L41",
+              "type": "les",
+              "titel": "Eén en veel",
+              "leerdoel": "over meerdere dingen praten",
+              "grammatica": "Meervouden als patronen: كتاب / كتوبة, دار / ديور, ولد / ولاد. Aantallen met د: تلاتة د الولاد",
+              "woorden": 24,
+              "accent": "VV, KO, IV",
+              "bestand": "jaar-1/periode-4/l41.json"
+            },
+            {
+              "id": "da-j1-p4-l42",
+              "code": "L42",
+              "type": "les",
+              "titel": "Datum en leeftijd",
+              "leerdoel": "mijn leeftijd en geboortedatum noemen",
+              "grammatica": "Tweetallen als resten van de dualis: يومين، شهرين، عامين. شحال ف عمرك؟",
+              "woorden": 22,
+              "accent": "LU, IV, NA",
+              "bestand": "jaar-1/periode-4/l42.json"
+            },
+            {
+              "id": "da-j1-p4-l43",
+              "code": "L43",
+              "type": "les",
+              "titel": "Reizen",
+              "leerdoel": "een kaartje kopen en een reis beschrijven",
+              "grammatica": "Bezig zijn of onderweg zijn: غادي، جاي، راجع, كالس",
+              "woorden": 22,
+              "accent": "IV, ZO, SP",
+              "bestand": "jaar-1/periode-4/l43.json"
+            },
+            {
+              "id": "da-j1-p4-l44",
+              "code": "L44",
+              "type": "les",
+              "titel": "Het weer en de seizoenen",
+              "leerdoel": "over het weer praten",
+              "grammatica": "Zinnen zonder persoon: كاين الصهد، كاتصب الشتا",
+              "woorden": 20,
+              "accent": "KO, LU, AN",
+              "bestand": "jaar-1/periode-4/l44.json"
+            },
+            {
+              "id": "da-j1-p4-h11",
+              "code": "H11",
+              "type": "herhaling",
+              "titel": "Herhaling blok 11",
+              "grammatica": "Meervoud, aantallen, deelwoorden",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-4/h11.json"
+            },
+            {
+              "id": "da-j1-p4-l45",
+              "code": "L45",
+              "type": "les",
+              "titel": "Bellen en appen",
+              "leerdoel": "een afspraak maken en een bericht lezen",
+              "grammatica": "Chatspelling met Latijnse letters en cijfers (3, 7, 9). عيط ليا",
+              "woorden": 22,
+              "accent": "AN, MK, SP",
+              "bestand": "jaar-1/periode-4/l45.json"
+            },
+            {
+              "id": "da-j1-p4-l46",
+              "code": "L46",
+              "type": "les",
+              "titel": "Werk en studie",
+              "leerdoel": "vertellen wat ik doe voor werk",
+              "grammatica": "باش (\"om te\"), حيت (\"omdat\"), ولكن",
+              "woorden": 24,
+              "accent": "ZO, IV, NA",
+              "bestand": "jaar-1/periode-4/l46.json"
+            },
+            {
+              "id": "da-j1-p4-l47",
+              "code": "L47",
+              "type": "les",
+              "titel": "Op bezoek",
+              "leerdoel": "gast en gastheer zijn",
+              "grammatica": "Vaste wensen en antwoorden: تبارك الله، بالصحة / الله يعطيك الصحة",
+              "woorden": 22,
+              "accent": "KO, LU, SP",
+              "bestand": "jaar-1/periode-4/l47.json"
+            },
+            {
+              "id": "da-j1-p4-l48",
+              "code": "L48",
+              "type": "les",
+              "titel": "Mijn verhaal",
+              "leerdoel": "twee minuten over mezelf vertellen",
+              "grammatica": "Alle tijden samen in één verhaal",
+              "woorden": 18,
+              "accent": "ZO, NA, SP",
+              "bestand": "jaar-1/periode-4/l48.json"
+            },
+            {
+              "id": "da-j1-p4-h12",
+              "code": "H12",
+              "type": "herhaling",
+              "titel": "Herhaling jaar 1",
+              "grammatica": "Alle stof van jaar 1",
+              "accent": "alle",
+              "bestand": "jaar-1/periode-4/h12.json"
+            },
+            {
+              "id": "da-j1-p4-pt4",
+              "code": "PT4",
+              "type": "periodetoets",
+              "titel": "Periodetoets 4",
+              "bestand": "jaar-1/periode-4/pt4.json"
+            },
+            {
+              "id": "da-j1-p4-ne2",
+              "code": "NE2",
+              "type": "evaluatie",
+              "titel": "Niveau-evaluatie A2−",
+              "niveau": "A2−",
+              "bestand": "jaar-1/periode-4/ne2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "titel": "Vlot meepraten",
+      "niveau": "Niveau A2− → B1",
+      "periodes": [
+        {
+          "nr": 5,
+          "titel": "Vertellen en uitleggen",
+          "eenheden": [
+            {
+              "id": "da-j2-p5-l49",
+              "code": "L49",
+              "type": "les",
+              "titel": "De man die…",
+              "leerdoel": "precies zeggen wie of wat ik bedoel",
+              "grammatica": "Bijzin met اللي: الراجل اللي شفت",
+              "woorden": 20,
+              "accent": "ZO, IV, NA",
+              "bestand": "jaar-2/periode-5/l49.json"
+            },
+            {
+              "id": "da-j2-p5-l50",
+              "code": "L50",
+              "type": "les",
+              "titel": "Toen ik klein was",
+              "leerdoel": "over gewoontes van vroeger vertellen",
+              "grammatica": "كنت + tegenwoordige tijd: كنت كانلعب",
+              "woorden": 20,
+              "accent": "VV, ZO, NA",
+              "bestand": "jaar-2/periode-5/l50.json"
+            },
+            {
+              "id": "da-j2-p5-l51",
+              "code": "L51",
+              "type": "les",
+              "titel": "Eén keer…",
+              "leerdoel": "een verhaal beginnen en opbouwen",
+              "grammatica": "Een zeker iemand: واحد الراجل, شي راجل. ملي (\"toen\")",
+              "woorden": 20,
+              "accent": "ZO, AN, SP",
+              "bestand": "jaar-2/periode-5/l51.json"
+            },
+            {
+              "id": "da-j2-p5-l52",
+              "code": "L52",
+              "type": "les",
+              "titel": "Eerst, daarna, uiteindelijk",
+              "leerdoel": "een verhaal in volgorde vertellen",
+              "grammatica": "من بعد، قبل ما، حتى، فالتالي",
+              "woorden": 20,
+              "accent": "ZO, LU, SP",
+              "bestand": "jaar-2/periode-5/l52.json"
+            },
+            {
+              "id": "da-j2-p5-h13",
+              "code": "H13",
+              "type": "herhaling",
+              "titel": "Herhaling blok 13",
+              "grammatica": "Bijzinnen en vertelvolgorde",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-5/h13.json"
+            },
+            {
+              "id": "da-j2-p5-l53",
+              "code": "L53",
+              "type": "les",
+              "titel": "In de keuken",
+              "leerdoel": "een recept uitleggen",
+              "grammatica": "Verdubbelde middelste letter: طيب، قطع، خلط. Uitleg van het verschil met de gewone vorm",
+              "woorden": 24,
+              "accent": "VV, ZO, LU",
+              "bestand": "jaar-2/periode-5/l53.json"
+            },
+            {
+              "id": "da-j2-p5-l54",
+              "code": "L54",
+              "type": "les",
+              "titel": "Laten doen",
+              "leerdoel": "zeggen dat ik iets laat doen of iemand iets leer",
+              "grammatica": "Dezelfde vorm als \"laten\": خرج / خرّج, قرا / قرّا",
+              "woorden": 20,
+              "accent": "VV, MK, NA",
+              "bestand": "jaar-2/periode-5/l54.json"
+            },
+            {
+              "id": "da-j2-p5-l55",
+              "code": "L55",
+              "type": "les",
+              "titel": "Wonen en buren",
+              "leerdoel": "een woning zoeken en bespreken",
+              "grammatica": "Verdubbelde stammen: حل / حليت, سد / سديت, حط / حطيت",
+              "woorden": 24,
+              "accent": "VV, IV, SP",
+              "bestand": "jaar-2/periode-5/l55.json"
+            },
+            {
+              "id": "da-j2-p5-l56",
+              "code": "L56",
+              "type": "les",
+              "titel": "Iets is kapot",
+              "leerdoel": "een probleem uitleggen en hulp regelen",
+              "grammatica": "Lijdend met t-: تسد، تكتب، تقطع",
+              "woorden": 22,
+              "accent": "VV, IV, SP",
+              "bestand": "jaar-2/periode-5/l56.json"
+            },
+            {
+              "id": "da-j2-p5-h14",
+              "code": "H14",
+              "type": "herhaling",
+              "titel": "Herhaling blok 14",
+              "grammatica": "Afgeleide werkwoorden",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-5/h14.json"
+            },
+            {
+              "id": "da-j2-p5-l57",
+              "code": "L57",
+              "type": "les",
+              "titel": "Al, nog, nog nooit",
+              "leerdoel": "ervaringen uitwisselen",
+              "grammatica": "مازال، باقي، عاد، عمرني ما",
+              "woorden": 20,
+              "accent": "IV, MK, NA",
+              "bestand": "jaar-2/periode-5/l57.json"
+            },
+            {
+              "id": "da-j2-p5-l58",
+              "code": "L58",
+              "type": "les",
+              "titel": "Elkaar",
+              "leerdoel": "over vriendschap en relaties praten",
+              "grammatica": "بعضياتنا، راسي. Wederkerige werkwoorden: تلاقينا، تفاهمنا",
+              "woorden": 22,
+              "accent": "VV, ZO, NA",
+              "bestand": "jaar-2/periode-5/l58.json"
+            },
+            {
+              "id": "da-j2-p5-l59",
+              "code": "L59",
+              "type": "les",
+              "titel": "Gevoelens en karakter",
+              "leerdoel": "iemands karakter beschrijven",
+              "grammatica": "Beschrijvende deelwoorden: مقلق، مشغول، معصب",
+              "woorden": 24,
+              "accent": "KO, VV, SP",
+              "bestand": "jaar-2/periode-5/l59.json"
+            },
+            {
+              "id": "da-j2-p5-l60",
+              "code": "L60",
+              "type": "les",
+              "titel": "Een dag om te onthouden",
+              "leerdoel": "een belevenis boeiend vertellen",
+              "grammatica": "Integratie van alle verteltijden",
+              "woorden": 18,
+              "accent": "ZO, LU, SP",
+              "bestand": "jaar-2/periode-5/l60.json"
+            },
+            {
+              "id": "da-j2-p5-h15",
+              "code": "H15",
+              "type": "herhaling",
+              "titel": "Herhaling periode 5",
+              "grammatica": "Alle stof van periode 5",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-5/h15.json"
+            },
+            {
+              "id": "da-j2-p5-pt5",
+              "code": "PT5",
+              "type": "periodetoets",
+              "titel": "Periodetoets 5",
+              "bestand": "jaar-2/periode-5/pt5.json"
+            }
+          ]
+        },
+        {
+          "nr": 6,
+          "titel": "Meningen en mogelijkheden",
+          "eenheden": [
+            {
+              "id": "da-j2-p6-l61",
+              "code": "L61",
+              "type": "les",
+              "titel": "Als het lukt",
+              "leerdoel": "een voorwaarde stellen",
+              "grammatica": "Echte voorwaarde met إلا",
+              "woorden": 20,
+              "accent": "ZO, IV, NA",
+              "bestand": "jaar-2/periode-6/l61.json"
+            },
+            {
+              "id": "da-j2-p6-l62",
+              "code": "L62",
+              "type": "les",
+              "titel": "Als ik rijk was",
+              "leerdoel": "over iets denkbeeldigs praten",
+              "grammatica": "Onechte voorwaarde met كون … كون",
+              "woorden": 20,
+              "accent": "ZO, NA, SP",
+              "bestand": "jaar-2/periode-6/l62.json"
+            },
+            {
+              "id": "da-j2-p6-l63",
+              "code": "L63",
+              "type": "les",
+              "titel": "Misschien wel",
+              "leerdoel": "zekerheid en twijfel uitdrukken",
+              "grammatica": "يمكن، واقيلا، أكيد، باينة",
+              "woorden": 18,
+              "accent": "MK, IV, AN",
+              "bestand": "jaar-2/periode-6/l63.json"
+            },
+            {
+              "id": "da-j2-p6-l64",
+              "code": "L64",
+              "type": "les",
+              "titel": "Wat vind jij?",
+              "leerdoel": "mijn mening geven en onderbouwen",
+              "grammatica": "كانظن بلي، بان ليا، عندك الحق",
+              "woorden": 22,
+              "accent": "ZO, NA, SP",
+              "bestand": "jaar-2/periode-6/l64.json"
+            },
+            {
+              "id": "da-j2-p6-h16",
+              "code": "H16",
+              "type": "herhaling",
+              "titel": "Herhaling blok 16",
+              "grammatica": "Voorwaarden en meningen",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-6/h16.json"
+            },
+            {
+              "id": "da-j2-p6-l65",
+              "code": "L65",
+              "type": "les",
+              "titel": "Hij zei dat…",
+              "leerdoel": "navertellen wat iemand zei",
+              "grammatica": "بلي en قال ليا باش. Verschuiving van persoon",
+              "woorden": 20,
+              "accent": "ZO, NA, AN",
+              "bestand": "jaar-2/periode-6/l65.json"
+            },
+            {
+              "id": "da-j2-p6-l66",
+              "code": "L66",
+              "type": "les",
+              "titel": "Aan het loket",
+              "leerdoel": "iets regelen bij een instantie",
+              "grammatica": "Beleefde verzoeken: واش ممكن، بغيت نسولك",
+              "woorden": 25,
+              "accent": "LU, KO, SP",
+              "bestand": "jaar-2/periode-6/l66.json"
+            },
+            {
+              "id": "da-j2-p6-l67",
+              "code": "L67",
+              "type": "les",
+              "titel": "Bank, post en geld",
+              "leerdoel": "geldzaken bespreken",
+              "grammatica": "Grote getallen, rial en dirham: hoe prijzen echt genoemd worden",
+              "woorden": 22,
+              "accent": "LU, IV, MK",
+              "bestand": "jaar-2/periode-6/l67.json"
+            },
+            {
+              "id": "da-j2-p6-l68",
+              "code": "L68",
+              "type": "les",
+              "titel": "Solliciteren",
+              "leerdoel": "over ervaring en vaardigheden praten",
+              "grammatica": "Naamwoorden van werkwoorden: الخدمة، القراية، السفر",
+              "woorden": 22,
+              "accent": "KO, NA, SP",
+              "bestand": "jaar-2/periode-6/l68.json"
+            },
+            {
+              "id": "da-j2-p6-h17",
+              "code": "H17",
+              "type": "herhaling",
+              "titel": "Herhaling blok 17",
+              "grammatica": "Navertellen en regelen",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-6/h17.json"
+            },
+            {
+              "id": "da-j2-p6-l69",
+              "code": "L69",
+              "type": "les",
+              "titel": "School en opvoeding",
+              "leerdoel": "over school en kinderen praten",
+              "grammatica": "خلّى + werkwoord. ما خلانيش",
+              "woorden": 22,
+              "accent": "VV, IV, SP",
+              "bestand": "jaar-2/periode-6/l69.json"
+            },
+            {
+              "id": "da-j2-p6-l70",
+              "code": "L70",
+              "type": "les",
+              "titel": "Gezondheid en gewoontes",
+              "leerdoel": "advies geven en overtuigen",
+              "grammatica": "من الأحسن، بلا ما، غير",
+              "woorden": 22,
+              "accent": "ZO, NA, SP",
+              "bestand": "jaar-2/periode-6/l70.json"
+            },
+            {
+              "id": "da-j2-p6-l71",
+              "code": "L71",
+              "type": "les",
+              "titel": "Frans en Spaans in het Darija",
+              "leerdoel": "leenwoorden herkennen en verbuigen",
+              "grammatica": "Leenwoorden met Darija-uitgangen: الطوبيس، الطوبيسات. Werkwoorden als كونيكطا",
+              "woorden": 24,
+              "accent": "KO, VV, AN",
+              "bestand": "jaar-2/periode-6/l71.json"
+            },
+            {
+              "id": "da-j2-p6-l72",
+              "code": "L72",
+              "type": "les",
+              "titel": "Een discussie",
+              "leerdoel": "reageren, onderbreken en afronden",
+              "grammatica": "Gesprekswoorden: زعما، ياك، إيوا، بصح, راه",
+              "woorden": 20,
+              "accent": "LU, MK, SP",
+              "bestand": "jaar-2/periode-6/l72.json"
+            },
+            {
+              "id": "da-j2-p6-h18",
+              "code": "H18",
+              "type": "herhaling",
+              "titel": "Herhaling periode 6",
+              "grammatica": "Alle stof van periode 5 en 6",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-6/h18.json"
+            },
+            {
+              "id": "da-j2-p6-pt6",
+              "code": "PT6",
+              "type": "periodetoets",
+              "titel": "Periodetoets 6",
+              "bestand": "jaar-2/periode-6/pt6.json"
+            },
+            {
+              "id": "da-j2-p6-ne3",
+              "code": "NE3",
+              "type": "evaluatie",
+              "titel": "Niveau-evaluatie A2+",
+              "niveau": "A2+",
+              "bestand": "jaar-2/periode-6/ne3.json"
+            }
+          ]
+        },
+        {
+          "nr": 7,
+          "titel": "Leven in Marokko",
+          "eenheden": [
+            {
+              "id": "da-j2-p7-l73",
+              "code": "L73",
+              "type": "les",
+              "titel": "Ramadan en feesten",
+              "leerdoel": "een feest beschrijven en iemand feliciteren",
+              "grammatica": "Vaste wensen met الله + werkwoord",
+              "woorden": 24,
+              "accent": "KO, LU, SP",
+              "bestand": "jaar-2/periode-7/l73.json"
+            },
+            {
+              "id": "da-j2-p7-l74",
+              "code": "L74",
+              "type": "les",
+              "titel": "De bruiloft",
+              "leerdoel": "een bruiloft beschrijven",
+              "grammatica": "Herhaling van اللي in langere zinnen",
+              "woorden": 24,
+              "accent": "ZO, AN, SP",
+              "bestand": "jaar-2/periode-7/l74.json"
+            },
+            {
+              "id": "da-j2-p7-l75",
+              "code": "L75",
+              "type": "les",
+              "titel": "Geboorte en rouw",
+              "leerdoel": "op het juiste moment het juiste zeggen",
+              "grammatica": "Formules bij vreugde en verdriet, met hun antwoord",
+              "woorden": 20,
+              "accent": "KO, MK, SP",
+              "bestand": "jaar-2/periode-7/l75.json"
+            },
+            {
+              "id": "da-j2-p7-l76",
+              "code": "L76",
+              "type": "les",
+              "titel": "De hammam",
+              "leerdoel": "een bezoek aan de hammam regelen en vertellen",
+              "grammatica": "Verkleinwoorden: بنت / بنيتة",
+              "woorden": 22,
+              "accent": "VV, LU, SP",
+              "bestand": "jaar-2/periode-7/l76.json"
+            },
+            {
+              "id": "da-j2-p7-h19",
+              "code": "H19",
+              "type": "herhaling",
+              "titel": "Herhaling blok 19",
+              "grammatica": "Gebruiken en vaste formules",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-7/h19.json"
+            },
+            {
+              "id": "da-j2-p7-l77",
+              "code": "L77",
+              "type": "les",
+              "titel": "De Marokkaanse keuken",
+              "leerdoel": "gerechten en hun bereiding bespreken",
+              "grammatica": "Zo… als: قد، بحال. De meeste, de beste",
+              "woorden": 24,
+              "accent": "VV, KO, NA",
+              "bestand": "jaar-2/periode-7/l77.json"
+            },
+            {
+              "id": "da-j2-p7-l78",
+              "code": "L78",
+              "type": "les",
+              "titel": "Stad en platteland",
+              "leerdoel": "twee plekken vergelijken",
+              "grammatica": "Vergelijken in langere zinnen, met كثر en قل",
+              "woorden": 22,
+              "accent": "ZO, NA, SP",
+              "bestand": "jaar-2/periode-7/l78.json"
+            },
+            {
+              "id": "da-j2-p7-l79",
+              "code": "L79",
+              "type": "les",
+              "titel": "Sport en vrije tijd",
+              "leerdoel": "over hobby's en wedstrijden praten",
+              "grammatica": "بدا، بقا، ولّى + werkwoord (\"beginnen, blijven, worden\")",
+              "woorden": 22,
+              "accent": "VV, IV, LU",
+              "bestand": "jaar-2/periode-7/l79.json"
+            },
+            {
+              "id": "da-j2-p7-l80",
+              "code": "L80",
+              "type": "les",
+              "titel": "Muziek, film en humor",
+              "leerdoel": "iets navertellen en aanbevelen",
+              "grammatica": "Nadruk door iets voorop te zetten: هاد الفيلم، شفتو",
+              "woorden": 22,
+              "accent": "ZO, AN, SP",
+              "bestand": "jaar-2/periode-7/l80.json"
+            },
+            {
+              "id": "da-j2-p7-h20",
+              "code": "H20",
+              "type": "herhaling",
+              "titel": "Herhaling blok 20",
+              "grammatica": "Vergelijken en nadruk",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-7/h20.json"
+            },
+            {
+              "id": "da-j2-p7-l81",
+              "code": "L81",
+              "type": "les",
+              "titel": "Migratie en familie",
+              "leerdoel": "over leven tussen twee landen vertellen",
+              "grammatica": "Lange tijd: هادي عامين وأنا…",
+              "woorden": 24,
+              "accent": "ZO, NA, SP",
+              "bestand": "jaar-2/periode-7/l81.json"
+            },
+            {
+              "id": "da-j2-p7-l82",
+              "code": "L82",
+              "type": "les",
+              "titel": "Verkeer en pech",
+              "leerdoel": "een voorval uitleggen",
+              "grammatica": "Oorzaak en gevolg: على ود، داكشي علاش",
+              "woorden": 22,
+              "accent": "IV, LU, SP",
+              "bestand": "jaar-2/periode-7/l82.json"
+            },
+            {
+              "id": "da-j2-p7-l83",
+              "code": "L83",
+              "type": "les",
+              "titel": "Spreekwoorden",
+              "leerdoel": "veelgebruikte spreekwoorden begrijpen en gebruiken",
+              "grammatica": "Zinsbouw van spreekwoorden",
+              "woorden": 18,
+              "accent": "KO, AN, MK",
+              "bestand": "jaar-2/periode-7/l83.json"
+            },
+            {
+              "id": "da-j2-p7-l84",
+              "code": "L84",
+              "type": "les",
+              "titel": "Project: interview",
+              "leerdoel": "een Darija-spreker interviewen en verslag doen",
+              "grammatica": "Integratie",
+              "woorden": 15,
+              "accent": "LU, NA, SP",
+              "bestand": "jaar-2/periode-7/l84.json"
+            },
+            {
+              "id": "da-j2-p7-h21",
+              "code": "H21",
+              "type": "herhaling",
+              "titel": "Herhaling periode 7",
+              "grammatica": "Alle stof van periode 7",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-7/h21.json"
+            },
+            {
+              "id": "da-j2-p7-pt7",
+              "code": "PT7",
+              "type": "periodetoets",
+              "titel": "Periodetoets 7",
+              "bestand": "jaar-2/periode-7/pt7.json"
+            }
+          ]
+        },
+        {
+          "nr": 8,
+          "titel": "Echt meedoen",
+          "eenheden": [
+            {
+              "id": "da-j2-p8-l85",
+              "code": "L85",
+              "type": "les",
+              "titel": "Snelle spreektaal",
+              "leerdoel": "snel gesproken Darija volgen",
+              "grammatica": "Samentrekkingen: ف الدار, غادي → غا, باش → ب",
+              "woorden": 20,
+              "accent": "LU, IV, AN",
+              "bestand": "jaar-2/periode-8/l85.json"
+            },
+            {
+              "id": "da-j2-p8-l86",
+              "code": "L86",
+              "type": "les",
+              "titel": "Streektaal",
+              "leerdoel": "verschillen tussen streken herkennen",
+              "grammatica": "Uitspraak van ق en g, en woorden uit het noorden en oosten",
+              "woorden": 20,
+              "accent": "LU, MK, KO",
+              "bestand": "jaar-2/periode-8/l86.json"
+            },
+            {
+              "id": "da-j2-p8-l87",
+              "code": "L87",
+              "type": "les",
+              "titel": "Beleefd of los",
+              "leerdoel": "mijn toon aan de situatie aanpassen",
+              "grammatica": "Aanspreken: سيدي، لالة، خويا، الشريف",
+              "woorden": 20,
+              "accent": "MK, NA, SP",
+              "bestand": "jaar-2/periode-8/l87.json"
+            },
+            {
+              "id": "da-j2-p8-l88",
+              "code": "L88",
+              "type": "les",
+              "titel": "Sociale media",
+              "leerdoel": "berichten lezen en schrijven",
+              "grammatica": "Chatspelling en afkortingen in lopende tekst",
+              "woorden": 22,
+              "accent": "AN, IV, NA",
+              "bestand": "jaar-2/periode-8/l88.json"
+            },
+            {
+              "id": "da-j2-p8-h22",
+              "code": "H22",
+              "type": "herhaling",
+              "titel": "Herhaling blok 22",
+              "grammatica": "Register en spreektaal",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-8/h22.json"
+            },
+            {
+              "id": "da-j2-p8-l89",
+              "code": "L89",
+              "type": "les",
+              "titel": "Nieuws en samenleving",
+              "leerdoel": "een nieuwsbericht in eigen woorden navertellen",
+              "grammatica": "Formele woorden in het Darija van radio en tv",
+              "woorden": 24,
+              "accent": "LU, AN, SP",
+              "bestand": "jaar-2/periode-8/l89.json"
+            },
+            {
+              "id": "da-j2-p8-l90",
+              "code": "L90",
+              "type": "les",
+              "titel": "Het milieu en de toekomst",
+              "leerdoel": "voorspellen en plannen bespreken",
+              "grammatica": "Toekomst, voorwaarde en twijfel gecombineerd",
+              "woorden": 22,
+              "accent": "ZO, NA, SP",
+              "bestand": "jaar-2/periode-8/l90.json"
+            },
+            {
+              "id": "da-j2-p8-l91",
+              "code": "L91",
+              "type": "les",
+              "titel": "Een conflict oplossen",
+              "leerdoel": "klagen, sorry zeggen en onderhandelen",
+              "grammatica": "Verwijt en spijt: كان خاصك، كون غير",
+              "woorden": 22,
+              "accent": "ZO, NA, SP",
+              "bestand": "jaar-2/periode-8/l91.json"
+            },
+            {
+              "id": "da-j2-p8-l92",
+              "code": "L92",
+              "type": "les",
+              "titel": "Een volksverhaal",
+              "leerdoel": "een langer verhaal lezen en navertellen",
+              "grammatica": "Verteltechniek: كان يا ما كان",
+              "woorden": 24,
+              "accent": "AN, ZO, SP",
+              "bestand": "jaar-2/periode-8/l92.json"
+            },
+            {
+              "id": "da-j2-p8-h23",
+              "code": "H23",
+              "type": "herhaling",
+              "titel": "Herhaling blok 23",
+              "grammatica": "Lange teksten en gesprekken",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-8/h23.json"
+            },
+            {
+              "id": "da-j2-p8-l93",
+              "code": "L93",
+              "type": "les",
+              "titel": "Examentraining luisteren",
+              "leerdoel": "hoofdzaken en details verstaan",
+              "grammatica": "Luisterstrategieën",
+              "woorden": 15,
+              "accent": "LU, MK",
+              "bestand": "jaar-2/periode-8/l93.json"
+            },
+            {
+              "id": "da-j2-p8-l94",
+              "code": "L94",
+              "type": "les",
+              "titel": "Examentraining spreken",
+              "leerdoel": "een gesprek van 10 minuten voeren",
+              "grammatica": "Tijd winnen, omschrijven, herstellen",
+              "woorden": 15,
+              "accent": "SP, NA",
+              "bestand": "jaar-2/periode-8/l94.json"
+            },
+            {
+              "id": "da-j2-p8-l95",
+              "code": "L95",
+              "type": "les",
+              "titel": "Examentraining lezen en schrijven",
+              "leerdoel": "een verhaal en een berichtenreeks verwerken",
+              "grammatica": "Integratie",
+              "woorden": 15,
+              "accent": "AN, NA",
+              "bestand": "jaar-2/periode-8/l95.json"
+            },
+            {
+              "id": "da-j2-p8-l96",
+              "code": "L96",
+              "type": "les",
+              "titel": "Afscheid en vooruitblik",
+              "leerdoel": "terugkijken en verder leren plannen",
+              "grammatica": "Integratie",
+              "woorden": 15,
+              "accent": "ZO, SP",
+              "bestand": "jaar-2/periode-8/l96.json"
+            },
+            {
+              "id": "da-j2-p8-h24",
+              "code": "H24",
+              "type": "herhaling",
+              "titel": "Herhaling jaar 2",
+              "grammatica": "Alle stof",
+              "accent": "alle",
+              "bestand": "jaar-2/periode-8/h24.json"
+            },
+            {
+              "id": "da-j2-p8-pt8",
+              "code": "PT8",
+              "type": "periodetoets",
+              "titel": "Periodetoets 8",
+              "bestand": "jaar-2/periode-8/pt8.json"
+            },
+            {
+              "id": "da-j2-p8-ne4",
+              "code": "NE4",
+              "type": "evaluatie",
+              "titel": "Niveau-evaluatie B1",
+              "niveau": "B1",
+              "bestand": "jaar-2/periode-8/ne4.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

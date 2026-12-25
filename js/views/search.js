@@ -6,6 +6,7 @@
 
 import { h, icon, rich, bidi } from '../core/util.js';
 import { content } from '../core/content.js';
+import { course } from '../core/store.js';
 import { isArabic, searchKeyAr, searchKeyLat, rootKey, looksLikeRoot } from '../core/arabic.js';
 import { ar, tr, playButton, reviewFlag, rootChip, rootLetters } from '../ui/components.js';
 import { unitStatus } from './progress-model.js';
@@ -94,7 +95,7 @@ export async function renderSearch(main, [term = '']) {
       results.replaceChildren(h('section.panel.glass', h('div.empty',
         h('p', 'Typ een woord om te zoeken. Voorbeelden:'),
         h('div.btn-row', { style: { justifyContent: 'center' } },
-          ['كتاب', 'kitāb', 'huis', 'iḍāfa', 'gebiedende wijs'].map((v) =>
+          (course.id === 'darija' ? ['لاباس', 'smiyti', 'goed', 'begroeten'] : ['كتاب', 'kitāb', 'huis', 'iḍāfa', 'gebiedende wijs']).map((v) =>
             h('button.btn.btn--ghost.btn--small', { type: 'button', onclick: () => { input.value = v; input.dispatchEvent(new Event('input')); } }, isArabic(v) ? ar(v) : v))))));
       return;
     }

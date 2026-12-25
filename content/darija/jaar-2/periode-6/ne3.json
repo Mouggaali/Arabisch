@@ -1,0 +1,782 @@
+{
+  "id": "da-j2-p6-ne3",
+  "code": "NE3",
+  "type": "evaluatie",
+  "dialect": "darija",
+  "titel": "Niveau-evaluatie A2+",
+  "thema": "Halverwege jaar 2: lezen, luisteren, grammatica en woordenschat",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Lezen:** een jeugdherinnering, een woningadvertentie en een bericht met een dilemma.",
+    "**Luisteren:** langere zinnen met voorwaarden, adviezen en doorvertelde woorden.",
+    "**Grammatica:** bijzinnen, verteltijden, afgeleide werkwoorden, *īla* en *kūn*.",
+    "**Woordenschat en vertalen:** de thema's van periode 5 en 6.",
+    "Geslaagd vanaf 70%. Haal je dat, dan zit je op A2+ en ben je klaar voor de weg naar B1."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wie kreeg er gratis snoep?",
+        "opties": [
+          "wie een goed cijfer haalde",
+          "wie op tijd was",
+          "alle kinderen"
+        ],
+        "juist": 0,
+        "uitleg": "*lli jāb nuqṭa məzyāna*.",
+        "ar": "ملي كنت صغيرة، كنا ساكنين ف درب قديم ف سلا. كان واحد الشيباني كايبيع الحلوة قدام المدرسة. كل نهار كان كايعطي حلوة فابور للي جاب نقطة مزيانة. أنا كنت معگازة، وعمرو ما عطاني! واحد النهار قريت بزاف وجبت تسعود. جريت عندو، ولكن ما كانش. قالو ليا بلي مرض. مشيت لدارو ووريتو النقطة. بكا بالفرحة وعطاني الصندوق كامل."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waarom was de oude man er niet?",
+        "opties": [
+          "Hij was ziek.",
+          "Hij was verhuisd.",
+          "Hij had vrij."
+        ],
+        "juist": 0,
+        "uitleg": "*qālu liya bəlli mrəḍ*.",
+        "ar": "ملي كنت صغيرة، كنا ساكنين ف درب قديم ف سلا. كان واحد الشيباني كايبيع الحلوة قدام المدرسة. كل نهار كان كايعطي حلوة فابور للي جاب نقطة مزيانة. أنا كنت معگازة، وعمرو ما عطاني! واحد النهار قريت بزاف وجبت تسعود. جريت عندو، ولكن ما كانش. قالو ليا بلي مرض. مشيت لدارو ووريتو النقطة. بكا بالفرحة وعطاني الصندوق كامل."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Hoe reageerde hij op het cijfer?",
+        "opties": [
+          "Hij huilde van blijdschap.",
+          "Hij geloofde het niet.",
+          "Hij werd boos."
+        ],
+        "juist": 0,
+        "uitleg": "*bka b l-fərḥa*.",
+        "ar": "ملي كنت صغيرة، كنا ساكنين ف درب قديم ف سلا. كان واحد الشيباني كايبيع الحلوة قدام المدرسة. كل نهار كان كايعطي حلوة فابور للي جاب نقطة مزيانة. أنا كنت معگازة، وعمرو ما عطاني! واحد النهار قريت بزاف وجبت تسعود. جريت عندو، ولكن ما كانش. قالو ليا بلي مرض. مشيت لدارو ووريتو النقطة. بكا بالفرحة وعطاني الصندوق كامل."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat zit er **niet** bij de huur in?",
+        "opties": [
+          "stroom",
+          "water",
+          "de lift"
+        ],
+        "juist": 0,
+        "uitleg": "*l-ma dāxəl walākin ḍ-ḍu la*.",
+        "ar": "برطمة للكرا ف حومة هانية، الطابق التالت، مع الصونصور. جوج بيوت، صالون كبير وكوزينة مجهزة. خمس دقايق من الترام. الكرا ربع آلاف وخمسمية درهم، الما داخل ولكن الضو لا. خاص شهر د الأڤونص. ممنوع الحيوانات. للي بغا يشوفها، يعيط من بعد الستة."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Hoeveel is de huur?",
+        "opties": [
+          "4500 dirham",
+          "5400 dirham",
+          "4000 dirham"
+        ],
+        "juist": 0,
+        "uitleg": "*rəbʿ ālāf u xəmsmyya*.",
+        "ar": "برطمة للكرا ف حومة هانية، الطابق التالت، مع الصونصور. جوج بيوت، صالون كبير وكوزينة مجهزة. خمس دقايق من الترام. الكرا ربع آلاف وخمسمية درهم، الما داخل ولكن الضو لا. خاص شهر د الأڤونص. ممنوع الحيوانات. للي بغا يشوفها، يعيط من بعد الستة."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wanneer mag je bellen?",
+        "opties": [
+          "na zes uur",
+          "voor zes uur",
+          "na vijf uur"
+        ],
+        "juist": 0,
+        "uitleg": "*mən bəʿd s-sətta*.",
+        "ar": "برطمة للكرا ف حومة هانية، الطابق التالت، مع الصونصور. جوج بيوت، صالون كبير وكوزينة مجهزة. خمس دقايق من الترام. الكرا ربع آلاف وخمسمية درهم، الما داخل ولكن الضو لا. خاص شهر د الأڤونص. ممنوع الحيوانات. للي بغا يشوفها، يعيط من بعد الستة."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat is de twijfel van de schrijver?",
+        "opties": [
+          "wel of niet in Duitsland gaan werken",
+          "wel of niet trouwen",
+          "wel of niet zijn baan opzeggen"
+        ],
+        "juist": 0,
+        "uitleg": "*qəbluni f xədma f ʾalmānya*.",
+        "ar": "أ خويا، راني محتار. قبلوني ف خدمة ف ألمانيا. الصالير مزيان، ولكن خطيبتي ما بغاتش تخلي مها بوحدها. قالت ليا إلا مشيت، غادي تتسناني عام، ومن بعد نرجع. با كايقول بلي هادي فرصة ما كاتعاودش. نتا شنو بان ليك؟ جاوبني قبل الجمعة، حيت خاصني نوقع."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat vindt zijn vader?",
+        "opties": [
+          "dat het een unieke kans is",
+          "dat hij moet blijven",
+          "dat hij eerst moet trouwen"
+        ],
+        "juist": 0,
+        "uitleg": "*furṣa ma katʿāwədš*: een kans die niet terugkomt.",
+        "ar": "أ خويا، راني محتار. قبلوني ف خدمة ف ألمانيا. الصالير مزيان، ولكن خطيبتي ما بغاتش تخلي مها بوحدها. قالت ليا إلا مشيت، غادي تتسناني عام، ومن بعد نرجع. با كايقول بلي هادي فرصة ما كاتعاودش. نتا شنو بان ليك؟ جاوبني قبل الجمعة، حيت خاصني نوقع."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waarom heeft hij haast?",
+        "opties": [
+          "Hij moet tekenen.",
+          "Zijn vlucht gaat vrijdag.",
+          "Zijn verloofde vertrekt."
+        ],
+        "juist": 0,
+        "uitleg": "*xəṣṣni nwəqqəʿ*.",
+        "ar": "أ خويا، راني محتار. قبلوني ف خدمة ف ألمانيا. الصالير مزيان، ولكن خطيبتي ما بغاتش تخلي مها بوحدها. قالت ليا إلا مشيت، غادي تتسناني عام، ومن بعد نرجع. با كايقول بلي هادي فرصة ما كاتعاودش. نتا شنو بان ليك؟ جاوبني قبل الجمعة، حيت خاصني نوقع."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "كون عرفت بلي الحانوت مسدود، كون ما خرجتش",
+        "vraag": "Wat is er gebeurd?",
+        "opties": [
+          "Deze persoon ging voor niets naar de winkel.",
+          "Deze persoon bleef thuis.",
+          "De winkel was open."
+        ],
+        "juist": 0,
+        "uitleg": "*kūn ʿrəft*: ik wist het niet."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "المديرة قالت ليا باش نجيب الملف غدا قبل العشرة",
+        "vraag": "Wat moet er gebeuren?",
+        "opties": [
+          "het dossier morgen voor tien uur brengen",
+          "het dossier vandaag halen",
+          "de directrice morgen bellen"
+        ],
+        "juist": 0,
+        "uitleg": "*njīb l-miləff ġədda*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "ملي وصلنا، كانو الضياف كلاو كلشي",
+        "vraag": "Hoe was de situatie?",
+        "opties": [
+          "De gasten hadden alles al opgegeten.",
+          "De gasten waren er nog niet.",
+          "De gasten gingen net eten."
+        ],
+        "juist": 0,
+        "uitleg": "*kānu klāw*: ze hadden gegeten."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "من الأحسن تاخد التران، راه الطريق فيها الزحام",
+        "vraag": "Welk advies hoor je?",
+        "opties": [
+          "de trein nemen",
+          "de auto nemen",
+          "later vertrekken"
+        ],
+        "juist": 0,
+        "uitleg": "*mən l-ʾaḥsən tāxud t-trān*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "الماكينة تخسرات، والپياس ما كايناش حتى للشهر الجاي",
+        "vraag": "Wat is het probleem?",
+        "opties": [
+          "Het onderdeel is er pas volgende maand.",
+          "De machine is te duur.",
+          "De monteur komt volgende maand."
+        ],
+        "juist": 0,
+        "uitleg": "*l-pyās ma kāynāš*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "كانو كايتخاصمو كل نهار، ودابا ما كايتفارقوش",
+        "vraag": "Hoe is het nu tussen hen?",
+        "opties": [
+          "Ze zijn onafscheidelijk.",
+          "Ze maken elke dag ruzie.",
+          "Ze praten niet meer."
+        ],
+        "juist": 0,
+        "uitleg": "*ma kaytfārqūš*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "ما خلاونيش ندخل حيت نسيت لاكارط",
+        "vraag": "Waarom kwam deze persoon niet binnen?",
+        "opties": [
+          "identiteitskaart vergeten",
+          "te laat gekomen",
+          "geen kaartje gekocht"
+        ],
+        "juist": 0,
+        "uitleg": "*nsīt la-kāṛṭ*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "عمرني ما كليت كسكسو بنين بحال هادا",
+        "vraag": "Wat vindt deze persoon?",
+        "opties": [
+          "de lekkerste couscous ooit",
+          "de couscous is niet lekker",
+          "nooit eerder couscous gegeten"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿəmmərni ma klīt … bḥāl hāda*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bijzin",
+        "zin": "هادي هي المرا اللي ___ معاها ف التران.",
+        "nl": "Dit is de vrouw met wie ik in de trein sprak.",
+        "antwoord": [
+          "هضرت"
+        ],
+        "uitleg": "{ar|اللي … معاها}.",
+        "woordbank": [
+          "هضرت",
+          "هضرها",
+          "كانهضرو"
+        ],
+        "woord": "da-j2-p5-l49-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vroeger",
+        "zin": "شحال هادي كنا ___ الما من البير.",
+        "nl": "Vroeger haalden we water uit de put.",
+        "antwoord": [
+          "كانجيبو"
+        ],
+        "uitleg": "Gewoonte: *kunna kan-*.",
+        "woordbank": [
+          "كانجيبو",
+          "جبنا",
+          "نجيبو"
+        ],
+        "woord": "da-j1-p3-l28-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-volgorde",
+        "zin": "بقا كايهضر حتى ___.",
+        "nl": "Hij bleef praten tot we in slaap vielen.",
+        "antwoord": [
+          "نعسنا"
+        ],
+        "uitleg": "Al gebeurd: verleden.",
+        "woordbank": [
+          "نعسنا",
+          "ننعسو",
+          "كانعسو"
+        ],
+        "woord": "da-j2-p5-l52-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verdubbeld",
+        "vraag": "Wat betekent {ar|فرحاتني}?",
+        "opties": [
+          "Zij maakte me blij.",
+          "Zij was blij.",
+          "Ik was blij."
+        ],
+        "juist": 0,
+        "uitleg": "Dubbele letter: laten.",
+        "woord": "da-j2-p5-l54-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lijdend",
+        "vraag": "Welke zin noemt geen dader?",
+        "opties": [
+          "الرسالة تكتبات البارح",
+          "كتبت الرسالة البارح",
+          "ختي كتبات الرسالة"
+        ],
+        "juist": 0,
+        "uitleg": "*T-*: het werd geschreven.",
+        "woord": "da-j2-p5-l56-w03"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-dubbel",
+        "instructie": "Zet {ar|حط} (neerleggen) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "حطيت",
+            "tr": "ḥəṭṭīt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "حطات",
+            "tr": "ḥəṭṭat"
+          },
+          {
+            "label": "wij",
+            "antwoord": "حطينا",
+            "tr": "ḥəṭṭīna"
+          }
+        ],
+        "uitleg": "*ḥəṭṭīt, ḥəṭṭat, ḥəṭṭīna*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-elkaar",
+        "zin": "واش باقي كاتعيطو ل___؟",
+        "nl": "Bellen jullie elkaar nog?",
+        "antwoord": [
+          "بعضياتكم"
+        ],
+        "uitleg": "Jullie: *-kum*.",
+        "woordbank": [
+          "بعضياتكم",
+          "بعضياتنا",
+          "راسكم"
+        ],
+        "woord": "da-j2-p5-l58-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-als",
+        "zin": "إلا ___ شي مشكل، عيطو ليا.",
+        "nl": "Als er een probleem is, bel me.",
+        "antwoord": [
+          "كان"
+        ],
+        "uitleg": "{ar|إلا} + *kān*.",
+        "woordbank": [
+          "كان",
+          "كاين",
+          "غادي يكون"
+        ],
+        "woord": "da-j2-p6-l61-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-zou",
+        "zin": "كون ما ___ الضباب، كون شفنا الجبل.",
+        "nl": "Als het niet mistig was, hadden we de berg gezien.",
+        "antwoord": [
+          "كانش"
+        ],
+        "uitleg": "{ar|كون} + verleden.",
+        "woordbank": [
+          "كانش",
+          "كاينش",
+          "يكونش"
+        ],
+        "woord": "da-j2-p6-l62-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-toelaten",
+        "instructie": "Vervoeg in het heden: {ar|خلى} (laten)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كانخلي",
+            "tr": "kanxəlli"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "كاتخلي",
+            "tr": "katxəlli"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كايخليو",
+            "tr": "kayxəlliw"
+          }
+        ],
+        "uitleg": "*kanxəlli, katxəlli, kayxəlliw*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-doorvertellen",
+        "zin": "الطبيب سولني فوقاش ___ عندي السخانة.",
+        "nl": "De dokter vroeg me wanneer ik koorts kreeg.",
+        "antwoord": [
+          "بدات"
+        ],
+        "uitleg": "Het vraagwoord en de tijd blijven.",
+        "woordbank": [
+          "بدات",
+          "تبدا",
+          "كاتبدا"
+        ],
+        "woord": "da-j2-p6-l65-w03"
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "عمارة",
+            "nl": "flatgebouw",
+            "woord": "da-j2-p5-l55-w04"
+          },
+          {
+            "ar": "دقيق",
+            "nl": "meel",
+            "woord": "da-j2-p5-l53-w16"
+          },
+          {
+            "ar": "متحف",
+            "nl": "museum",
+            "woord": "da-j2-p5-l57-w11"
+          },
+          {
+            "ar": "جزيرة",
+            "nl": "eiland",
+            "woord": "da-j2-p6-l62-w12"
+          },
+          {
+            "ar": "إعلان",
+            "nl": "advertentie",
+            "woord": "da-j2-p6-l68-w04"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-karakter",
+        "paren": [
+          {
+            "ar": "بخيل",
+            "nl": "gierig",
+            "woord": "da-j2-p5-l59-w04"
+          },
+          {
+            "ar": "صبور",
+            "nl": "geduldig",
+            "woord": "da-j2-p5-l59-w13"
+          },
+          {
+            "ar": "حشومي",
+            "nl": "verlegen",
+            "woord": "da-j2-p5-l59-w09"
+          },
+          {
+            "ar": "عنيد",
+            "nl": "koppig",
+            "woord": "da-j2-p5-l59-w12"
+          },
+          {
+            "ar": "متفائل",
+            "nl": "optimistisch",
+            "woord": "da-j2-p5-l59-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "كانوفر",
+            "nl": "ik spaar",
+            "woord": "da-j2-p6-l67-w09"
+          },
+          {
+            "ar": "ندمت",
+            "nl": "ik kreeg spijt",
+            "woord": "da-j2-p6-l62-w16"
+          },
+          {
+            "ar": "تخلعت",
+            "nl": "ik schrok",
+            "woord": "da-j2-p5-l51-w12"
+          },
+          {
+            "ar": "كانوقع",
+            "nl": "ik onderteken",
+            "woord": "da-j2-p6-l66-w16"
+          },
+          {
+            "ar": "نقيت",
+            "nl": "ik maakte schoon",
+            "woord": "da-j2-p5-l52-w15"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Je kraan lekt. Wie bel je?",
+        "opties": [
+          "الپلومبي",
+          "السمسار",
+          "العساس"
+        ],
+        "juist": 0,
+        "uitleg": "De loodgieter.",
+        "woord": "da-j2-p5-l56-w11"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-verteltijden",
+        "bron": "كنت غادي نعيط ليك، ولكن طفا ليا التيليفون.",
+        "antwoorden": [
+          "ik wilde je bellen, maar mijn telefoon viel uit",
+          "ik wilde je bellen, maar mijn telefoon ging uit",
+          "ik wilde je bellen, maar mijn telefoon was leeg",
+          "ik wilde je bellen, maar mijn telefoon is uitgevallen",
+          "ik wilde je bellen maar mijn telefoon viel uit",
+          "ik wilde je bellen maar mijn telefoon ging uit",
+          "ik wilde je bellen maar mijn telefoon was leeg",
+          "ik wilde je bellen maar mijn telefoon is uitgevallen",
+          "ik wilde je gaan bellen, maar mijn telefoon viel uit",
+          "ik wilde je gaan bellen, maar mijn telefoon ging uit",
+          "ik wilde je gaan bellen, maar mijn telefoon was leeg",
+          "ik wilde je gaan bellen, maar mijn telefoon is uitgevallen",
+          "ik wilde je gaan bellen maar mijn telefoon viel uit",
+          "ik wilde je gaan bellen maar mijn telefoon ging uit",
+          "ik wilde je gaan bellen maar mijn telefoon was leeg",
+          "ik wilde je gaan bellen maar mijn telefoon is uitgevallen",
+          "ik zou je bellen, maar mijn telefoon viel uit",
+          "ik zou je bellen, maar mijn telefoon ging uit",
+          "ik zou je bellen, maar mijn telefoon was leeg",
+          "ik zou je bellen, maar mijn telefoon is uitgevallen",
+          "ik zou je bellen maar mijn telefoon viel uit",
+          "ik zou je bellen maar mijn telefoon ging uit",
+          "ik zou je bellen maar mijn telefoon was leeg",
+          "ik zou je bellen maar mijn telefoon is uitgevallen",
+          "ik zou je gaan bellen, maar mijn telefoon viel uit",
+          "ik zou je gaan bellen, maar mijn telefoon ging uit",
+          "ik zou je gaan bellen, maar mijn telefoon was leeg",
+          "ik zou je gaan bellen, maar mijn telefoon is uitgevallen",
+          "ik zou je gaan bellen maar mijn telefoon viel uit",
+          "ik zou je gaan bellen maar mijn telefoon ging uit",
+          "ik zou je gaan bellen maar mijn telefoon was leeg",
+          "ik zou je gaan bellen maar mijn telefoon is uitgevallen",
+          "ik ging je bellen, maar mijn telefoon viel uit",
+          "ik ging je bellen, maar mijn telefoon ging uit",
+          "ik ging je bellen, maar mijn telefoon was leeg",
+          "ik ging je bellen, maar mijn telefoon is uitgevallen",
+          "ik ging je bellen maar mijn telefoon viel uit",
+          "ik ging je bellen maar mijn telefoon ging uit",
+          "ik ging je bellen maar mijn telefoon was leeg",
+          "ik ging je bellen maar mijn telefoon is uitgevallen",
+          "ik ging je gaan bellen, maar mijn telefoon viel uit",
+          "ik ging je gaan bellen, maar mijn telefoon ging uit",
+          "ik ging je gaan bellen, maar mijn telefoon was leeg",
+          "ik ging je gaan bellen, maar mijn telefoon is uitgevallen",
+          "ik ging je gaan bellen maar mijn telefoon viel uit",
+          "ik ging je gaan bellen maar mijn telefoon ging uit",
+          "ik ging je gaan bellen maar mijn telefoon was leeg",
+          "ik ging je gaan bellen maar mijn telefoon is uitgevallen",
+          "ik stond op het punt je te bellen, maar mijn telefoon viel uit",
+          "ik stond op het punt je te bellen, maar mijn telefoon ging uit",
+          "ik stond op het punt je te bellen maar mijn telefoon viel uit",
+          "ik stond op het punt je te bellen maar mijn telefoon ging uit"
+        ],
+        "uitleg": "*Kunt ġādi*: ik zou.",
+        "tr": "kunt ġādi nʿəyyəṭ līk, walākin ṭfa liya t-tilifūn.",
+        "woord": "da-j1-p4-l45-w16"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-discussie",
+        "bron": "حتى إلا كان عندك الحق، خاصك تسمع.",
+        "antwoorden": [
+          "ook al heb je gelijk, je moet luisteren",
+          "ook al heb je gelijk je moet luisteren",
+          "ook al heb je gelijk, moet je luisteren",
+          "ook al heb je gelijk moet je luisteren",
+          "zelfs als je gelijk hebt, moet je luisteren",
+          "zelfs als je gelijk hebt moet je luisteren"
+        ],
+        "uitleg": "{ar|حتى إلا}: ook al.",
+        "tr": "ḥtta īla kān ʿəndək l-ḥəqq, xəṣṣək tsməʿ.",
+        "woord": "da-j2-p6-l72-w16"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-nog",
+        "nl": "Ik heb de foto's die je stuurde nog niet gezien.",
+        "woorden": [
+          "مازال",
+          "ما",
+          "شفت",
+          "التصاور",
+          "اللي",
+          "صيفطتي."
+        ],
+        "uitleg": "*Nog niet* en een bijzin."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bijzin",
+        "bron": "de man die ik gisteren zag",
+        "antwoorden": [
+          "الراجل اللي شفتو البارح",
+          "الراجل اللي شفت البارح"
+        ],
+        "uitleg": "*r-rājəl lli šəftu l-bārəḥ*.",
+        "woord": "da-j1-p4-l37-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-nog",
+        "bron": "Ik ben nog nooit in Fes geweest.",
+        "antwoorden": [
+          "عمرني ما مشيت ل فاس",
+          "عمرني ما مشيت لفاس",
+          "عمرني ما كنت ف فاس",
+          "عمرني ما كنت ففاس",
+          "عمري ما مشيت ل فاس",
+          "عمري ما مشيت لفاس",
+          "عمري ما كنت ف فاس",
+          "عمري ما كنت ففاس"
+        ],
+        "uitleg": "*ʿəmmərni ma mšīt l-Fās*.",
+        "woord": "da-j2-p5-l57-w05"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-mening",
+        "bron": "Ik denk dat het te duur is.",
+        "antwoorden": [
+          "كانضن بلي غالي",
+          "كانضن بلي غالي بزاف",
+          "كانضن بلي غالية",
+          "كانضن بلي غالية بزاف",
+          "كانضن بلي هو غالي",
+          "كانضن بلي هو غالي بزاف",
+          "كانضن بلي هو غالية",
+          "كانضن بلي هو غالية بزاف",
+          "كانضن باللي غالي",
+          "كانضن باللي غالي بزاف",
+          "كانضن باللي غالية",
+          "كانضن باللي غالية بزاف",
+          "كانضن باللي هو غالي",
+          "كانضن باللي هو غالي بزاف",
+          "كانضن باللي هو غالية",
+          "كانضن باللي هو غالية بزاف",
+          "كانظن بلي غالي",
+          "كانظن بلي غالي بزاف",
+          "كانظن بلي غالية",
+          "كانظن بلي غالية بزاف",
+          "كانظن بلي هو غالي",
+          "كانظن بلي هو غالي بزاف",
+          "كانظن بلي هو غالية",
+          "كانظن بلي هو غالية بزاف",
+          "كانظن باللي غالي",
+          "كانظن باللي غالي بزاف",
+          "كانظن باللي غالية",
+          "كانظن باللي غالية بزاف",
+          "كانظن باللي هو غالي",
+          "كانظن باللي هو غالي بزاف",
+          "كانظن باللي هو غالية",
+          "كانظن باللي هو غالية بزاف",
+          "أنا كانضن بلي غالي",
+          "أنا كانضن بلي غالي بزاف",
+          "أنا كانضن بلي غالية",
+          "أنا كانضن بلي غالية بزاف",
+          "أنا كانضن بلي هو غالي",
+          "أنا كانضن بلي هو غالي بزاف",
+          "أنا كانضن بلي هو غالية",
+          "أنا كانضن بلي هو غالية بزاف",
+          "أنا كانضن باللي غالي",
+          "أنا كانضن باللي غالي بزاف",
+          "أنا كانضن باللي غالية",
+          "أنا كانضن باللي غالية بزاف",
+          "أنا كانضن باللي هو غالي",
+          "أنا كانضن باللي هو غالي بزاف",
+          "أنا كانضن باللي هو غالية",
+          "أنا كانضن باللي هو غالية بزاف",
+          "أنا كانظن بلي غالي",
+          "أنا كانظن بلي غالي بزاف",
+          "أنا كانظن بلي غالية",
+          "أنا كانظن بلي غالية بزاف",
+          "أنا كانظن بلي هو غالي",
+          "أنا كانظن بلي هو غالي بزاف",
+          "أنا كانظن بلي هو غالية",
+          "أنا كانظن بلي هو غالية بزاف",
+          "أنا كانظن باللي غالي",
+          "أنا كانظن باللي غالي بزاف",
+          "أنا كانظن باللي غالية",
+          "أنا كانظن باللي غالية بزاف",
+          "أنا كانظن باللي هو غالي",
+          "أنا كانظن باللي هو غالي بزاف",
+          "أنا كانظن باللي هو غالية",
+          "أنا كانظن باللي هو غالية بزاف"
+        ],
+        "uitleg": "*kanḍənn bəlli ġāli bəzzāf*.",
+        "woord": "da-j2-p6-l64-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-loket",
+        "bron": "Welke papieren heb ik nodig?",
+        "antwoorden": [
+          "شنو هما الوراق اللي خاصني",
+          "شنو هما الوراق خاصني",
+          "شنو هما وراق اللي خاصني",
+          "شنو هما وراق خاصني",
+          "شنو هوما الوراق اللي خاصني",
+          "شنو هوما الوراق خاصني",
+          "شنو هوما وراق اللي خاصني",
+          "شنو هوما وراق خاصني",
+          "شنو الوراق اللي خاصني",
+          "شنو الوراق خاصني",
+          "شنو وراق اللي خاصني",
+          "شنو وراق خاصني",
+          "شمن هما الوراق اللي خاصني",
+          "شمن هما الوراق خاصني",
+          "شمن هما وراق اللي خاصني",
+          "شمن هما وراق خاصني",
+          "شمن هوما الوراق اللي خاصني",
+          "شمن هوما الوراق خاصني",
+          "شمن هوما وراق اللي خاصني",
+          "شمن هوما وراق خاصني",
+          "شمن الوراق اللي خاصني",
+          "شمن الوراق خاصني",
+          "شمن وراق اللي خاصني",
+          "شمن وراق خاصني"
+        ],
+        "uitleg": "*šnu l-wrāq lli xəṣṣni?*",
+        "woord": "da-j2-p6-l66-w24"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-zou",
+        "bron": "Als ik tijd had, zou ik komen.",
+        "antwoorden": [
+          "كون كان عندي الوقت، كون جيت",
+          "كون كان عندي الوقت كون جيت"
+        ],
+        "uitleg": "*kūn kān ʿəndi l-wəqt, kūn jīt*.",
+        "woord": "da-j2-p6-l62-w01"
+      }
+    ]
+  }
+}

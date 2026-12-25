@@ -6,20 +6,29 @@
 import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { COURSES } from '../js/core/course.js';
+import { conjugate, TENSES, setConjugation } from '../js/core/conjugate.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
-const curriculum = read('content/curriculum.json');
-const tags = read('content/tags.json');
+const problems = [];
+
+for (const course of Object.values(COURSES)) {
+const darija = course.id === 'darija';
+const before = problems.length;
+console.log(`\n── ${course.voluit} ──`);
+const curriculum = read(course.base + 'curriculum.json');
+const tags = read(course.base + 'tags.json');
 
 const lessons = curriculum.jaren
   .flatMap((j) => j.periodes.flatMap((p) => p.eenheden))
   .filter((u) => u.bestand)
-  .map((u) => ({ unit: u, data: read('content/' + u.bestand) }));
+  .map((u) => ({ unit: u, data: read(course.base + '' + u.bestand) }));
 
+// Perzische/Urdu-letters horen niet in Arabische tekst; Darija gebruikt wel گ en پ.
+const foreignRe = darija ? /[چکی]/g : /[پچکگی]/g;
 const wordIds = new Set(lessons.flatMap((l) => l.data.woorden.map((w) => w.id)));
 const seen = new Map();
-const problems = [];
 
 for (const { unit, data } of lessons) {
   const code = unit.code;
@@ -45,9 +54,8 @@ for (const { unit, data } of lessons) {
     }
   }
   if (data.toets.items.some((i) => i.type === 'schrijven')) problems.push(`${code}: een schrijfopdracht hoort niet in de toets`);
-  // Perzische/Urdu-letters (ی ک گ پ چ) horen niet in Arabische tekst.
   const raw = JSON.stringify(data);
-  const foreign = raw.match(/[پچکگی]/g);
+  const foreign = raw.match(foreignRe);
   if (foreign) problems.push(`${code}: niet-Arabische letters gevonden (${[...new Set(foreign)].join(' ')})`);
   // Zelfbeoordeling (schrijven) telt niet mee voor de eis van minstens 5 oefenvormen.
   const forms = new Set(items.filter((i) => i.type !== 'schrijven').map((i) => (i.type === 'vertalen' ? 'vertalen-' + i.richting : i.type)));
@@ -62,9 +70,21 @@ for (const { unit, data } of lessons) {
 // Werkwoorden voor de trainer: unieke id's; een expliciete tabel (vormen) heeft beide tijden met alle 13 personen.
 const PERSONS = ['ana', 'anta', 'anti', 'huwa', 'hiya', 'antuma', 'huma_m', 'huma_f', 'nahnu', 'antum', 'antunna', 'hum', 'hunna'];
 const verbIds = new Set();
-for (const v of read('content/werkwoorden.json').werkwoorden) {
+for (const v of read(course.base + 'werkwoorden.json').werkwoorden) {
   if (verbIds.has(v.id)) problems.push(`werkwoord ${v.id}: dubbel id`);
   verbIds.add(v.id);
+  if (darija) {
+    // De generator zet voor- en achtervoegsels bij de stammen; elke vorm moet volledig zijn.
+    setConjugation('darija');
+    try {
+      for (const tijd of Object.keys(TENSES)) {
+        const forms = conjugate(v, tijd).filter((f) => f.ar && f.tr && !/undefined/.test(f.ar + f.tr));
+        if (forms.length !== (tijd === 'gebiedend' ? 3 : 8)) problems.push(`werkwoord ${v.id}: ${tijd} heeft ${forms.length} vormen`);
+      }
+    } catch (e) { problems.push(`werkwoord ${v.id}: stammen onvolledig (${e.message})`); }
+    setConjugation('fusha');
+    continue;
+  }
   if (!v.vormen) {
     if ((v.vorm || 1) === 1 && !(v.madi && v.mudari)) problems.push(`werkwoord ${v.id}: vorm I zonder stamklinkers madi/mudari`);
     continue;
@@ -78,7 +98,7 @@ for (const v of read('content/werkwoorden.json').werkwoorden) {
     }
   }
 }
-console.log(`\nWerkwoorden: ${verbIds.size} (${[...verbIds].length - read('content/werkwoorden.json').werkwoorden.filter((v) => !v.vormen).length} met eigen tabel)`);
+console.log(darija ? `\nWerkwoorden: ${verbIds.size}` : `\nWerkwoorden: ${verbIds.size} (${[...verbIds].length - read(course.base + 'werkwoorden.json').werkwoorden.filter((v) => !v.vormen).length} met eigen tabel)`);
 
 // Wortels: 3–4 Arabische letters; elke sterke wortelletter staat in volgorde in het woord (zonder harakat,
 // hamzadragers gelijk). Zwakke letters (و ي) en hamza mogen ontbreken, net als de herhaalde letter van een
@@ -118,7 +138,7 @@ console.log(`Wortels: ${withRoot} woorden met een wortel, waarvan ${rootReview} 
 const order = curriculum.jaren.flatMap((j) => j.periodes.flatMap((p) => p.eenheden));
 const pos = new Map(order.map((u, i) => [u.id, i]));
 const wordUnit = new Map(lessons.flatMap((l) => l.data.woorden.map((w) => [w.id, l.unit.id])));
-const textIndex = read('content/teksten/index.json').teksten;
+const textIndex = read(course.base + 'teksten/index.json').teksten;
 const textIds = new Set();
 let tokens = 0, linked = 0;
 for (const entry of textIndex) {
@@ -126,7 +146,7 @@ for (const entry of textIndex) {
   if (textIds.has(entry.id)) problems.push(`${where}: dubbel id`);
   textIds.add(entry.id);
   let t;
-  try { t = read('content/teksten/' + entry.bestand); } catch { problems.push(`${where}: bestand ${entry.bestand} ontbreekt`); continue; }
+  try { t = read(course.base + 'teksten/' + entry.bestand); } catch { problems.push(`${where}: bestand ${entry.bestand} ontbreekt`); continue; }
   if (t.id !== entry.id) problems.push(`${where}: id in het bestand is ${t.id}`);
   if (!pos.has(entry.naLes)) problems.push(`${where}: onbekende les ${entry.naLes}`);
   for (const [k, z] of t.zinnen.entries()) {
@@ -152,10 +172,13 @@ for (const entry of textIndex) {
     if (it.woordbank && !it.woordbank.includes([].concat(it.antwoord)[0])) problems.push(`${where}: woordbank mist het antwoord bij "${it.zin}"`);
     if (it.type === 'invullen' && !it.zin.includes('___')) problems.push(`${where}: invulzin zonder ___`);
   }
-  const foreign = JSON.stringify(t).match(/[پچکگی]/g);
+  const foreign = JSON.stringify(t).match(foreignRe);
   if (foreign) problems.push(`${where}: niet-Arabische letters gevonden (${[...new Set(foreign)].join(' ')})`);
 }
 console.log(`Leesteksten: ${textIndex.length}, ${tokens} woorden, waarvan ${linked} gekoppeld aan een woordkaart (${Math.round((linked / Math.max(1, tokens)) * 100)}%)`);
+
+if (problems.length > before) problems.splice(before, 0, `[${course.naam}]`);
+}
 
 console.log(problems.length ? '\nProblemen:\n' + problems.join('\n') : '\nGeen problemen gevonden.');
 process.exitCode = problems.length ? 1 : 0;

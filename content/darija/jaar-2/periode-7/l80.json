@@ -1,0 +1,1030 @@
+{
+  "id": "da-j2-p7-l80",
+  "code": "L80",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Muziek, film en humor",
+  "thema": "Navertellen en aanraden",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een film of serie navertellen en beoordelen.",
+    "nadruk geven door iets voorop te zetten.",
+    "een mop vertellen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p7-l80-w01",
+      "ar": "أغنية",
+      "tr": "uġniya",
+      "nl": [
+        "liedje"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "غنية"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l80-w02",
+      "ar": "كانغني",
+      "tr": "kanġənni",
+      "nl": [
+        "ik zing"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w03",
+      "ar": "مغني",
+      "tr": "muġənni",
+      "nl": [
+        "zanger"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouw: {ar|مغنية} (*muġənniya*)."
+    },
+    {
+      "id": "da-j2-p7-l80-w04",
+      "ar": "الشعبي",
+      "tr": "š-šəʿbi",
+      "nl": [
+        "chaabi, volksmuziek"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w05",
+      "ar": "الراي",
+      "tr": "r-rāy",
+      "nl": [
+        "raï"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w06",
+      "ar": "گناوة",
+      "tr": "gnāwa",
+      "nl": [
+        "gnawamuziek"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "كناوة"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l80-w07",
+      "ar": "مهرجان",
+      "tr": "mahrajān",
+      "nl": [
+        "festival"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w08",
+      "ar": "كلمات",
+      "tr": "kalimāt",
+      "nl": [
+        "tekst (van een lied)"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p7-l80-w09",
+      "ar": "بندير",
+      "tr": "bəndīr",
+      "nl": [
+        "handtrommel"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w10",
+      "ar": "ممثل",
+      "tr": "mumattil",
+      "nl": [
+        "acteur"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w11",
+      "ar": "بطل",
+      "tr": "baṭal",
+      "nl": [
+        "held, hoofdpersoon"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w12",
+      "ar": "نهاية",
+      "tr": "nihāya",
+      "nl": [
+        "einde"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w13",
+      "ar": "حلقة",
+      "tr": "ḥalqa",
+      "nl": [
+        "aflevering"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w14",
+      "ar": "مسرحية",
+      "tr": "məsrəḥiyya",
+      "nl": [
+        "toneelstuk"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w15",
+      "ar": "كوميديا",
+      "tr": "kumidya",
+      "nl": [
+        "komedie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w16",
+      "ar": "نكتة",
+      "tr": "nukta",
+      "nl": [
+        "mop, grap"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w17",
+      "ar": "كايدور على",
+      "tr": "kaydūr ʿla",
+      "nl": [
+        "gaat over (film, boek)"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "كايهضر على"
+      ]
+    },
+    {
+      "id": "da-j2-p7-l80-w18",
+      "ar": "كايستاهل",
+      "tr": "kaystāhəl",
+      "nl": [
+        "is het waard, verdient het"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w19",
+      "ar": "ما فيه ما يتشاف",
+      "tr": "ma fīh ma ytšāf",
+      "nl": [
+        "er is niks aan (om te zien)"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l80-w20",
+      "ar": "بالضحك",
+      "tr": "b ḍ-ḍəḥk",
+      "nl": [
+        "voor de grap"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p7-l80-w21",
+      "ar": "كانقلد",
+      "tr": "kanqəlləd",
+      "nl": [
+        "ik doe na, ik imiteer"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p7-l80-w22",
+      "ar": "مشهور",
+      "tr": "məšhūr",
+      "nl": [
+        "beroemd"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Iets voorop zetten voor nadruk",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هاد الفيلم، شفتو تلاتة د المرات.",
+              "tr": "had l-film, šəftu tlāta d l-mərrāt.",
+              "nl": "Die film heb ik drie keer gezien."
+            },
+            {
+              "ar": "النكات، ما كانعقلش عليهم.",
+              "tr": "n-nukat, ma kanʿqəlš ʿlīhum.",
+              "nl": "Moppen, die onthoud ik niet."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Gewoon",
+            "Met nadruk"
+          ],
+          "rijen": [
+            [
+              "شفت هاد الفيلم|šəft had l-film",
+              "هاد الفيلم، شفتو|had l-film, šəftu"
+            ],
+            [
+              "كانعرف ديك المغنية|kanʿrəf dīk l-muġənniya",
+              "ديك المغنية، كانعرفها|dīk l-muġənniya, kanʿrəfha"
+            ],
+            [
+              "عجبني الصوت ديالو|ʿjəbni ṣ-ṣūt dyālu",
+              "هو، عجبني الصوت ديالو|huwa, ʿjəbni ṣ-ṣūt dyālu"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Wat je vooropzet, krijgt het licht. Maar op zijn oude plek valt een gat, en dat vul je met een klein *hem, haar, hen*. Je kent het van {ar|اللي}: *de film die ik hem zag*. Het Nederlands doet het ook: *die film, **die** heb ik gezien*."
+        }
+      ]
+    },
+    {
+      "titel": "Navertellen: tegenwoordige tijd",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "الفيلم كايدور على واحد الراجل كايخسر الذاكرة.",
+              "tr": "l-film kaydūr ʿla wāḥəd r-rājəl kayxsər d-dākira.",
+              "nl": "De film gaat over een man die zijn geheugen verliest."
+            },
+            {
+              "ar": "ف النهاية، كايعرف بلي البطل هو خوه.",
+              "tr": "f n-nihāya, kayʿrəf bəlli l-baṭal huwa xūh.",
+              "nl": "Aan het eind ontdekt hij dat de held zijn broer is."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Wat je zelf meemaakte, vertel je in de verleden tijd. Een film speelt zich elke keer opnieuw af, dus vertel je hem in de *ka-*vorm. In het Nederlands doe je dat ook."
+        },
+        {
+          "type": "letop",
+          "md": "Verklap niet alles! {ar|ما غاديش نقول ليك النهاية} (*ik ga je het einde niet vertellen*)."
+        }
+      ]
+    },
+    {
+      "titel": "Aanraden of afraden",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Oordeel",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "zeer goed",
+              "كايستاهل، خاصك تشوفو|kaystāhəl, xəṣṣək tšūfu",
+              "de moeite waard, je moet hem zien"
+            ],
+            [
+              "gaat wel",
+              "ماشي خايب|māši xāyb",
+              "niet slecht"
+            ],
+            [
+              "slecht",
+              "ما فيه ما يتشاف|ma fīh ma ytšāf",
+              "niks aan"
+            ],
+            [
+              "te lang",
+              "طويل على والو|ṭwīl ʿla wālu",
+              "lang om niets"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|ما فيه ما…} is een patroon: *er is niets in om te…* Met {ar|ما يتشاف} (zien), {ar|ما يتسمع} (horen), {ar|ما يتقال} (zeggen). De *t-* uit les 56 maakt er *gezien worden* van."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: wat kijken we vanavond?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هاد المسلسل، شفتيه؟",
+              "tr": "had l-musalsal, šəftīh?",
+              "nl": "Deze serie, heb je die gezien?"
+            },
+            {
+              "ar": "غير الحلقة اللولة. على شنو كايدور؟",
+              "tr": "ġīr l-ḥalqa l-luwwla. ʿla šnu kaydūr?",
+              "nl": "Alleen de eerste aflevering. Waar gaat hij over?"
+            },
+            {
+              "ar": "على واحد العائلة كاتورث فندق قديم. الممثلين زوينين!",
+              "tr": "ʿla wāḥəd l-ʿāʾila katwərt fundəq qdīm. l-mumattilīn zwīnīn!",
+              "nl": "Over een familie die een oud hotel erft. De acteurs zijn goed!"
+            },
+            {
+              "ar": "الدراما، كاتجيب ليا النعاس. ما كاينش شي كوميديا؟",
+              "tr": "d-drāma, katjīb liya n-nʿās. ma kāynš ši kumidya?",
+              "nl": "Van drama val ik in slaap. Is er geen komedie?"
+            },
+            {
+              "ar": "كاينة وحدة، ولكن ما فيها ما يتشاف.",
+              "tr": "kāyna wəḥda, walākin ma fīha ma ytšāf.",
+              "nl": "Er is er een, maar daar is niks aan."
+            },
+            {
+              "ar": "صافي، عاود ليا نتا شي نكتة. هادي أحسن!",
+              "tr": "ṣāfi, ʿāwəd liya nta ši nukta. hadi ʾaḥsən!",
+              "nl": "Goed, vertel jij me dan een mop. Dat is beter!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Een Marokkaanse mop begint vaak met {ar|واحد النهار، واحد…} of {ar|هادا واحد…}. Je hoeft dus alleen nog de clou te kennen."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-film",
+          "paren": [
+            {
+              "ar": "أغنية",
+              "nl": "liedje",
+              "woord": "da-j2-p7-l80-w01"
+            },
+            {
+              "ar": "مغني",
+              "nl": "zanger",
+              "woord": "da-j2-p7-l80-w03"
+            },
+            {
+              "ar": "صوت",
+              "nl": "stem",
+              "woord": "da-j1-p3-l30-w18"
+            },
+            {
+              "ar": "نكتة",
+              "nl": "mop",
+              "woord": "da-j2-p7-l80-w16"
+            },
+            {
+              "ar": "ممثل",
+              "nl": "acteur",
+              "woord": "da-j2-p7-l80-w10"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-film",
+          "paren": [
+            {
+              "ar": "نهاية",
+              "nl": "einde",
+              "woord": "da-j2-p7-l80-w12"
+            },
+            {
+              "ar": "بطل",
+              "nl": "held",
+              "woord": "da-j2-p7-l80-w11"
+            },
+            {
+              "ar": "حلقة",
+              "nl": "aflevering",
+              "woord": "da-j2-p7-l80-w13"
+            },
+            {
+              "ar": "مسرحية",
+              "nl": "toneelstuk",
+              "woord": "da-j2-p7-l80-w14"
+            },
+            {
+              "ar": "مشهور",
+              "nl": "beroemd",
+              "woord": "da-j2-p7-l80-w22"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-film",
+          "tekst": "ما فيه ما يتشاف",
+          "vraag": "Wat vindt deze persoon van de film?",
+          "opties": [
+            "Er is niks aan.",
+            "Hij is de moeite waard.",
+            "Hij is grappig."
+          ],
+          "juist": 0,
+          "uitleg": "*Niets in om te zien.*"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-film",
+          "vraag": "Welke muziek komt uit Noord-Afrika en speelt met een gimbri en metalen kleppers?",
+          "opties": [
+            "گناوة",
+            "الراي",
+            "الشعبي"
+          ],
+          "juist": 0,
+          "uitleg": "Gnawa, met een spirituele oorsprong.",
+          "woord": "da-j2-p7-l80-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Voorop en nadruk",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-nadruk",
+          "zin": "هاد الأغنية، ديما كانسمع___.",
+          "nl": "Dit liedje luister ik altijd.",
+          "antwoord": [
+            "ها"
+          ],
+          "uitleg": "{ar|أغنية} is vrouwelijk.",
+          "woordbank": [
+            "ها",
+            "و",
+            "هم"
+          ],
+          "woord": "da-j2-p7-l80-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-nadruk",
+          "zin": "ديك المسرحية، ___ العام اللي فات.",
+          "nl": "Dat toneelstuk heb ik vorig jaar gezien.",
+          "antwoord": [
+            "شفتها"
+          ],
+          "uitleg": "Vul het gat: *-ha*.",
+          "woordbank": [
+            "شفتها",
+            "شفت",
+            "شفتهم"
+          ],
+          "woord": "da-j2-p7-l80-w14"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-nadruk",
+          "zin": "الممثلين، كانعرف___ كاملين.",
+          "nl": "De acteurs ken ik allemaal.",
+          "antwoord": [
+            "هم"
+          ],
+          "uitleg": "Groep: *-hum*.",
+          "woordbank": [
+            "هم",
+            "ها",
+            "و"
+          ],
+          "woord": "da-j2-p7-l80-w10"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-nadruk",
+          "vraag": "Zet nadruk op de film: {ar|شفت هاد الفيلم}.",
+          "opties": [
+            "هاد الفيلم، شفتو",
+            "هاد الفيلم، شفت",
+            "شفتو هاد"
+          ],
+          "juist": 0,
+          "uitleg": "Voorop + *-u*.",
+          "woord": "da-j1-p2-l19-w14"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-film",
+          "vraag": "In welke tijd vertel je een film na?",
+          "opties": [
+            "met de *ka-*vorm",
+            "in de verleden tijd",
+            "met *ġādi*"
+          ],
+          "juist": 0,
+          "uitleg": "Een film speelt steeds opnieuw.",
+          "woord": "da-j2-p7-l80-w17"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-film",
+          "tekst": "الفيلم كايدور على جوج صحاب كايتلفو ف الصحرا",
+          "vraag": "Waar gaat de film over?",
+          "opties": [
+            "twee vrienden die verdwalen in de woestijn",
+            "twee broers in de woestijn",
+            "twee vrienden aan zee"
+          ],
+          "juist": 0,
+          "uitleg": "*kaytəlfu f ṣ-ṣəḥra*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-nadruk",
+          "nl": "Mijn telefoon, waar heb ik die gelaten?",
+          "woorden": [
+            "التيليفون",
+            "ديالي،",
+            "فين",
+            "خليتو؟"
+          ],
+          "uitleg": "Voorop, dan het gat vullen."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-film",
+          "nl": "Deze film is de moeite waard, je moet hem zien.",
+          "woorden": [
+            "هاد",
+            "الفيلم",
+            "كايستاهل،",
+            "خاصك",
+            "تشوفو."
+          ],
+          "uitleg": "Een aanrader.",
+          "ook": [
+            [
+              "خاصك",
+              "تشوفو.",
+              "هاد",
+              "الفيلم",
+              "كايستاهل،"
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-film",
+          "tekst": "صوتها زوين، ولكن الكلمات خايبين",
+          "vraag": "Wat vindt deze persoon van het lied?",
+          "opties": [
+            "mooie stem, slechte tekst",
+            "slechte stem, mooie tekst",
+            "alles is mooi"
+          ],
+          "juist": 0,
+          "uitleg": "*l-kalimāt xāybīn*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-film",
+          "bron": "ف النهاية البطل كايموت.",
+          "antwoorden": [
+            "aan het eind sterft de held",
+            "aan het eind sterft de held dood",
+            "aan het eind sterft de hoofdpersoon",
+            "aan het eind sterft de hoofdpersoon dood",
+            "aan het eind gaat de held",
+            "aan het eind gaat de held dood",
+            "aan het eind gaat de hoofdpersoon",
+            "aan het eind gaat de hoofdpersoon dood",
+            "aan het einde sterft de held",
+            "aan het einde sterft de held dood",
+            "aan het einde sterft de hoofdpersoon",
+            "aan het einde sterft de hoofdpersoon dood",
+            "aan het einde gaat de held",
+            "aan het einde gaat de held dood",
+            "aan het einde gaat de hoofdpersoon",
+            "aan het einde gaat de hoofdpersoon dood",
+            "op het eind sterft de held",
+            "op het eind sterft de held dood",
+            "op het eind sterft de hoofdpersoon",
+            "op het eind sterft de hoofdpersoon dood",
+            "op het eind gaat de held",
+            "op het eind gaat de held dood",
+            "op het eind gaat de hoofdpersoon",
+            "op het eind gaat de hoofdpersoon dood",
+            "op het einde sterft de held",
+            "op het einde sterft de held dood",
+            "op het einde sterft de hoofdpersoon",
+            "op het einde sterft de hoofdpersoon dood",
+            "op het einde gaat de held",
+            "op het einde gaat de held dood",
+            "op het einde gaat de hoofdpersoon",
+            "op het einde gaat de hoofdpersoon dood",
+            "uiteindelijk sterft de held",
+            "uiteindelijk sterft de held dood",
+            "uiteindelijk sterft de hoofdpersoon",
+            "uiteindelijk sterft de hoofdpersoon dood",
+            "uiteindelijk gaat de held",
+            "uiteindelijk gaat de held dood",
+            "uiteindelijk gaat de hoofdpersoon",
+            "uiteindelijk gaat de hoofdpersoon dood"
+          ],
+          "uitleg": "Navertellen: *kay-*.",
+          "tr": "f n-nihāya l-baṭal kaymūt.",
+          "woord": "da-j2-p7-l80-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-nadruk",
+          "bron": "هاد النكتة، سمعتها ميات مرة.",
+          "antwoorden": [
+            "deze mop, heb ik al honderd keer gehoord",
+            "deze mop, heb ik honderd keer gehoord",
+            "deze mop, die heb ik al honderd keer gehoord",
+            "deze mop, die heb ik honderd keer gehoord",
+            "deze mop heb ik al honderd keer gehoord",
+            "deze mop heb ik honderd keer gehoord",
+            "deze mop die heb ik al honderd keer gehoord",
+            "deze mop die heb ik honderd keer gehoord",
+            "dit grapje, heb ik al honderd keer gehoord",
+            "dit grapje, heb ik honderd keer gehoord",
+            "dit grapje, die heb ik al honderd keer gehoord",
+            "dit grapje, die heb ik honderd keer gehoord",
+            "dit grapje heb ik al honderd keer gehoord",
+            "dit grapje heb ik honderd keer gehoord",
+            "dit grapje die heb ik al honderd keer gehoord",
+            "dit grapje die heb ik honderd keer gehoord",
+            "deze grap, heb ik al honderd keer gehoord",
+            "deze grap, heb ik honderd keer gehoord",
+            "deze grap, die heb ik al honderd keer gehoord",
+            "deze grap, die heb ik honderd keer gehoord",
+            "deze grap heb ik al honderd keer gehoord",
+            "deze grap heb ik honderd keer gehoord",
+            "deze grap die heb ik al honderd keer gehoord",
+            "deze grap die heb ik honderd keer gehoord",
+            "die mop, heb ik al honderd keer gehoord",
+            "die mop, heb ik honderd keer gehoord",
+            "die mop, die heb ik al honderd keer gehoord",
+            "die mop, die heb ik honderd keer gehoord",
+            "die mop heb ik al honderd keer gehoord",
+            "die mop heb ik honderd keer gehoord",
+            "die mop die heb ik al honderd keer gehoord",
+            "die mop die heb ik honderd keer gehoord",
+            "ik heb deze mop al honderd keer gehoord",
+            "ik heb deze mop honderd keer gehoord",
+            "ik heb deze grap al honderd keer gehoord",
+            "ik heb deze grap honderd keer gehoord",
+            "ik heb die mop al honderd keer gehoord",
+            "ik heb die mop honderd keer gehoord"
+          ],
+          "uitleg": "Voorop: nadruk.",
+          "tr": "had n-nukta, sməʿtha myāt mərra.",
+          "woord": "da-j2-p7-l80-w16"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-nadruk",
+          "bron": "Die film heb ik gezien.",
+          "antwoorden": [
+            "هاد الفيلم، شفتو",
+            "هاد الفيلم شفتو",
+            "داك الفيلم، شفتو",
+            "داك الفيلم شفتو",
+            "هداك الفيلم، شفتو",
+            "هداك الفيلم شفتو"
+          ],
+          "uitleg": "*had l-film, šəftu*.",
+          "woord": "da-j1-p4-l37-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-film",
+          "bron": "Waar gaat het over?",
+          "antwoorden": [
+            "على شنو كايدور",
+            "على شنو كايهضر",
+            "على آش كايدور",
+            "على آش كايهضر"
+          ],
+          "uitleg": "*ʿla šnu kaydūr?*",
+          "woord": "da-j2-p7-l80-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-film",
+          "bron": "Zij zingt goed.",
+          "antwoorden": [
+            "كاتغني مزيان",
+            "هي كاتغني مزيان"
+          ],
+          "uitleg": "*katġənni məzyān*.",
+          "woord": "da-j2-p7-l80-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-film",
+          "opdracht": "Vertel hardop een film of serie na in minstens tien zinnen: wie, waar, wat gebeurt er? Beveel hem daarna aan of raad hem af. Sluit af met een mop.",
+          "model": [
+            {
+              "ar": "هاد الفيلم، شفتو مع خويا. كايدور على واحد الشيباني كايهرب من الدار.",
+              "tr": "had l-film, šəftu mʿa xūya. kaydūr ʿla wāḥəd š-šībāni kayhrəb mən d-dār.",
+              "nl": "Die film heb ik met mijn broer gezien. Hij gaat over een oude man die van huis wegloopt."
+            },
+            {
+              "ar": "واحد المعلم سول التلميد: علاش جيتي معطل؟ قال ليه: حيت الجرس صونا قبل ما نوصل!",
+              "tr": "wāḥəd l-mʿəlləm səwwəl t-təlmīd: ʿlāš jīti mʿəṭṭəl? qāl lih: ḥīt j-jaras ṣuna qbəl ma nuwṣəl!",
+              "nl": "Een meester vroeg een leerling: waarom ben je te laat? Hij zei: omdat de bel ging voordat ik er was!"
+            }
+          ],
+          "checklist": [
+            "Ik vertelde met de *ka-*vorm.",
+            "Ik zette minstens drie keer iets voorop en vulde het gat.",
+            "Ik gaf een oordeel met *kaystāhəl* of *ma fīh ma ytšāf*.",
+            "Ik vertelde een mop met een clou."
+          ],
+          "uitleg": "Een mop in een vreemde taal die aankomt: dat is het echte examen."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-film",
+        "paren": [
+          {
+            "ar": "بندير",
+            "nl": "handtrommel",
+            "woord": "da-j2-p7-l80-w09"
+          },
+          {
+            "ar": "كلمات",
+            "nl": "tekst (van een lied)",
+            "woord": "da-j2-p7-l80-w08"
+          },
+          {
+            "ar": "كوميديا",
+            "nl": "komedie",
+            "woord": "da-j2-p7-l80-w15"
+          },
+          {
+            "ar": "كانقلد",
+            "nl": "ik doe na",
+            "woord": "da-j2-p7-l80-w21"
+          },
+          {
+            "ar": "بالضحك",
+            "nl": "voor de grap",
+            "woord": "da-j2-p7-l80-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-nadruk",
+        "vraag": "Wat moet je doen als je iets vooropzet?",
+        "opties": [
+          "op de oude plek *hem, haar* of *hen* zetten",
+          "het werkwoord weglaten",
+          "{ar|اللي} toevoegen"
+        ],
+        "juist": 0,
+        "uitleg": "Het gat vullen."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-nadruk",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "الكلمات، حفظتهم",
+          "الكلمات، حفظت",
+          "الكلمات، حفظتو"
+        ],
+        "juist": 0,
+        "uitleg": "Meervoud: *-hum*.",
+        "woord": "da-j2-p7-l80-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-film",
+        "vraag": "Je vond de serie geweldig. Wat zeg je?",
+        "opties": [
+          "كايستاهل",
+          "ما فيه ما يتشاف",
+          "طويل على والو"
+        ],
+        "juist": 0,
+        "uitleg": "De moeite waard.",
+        "woord": "da-j2-p7-l80-w18"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-film",
+        "vraag": "Wat betekent {ar|قلتها غير بالضحك}?",
+        "opties": [
+          "Ik zei het maar voor de grap.",
+          "Ik zei het lachend tegen haar.",
+          "Ik zei alleen een mop."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|بالضحك}: voor de grap.",
+        "woord": "da-j2-p7-l80-w20"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-film",
+        "tekst": "الحلقة اللخرة غدا مع التسعود",
+        "vraag": "Wat is er morgen om negen uur?",
+        "opties": [
+          "de laatste aflevering",
+          "de eerste aflevering",
+          "een nieuwe film"
+        ],
+        "juist": 0,
+        "uitleg": "*l-ḥalqa l-lxra*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-nadruk",
+        "tekst": "هاد المغنية، مي كاتبغيها بزاف",
+        "vraag": "Wie houdt van deze zangeres?",
+        "opties": [
+          "mijn moeder",
+          "ik",
+          "iedereen"
+        ],
+        "juist": 0,
+        "uitleg": "*mmi katbġīha*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-film",
+        "zin": "الفيلم كايدور ___ حياة واحد اللاعب.",
+        "nl": "De film gaat over het leven van een speler.",
+        "antwoord": [
+          "على"
+        ],
+        "uitleg": "{ar|كايدور على}.",
+        "woordbank": [
+          "على",
+          "ف",
+          "من"
+        ],
+        "woord": "da-j2-p7-l80-w17"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-nadruk",
+        "zin": "الدراري، شكون غادي ___؟",
+        "nl": "De kinderen, wie gaat die ophalen?",
+        "antwoord": [
+          "يجيبهم"
+        ],
+        "uitleg": "Groep: *-hum*.",
+        "woordbank": [
+          "يجيبهم",
+          "يجيب",
+          "يجيبو"
+        ],
+        "woord": "da-j1-p4-l41-w03"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-film",
+        "instructie": "Vervoeg in het heden: {ar|غنى} (zingen)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كانغني",
+            "tr": "kanġənni"
+          },
+          {
+            "label": "hij",
+            "antwoord": "كايغني",
+            "tr": "kayġənni"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "كاتغنيو",
+            "tr": "katġənniw"
+          }
+        ],
+        "uitleg": "*kanġənni, kayġənni, katġənniw*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-nadruk",
+        "nl": "Deze stad, die zal ik nooit vergeten.",
+        "woorden": [
+          "هاد",
+          "المدينة،",
+          "عمرني",
+          "ما",
+          "ننساها."
+        ],
+        "uitleg": "{ar|ننساها}: haar."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-film",
+        "bron": "كايقلد مدير المدرسة وكلشي كايضحك.",
+        "antwoorden": [
+          "hij doet de schooldirecteur na en iedereen lacht",
+          "hij doet de schooldirecteur na en iedereen lachen",
+          "hij doet de schooldirecteur na en allemaal lacht",
+          "hij doet de schooldirecteur na en allemaal lachen",
+          "hij doet de directeur van de school na en iedereen lacht",
+          "hij doet de directeur van de school na en iedereen lachen",
+          "hij doet de directeur van de school na en allemaal lacht",
+          "hij doet de directeur van de school na en allemaal lachen",
+          "hij imiteert de schooldirecteur en iedereen lacht",
+          "hij imiteert de schooldirecteur en iedereen lachen",
+          "hij imiteert de schooldirecteur en allemaal lacht",
+          "hij imiteert de schooldirecteur en allemaal lachen",
+          "hij imiteert de directeur van de school en iedereen lacht",
+          "hij imiteert de directeur van de school en iedereen lachen",
+          "hij imiteert de directeur van de school en allemaal lacht",
+          "hij imiteert de directeur van de school en allemaal lachen"
+        ],
+        "uitleg": "{ar|كانقلد}: nadoen.",
+        "tr": "kayqəlləd mudīr l-mədrāsa u kulši kayḍḥək.",
+        "woord": "da-j2-p7-l80-w21"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-film",
+        "bron": "Hij is een beroemde zanger.",
+        "antwoorden": [
+          "مغني مشهور",
+          "واحد المغني مشهور",
+          "هو مغني مشهور",
+          "هو واحد المغني مشهور"
+        ],
+        "uitleg": "*muġənni məšhūr*.",
+        "woord": "da-j2-p7-l80-w22"
+      }
+    ]
+  }
+}

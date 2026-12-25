@@ -1,0 +1,1271 @@
+{
+  "id": "da-j2-p8-l91",
+  "code": "L91",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Een conflict oplossen",
+  "thema": "Klagen, sorry zeggen en eruit komen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen wat iemand had moeten doen.",
+    "een klacht vertellen zonder aan te vallen.",
+    "sorry zeggen en een oplossing voorstellen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p8-l91-w01",
+      "ar": "كان خاصك",
+      "tr": "kān xəṣṣək",
+      "nl": [
+        "je had moeten"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w02",
+      "ar": "ما كانش خاصك",
+      "tr": "ma kānš xəṣṣək",
+      "nl": [
+        "je had niet moeten"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w03",
+      "ar": "كان ممكن",
+      "tr": "kān mumkin",
+      "nl": [
+        "het had gekund, je had kunnen"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w04",
+      "ar": "حقك عليا",
+      "tr": "ḥəqqək ʿliya",
+      "nl": [
+        "je hebt gelijk, het is mijn schuld"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *jouw recht rust op mij*."
+    },
+    {
+      "id": "da-j2-p8-l91-w05",
+      "ar": "كانعتاذر",
+      "tr": "kanʿtādər",
+      "nl": [
+        "ik bied mijn excuses aan"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "كانعتذر"
+      ]
+    },
+    {
+      "id": "da-j2-p8-l91-w06",
+      "ar": "اعتذار",
+      "tr": "iʿtidār",
+      "nl": [
+        "excuses"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w07",
+      "ar": "العتاب",
+      "tr": "l-ʿtāb",
+      "nl": [
+        "het verwijt"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w08",
+      "ar": "ما قصدتش",
+      "tr": "ma qṣədtš",
+      "nl": [
+        "ik bedoelde het niet zo"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w09",
+      "ar": "جرحتيني",
+      "tr": "jrəḥtīni",
+      "nl": [
+        "je hebt me gekwetst"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w10",
+      "ar": "هدن راسك",
+      "tr": "həddən rāsək",
+      "nl": [
+        "kalmeer"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w11",
+      "ar": "كانشكي",
+      "tr": "kanški",
+      "nl": [
+        "ik klaag"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w12",
+      "ar": "شكاية",
+      "tr": "šikāya",
+      "nl": [
+        "klacht"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w13",
+      "ar": "كانقترح",
+      "tr": "kanqtarəḥ",
+      "nl": [
+        "ik stel voor"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w14",
+      "ar": "حل وسط",
+      "tr": "ḥəll wasaṭ",
+      "nl": [
+        "compromis"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w15",
+      "ar": "كانتفاهمو",
+      "tr": "kantfāhmu",
+      "nl": [
+        "we komen eruit, we worden het eens"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w16",
+      "ar": "اتفاق",
+      "tr": "ittifāq",
+      "nl": [
+        "afspraak, akkoord"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w17",
+      "ar": "نساو اللي فات",
+      "tr": "nsāw lli fāt",
+      "nl": [
+        "laten we het vergeten"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w18",
+      "ar": "بيني وبينك",
+      "tr": "bīni u bīnək",
+      "nl": [
+        "tussen jou en mij"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w19",
+      "ar": "سامحني",
+      "tr": "sāməḥni",
+      "nl": [
+        "vergeef me"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w20",
+      "ar": "السماح",
+      "tr": "s-smāḥ",
+      "nl": [
+        "vergeving"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l91-w21",
+      "ar": "غلطت ف حقك",
+      "tr": "ġləṭt f ḥəqqək",
+      "nl": [
+        "ik heb je onrecht gedaan"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l91-w22",
+      "ar": "كاترفع صوتك",
+      "tr": "katərfəʿ ṣūtək",
+      "nl": [
+        "je verheft je stem"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Verwijt: je had moeten",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كان خاصك تعيط ليا!",
+              "tr": "kān xəṣṣək tʿəyyəṭ liya!",
+              "nl": "Je had me moeten bellen!"
+            },
+            {
+              "ar": "ما كانش خاصني نقول هادشي.",
+              "tr": "ma kānš xəṣṣni nqūl hādši.",
+              "nl": "Ik had dat niet moeten zeggen."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Nu",
+            "Toen (te laat)",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "خاصك تجي|xəṣṣək tji",
+              "كان خاصك تجي|kān xəṣṣək tji",
+              "je had moeten komen"
+            ],
+            [
+              "ممكن تعاونني|mumkin tʿāwənni",
+              "كان ممكن تعاونني|kān mumkin tʿāwənni",
+              "je had me kunnen helpen"
+            ],
+            [
+              "ما خاصكش تكدب|ma xəṣṣəkš təkdəb",
+              "ما كانش خاصك تكدب|ma kānš xəṣṣək təkdəb",
+              "je had niet moeten liegen"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Je zet er alleen {ar|كان} voor: de plicht verhuist naar het verleden, en de deur valt dicht. Het werkwoord erachter blijft kaal, want het is **nooit gebeurd**. {ar|كان} blijft altijd mannelijk: niet *jij was*, maar *het was*."
+        }
+      ]
+    },
+    {
+      "titel": "Van verwijt naar gevoel",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Aanval",
+            "Gevoel"
+          ],
+          "rijen": [
+            [
+              "نتا ديما معطل!|nta dīma mʿəṭṭəl!",
+              "كانتقلق ملي كاتعطل|kantqəlləq məlli katʿəṭṭəl"
+            ],
+            [
+              "ما كاتسمعش ليا!|ma katsməʿš liya!",
+              "كانحس براسي بوحدي|kanḥəss b-rāsi b-wəḥdi"
+            ],
+            [
+              "كدبتي عليا!|kdəbti ʿliya!",
+              "جرحتيني ملي ما قلتيش الحق|jrəḥtīni məlli ma qəltīš l-ḥəqq"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Een zin met *jij* vraagt om een tegenaanval. Een zin met *ik voel* kan niemand tegenspreken. De bouw *ik* + gevoel + {ar|ملي} + wat er gebeurde houdt het gesprek open. Dat werkt in het Nederlands, en net zo goed in het Darija."
+        }
+      ]
+    },
+    {
+      "titel": "Sorry zeggen in drie sterktes",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Hoe erg?",
+            "Darija",
+            "Antwoord"
+          ],
+          "rijen": [
+            [
+              "klein",
+              "سمح ليا|sməḥ liya",
+              "ماشي مشكل|māši muškil"
+            ],
+            [
+              "groter",
+              "حقك عليا، ما قصدتش|ḥəqqək ʿliya, ma qṣədtš",
+              "صافي، نساو اللي فات|ṣāfi, nsāw lli fāt"
+            ],
+            [
+              "ernstig",
+              "غلطت ف حقك، سامحني|ġləṭt f ḥəqqək, sāməḥni",
+              "الله يسامح|ḷḷāh ysāməḥ"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|حقك عليا} is het sterkste kleine zinnetje van het Darija: *jouw recht ligt bij mij*. Je geeft de ander gelijk **voordat** je iets uitlegt. Begin je met de uitleg, dan klinkt je excuus als een verdediging."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|الله يسامح} kan *het is vergeven* betekenen, maar kortaf gezegd ook: *moge God het je vergeven, want ik doe het niet*. Luister naar de toon."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: de vergeten verjaardag",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كان خاصك غير تعيط ليا. دقيقة وحدة!",
+              "tr": "kān xəṣṣək ġīr tʿəyyəṭ liya. dqīqa wəḥda!",
+              "nl": "Je had me alleen maar hoeven bellen. Eén minuut!"
+            },
+            {
+              "ar": "كنت مشغول ف الخدمة…",
+              "tr": "kunt məšġūl f l-xədma…",
+              "nl": "Ik had het druk op het werk…"
+            },
+            {
+              "ar": "هادشي ماشي على العيد ميلاد. كانحس بلي ما كانهمكش.",
+              "tr": "hādši māši ʿla l-ʿīd mīlād. kanḥəss bəlli ma kanhəmməkš.",
+              "nl": "Het gaat niet om de verjaardag. Ik heb het gevoel dat ik je niets doe."
+            },
+            {
+              "ar": "عندك الحق. حقك عليا. ما كانش خاصني ننسا.",
+              "tr": "ʿəndək l-ḥəqq. ḥəqqək ʿliya. ma kānš xəṣṣni nənsa.",
+              "nl": "Je hebt gelijk. Het is mijn schuld. Ik had het niet mogen vergeten."
+            },
+            {
+              "ar": "صافي… ولكن العام الجاي؟",
+              "tr": "ṣāfi… walākin l-ʿām j-jāy?",
+              "nl": "Goed dan… maar volgend jaar?"
+            },
+            {
+              "ar": "كانقترح عليك حاجة: نخرجو اليوم، وأنا اللي غادي نخلص!",
+              "tr": "kanqtarəḥ ʿlīk ḥāja: nxərju l-yūm, u āna lli ġādi nxəlləṣ!",
+              "nl": "Ik stel iets voor: we gaan vandaag uit en ik betaal!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Let op de volgorde: gelijk geven, schuld nemen, dan pas voorstellen. Draai je dat om, dan begint de ruzie opnieuw."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-conflict",
+          "paren": [
+            {
+              "ar": "اعتذار",
+              "nl": "excuses",
+              "woord": "da-j2-p8-l91-w06"
+            },
+            {
+              "ar": "شكاية",
+              "nl": "klacht",
+              "woord": "da-j2-p8-l91-w12"
+            },
+            {
+              "ar": "اتفاق",
+              "nl": "afspraak, akkoord",
+              "woord": "da-j2-p8-l91-w16"
+            },
+            {
+              "ar": "حل وسط",
+              "nl": "compromis",
+              "woord": "da-j2-p8-l91-w14"
+            },
+            {
+              "ar": "سوء تفاهم",
+              "nl": "misverstand",
+              "woord": "da-j2-p6-l65-w15"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-conflict",
+          "paren": [
+            {
+              "ar": "حقك عليا",
+              "nl": "je hebt gelijk, het is mijn schuld",
+              "woord": "da-j2-p8-l91-w04"
+            },
+            {
+              "ar": "ما قصدتش",
+              "nl": "ik bedoelde het niet zo",
+              "woord": "da-j2-p8-l91-w08"
+            },
+            {
+              "ar": "هدن راسك",
+              "nl": "kalmeer",
+              "woord": "da-j2-p8-l91-w10"
+            },
+            {
+              "ar": "سامحني",
+              "nl": "vergeef me",
+              "woord": "da-j2-p8-l91-w19"
+            },
+            {
+              "ar": "نساو اللي فات",
+              "nl": "laten we het vergeten",
+              "woord": "da-j2-p8-l91-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-conflict",
+          "tekst": "كان خاصك تقولها ليا",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Je had het me moeten zeggen.",
+            "Je moet het me zeggen.",
+            "Je hoeft het me niet te zeggen."
+          ],
+          "juist": 0,
+          "uitleg": "*kān xəṣṣək*: te laat."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-conflict",
+          "vraag": "Je hebt per ongeluk iets kwetsends gezegd. Wat zeg je?",
+          "opties": [
+            "ما قصدتش",
+            "كان خاصك",
+            "عندي شكاية"
+          ],
+          "juist": 0,
+          "uitleg": "*Zo bedoelde ik het niet.*",
+          "woord": "da-j2-p8-l91-w08"
+        }
+      ]
+    },
+    {
+      "titel": "Verwijt en spijt",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-conflict",
+          "zin": "كان خاصني ___ بكري.",
+          "nl": "Ik had vroeg moeten opstaan.",
+          "antwoord": [
+            "نفيق"
+          ],
+          "uitleg": "Kaal: het is niet gebeurd.",
+          "woordbank": [
+            "نفيق",
+            "فقت",
+            "كانفيق"
+          ],
+          "woord": "da-j2-p8-l91-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-conflict",
+          "zin": "ما ___ خاصكم تخليوها بوحدها.",
+          "nl": "Jullie hadden haar niet alleen moeten laten.",
+          "antwoord": [
+            "كانش"
+          ],
+          "uitleg": "Altijd {ar|كان}.",
+          "woordbank": [
+            "كانش",
+            "كنتوش",
+            "كاينش"
+          ],
+          "woord": "da-j2-p8-l91-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-conflict",
+          "zin": "___ غير سمعت ليك!",
+          "nl": "Had ik maar naar je geluisterd!",
+          "antwoord": [
+            "كون"
+          ],
+          "uitleg": "Spijt: {ar|كون غير}.",
+          "woordbank": [
+            "كون",
+            "إلا",
+            "كان"
+          ],
+          "woord": "da-j2-p6-l62-w02"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-conflict",
+          "vraag": "Welke zin houdt het gesprek open?",
+          "opties": [
+            "كانتقلق ملي ما كاتجاوبش",
+            "نتا ديما كاتنسا!",
+            "ما كاتفهم والو!"
+          ],
+          "juist": 0,
+          "uitleg": "*Ik* + gevoel."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-conflict",
+          "vraag": "Wat zeg je **eerst** bij een goed excuus?",
+          "opties": [
+            "حقك عليا",
+            "كنت مشغول",
+            "حتى نتا غلطتي"
+          ],
+          "juist": 0,
+          "uitleg": "Eerst gelijk geven.",
+          "woord": "da-j2-p8-l91-w04"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-conflict",
+          "instructie": "Zet {ar|سامح} (vergeven) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "سامحت",
+              "tr": "sāməḥt"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "سامحات",
+              "tr": "sāmḥat"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "سامحو",
+              "tr": "sāmḥu"
+            }
+          ],
+          "uitleg": "*sāməḥt, sāmḥat, sāmḥu*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-conflict",
+          "nl": "Het was maar een misverstand, laten we het vergeten.",
+          "woorden": [
+            "كان",
+            "غير",
+            "سوء",
+            "تفاهم،",
+            "نساو",
+            "اللي",
+            "فات."
+          ],
+          "uitleg": "{ar|غير}: maar."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-conflict",
+          "nl": "Je had me kunnen helpen, maar je bleef zitten.",
+          "woorden": [
+            "كان",
+            "ممكن",
+            "تعاونني،",
+            "ولكن",
+            "بقيتي",
+            "گالس."
+          ],
+          "uitleg": "{ar|كان ممكن} + kaal."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-conflict",
+          "tekst": "ما ترفعش صوتك، أنا كانسمعك",
+          "vraag": "Wat vraagt deze persoon?",
+          "opties": [
+            "om niet te schreeuwen",
+            "om harder te praten",
+            "om te luisteren"
+          ],
+          "juist": 0,
+          "uitleg": "*ma tərfəʿš ṣūtək*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-conflict",
+          "bron": "بيني وبينك، حتى أنا غلطت.",
+          "antwoorden": [
+            "tussen jou en mij gezegd, ik zat ook fout",
+            "tussen jou en mij gezegd, ook ik zat fout",
+            "tussen jou en mij gezegd, ik was ook fout",
+            "tussen jou en mij gezegd, ik heb ook een fout gemaakt",
+            "tussen jou en mij gezegd, ik heb ook fouten gemaakt",
+            "tussen jou en mij gezegd, ik maakte ook een fout",
+            "tussen jou en mij gezegd, ik had het ook mis",
+            "tussen jou en mij gezegd ik zat ook fout",
+            "tussen jou en mij gezegd ook ik zat fout",
+            "tussen jou en mij gezegd ik was ook fout",
+            "tussen jou en mij gezegd ik heb ook een fout gemaakt",
+            "tussen jou en mij gezegd ik heb ook fouten gemaakt",
+            "tussen jou en mij gezegd ik maakte ook een fout",
+            "tussen jou en mij gezegd ik had het ook mis",
+            "tussen jou en mij , ik zat ook fout",
+            "tussen jou en mij , ook ik zat fout",
+            "tussen jou en mij , ik was ook fout",
+            "tussen jou en mij , ik heb ook een fout gemaakt",
+            "tussen jou en mij , ik heb ook fouten gemaakt",
+            "tussen jou en mij , ik maakte ook een fout",
+            "tussen jou en mij , ik had het ook mis",
+            "tussen jou en mij ik zat ook fout",
+            "tussen jou en mij ook ik zat fout",
+            "tussen jou en mij ik was ook fout",
+            "tussen jou en mij ik heb ook een fout gemaakt",
+            "tussen jou en mij ik heb ook fouten gemaakt",
+            "tussen jou en mij ik maakte ook een fout",
+            "tussen jou en mij ik had het ook mis",
+            "onder ons gezegd, ik zat ook fout",
+            "onder ons gezegd, ook ik zat fout",
+            "onder ons gezegd, ik was ook fout",
+            "onder ons gezegd, ik heb ook een fout gemaakt",
+            "onder ons gezegd, ik heb ook fouten gemaakt",
+            "onder ons gezegd, ik maakte ook een fout",
+            "onder ons gezegd, ik had het ook mis",
+            "onder ons gezegd ik zat ook fout",
+            "onder ons gezegd ook ik zat fout",
+            "onder ons gezegd ik was ook fout",
+            "onder ons gezegd ik heb ook een fout gemaakt",
+            "onder ons gezegd ik heb ook fouten gemaakt",
+            "onder ons gezegd ik maakte ook een fout",
+            "onder ons gezegd ik had het ook mis",
+            "onder ons , ik zat ook fout",
+            "onder ons , ook ik zat fout",
+            "onder ons , ik was ook fout",
+            "onder ons , ik heb ook een fout gemaakt",
+            "onder ons , ik heb ook fouten gemaakt",
+            "onder ons , ik maakte ook een fout",
+            "onder ons , ik had het ook mis",
+            "onder ons ik zat ook fout",
+            "onder ons ook ik zat fout",
+            "onder ons ik was ook fout",
+            "onder ons ik heb ook een fout gemaakt",
+            "onder ons ik heb ook fouten gemaakt",
+            "onder ons ik maakte ook een fout",
+            "onder ons ik had het ook mis"
+          ],
+          "uitleg": "Een mooie opening.",
+          "tr": "bīni u bīnək, ḥtta āna ġləṭt.",
+          "woord": "da-j2-p8-l91-w18"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-conflict",
+          "bron": "كانقترح عليكم حل وسط.",
+          "antwoorden": [
+            "ik stel jullie een compromis voor",
+            "ik stel jullie een tussenoplossing voor",
+            "ik stel jullie een middenweg voor",
+            "ik stel een compromis voor",
+            "ik stel een tussenoplossing voor",
+            "ik stel een middenweg voor",
+            "ik stel een compromis aan jullie voor",
+            "ik stel een tussenoplossing aan jullie voor",
+            "ik stel een middenweg aan jullie voor"
+          ],
+          "uitleg": "{ar|كانقترح على}: voorstellen aan.",
+          "tr": "kanqtarəḥ ʿlīkum ḥəll wasaṭ.",
+          "woord": "da-j2-p8-l91-w14"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-conflict",
+          "bron": "Je had moeten komen. (tegen een man)",
+          "antwoorden": [
+            "كان خاصك تجي"
+          ],
+          "uitleg": "*kān xəṣṣək tji*.",
+          "woord": "da-j2-p8-l91-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-conflict",
+          "bron": "Het spijt me, het is mijn schuld. (tegen een man)",
+          "antwoorden": [
+            "سمح ليا، حقك عليا",
+            "سمح ليا، أنا الغالط",
+            "سمح ليا، أنا اللي غلطت",
+            "سمح ليا، أنا غلطت",
+            "سمح ليا حقك عليا",
+            "سمح ليا أنا الغالط",
+            "سمح ليا أنا اللي غلطت",
+            "سمح ليا أنا غلطت",
+            "سامحني، حقك عليا",
+            "سامحني، أنا الغالط",
+            "سامحني، أنا اللي غلطت",
+            "سامحني، أنا غلطت",
+            "سامحني حقك عليا",
+            "سامحني أنا الغالط",
+            "سامحني أنا اللي غلطت",
+            "سامحني أنا غلطت"
+          ],
+          "uitleg": "*sməḥ liya, ḥəqqək ʿliya*.",
+          "woord": "da-j2-p8-l91-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-conflict",
+          "bron": "Ik had dat niet moeten zeggen.",
+          "antwoorden": [
+            "ما كانش خاصني نقولها",
+            "ما كانش خاصني نقول هادشي",
+            "ما كانش خاصني نقول داكشي"
+          ],
+          "uitleg": "*ma kānš xəṣṣni nqūlha*.",
+          "woord": "da-j2-p8-l91-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-conflict",
+          "opdracht": "Speel hardop een conflict met twee stemmen (een geleende auto met een deuk, een vergeten afspraak, lawaai bij de buren). Doorloop zes stappen: klacht, gevoel, luisteren, sorry, voorstel, akkoord.",
+          "model": [
+            {
+              "ar": "تقلقت ملي لقيت الطوموبيل مضروبة. كان خاصك تقولها ليا.",
+              "tr": "tqəlləqt məlli lqīt ṭ-ṭumubīl məḍrūba. kān xəṣṣək tqūlha liya.",
+              "nl": "Ik was van streek toen ik de deuk in de auto zag. Je had het me moeten zeggen."
+            },
+            {
+              "ar": "حقك عليا، خفت منك. كانقترح نخلص الطوليي.",
+              "tr": "ḥəqqək ʿliya, xəft mənnək. kanqtarəḥ nxəlləṣ ṭ-ṭulyi.",
+              "nl": "Je hebt gelijk, ik was bang voor je. Ik stel voor dat ik de plaatwerker betaal."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *kān xəṣṣək* en *ma kānš xəṣṣni*.",
+            "Ik zei minstens één keer *ik voel* in plaats van *jij bent*.",
+            "Het excuus kwam vóór de uitleg.",
+            "Het eindigde met een voorstel en een akkoord."
+          ],
+          "uitleg": "Denk aan een echte kleine ruzie van vroeger. Speel hem opnieuw, nu met een goed einde."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-conflict",
+        "paren": [
+          {
+            "ar": "كانعتاذر",
+            "nl": "ik bied mijn excuses aan",
+            "woord": "da-j2-p8-l91-w05"
+          },
+          {
+            "ar": "كانقترح",
+            "nl": "ik stel voor",
+            "woord": "da-j2-p8-l91-w13"
+          },
+          {
+            "ar": "كانشكي",
+            "nl": "ik klaag",
+            "woord": "da-j2-p8-l91-w11"
+          },
+          {
+            "ar": "جرحتيني",
+            "nl": "je hebt me gekwetst",
+            "woord": "da-j2-p8-l91-w09"
+          },
+          {
+            "ar": "السماح",
+            "nl": "vergeving",
+            "woord": "da-j2-p8-l91-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-conflict",
+        "vraag": "Wat doet {ar|كان} voor {ar|خاصك}?",
+        "opties": [
+          "het verhuist de plicht naar het verleden",
+          "het maakt er een vraag van",
+          "het maakt het beleefder"
+        ],
+        "juist": 0,
+        "uitleg": "*Je had moeten.*",
+        "woord": "da-j2-p8-l91-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-conflict",
+        "vraag": "Wat betekent {ar|كان ممكن تسول}?",
+        "opties": [
+          "Je had het kunnen vragen.",
+          "Je kunt het vragen.",
+          "Je hebt het gevraagd."
+        ],
+        "juist": 0,
+        "uitleg": "Gemiste kans.",
+        "woord": "da-j2-p8-l91-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-conflict",
+        "vraag": "Welk excuus is het sterkst?",
+        "opties": [
+          "غلطت ف حقك، سامحني",
+          "سمح ليا",
+          "ماشي مشكل"
+        ],
+        "juist": 0,
+        "uitleg": "Voor iets ernstigs.",
+        "woord": "da-j2-p8-l91-w21"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-conflict",
+        "vraag": "Iemand biedt een middenweg aan. Hoe heet dat?",
+        "opties": [
+          "حل وسط",
+          "سوء تفاهم",
+          "شكاية"
+        ],
+        "juist": 0,
+        "uitleg": "Compromis.",
+        "woord": "da-j2-p8-l91-w14"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-conflict",
+        "tekst": "صافي، ما كاين مشكل بيني وبينك",
+        "vraag": "Hoe eindigt het conflict?",
+        "opties": [
+          "Het is goed tussen hen.",
+          "Ze praten niet meer.",
+          "Hij dient een klacht in."
+        ],
+        "juist": 0,
+        "uitleg": "*ma kāyn muškil*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-conflict",
+        "tekst": "بغيت ندير شكاية على الصداع",
+        "vraag": "Waarover klaagt deze persoon?",
+        "opties": [
+          "over het lawaai",
+          "over de rekening",
+          "over de geur"
+        ],
+        "juist": 0,
+        "uitleg": "*ṣ-ṣdāʿ*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-conflict",
+        "zin": "ما كانش خاصها ___.",
+        "nl": "Zij had niet moeten liegen.",
+        "antwoord": [
+          "تكدب"
+        ],
+        "uitleg": "Kaal, zij.",
+        "woordbank": [
+          "تكدب",
+          "كدبات",
+          "كاتكدب"
+        ],
+        "woord": "da-j2-p8-l91-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-conflict",
+        "zin": "سامحني، ___ ف حقك.",
+        "nl": "Vergeef me, ik heb je onrecht gedaan.",
+        "antwoord": [
+          "غلطت"
+        ],
+        "uitleg": "*ġləṭt*.",
+        "woordbank": [
+          "غلطت",
+          "قصدت",
+          "شكيت"
+        ],
+        "woord": "da-j2-p8-l91-w21"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-conflict",
+        "nl": "Als je het me had gezegd, had ik je geholpen.",
+        "woorden": [
+          "كون",
+          "قلتيها",
+          "ليا،",
+          "كون",
+          "عاونتك."
+        ],
+        "uitleg": "Twee keer {ar|كون}.",
+        "ook": [
+          [
+            "كون",
+            "عاونتك",
+            "كون",
+            "قلتيها",
+            "ليا،"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-conflict",
+        "bron": "هدن راسك، وغادي نتفاهمو.",
+        "antwoorden": [
+          "kalmeer, en we komen er wel uit",
+          "kalmeer, en we komen er uit",
+          "kalmeer, en we komen eruit",
+          "kalmeer, en we komen er wel uit",
+          "kalmeer, en komen we eruit",
+          "kalmeer, en komen we er wel uit",
+          "kalmeer, en we worden het eens",
+          "kalmeer, en we worden het wel eens",
+          "kalmeer, dan we komen er wel uit",
+          "kalmeer, dan we komen er uit",
+          "kalmeer, dan we komen eruit",
+          "kalmeer, dan we komen er wel uit",
+          "kalmeer, dan komen we eruit",
+          "kalmeer, dan komen we er wel uit",
+          "kalmeer, dan we worden het eens",
+          "kalmeer, dan we worden het wel eens",
+          "kalmeer, we komen er wel uit",
+          "kalmeer, we komen er uit",
+          "kalmeer, we komen eruit",
+          "kalmeer, we komen er wel uit",
+          "kalmeer, komen we eruit",
+          "kalmeer, komen we er wel uit",
+          "kalmeer, we worden het eens",
+          "kalmeer, we worden het wel eens",
+          "kalmeer en we komen er wel uit",
+          "kalmeer en we komen er uit",
+          "kalmeer en we komen eruit",
+          "kalmeer en we komen er wel uit",
+          "kalmeer en komen we eruit",
+          "kalmeer en komen we er wel uit",
+          "kalmeer en we worden het eens",
+          "kalmeer en we worden het wel eens",
+          "kalmeer dan we komen er wel uit",
+          "kalmeer dan we komen er uit",
+          "kalmeer dan we komen eruit",
+          "kalmeer dan we komen er wel uit",
+          "kalmeer dan komen we eruit",
+          "kalmeer dan komen we er wel uit",
+          "kalmeer dan we worden het eens",
+          "kalmeer dan we worden het wel eens",
+          "kalmeer we komen er wel uit",
+          "kalmeer we komen er uit",
+          "kalmeer we komen eruit",
+          "kalmeer we komen er wel uit",
+          "kalmeer komen we eruit",
+          "kalmeer komen we er wel uit",
+          "kalmeer we worden het eens",
+          "kalmeer we worden het wel eens",
+          "rustig, en we komen er wel uit",
+          "rustig, en we komen er uit",
+          "rustig, en we komen eruit",
+          "rustig, en we komen er wel uit",
+          "rustig, en komen we eruit",
+          "rustig, en komen we er wel uit",
+          "rustig, en we worden het eens",
+          "rustig, en we worden het wel eens",
+          "rustig, dan we komen er wel uit",
+          "rustig, dan we komen er uit",
+          "rustig, dan we komen eruit",
+          "rustig, dan we komen er wel uit",
+          "rustig, dan komen we eruit",
+          "rustig, dan komen we er wel uit",
+          "rustig, dan we worden het eens",
+          "rustig, dan we worden het wel eens",
+          "rustig, we komen er wel uit",
+          "rustig, we komen er uit",
+          "rustig, we komen eruit",
+          "rustig, we komen er wel uit",
+          "rustig, komen we eruit",
+          "rustig, komen we er wel uit",
+          "rustig, we worden het eens",
+          "rustig, we worden het wel eens",
+          "rustig en we komen er wel uit",
+          "rustig en we komen er uit",
+          "rustig en we komen eruit",
+          "rustig en we komen er wel uit",
+          "rustig en komen we eruit",
+          "rustig en komen we er wel uit",
+          "rustig en we worden het eens",
+          "rustig en we worden het wel eens",
+          "rustig dan we komen er wel uit",
+          "rustig dan we komen er uit",
+          "rustig dan we komen eruit",
+          "rustig dan we komen er wel uit",
+          "rustig dan komen we eruit",
+          "rustig dan komen we er wel uit",
+          "rustig dan we worden het eens",
+          "rustig dan we worden het wel eens",
+          "rustig we komen er wel uit",
+          "rustig we komen er uit",
+          "rustig we komen eruit",
+          "rustig we komen er wel uit",
+          "rustig komen we eruit",
+          "rustig komen we er wel uit",
+          "rustig we worden het eens",
+          "rustig we worden het wel eens",
+          "doe rustig, en we komen er wel uit",
+          "doe rustig, en we komen er uit",
+          "doe rustig, en we komen eruit",
+          "doe rustig, en we komen er wel uit",
+          "doe rustig, en komen we eruit",
+          "doe rustig, en komen we er wel uit",
+          "doe rustig, en we worden het eens",
+          "doe rustig, en we worden het wel eens",
+          "doe rustig, dan we komen er wel uit",
+          "doe rustig, dan we komen er uit",
+          "doe rustig, dan we komen eruit",
+          "doe rustig, dan we komen er wel uit",
+          "doe rustig, dan komen we eruit",
+          "doe rustig, dan komen we er wel uit",
+          "doe rustig, dan we worden het eens",
+          "doe rustig, dan we worden het wel eens",
+          "doe rustig, we komen er wel uit",
+          "doe rustig, we komen er uit",
+          "doe rustig, we komen eruit",
+          "doe rustig, we komen er wel uit",
+          "doe rustig, komen we eruit",
+          "doe rustig, komen we er wel uit",
+          "doe rustig, we worden het eens",
+          "doe rustig, we worden het wel eens",
+          "doe rustig en we komen er wel uit",
+          "doe rustig en we komen er uit",
+          "doe rustig en we komen eruit",
+          "doe rustig en we komen er wel uit",
+          "doe rustig en komen we eruit",
+          "doe rustig en komen we er wel uit",
+          "doe rustig en we worden het eens",
+          "doe rustig en we worden het wel eens",
+          "doe rustig dan we komen er wel uit",
+          "doe rustig dan we komen er uit",
+          "doe rustig dan we komen eruit",
+          "doe rustig dan we komen er wel uit",
+          "doe rustig dan komen we eruit",
+          "doe rustig dan komen we er wel uit",
+          "doe rustig dan we worden het eens",
+          "doe rustig dan we worden het wel eens",
+          "doe rustig we komen er wel uit",
+          "doe rustig we komen er uit",
+          "doe rustig we komen eruit",
+          "doe rustig we komen er wel uit",
+          "doe rustig komen we eruit",
+          "doe rustig komen we er wel uit",
+          "doe rustig we worden het eens",
+          "doe rustig we worden het wel eens",
+          "word rustig, en we komen er wel uit",
+          "word rustig, en we komen er uit",
+          "word rustig, en we komen eruit",
+          "word rustig, en we komen er wel uit",
+          "word rustig, en komen we eruit",
+          "word rustig, en komen we er wel uit",
+          "word rustig, en we worden het eens",
+          "word rustig, en we worden het wel eens",
+          "word rustig, dan we komen er wel uit",
+          "word rustig, dan we komen er uit",
+          "word rustig, dan we komen eruit",
+          "word rustig, dan we komen er wel uit",
+          "word rustig, dan komen we eruit",
+          "word rustig, dan komen we er wel uit",
+          "word rustig, dan we worden het eens",
+          "word rustig, dan we worden het wel eens",
+          "word rustig, we komen er wel uit",
+          "word rustig, we komen er uit",
+          "word rustig, we komen eruit",
+          "word rustig, we komen er wel uit",
+          "word rustig, komen we eruit",
+          "word rustig, komen we er wel uit",
+          "word rustig, we worden het eens",
+          "word rustig, we worden het wel eens",
+          "word rustig en we komen er wel uit",
+          "word rustig en we komen er uit",
+          "word rustig en we komen eruit",
+          "word rustig en we komen er wel uit",
+          "word rustig en komen we eruit",
+          "word rustig en komen we er wel uit",
+          "word rustig en we worden het eens",
+          "word rustig en we worden het wel eens",
+          "word rustig dan we komen er wel uit",
+          "word rustig dan we komen er uit",
+          "word rustig dan we komen eruit",
+          "word rustig dan we komen er wel uit",
+          "word rustig dan komen we eruit",
+          "word rustig dan komen we er wel uit",
+          "word rustig dan we worden het eens",
+          "word rustig dan we worden het wel eens",
+          "word rustig we komen er wel uit",
+          "word rustig we komen er uit",
+          "word rustig we komen eruit",
+          "word rustig we komen er wel uit",
+          "word rustig komen we eruit",
+          "word rustig komen we er wel uit",
+          "word rustig we worden het eens",
+          "word rustig we worden het wel eens",
+          "kalm, en we komen er wel uit",
+          "kalm, en we komen er uit",
+          "kalm, en we komen eruit",
+          "kalm, en we komen er wel uit",
+          "kalm, en komen we eruit",
+          "kalm, en komen we er wel uit",
+          "kalm, en we worden het eens",
+          "kalm, en we worden het wel eens",
+          "kalm, dan we komen er wel uit",
+          "kalm, dan we komen er uit",
+          "kalm, dan we komen eruit",
+          "kalm, dan we komen er wel uit",
+          "kalm, dan komen we eruit",
+          "kalm, dan komen we er wel uit",
+          "kalm, dan we worden het eens",
+          "kalm, dan we worden het wel eens",
+          "kalm, we komen er wel uit",
+          "kalm, we komen er uit",
+          "kalm, we komen eruit",
+          "kalm, we komen er wel uit",
+          "kalm, komen we eruit",
+          "kalm, komen we er wel uit",
+          "kalm, we worden het eens",
+          "kalm, we worden het wel eens",
+          "kalm en we komen er wel uit",
+          "kalm en we komen er uit",
+          "kalm en we komen eruit",
+          "kalm en we komen er wel uit",
+          "kalm en komen we eruit",
+          "kalm en komen we er wel uit",
+          "kalm en we worden het eens",
+          "kalm en we worden het wel eens",
+          "kalm dan we komen er wel uit",
+          "kalm dan we komen er uit",
+          "kalm dan we komen eruit",
+          "kalm dan we komen er wel uit",
+          "kalm dan komen we eruit",
+          "kalm dan komen we er wel uit",
+          "kalm dan we worden het eens",
+          "kalm dan we worden het wel eens",
+          "kalm we komen er wel uit",
+          "kalm we komen er uit",
+          "kalm we komen eruit",
+          "kalm we komen er wel uit",
+          "kalm komen we eruit",
+          "kalm komen we er wel uit",
+          "kalm we worden het eens",
+          "kalm we worden het wel eens",
+          "kalmeer, en we zullen eruit komen",
+          "kalmeer, en we zullen het eens worden",
+          "kalmeer, en we gaan eruit komen",
+          "kalmeer, en we gaan het eens worden",
+          "kalmeer, we zullen eruit komen",
+          "kalmeer, we zullen het eens worden",
+          "kalmeer, we gaan eruit komen",
+          "kalmeer, we gaan het eens worden",
+          "kalmeer en we zullen eruit komen",
+          "kalmeer en we zullen het eens worden",
+          "kalmeer en we gaan eruit komen",
+          "kalmeer en we gaan het eens worden",
+          "kalmeer we zullen eruit komen",
+          "kalmeer we zullen het eens worden",
+          "kalmeer we gaan eruit komen",
+          "kalmeer we gaan het eens worden"
+        ],
+        "uitleg": "Eerst rust, dan praten.",
+        "tr": "həddən rāsək, u ġādi ntfāhmu.",
+        "woord": "da-j2-p8-l91-w10"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-conflict",
+        "bron": "Laten we het vergeten.",
+        "antwoorden": [
+          "نساو اللي فات",
+          "ننساو اللي فات",
+          "ننساو هادشي"
+        ],
+        "uitleg": "*nsāw lli fāt*.",
+        "woord": "da-j2-p8-l91-w17"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-conflict",
+        "bron": "Je had me kunnen bellen. (tegen een man)",
+        "antwoorden": [
+          "كان ممكن تعيط ليا",
+          "كان ممكن تتاصل بيا"
+        ],
+        "uitleg": "*kān mumkin tʿəyyəṭ liya*.",
+        "woord": "da-j2-p8-l91-w03"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1008 @@
+{
+  "id": "da-j1-p2-l14",
+  "code": "L14",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Het huis",
+  "thema": "Kamers, meubels en \"er is\"",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "mijn huis en de kamers beschrijven.",
+    "zeggen dat iets er is met *kāyn*, *kāyna* en *kāynīn*.",
+    "zeggen dat iets of iemand er niet is."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p2-l14-w01",
+      "ar": "كاين",
+      "tr": "kāyn",
+      "nl": [
+        "er is (mannelijk)"
+      ],
+      "soort": "werkwoordsvorm"
+    },
+    {
+      "id": "da-j1-p2-l14-w02",
+      "ar": "كاينة",
+      "tr": "kāyna",
+      "nl": [
+        "er is (vrouwelijk)"
+      ],
+      "soort": "werkwoordsvorm"
+    },
+    {
+      "id": "da-j1-p2-l14-w03",
+      "ar": "كاينين",
+      "tr": "kāynīn",
+      "nl": [
+        "er zijn"
+      ],
+      "soort": "werkwoordsvorm"
+    },
+    {
+      "id": "da-j1-p2-l14-w04",
+      "ar": "ما كاينش",
+      "tr": "ma kāynš",
+      "nl": [
+        "er is geen",
+        "er is niet"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "ماكاينش"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l14-w05",
+      "ar": "بيت النعاس",
+      "tr": "bīt n-nʿās",
+      "nl": [
+        "slaapkamer"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Letterlijk: *kamer van de slaap*."
+    },
+    {
+      "id": "da-j1-p2-l14-w06",
+      "ar": "صالون",
+      "tr": "ṣālūn",
+      "nl": [
+        "woonkamer"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "سالون"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l14-w07",
+      "ar": "حمام",
+      "tr": "ḥəmmām",
+      "nl": [
+        "badkamer",
+        "badhuis"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l14-w08",
+      "ar": "طواليط",
+      "tr": "ṭwālīṭ",
+      "nl": [
+        "wc"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "تواليت"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l14-w09",
+      "ar": "جردة",
+      "tr": "jərda",
+      "nl": [
+        "tuin"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Ook: *park*."
+    },
+    {
+      "id": "da-j1-p2-l14-w10",
+      "ar": "سطح",
+      "tr": "ṣṭəḥ",
+      "nl": [
+        "dakterras"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Daar hangt de was en zit de familie 's avonds.",
+      "alt": [
+        "صطح"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l14-w11",
+      "ar": "بالكون",
+      "tr": "bālkūn",
+      "nl": [
+        "balkon"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l14-w12",
+      "ar": "دروج",
+      "tr": "drūj",
+      "nl": [
+        "trap"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l14-w13",
+      "ar": "طابق",
+      "tr": "ṭābəq",
+      "nl": [
+        "verdieping"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "طبقة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l14-w14",
+      "ar": "برطمة",
+      "tr": "bərṭma",
+      "nl": [
+        "appartement"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans of Spaans."
+    },
+    {
+      "id": "da-j1-p2-l14-w15",
+      "ar": "تلاجة",
+      "tr": "təllāja",
+      "nl": [
+        "koelkast"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Van {ar|تلج} (*təlj*, ijs).",
+      "alt": [
+        "ثلاجة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l14-w16",
+      "ar": "فران",
+      "tr": "fərrān",
+      "nl": [
+        "oven"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Ook de buurtoven waar je brood laat bakken."
+    },
+    {
+      "id": "da-j1-p2-l14-w17",
+      "ar": "تلفازة",
+      "tr": "təlfāza",
+      "nl": [
+        "televisie"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "تلفزة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l14-w18",
+      "ar": "سداري",
+      "tr": "sdāri",
+      "nl": [
+        "(Marokkaanse) zitbank"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "De lange banken langs de muur van de *ṣālūn*."
+    },
+    {
+      "id": "da-j1-p2-l14-w19",
+      "ar": "زربية",
+      "tr": "zərbiyya",
+      "nl": [
+        "tapijt"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l14-w20",
+      "ar": "مراية",
+      "tr": "mrāya",
+      "nl": [
+        "spiegel"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l14-w21",
+      "ar": "مخدة",
+      "tr": "mxədda",
+      "nl": [
+        "kussen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l14-w22",
+      "ar": "بلاكار",
+      "tr": "plākār",
+      "nl": [
+        "kast"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*placard*).",
+      "alt": [
+        "پلاكار"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l14-w23",
+      "ar": "بيوت",
+      "tr": "byūt",
+      "nl": [
+        "kamers"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Eén kamer: {ar|بيت}."
+    },
+    {
+      "id": "da-j1-p2-l14-w24",
+      "ar": "جيران",
+      "tr": "jīrān",
+      "nl": [
+        "buren"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Eén buurman: {ar|جار}."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Er is, er zijn: kāyn",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كاين السداري ف الصالون.",
+              "tr": "kāyn s-sdāri f ṣ-ṣālūn.",
+              "nl": "Er staat een bank in de woonkamer."
+            },
+            {
+              "ar": "كاينة جردة صغيرة.",
+              "tr": "kāyna jərda ṣġīra.",
+              "nl": "Er is een kleine tuin."
+            },
+            {
+              "ar": "كاينين جوج بيوت.",
+              "tr": "kāynīn jūj byūt.",
+              "nl": "Er zijn twee kamers."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Met {ar|كاين} zeg je dat iets **bestaat** of **aanwezig** is. Het past zich aan het ding aan, met de drie vakjes die je kent:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Mannelijk",
+            "Vrouwelijk",
+            "Meer dan één"
+          ],
+          "rijen": [
+            [
+              "كاين|kāyn",
+              "كاينة|kāyna",
+              "كاينين|kāynīn"
+            ],
+            [
+              "ما كاينش|ma kāynš",
+              "ما كايناش|ma kāynāš",
+              "ما كاينينش|ma kāynīnš"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|كاين} betekent letterlijk *zijnde* en gedraagt zich als een bijvoeglijk naamwoord: *sākən – sākna – sāknīn*, *kāyn – kāyna – kāynīn*. Het is dus geen nieuw systeem."
+        },
+        {
+          "type": "letop",
+          "md": "Je hoort vaak alleen {ar|كاين}, ook bij vrouwelijke woorden en meervoud. Leer de drie vormen, maar schrik niet als een Marokkaan slordiger is."
+        }
+      ]
+    },
+    {
+      "titel": "Er is geen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ما كاينش البالكون.",
+              "tr": "ma kāynš l-bālkūn.",
+              "nl": "Er is geen balkon."
+            },
+            {
+              "ar": "واش كاين الما؟ لا، ما كاينش.",
+              "tr": "wāš kāyn l-ma? la, ma kāynš.",
+              "nl": "Is er water? Nee, dat is er niet."
+            },
+            {
+              "ar": "سلمى ما كايناش اليوم.",
+              "tr": "Salma ma kāynāš l-yūm.",
+              "nl": "Salma is er vandaag niet."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Ontkennen doe je met de sandwich uit les 12: **{ar|ما}** ervoor, **{ar|ش}** erachter. Ook over mensen: *Salma is er niet*."
+        },
+        {
+          "type": "waarom",
+          "md": "Waarom hier niet {ar|ماشي}? {ar|ماشي} ontkent *wat* iets is: *het is geen balkon*. {ar|ما كاينش} ontkent *dat* het er is: *er ís geen balkon*. In het Nederlands hoor je dat verschil aan *er*."
+        },
+        {
+          "type": "letop",
+          "md": "In een winkel is {ar|كاين …؟} de standaardvraag: *hebt u …?* Het antwoord is {ar|كاين} of {ar|ما كاينش}."
+        }
+      ]
+    },
+    {
+      "titel": "Je huis beschrijven",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ف البرطمة ديالي كاينين تلاتة د البيوت.",
+              "tr": "f l-bərṭma dyāli kāynīn tlāta d l-byūt.",
+              "nl": "In mijn appartement zijn drie kamers."
+            },
+            {
+              "ar": "الكوزينة فيها تلاجة وفران.",
+              "tr": "l-kuzīna fīha təllāja u fərrān.",
+              "nl": "In de keuken staan een koelkast en een oven."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Er zijn twee manieren. Je begint met de plaats en zet {ar|كاين} erachter, of je zegt letterlijk *de keuken, in haar een koelkast*: {ar|فيها} (vrouwelijk) of {ar|فيه} (mannelijk)."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|فيها} ken je uit les 12: *fiyya, fīk, fīh, fīha*. Daar zat honger *in haar*, hier een koelkast. Een ding dat op *‑a* eindigt is ook *zij*."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: een appartement bekijken",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم. شحال د البيوت كاينين؟",
+              "tr": "s-salāmu ʿlīkum. šḥāl d l-byūt kāynīn?",
+              "nl": "Goedendag. Hoeveel kamers zijn er?"
+            },
+            {
+              "ar": "كاينين جوج بيوت وصالون كبير.",
+              "tr": "kāynīn jūj byūt u ṣālūn kbīr.",
+              "nl": "Er zijn twee kamers en een grote woonkamer."
+            },
+            {
+              "ar": "واش كاين البالكون؟",
+              "tr": "wāš kāyn l-bālkūn?",
+              "nl": "Is er een balkon?"
+            },
+            {
+              "ar": "لا، ما كاينش، ولكن كاين السطح.",
+              "tr": "la, ma kāynš, walākin kāyn ṣ-ṣṭəḥ.",
+              "nl": "Nee, dat is er niet, maar er is een dakterras."
+            },
+            {
+              "ar": "والجيران؟",
+              "tr": "u j-jīrān?",
+              "nl": "En de buren?"
+            },
+            {
+              "ar": "الجيران ظريفين بزاف.",
+              "tr": "j-jīrān ḍrīfīn bəzzāf.",
+              "nl": "De buren zijn heel aardig."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "صالون",
+              "nl": "woonkamer",
+              "woord": "da-j1-p2-l14-w06"
+            },
+            {
+              "ar": "بيت النعاس",
+              "nl": "slaapkamer",
+              "woord": "da-j1-p2-l14-w05"
+            },
+            {
+              "ar": "حمام",
+              "nl": "badkamer",
+              "woord": "da-j1-p2-l14-w07"
+            },
+            {
+              "ar": "سطح",
+              "nl": "dakterras",
+              "woord": "da-j1-p2-l14-w10"
+            },
+            {
+              "ar": "جردة",
+              "nl": "tuin",
+              "woord": "da-j1-p2-l14-w09"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "تلاجة",
+              "nl": "koelkast",
+              "woord": "da-j1-p2-l14-w15"
+            },
+            {
+              "ar": "زربية",
+              "nl": "tapijt",
+              "woord": "da-j1-p2-l14-w19"
+            },
+            {
+              "ar": "مراية",
+              "nl": "spiegel",
+              "woord": "da-j1-p2-l14-w20"
+            },
+            {
+              "ar": "مخدة",
+              "nl": "kussen",
+              "woord": "da-j1-p2-l14-w21"
+            },
+            {
+              "ar": "بلاكار",
+              "nl": "kast",
+              "woord": "da-j1-p2-l14-w22"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "جيران",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "buren",
+            "kamers",
+            "trap"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|جيران} (*jīrān*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Waar zit je in een Marokkaanse woonkamer op?",
+          "opties": [
+            "سداري",
+            "دروج",
+            "فران"
+          ],
+          "juist": 0,
+          "uitleg": "Een *sdāri* is de lange bank langs de muur.",
+          "woord": "da-j1-p2-l14-w18"
+        }
+      ]
+    },
+    {
+      "titel": "Er is, er zijn",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-kayn",
+          "zin": "___ مراية ف الحمام.",
+          "nl": "Er is een spiegel in de badkamer.",
+          "antwoord": [
+            "كاينة"
+          ],
+          "uitleg": "{ar|مراية} is vrouwelijk.",
+          "woordbank": [
+            "كاينة",
+            "كاين",
+            "كاينين"
+          ],
+          "woord": "da-j1-p2-l14-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-kayn",
+          "zin": "___ فران ف الكوزينة.",
+          "nl": "Er is een oven in de keuken.",
+          "antwoord": [
+            "كاين"
+          ],
+          "uitleg": "{ar|فران} is mannelijk.",
+          "woordbank": [
+            "كاين",
+            "كاينة",
+            "كاينين"
+          ],
+          "woord": "da-j1-p2-l14-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-kayn",
+          "zin": "___ ربعة د البيوت.",
+          "nl": "Er zijn vier kamers.",
+          "antwoord": [
+            "كاينين"
+          ],
+          "uitleg": "Meer dan één.",
+          "woordbank": [
+            "كاينين",
+            "كاين",
+            "كاينة"
+          ],
+          "woord": "da-j1-p2-l14-w03"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-kayn",
+          "instructie": "Maak ontkennend:",
+          "rijen": [
+            {
+              "label": "كاين",
+              "antwoord": "ما كاينش",
+              "tr": "ma kāynš"
+            },
+            {
+              "label": "كاينة",
+              "antwoord": "ما كايناش",
+              "tr": "ma kāynāš"
+            },
+            {
+              "label": "كاينين",
+              "antwoord": "ما كاينينش",
+              "tr": "ma kāynīnš"
+            }
+          ],
+          "uitleg": "{ar|ما} … {ar|ش}."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-kayn",
+          "tekst": "ما كاينش الخبز",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Er is geen brood.",
+            "Er is brood.",
+            "Dit is geen brood."
+          ],
+          "juist": 0,
+          "uitleg": "*ma kāynš*: er is geen."
+        }
+      ]
+    },
+    {
+      "titel": "ma kāynš of māši?",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-kayn",
+          "vraag": "Hoe zeg je \"Er is geen trap\"?",
+          "opties": [
+            "ما كاينش الدروج",
+            "ماشي الدروج",
+            "ما عنديش الدروج"
+          ],
+          "juist": 0,
+          "uitleg": "Je ontkent dat iets er is.",
+          "woord": "da-j1-p2-l14-w04"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-kayn",
+          "vraag": "Hoe zeg je \"Dit is geen trap\"?",
+          "opties": [
+            "هادو ماشي دروج",
+            "ما كاينش الدروج",
+            "هادو ما كاينينش"
+          ],
+          "juist": 0,
+          "uitleg": "Je ontkent *wat* het is: {ar|ماشي}.",
+          "woord": "da-j1-p1-l12-w01"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-kayn",
+          "nl": "Is er een televisie in de slaapkamer?",
+          "woorden": [
+            "واش",
+            "كاينة",
+            "التلفازة",
+            "ف",
+            "بيت",
+            "النعاس؟"
+          ],
+          "uitleg": "{ar|واش} + *er is* + ding + plaats."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-kayn",
+          "nl": "Er is geen tuin, maar er is een dakterras.",
+          "woorden": [
+            "ما",
+            "كايناش",
+            "الجردة،",
+            "ولكن",
+            "كاين",
+            "السطح."
+          ],
+          "uitleg": "Vrouwelijk bij *tuin*, mannelijk bij *dakterras*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-kayn",
+          "bron": "كاينة زربية زوينة ف الصالون.",
+          "antwoorden": [
+            "er is een mooi tapijt in de woonkamer",
+            "er is een mooi kleed in de woonkamer",
+            "er ligt een mooi tapijt in de woonkamer",
+            "er ligt een mooi kleed in de woonkamer"
+          ],
+          "uitleg": "{ar|كاينة}: vrouwelijk.",
+          "tr": "kāyna zərbiyya zwīna f ṣ-ṣālūn.",
+          "woord": "da-j1-p2-l14-w19"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-kayn",
+          "bron": "الجيران ما كاينينش اليوم.",
+          "antwoorden": [
+            "de buren zijn er vandaag niet",
+            "de buren zijn er niet vandaag",
+            "de buren zijn vandaag niet thuis",
+            "de buren zijn er niet vandaag"
+          ],
+          "uitleg": "Over mensen: *zij zijn er niet*.",
+          "tr": "j-jīrān ma kāynīnš l-yūm.",
+          "woord": "da-j1-p2-l14-w24"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-kayn",
+          "bron": "Is er water?",
+          "antwoorden": [
+            "واش كاين الما",
+            "واش كاين الماء",
+            "كاين الما",
+            "كاين الماء"
+          ],
+          "uitleg": "*wāš kāyn l-ma?*",
+          "woord": "da-j1-p2-l14-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-kayn",
+          "bron": "Er is geen balkon.",
+          "antwoorden": [
+            "ما كاينش البالكون",
+            "ما كاينش بالكون",
+            "ما كاينش شي بالكون",
+            "ماكاينش البالكون",
+            "ماكاينش بالكون",
+            "ماكاينش شي بالكون"
+          ],
+          "uitleg": "*ma kāynš l-bālkūn*.",
+          "woord": "da-j1-p2-l14-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-kayn",
+          "bron": "Er zijn twee kamers.",
+          "antwoorden": [
+            "كاينين جوج بيوت",
+            "كاينين جوج د البيوت",
+            "كاين جوج بيوت",
+            "كاين جوج د البيوت"
+          ],
+          "uitleg": "*kāynīn jūj byūt*.",
+          "woord": "da-j1-p2-l14-w23"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Geef hardop een rondleiding door je eigen huis. Zeg wat er in minstens vier kamers is en noem twee dingen die er niet zijn.",
+          "model": [
+            {
+              "ar": "ساكن ف برطمة ف الطابق التاني. كاينين تلاتة د البيوت.",
+              "tr": "sākən f bərṭma f ṭ-ṭābəq t-tāni. kāynīn tlāta d l-byūt.",
+              "nl": "Ik woon in een appartement op de tweede verdieping. Er zijn drie kamers."
+            },
+            {
+              "ar": "ف الصالون كاين سداري وتلفازة. ما كايناش الجردة وما كاينش السطح.",
+              "tr": "f ṣ-ṣālūn kāyn sdāri u təlfāza. ma kāynāš j-jərda u ma kāynš ṣ-ṣṭəḥ.",
+              "nl": "In de woonkamer staan een bank en een televisie. Er is geen tuin en geen dakterras."
+            }
+          ],
+          "checklist": [
+            "Ik noemde vier kamers.",
+            "Ik zei bij elke kamer wat er is met *kāyn*, *kāyna* of *kāynīn*.",
+            "Ik noemde twee dingen die er niet zijn.",
+            "Ik zei hoe iets eruitziet."
+          ],
+          "uitleg": "Loop er echt bij rond, dan blijven de woorden beter hangen."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "بيوت",
+            "nl": "kamers",
+            "woord": "da-j1-p2-l14-w23"
+          },
+          {
+            "ar": "دروج",
+            "nl": "trap",
+            "woord": "da-j1-p2-l14-w12"
+          },
+          {
+            "ar": "فران",
+            "nl": "oven",
+            "woord": "da-j1-p2-l14-w16"
+          },
+          {
+            "ar": "طابق",
+            "nl": "verdieping",
+            "woord": "da-j1-p2-l14-w13"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat is een {ar|برطمة}?",
+        "opties": [
+          "een appartement",
+          "een balkon",
+          "een buurman"
+        ],
+        "juist": 0,
+        "uitleg": "*bərṭma* is een appartement.",
+        "woord": "da-j1-p2-l14-w14"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kayn",
+        "vraag": "Wat past: \"… təlfāza kbīra\"?",
+        "opties": [
+          "كاينة",
+          "كاين",
+          "كاينين"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|تلفازة} is vrouwelijk.",
+        "woord": "da-j1-p2-l14-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kayn",
+        "vraag": "Je vraagt in een winkeltje of er melk is. Hoe begin je?",
+        "opties": [
+          "واش كاين…؟",
+          "واش ماشي…؟",
+          "شكون كاين…؟"
+        ],
+        "juist": 0,
+        "uitleg": "*Is er…?*",
+        "woord": "da-j1-p2-l14-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kayn",
+        "vraag": "Wat betekent {ar|كريم ما كاينش}?",
+        "opties": [
+          "Karim is er niet.",
+          "Hij is Karim niet.",
+          "Karim heeft niets."
+        ],
+        "juist": 0,
+        "uitleg": "Over mensen: niet aanwezig.",
+        "woord": "da-j1-p2-l14-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-kayn",
+        "tekst": "كاينين تلاتة د البيوت",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Er zijn drie kamers.",
+          "Er zijn twee kamers.",
+          "Er is geen kamer."
+        ],
+        "juist": 0,
+        "uitleg": "*kāynīn tlāta*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-woorden",
+        "tekst": "الحمام صغير",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "De badkamer is klein.",
+          "De woonkamer is klein.",
+          "De keuken is klein."
+        ],
+        "juist": 0,
+        "uitleg": "*l-ḥəmmām*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-kayn",
+        "zin": "الكوزينة ___ تلاجة جديدة.",
+        "nl": "In de keuken staat een nieuwe koelkast.",
+        "antwoord": [
+          "فيها"
+        ],
+        "uitleg": "{ar|كوزينة} is vrouwelijk: *in haar*.",
+        "woordbank": [
+          "فيها",
+          "فيه",
+          "كاين"
+        ],
+        "woord": "da-j1-p2-l14-w15"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-kayn",
+        "instructie": "\"Er is / er zijn\" bij:",
+        "rijen": [
+          {
+            "label": "بالكون",
+            "antwoord": "كاين",
+            "tr": "kāyn"
+          },
+          {
+            "label": "جردة",
+            "antwoord": "كاينة",
+            "tr": "kāyna"
+          },
+          {
+            "label": "جيران",
+            "antwoord": "كاينين",
+            "tr": "kāynīn"
+          }
+        ],
+        "uitleg": "Mannelijk, vrouwelijk, meer dan één."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-kayn",
+        "nl": "In de slaapkamer is geen spiegel.",
+        "woorden": [
+          "ف",
+          "بيت",
+          "النعاس",
+          "ما",
+          "كايناش",
+          "المراية."
+        ],
+        "uitleg": "Eerst de plaats, dan *er is geen*.",
+        "ook": [
+          [
+            "ما",
+            "كايناش",
+            "المراية.",
+            "ف",
+            "بيت",
+            "النعاس"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-kayn",
+        "bron": "واش كاين شي واحد هنا؟",
+        "antwoorden": [
+          "is er iemand?",
+          "is er iemand hier?",
+          "is hier iemand?"
+        ],
+        "uitleg": "{ar|شي واحد} is *iemand*.",
+        "tr": "wāš kāyn ši wāḥəd hna?",
+        "woord": "da-j1-p2-l14-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-kayn",
+        "bron": "Er is een kleine tuin.",
+        "antwoorden": [
+          "كاينة جردة صغيرة",
+          "كاينة واحد الجردة صغيرة",
+          "كاينة شي جردة صغيرة",
+          "كاين جردة صغيرة",
+          "كاين واحد الجردة صغيرة",
+          "كاين شي جردة صغيرة"
+        ],
+        "uitleg": "*kāyna jərda ṣġīra*.",
+        "woord": "da-j1-p2-l14-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-kayn",
+        "bron": "Er is geen brood.",
+        "antwoorden": [
+          "ما كاينش الخبز",
+          "ما كاينش خبز",
+          "ماكاينش الخبز",
+          "ماكاينش خبز"
+        ],
+        "uitleg": "*ma kāynš l-xubz*.",
+        "woord": "da-j1-p2-l14-w04"
+      }
+    ]
+  }
+}

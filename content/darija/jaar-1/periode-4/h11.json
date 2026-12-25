@@ -1,0 +1,786 @@
+{
+  "id": "da-j1-p4-h11",
+  "code": "H11",
+  "type": "herhaling",
+  "dialect": "darija",
+  "titel": "Herhaling blok 11",
+  "thema": "Meervoud, aantallen, onderweg en het weer",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "tellen met het goede meervoud.",
+    "zeggen wat iemand nu doet of aanheeft.",
+    "over data, leeftijd en het weer praten."
+  ],
+  "woorden": [],
+  "woordenUitleg": "Een herhalingsles heeft geen nieuwe woorden. Herhaal eerst de woorden van les 41 tot en met 44 in je flashcards, telkens enkelvoud en meervoud samen.",
+  "grammatica": [
+    {
+      "titel": "Overzicht: tellen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Aantal",
+            "Dingen en mensen",
+            "Jaren"
+          ],
+          "rijen": [
+            [
+              "1",
+              "ولد واحد|wəld wāḥəd",
+              "عام|ʿām"
+            ],
+            [
+              "2",
+              "جوج د الولاد|jūj d l-wlād",
+              "عامين|ʿāmayn"
+            ],
+            [
+              "3 – 10",
+              "خمسة د الولاد|xəmsa d l-wlād",
+              "خمس سنين|xəms snīn"
+            ],
+            [
+              "11 en meer",
+              "عشرين ولد|ʿəšrīn wəld",
+              "عشرين عام|ʿəšrīn ʿām"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Eén gedachte verklaart de hele tabel: kleine aantallen zie je als losse dingen (meervoud), grote aantallen als een getal met een etiket (enkelvoud). Twee heeft bij tijd nog zijn eigen vorm."
+        }
+      ]
+    },
+    {
+      "titel": "Overzicht: hoe iets is, nu",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Wat?",
+            "Voorbeeld",
+            "Niet"
+          ],
+          "rijen": [
+            [
+              "eigenschap",
+              "هو عيان|huwa ʿəyyān",
+              "ماشي عيان|māši ʿəyyān"
+            ],
+            [
+              "toestand, onderweg",
+              "هو گالس|huwa gāləs",
+              "ماشي گالس|māši gāləs"
+            ],
+            [
+              "er is, weer",
+              "كاين الريح|kāyn r-rīḥ",
+              "ما كاينش الريح|ma kāynš r-rīḥ"
+            ],
+            [
+              "handeling",
+              "كاياكل|kayākul",
+              "ما كاياكلش|ma kayākulš"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Boven staat wat iemand **is**: *māši*. Onder wat er is of gebeurt: *ma … š*. Vraag jezelf af: is dit een beschrijving of een gebeurtenis?"
+        }
+      ]
+    },
+    {
+      "titel": "Een volledig gesprek",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ألو، فين نتوما؟",
+              "tr": "ʾalu, fīn ntuma?",
+              "nl": "Hallo, waar zijn jullie?"
+            },
+            {
+              "ar": "حنا راكبين ف الكار، جايين عندكم.",
+              "tr": "ḥna rākbīn f l-kār, jāyyīn ʿəndkum.",
+              "nl": "We zitten in de bus, we komen naar jullie toe."
+            },
+            {
+              "ar": "والدراري؟",
+              "tr": "u d-drāri?",
+              "nl": "En de kinderen?"
+            },
+            {
+              "ar": "ناعسين بتلاتة. كاين الصهد ف الكار!",
+              "tr": "nāʿsīn b-tlāta. kāyn ṣ-ṣəhd f l-kār!",
+              "nl": "Ze slapen alle drie. Het is heet in de bus!"
+            },
+            {
+              "ar": "شحال غادي تبقاو عندنا؟",
+              "tr": "šḥāl ġādi təbqāw ʿəndna?",
+              "nl": "Hoelang blijven jullie bij ons?"
+            },
+            {
+              "ar": "يومين ولا تلت يام. العرس نهار عشرين غشت.",
+              "tr": "yūmayn wəlla tlət yyām. l-ʿərs nhār ʿəšrīn ġušt.",
+              "nl": "Twee of drie dagen. De bruiloft is op 20 augustus."
+            },
+            {
+              "ar": "مرحبا بيكم! أنا واقف قدام المحطة، لابس قميجة بيضة.",
+              "tr": "mərḥba bīkum! āna wāqəf qəddām l-məḥəṭṭa, lābəs qmijja biḍa.",
+              "nl": "Welkom! Ik sta voor het station, ik heb een wit overhemd aan."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Bij dagen gaat het net als bij jaren: {ar|يومين}, {ar|تلت يام} (*tlət yyām*), {ar|عشرين يوم}. En {ar|بتلاتة} (*b-tlāta*) is *met z'n drieën, alle drie*."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Gemengde woordenschat",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-meervoudsvormen",
+          "paren": [
+            {
+              "ar": "كراسا",
+              "nl": "stoelen",
+              "woord": "da-j1-p4-l41-w06"
+            },
+            {
+              "ar": "حوانت",
+              "nl": "winkels",
+              "woord": "da-j1-p4-l41-w13"
+            },
+            {
+              "ar": "سراول",
+              "nl": "broeken",
+              "woord": "da-j1-p4-l41-w18"
+            },
+            {
+              "ar": "وراق",
+              "nl": "papieren",
+              "woord": "da-j1-p4-l41-w10"
+            },
+            {
+              "ar": "بيبان",
+              "nl": "deuren",
+              "woord": "da-j1-p4-l41-w05"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "شتنبر",
+              "nl": "september",
+              "woord": "da-j1-p4-l42-w19"
+            },
+            {
+              "ar": "سحاب",
+              "nl": "wolken",
+              "woord": "da-j1-p4-l44-w08"
+            },
+            {
+              "ar": "مينا",
+              "nl": "haven",
+              "woord": "da-j1-p4-l43-w15"
+            },
+            {
+              "ar": "تاريخ",
+              "nl": "datum",
+              "woord": "da-j1-p4-l42-w08"
+            },
+            {
+              "ar": "گيشي",
+              "nl": "loket",
+              "woord": "da-j1-p4-l43-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-bezig",
+          "tekst": "العيالات واقفين والرجال گالسين",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "De vrouwen staan en de mannen zitten.",
+            "De mannen staan en de vrouwen zitten.",
+            "De vrouwen staan en de kinderen zitten."
+          ],
+          "juist": 0,
+          "uitleg": "*l-ʿyālāt wāqfīn … r-rjāl gālsīn*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Welk woord hoort **niet** in het rijtje?",
+          "opties": [
+            "باطو",
+            "الربيع",
+            "الخريف"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|باطو} is een boot; de andere twee zijn seizoenen.",
+          "woord": "da-j1-p4-l43-w14"
+        }
+      ]
+    },
+    {
+      "titel": "Aantallen en leeftijden",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-aantallen",
+          "zin": "ف الزنقة كاينين ربعة د ___.",
+          "nl": "In de straat zijn vier winkels.",
+          "antwoord": [
+            "الحوانت"
+          ],
+          "uitleg": "3 tot en met 10: meervoud.",
+          "woordbank": [
+            "الحوانت",
+            "الحانوت",
+            "حانوت"
+          ],
+          "woord": "da-j1-p4-l41-w13"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-aantallen",
+          "zin": "ف هاد الدوار كاينين خمسين ___.",
+          "nl": "In dit dorp zijn vijftig huizen.",
+          "antwoord": [
+            "دار"
+          ],
+          "uitleg": "Vanaf 11: enkelvoud.",
+          "woordbank": [
+            "دار",
+            "ديور",
+            "الديور"
+          ],
+          "woord": "da-j1-p4-l41-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-datum",
+          "zin": "بنت ختي عندها تلت ___.",
+          "nl": "Mijn nichtje is drie.",
+          "antwoord": [
+            "سنين"
+          ],
+          "uitleg": "3 tot en met 10: {ar|سنين}.",
+          "woordbank": [
+            "سنين",
+            "عام",
+            "شهرين"
+          ],
+          "woord": "da-j1-p4-l42-w06"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-meervoudsvormen",
+          "instructie": "Geef het meervoud:",
+          "rijen": [
+            {
+              "label": "مدينة",
+              "antwoord": "مدن",
+              "tr": "mudun"
+            },
+            {
+              "label": "مشكل",
+              "antwoord": "مشاكل",
+              "tr": "mašākil"
+            },
+            {
+              "label": "كرسي",
+              "antwoord": "كراسا",
+              "tr": "krāsa"
+            }
+          ],
+          "uitleg": "Vanbinnen veranderen."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-datum",
+          "tekst": "تزاديت ف تسعود دجنبر",
+          "vraag": "Wanneer is deze persoon geboren?",
+          "opties": [
+            "9 december",
+            "19 december",
+            "9 november"
+          ],
+          "juist": 0,
+          "uitleg": "*tsʿūd dujanbir*."
+        }
+      ]
+    },
+    {
+      "titel": "Nu, onderweg en het weer",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-bezig",
+          "zin": "سلمى، فين نتي؟ — أنا ___!",
+          "nl": "Salma, waar ben je? — Ik kom eraan!",
+          "antwoord": [
+            "جاية"
+          ],
+          "uitleg": "Een vrouw, nu onderweg.",
+          "woordbank": [
+            "جاية",
+            "جاي",
+            "كانجي"
+          ],
+          "woord": "da-j1-p4-l43-w02"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bezig",
+          "vraag": "Welke zin is goed?",
+          "opties": [
+            "هي ماشي ناعسة",
+            "هي ما ناعسة",
+            "هي ما كاينش ناعسة"
+          ],
+          "juist": 0,
+          "uitleg": "Deelwoord: {ar|ماشي}.",
+          "woord": "da-j1-p4-l43-w07"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-weer",
+          "nl": "Het is koud en ik heb geen jas aan.",
+          "woorden": [
+            "كاين",
+            "البرد",
+            "وأنا",
+            "ماشي",
+            "لابس",
+            "الجاكيطة."
+          ],
+          "uitleg": "{ar|ماشي} + deelwoord."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-bezig",
+          "nl": "De chauffeur staat naast de bus.",
+          "woorden": [
+            "الشيفور",
+            "واقف",
+            "حدا",
+            "الكار."
+          ],
+          "uitleg": "Eén man: *wāqəf*.",
+          "ook": [
+            [
+              "حدا",
+              "الكار.",
+              "الشيفور",
+              "واقف"
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-weer",
+          "tekst": "ف مارس كاتصب الشتا بزاف",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "In maart regent het veel.",
+            "In mei regent het veel.",
+            "In maart sneeuwt het veel."
+          ],
+          "juist": 0,
+          "uitleg": "*f mārs*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-aantallen",
+          "bron": "شحال د الناس جاو للحفلة؟",
+          "antwoorden": [
+            "hoeveel mensen kwamen naar het feest?",
+            "hoeveel mensen kwamen naar het feest gekomen?",
+            "hoeveel mensen kwamen er naar het feest?",
+            "hoeveel mensen kwamen er naar het feest gekomen?",
+            "hoeveel mensen zijn naar het feest?",
+            "hoeveel mensen zijn naar het feest gekomen?",
+            "hoeveel mensen zijn er naar het feest?",
+            "hoeveel mensen zijn er naar het feest gekomen?"
+          ],
+          "uitleg": "{ar|شحال د}: hoeveel.",
+          "tr": "šḥāl d n-nās jāw l-l-ḥəfla?",
+          "woord": "da-j1-p1-l10-w19"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-datum",
+          "bron": "كنت ف المغرب هادي عامين.",
+          "antwoorden": [
+            "ik was twee jaar geleden in Marokko",
+            "ik was 2 jaar geleden in Marokko",
+            "twee jaar geleden was ik in Marokko",
+            "2 jaar geleden was ik in Marokko"
+          ],
+          "uitleg": "{ar|هادي عامين}: twee jaar geleden.",
+          "tr": "kunt f l-məġrib hādi ʿāmayn.",
+          "woord": "da-j1-p4-l42-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-meervoudsvormen",
+          "bron": "De huizen zijn klein.",
+          "antwoorden": [
+            "الديور صغار"
+          ],
+          "uitleg": "*d-dyūr ṣġār*.",
+          "woord": "da-j1-p4-l41-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bezig",
+          "bron": "We zijn onderweg terug.",
+          "antwoorden": [
+            "راجعين",
+            "حنا راجعين"
+          ],
+          "uitleg": "*ḥna rājʿīn*.",
+          "woord": "da-j1-p4-l43-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-weer",
+          "bron": "Het waait vandaag.",
+          "antwoorden": [
+            "كاين الريح اليوم",
+            "كاينة الريح اليوم",
+            "اليوم كاين الريح",
+            "اليوم كاينة الريح"
+          ],
+          "uitleg": "*kāyn r-rīḥ l-yūm*.",
+          "woord": "da-j1-p4-l44-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Bel hardop (gespeeld) een vriend terwijl je op reis bent: waar je zit, wie erbij zijn en wat ze doen, wat voor weer het is, wanneer je aankomt en hoelang je blijft.",
+          "model": [
+            {
+              "ar": "ألو! أنا راكب ف التران، راجع من فاس. الدراري گالسين حدايا.",
+              "tr": "ʾalu! āna rākəb f t-trān, rājəʿ mən Fās. d-drāri gālsīn ḥdāya.",
+              "nl": "Hallo! Ik zit in de trein, ik ben op de terugweg uit Fes. De kinderen zitten naast me."
+            },
+            {
+              "ar": "كاتصب الشتا هنا. غادي نوصلو مع الخمسة ونبقاو تلت يام.",
+              "tr": "katṣəbb š-šta hna. ġādi nwəṣlu mʿa l-xəmsa u nbqāw tlət yyām.",
+              "nl": "Het regent hier. We komen om vijf uur aan en blijven drie dagen."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte vier deelwoorden.",
+            "Ik vertelde over het weer.",
+            "Ik gebruikte een aantal met *d l-* of *snīn / yyām*.",
+            "Ik noemde een datum of tijd."
+          ],
+          "uitleg": "Bel eens echt iemand, al is het voor één minuut. Bellen is moeilijker dan praten, want je ziet geen gezicht."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "حدود",
+            "nl": "grens",
+            "woord": "da-j1-p4-l43-w16"
+          },
+          {
+            "ar": "نجوم",
+            "nl": "sterren",
+            "woord": "da-j1-p4-l44-w20"
+          },
+          {
+            "ar": "عيالات",
+            "nl": "vrouwen",
+            "woord": "da-j1-p4-l41-w02"
+          },
+          {
+            "ar": "روطار",
+            "nl": "vertraging",
+            "woord": "da-j1-p4-l43-w19"
+          },
+          {
+            "ar": "يوليوز",
+            "nl": "juli",
+            "woord": "da-j1-p4-l42-w17"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-meervoudsvormen",
+        "vraag": "Wat is het meervoud van {ar|كاس}?",
+        "opties": [
+          "كيسان",
+          "كاسات",
+          "كوس"
+        ],
+        "juist": 0,
+        "uitleg": "*kās → kīsān*.",
+        "woord": "da-j1-p4-l41-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aantallen",
+        "vraag": "Welke vorm is goed?",
+        "opties": [
+          "ستة د الكلاب",
+          "ستة د الكلب",
+          "ستة كلب"
+        ],
+        "juist": 0,
+        "uitleg": "3 tot en met 10: {ar|د} + lidwoord + meervoud.",
+        "woord": "da-j1-p4-l41-w16"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-datum",
+        "vraag": "Hoe zeg je \"twee jaar geleden\"?",
+        "opties": [
+          "هادي عامين",
+          "من هنا عامين",
+          "عامين غدا"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|هادي}: geleden; {ar|من هنا}: over.",
+        "woord": "da-j1-p4-l42-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bezig",
+        "vraag": "Wat past bij \"nu\"?",
+        "opties": [
+          "أنا لابس جلابة",
+          "كانلبس جلابة",
+          "لبست جلابة"
+        ],
+        "juist": 0,
+        "uitleg": "Een toestand: het deelwoord.",
+        "woord": "da-j1-p4-l43-w10"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-aantallen",
+        "tekst": "عندي ستة د الخوت",
+        "vraag": "Hoeveel broers en zussen?",
+        "opties": [
+          "zes",
+          "drie",
+          "zeven"
+        ],
+        "juist": 0,
+        "uitleg": "*sətta*: zes."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-weer",
+        "tekst": "الجو سخون، ربعين درجة",
+        "vraag": "Hoe warm is het?",
+        "opties": [
+          "40 graden",
+          "14 graden",
+          "30 graden"
+        ],
+        "juist": 0,
+        "uitleg": "*rəbʿīn dərja*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-meervoudsvormen",
+        "zin": "شرينا كراسا ___.",
+        "nl": "We hebben nieuwe stoelen gekocht.",
+        "antwoord": [
+          "جداد"
+        ],
+        "uitleg": "Meervoud: *jdād*.",
+        "woordbank": [
+          "جداد",
+          "جديد",
+          "جديدة"
+        ],
+        "woord": "da-j1-p4-l41-w23"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bezig",
+        "zin": "الدراري ___ قدام التلفازة.",
+        "nl": "De kinderen zitten voor de televisie.",
+        "antwoord": [
+          "گالسين"
+        ],
+        "uitleg": "Groep: *-īn*.",
+        "woordbank": [
+          "گالسين",
+          "گالس",
+          "گالسة"
+        ],
+        "woord": "da-j1-p4-l43-w05"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-datum",
+        "instructie": "Geef het tweetal:",
+        "rijen": [
+          {
+            "label": "شهر",
+            "antwoord": "شهرين",
+            "tr": "šəhrayn"
+          },
+          {
+            "label": "ألف",
+            "antwoord": "ألفين",
+            "tr": "ʾalfayn"
+          },
+          {
+            "label": "عام",
+            "antwoord": "عامين",
+            "tr": "ʿāmayn"
+          }
+        ],
+        "uitleg": "*-ayn*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-bezig",
+        "instructie": "Geef het deelwoord van \"slapen\":",
+        "rijen": [
+          {
+            "label": "man",
+            "antwoord": "ناعس",
+            "tr": "nāʿəs"
+          },
+          {
+            "label": "vrouw",
+            "antwoord": "ناعسة",
+            "tr": "nāʿsa"
+          },
+          {
+            "label": "groep",
+            "antwoord": "ناعسين",
+            "tr": "nāʿsīn"
+          }
+        ],
+        "uitleg": "Lange *ā*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-datum",
+        "nl": "Mijn opa is geboren in de winter, in januari.",
+        "woorden": [
+          "جدي",
+          "تزاد",
+          "ف",
+          "الشتوة،",
+          "ف",
+          "يناير."
+        ],
+        "uitleg": "*tzād*: hij is geboren.",
+        "ook": [
+          [
+            "ف",
+            "الشتوة،",
+            "جدي",
+            "تزاد",
+            "ف",
+            "يناير."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-weer",
+        "bron": "ما كايناش الشمس، كاين غير السحاب.",
+        "antwoorden": [
+          "er is geen zon, er zijn alleen wolken",
+          "er is geen zon, alleen wolken",
+          "er is geen zon, er is alleen bewolking",
+          "er is geen zon er zijn alleen wolken",
+          "er is geen zon alleen wolken",
+          "er is geen zon er is alleen bewolking"
+        ],
+        "uitleg": "{ar|غير}: alleen.",
+        "tr": "ma kāynāš š-šəms, kāyn ġīr s-sḥāb.",
+        "woord": "da-j1-p4-l44-w08"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-datum",
+        "bron": "Hij is vijf.",
+        "antwoorden": [
+          "عندو خمس سنين",
+          "عندو خمس السنين",
+          "عندو خمسة د سنين",
+          "عندو خمسة د السنين",
+          "ف عمرو خمس سنين",
+          "ف عمرو خمس السنين",
+          "ف عمرو خمسة د سنين",
+          "ف عمرو خمسة د السنين",
+          "هو عندو خمس سنين",
+          "هو عندو خمس السنين",
+          "هو عندو خمسة د سنين",
+          "هو عندو خمسة د السنين",
+          "هو ف عمرو خمس سنين",
+          "هو ف عمرو خمس السنين",
+          "هو ف عمرو خمسة د سنين",
+          "هو ف عمرو خمسة د السنين"
+        ],
+        "uitleg": "*ʿəndu xəms snīn*.",
+        "woord": "da-j1-p4-l42-w06"
+      }
+    ]
+  }
+}

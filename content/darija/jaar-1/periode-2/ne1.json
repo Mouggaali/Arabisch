@@ -1,0 +1,715 @@
+{
+  "id": "da-j1-p2-ne1",
+  "code": "NE1",
+  "type": "evaluatie",
+  "dialect": "darija",
+  "titel": "Niveau-evaluatie A1",
+  "thema": "Ben je klaar voor periode 3? Lezen, luisteren, grammatica en woordenschat van periode 1 en 2",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Lezen:** drie korte teksten over jezelf, familie en afspraken.",
+    "**Luisteren:** korte zinnen, prijzen, tijden en nummers verstaan.",
+    "**Grammatica:** uitgangen, de tegenwoordige tijd en de ontkenning.",
+    "**Woordenschat en vertalen:** de thema's van periode 1 en 2.",
+    "Advies: ga door naar periode 3 als je in totaal 70% haalt én geen onderdeel onder 60% scoort. Zie de uitslag per onderdeel."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waar woont Maryam?",
+        "opties": [
+          "in België",
+          "in Fes",
+          "in Nederland"
+        ],
+        "juist": 0,
+        "uitleg": "*sākna f bəljīka*; ze komt uit Fes.",
+        "ar": "سميتي مريم. أنا من فاس، ولكن ساكنة ف بلجيكا. عندي جوج ولاد. كانخدم ف مدرسة من الاتنين حتى للخميس."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Hoeveel kinderen heeft Maryam?",
+        "opties": [
+          "twee",
+          "drie",
+          "geen"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿəndi jūj wlād*.",
+        "ar": "سميتي مريم. أنا من فاس، ولكن ساكنة ف بلجيكا. عندي جوج ولاد. كانخدم ف مدرسة من الاتنين حتى للخميس."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Op welke dag werkt Maryam **niet**?",
+        "opties": [
+          "vrijdag",
+          "woensdag",
+          "maandag"
+        ],
+        "juist": 0,
+        "uitleg": "Ze werkt van maandag tot en met donderdag.",
+        "ar": "سميتي مريم. أنا من فاس، ولكن ساكنة ف بلجيكا. عندي جوج ولاد. كانخدم ف مدرسة من الاتنين حتى للخميس."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat doet de familie eerst op zondag?",
+        "opties": [
+          "samen ontbijten",
+          "naar opa gaan",
+          "tajine eten"
+        ],
+        "juist": 0,
+        "uitleg": "*kanfəṭru məjmūʿīn u mən bəʿd…*",
+        "ar": "نهار الحد كاننوضو معطلين. كانفطرو مجموعين ومن بعد كانمشيو عند جدي. ديما كاناكلو تما الطاجين، ولكن ختي ما كاتاكلش اللحم."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Waar eet de familie tajine?",
+        "opties": [
+          "bij opa",
+          "thuis",
+          "in een café"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿənd jəddi … təmma*.",
+        "ar": "نهار الحد كاننوضو معطلين. كانفطرو مجموعين ومن بعد كانمشيو عند جدي. ديما كاناكلو تما الطاجين، ولكن ختي ما كاتاكلش اللحم."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat klopt over de zus?",
+        "opties": [
+          "Ze eet geen vlees.",
+          "Ze eet geen groente.",
+          "Ze gaat niet mee."
+        ],
+        "juist": 0,
+        "uitleg": "*ma katākulš l-lḥəm*.",
+        "ar": "نهار الحد كاننوضو معطلين. كانفطرو مجموعين ومن بعد كانمشيو عند جدي. ديما كاناكلو تما الطاجين، ولكن ختي ما كاتاكلش اللحم."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Hoe laat is de afspraak?",
+        "opties": [
+          "half vijf",
+          "half vier",
+          "vier uur"
+        ],
+        "juist": 0,
+        "uitleg": "*r-rəbʿa u nəṣṣ*: vier en een half.",
+        "ar": "سلام كريم! واش نتلاقاو غدا مع الربعة ونص؟ القهوة الجديدة حدا البوسطة زوينة ورخيصة. جيب معاك الكتاب ديالي، عافاك."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat moet Karim meenemen?",
+        "opties": [
+          "een boek",
+          "een cadeau",
+          "geld"
+        ],
+        "juist": 0,
+        "uitleg": "*jīb mʿāk l-ktāb dyāli*.",
+        "ar": "سلام كريم! واش نتلاقاو غدا مع الربعة ونص؟ القهوة الجديدة حدا البوسطة زوينة ورخيصة. جيب معاك الكتاب ديالي، عافاك."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lezen",
+        "vraag": "Wat wordt er over het café gezegd?",
+        "opties": [
+          "mooi en goedkoop",
+          "mooi maar duur",
+          "oud en klein"
+        ],
+        "juist": 0,
+        "uitleg": "*zwīna u rxīṣa*.",
+        "ar": "سلام كريم! واش نتلاقاو غدا مع الربعة ونص؟ القهوة الجديدة حدا البوسطة زوينة ورخيصة. جيب معاك الكتاب ديالي، عافاك."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "أنا سميتي نادية وخدامة ف بنكة",
+        "vraag": "Waar werkt Nadia?",
+        "opties": [
+          "bij een bank",
+          "op een school",
+          "in een apotheek"
+        ],
+        "juist": 0,
+        "uitleg": "*f bənka*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "نتلاقاو نهار الخميس مع السبعة",
+        "vraag": "Wanneer is de afspraak?",
+        "opties": [
+          "donderdag om zeven uur",
+          "dinsdag om zeven uur",
+          "donderdag om negen uur"
+        ],
+        "juist": 0,
+        "uitleg": "*l-xmīs … s-səbʿa*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "الجاكيطة بمية وعشرين درهم",
+        "vraag": "Hoeveel kost de jas?",
+        "opties": [
+          "120 dirham",
+          "100 dirham",
+          "20 dirham"
+        ],
+        "juist": 0,
+        "uitleg": "*myya u ʿəšrīn*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "فين السوارت؟ فوق التلاجة",
+        "vraag": "Waar liggen de sleutels?",
+        "opties": [
+          "op de koelkast",
+          "in de koelkast",
+          "naast de koelkast"
+        ],
+        "juist": 0,
+        "uitleg": "*fūq* is *op*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "ما عنديش الوقت اليوم، أنا مشغول",
+        "vraag": "Wat zegt deze persoon?",
+        "opties": [
+          "Hij heeft vandaag geen tijd.",
+          "Hij heeft vandaag vrij.",
+          "Hij is vandaag ziek."
+        ],
+        "juist": 0,
+        "uitleg": "*ma ʿəndīš l-wəqt*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "عطيني قهوة بلا سكر",
+        "vraag": "Wat bestelt deze persoon?",
+        "opties": [
+          "koffie zonder suiker",
+          "koffie met melk",
+          "thee zonder suiker"
+        ],
+        "juist": 0,
+        "uitleg": "*bla sukkər*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "النمرة: صفر، ستة، تلاتة، تسعود",
+        "vraag": "Welke cijfers hoor je?",
+        "opties": [
+          "0 6 3 9",
+          "0 6 3 7",
+          "0 5 3 9"
+        ],
+        "juist": 0,
+        "uitleg": "*ṣifr, sətta, tlāta, təsʿūd*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-luisteren",
+        "tekst": "خويا كايلعب الكورة كل نهار",
+        "vraag": "Wat doet zijn broer elke dag?",
+        "opties": [
+          "voetballen",
+          "naar muziek luisteren",
+          "werken"
+        ],
+        "juist": 0,
+        "uitleg": "*kaylʿəb l-kūra*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-hebben",
+        "instructie": "Geef de vorm van \"hebben\":",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "عندي",
+            "tr": "ʿəndi"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "عندها",
+            "tr": "ʿəndha"
+          },
+          {
+            "label": "wij",
+            "antwoord": "عندنا",
+            "tr": "ʿəndna"
+          }
+        ],
+        "uitleg": "*-i, -ha, -na*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-geslacht",
+        "instructie": "Geef de vorm voor een vrouw:",
+        "rijen": [
+          {
+            "label": "مغربي",
+            "antwoord": "مغربية",
+            "tr": "məġribiyya"
+          },
+          {
+            "label": "عيان",
+            "antwoord": "عيانة",
+            "tr": "ʿəyyāna"
+          },
+          {
+            "label": "طويل",
+            "antwoord": "طويلة",
+            "tr": "ṭwīla"
+          }
+        ],
+        "uitleg": "Met *-a*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-heden",
+        "instructie": "Vervoeg {ar|خدم} (werken):",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كانخدم",
+            "tr": "kanxdəm"
+          },
+          {
+            "label": "jij (vrouw)",
+            "antwoord": "كاتخدمي",
+            "tr": "katxədmi"
+          },
+          {
+            "label": "hij",
+            "antwoord": "كايخدم",
+            "tr": "kayxdəm"
+          },
+          {
+            "label": "wij",
+            "antwoord": "كانخدمو",
+            "tr": "kanxədmu"
+          }
+        ],
+        "uitleg": "*ka* + persoonsletter + stam + uitgang."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-niet-heden",
+        "instructie": "Maak ontkennend: {ar|شرب} (drinken)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "ما كانشربش",
+            "tr": "ma kanšrəbš"
+          },
+          {
+            "label": "hij",
+            "antwoord": "ما كايشربش",
+            "tr": "ma kayšrəbš"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "ما كايشربوش",
+            "tr": "ma kayšərbūš"
+          }
+        ],
+        "uitleg": "{ar|ما} … {ar|ش}."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-zijn",
+        "zin": "هي ___ أستاذة، هي طبيبة.",
+        "nl": "Zij is geen lerares, zij is dokter.",
+        "antwoord": [
+          "ماشي"
+        ],
+        "uitleg": "Zonder werkwoord: {ar|ماشي}.",
+        "woordbank": [
+          "ماشي",
+          "ما عندهاش",
+          "ما كايناش"
+        ],
+        "woord": "da-j1-p1-l12-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bijvoeglijk",
+        "zin": "الدار ___ زوينة.",
+        "nl": "Het grote huis is mooi.",
+        "antwoord": [
+          "الكبيرة"
+        ],
+        "uitleg": "Twee keer het lidwoord, vrouwelijk.",
+        "woordbank": [
+          "الكبيرة",
+          "كبيرة",
+          "الكبير"
+        ],
+        "woord": "da-j1-p1-l07-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-aanwijzen",
+        "zin": "___ صحابي من هولندا.",
+        "nl": "Dit zijn mijn vrienden uit Nederland.",
+        "antwoord": [
+          "هادو"
+        ],
+        "uitleg": "Meer dan één.",
+        "woordbank": [
+          "هادو",
+          "هادا",
+          "هادي"
+        ],
+        "woord": "da-j1-p1-l08-w03"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-kayn",
+        "zin": "___ جوج بيوت وحمام.",
+        "nl": "Er zijn twee kamers en een badkamer.",
+        "antwoord": [
+          "كاينين"
+        ],
+        "uitleg": "Meer dan één.",
+        "woordbank": [
+          "كاينين",
+          "كاين",
+          "كاينة"
+        ],
+        "woord": "da-j1-p2-l14-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-familie",
+        "vraag": "Hoe zeg je \"jouw broer\"?",
+        "opties": [
+          "خوك",
+          "خويا",
+          "الخو ديال"
+        ],
+        "juist": 0,
+        "uitleg": "Na de lange ū: *-k*.",
+        "woord": "da-j1-p1-l11-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dyal",
+        "vraag": "Hoe zeg je \"mijn auto\"?",
+        "opties": [
+          "الطوموبيل ديالي",
+          "طوموبيلها",
+          "ديالي طوموبيل"
+        ],
+        "juist": 0,
+        "uitleg": "Lidwoord + ding + *dyāli*.",
+        "woord": "da-j1-p2-l13-w02"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vragen",
+        "nl": "Is dit de nieuwe telefoon van jouw zus?",
+        "woorden": [
+          "واش",
+          "هادا",
+          "التيليفون",
+          "الجديد",
+          "ديال",
+          "ختك؟"
+        ],
+        "uitleg": "Eerst *de nieuwe telefoon*, dan de bezitter."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-niet-heden",
+        "nl": "Ik eet geen kip, maar ik eet vis.",
+        "woorden": [
+          "ما",
+          "كاناكلش",
+          "الدجاج،",
+          "ولكن",
+          "كاناكل",
+          "الحوت."
+        ],
+        "uitleg": "Niet en wel."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "خالتي",
+            "nl": "mijn tante (kant van moeder)",
+            "woord": "da-j1-p1-l11-w17"
+          },
+          {
+            "ar": "ساروت",
+            "nl": "sleutel",
+            "woord": "da-j1-p1-l06-w14"
+          },
+          {
+            "ar": "محطة",
+            "nl": "station",
+            "woord": "da-j1-p2-l15-w21"
+          },
+          {
+            "ar": "بارد",
+            "nl": "koud",
+            "woord": "da-j1-p1-l07-w15"
+          },
+          {
+            "ar": "سيمانة",
+            "nl": "week",
+            "woord": "da-j1-p2-l19-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "شحال",
+            "nl": "hoeveel",
+            "woord": "da-j1-p1-l09-w12"
+          },
+          {
+            "ar": "علاش",
+            "nl": "waarom",
+            "woord": "da-j1-p2-l24-w02"
+          },
+          {
+            "ar": "فوقاش",
+            "nl": "wanneer",
+            "woord": "da-j1-p2-l24-w01"
+          },
+          {
+            "ar": "شكون",
+            "nl": "wie",
+            "woord": "da-j1-p1-l02-w07"
+          },
+          {
+            "ar": "فين",
+            "nl": "waar",
+            "woord": "da-j1-p2-l15-w01"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Iemand is ziek. Wat zeg je?",
+        "opties": [
+          "الله يشافيك",
+          "بصحتك",
+          "متشرفين"
+        ],
+        "juist": 0,
+        "uitleg": "*Beterschap.*",
+        "woord": "da-j1-p1-l12-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Welk woord hoort bij *lekker eten*?",
+        "opties": [
+          "بنين",
+          "ظريف",
+          "نقي"
+        ],
+        "juist": 0,
+        "uitleg": "*bnīn*.",
+        "woord": "da-j1-p2-l21-w22"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-gesprek",
+        "bron": "واش عندك خوت؟ إييه، عندي خت وحدة.",
+        "antwoorden": [
+          "heb je broers en zussen? ja, ik heb een zus",
+          "heb je broers en zussen? ja, ik heb een zusje",
+          "heb je broers en zussen? ja, ik heb één zus",
+          "heb je broers en zussen? ja, ik heb één zusje",
+          "heb je broers en zussen? ja ik heb een zus",
+          "heb je broers en zussen? ja ik heb een zusje",
+          "heb je broers en zussen? ja ik heb één zus",
+          "heb je broers en zussen? ja ik heb één zusje",
+          "heb je broers of zussen? ja, ik heb een zus",
+          "heb je broers of zussen? ja, ik heb een zusje",
+          "heb je broers of zussen? ja, ik heb één zus",
+          "heb je broers of zussen? ja, ik heb één zusje",
+          "heb je broers of zussen? ja ik heb een zus",
+          "heb je broers of zussen? ja ik heb een zusje",
+          "heb je broers of zussen? ja ik heb één zus",
+          "heb je broers of zussen? ja ik heb één zusje",
+          "heb je broers? ja, ik heb een zus",
+          "heb je broers? ja, ik heb een zusje",
+          "heb je broers? ja, ik heb één zus",
+          "heb je broers? ja, ik heb één zusje",
+          "heb je broers? ja ik heb een zus",
+          "heb je broers? ja ik heb een zusje",
+          "heb je broers? ja ik heb één zus",
+          "heb je broers? ja ik heb één zusje",
+          "heb jij broers en zussen? ja, ik heb een zus",
+          "heb jij broers en zussen? ja, ik heb een zusje",
+          "heb jij broers en zussen? ja, ik heb één zus",
+          "heb jij broers en zussen? ja, ik heb één zusje",
+          "heb jij broers en zussen? ja ik heb een zus",
+          "heb jij broers en zussen? ja ik heb een zusje",
+          "heb jij broers en zussen? ja ik heb één zus",
+          "heb jij broers en zussen? ja ik heb één zusje",
+          "heb jij broers of zussen? ja, ik heb een zus",
+          "heb jij broers of zussen? ja, ik heb een zusje",
+          "heb jij broers of zussen? ja, ik heb één zus",
+          "heb jij broers of zussen? ja, ik heb één zusje",
+          "heb jij broers of zussen? ja ik heb een zus",
+          "heb jij broers of zussen? ja ik heb een zusje",
+          "heb jij broers of zussen? ja ik heb één zus",
+          "heb jij broers of zussen? ja ik heb één zusje",
+          "heb jij broers? ja, ik heb een zus",
+          "heb jij broers? ja, ik heb een zusje",
+          "heb jij broers? ja, ik heb één zus",
+          "heb jij broers? ja, ik heb één zusje",
+          "heb jij broers? ja ik heb een zus",
+          "heb jij broers? ja ik heb een zusje",
+          "heb jij broers? ja ik heb één zus",
+          "heb jij broers? ja ik heb één zusje"
+        ],
+        "uitleg": "{ar|وحدة} is *één* bij een vrouwelijk woord.",
+        "tr": "wāš ʿəndək xūt? iyyəh, ʿəndi xt wəḥda.",
+        "woord": "da-j1-p1-l11-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-dagelijks",
+        "bron": "كانرجع للدار مع الستة وكانطيب العشا.",
+        "antwoorden": [
+          "ik kom om zes uur thuis en ik kook het avondeten",
+          "ik kom om zes uur thuis en ik kook avondeten",
+          "ik kom om zes uur thuis en ik maak het avondeten",
+          "ik kom om zes uur thuis en ik maak avondeten",
+          "ik kom om zes uur thuis en kook het avondeten",
+          "ik kom om zes uur thuis en kook avondeten",
+          "ik kom om zes uur thuis en maak het avondeten",
+          "ik kom om zes uur thuis en maak avondeten",
+          "ik kom om zes uur naar huis en ik kook het avondeten",
+          "ik kom om zes uur naar huis en ik kook avondeten",
+          "ik kom om zes uur naar huis en ik maak het avondeten",
+          "ik kom om zes uur naar huis en ik maak avondeten",
+          "ik kom om zes uur naar huis en kook het avondeten",
+          "ik kom om zes uur naar huis en kook avondeten",
+          "ik kom om zes uur naar huis en maak het avondeten",
+          "ik kom om zes uur naar huis en maak avondeten",
+          "ik kom om 6 uur thuis en ik kook het avondeten",
+          "ik kom om 6 uur thuis en ik kook avondeten",
+          "ik kom om 6 uur thuis en ik maak het avondeten",
+          "ik kom om 6 uur thuis en ik maak avondeten",
+          "ik kom om 6 uur thuis en kook het avondeten",
+          "ik kom om 6 uur thuis en kook avondeten",
+          "ik kom om 6 uur thuis en maak het avondeten",
+          "ik kom om 6 uur thuis en maak avondeten",
+          "ik kom om 6 uur naar huis en ik kook het avondeten",
+          "ik kom om 6 uur naar huis en ik kook avondeten",
+          "ik kom om 6 uur naar huis en ik maak het avondeten",
+          "ik kom om 6 uur naar huis en ik maak avondeten",
+          "ik kom om 6 uur naar huis en kook het avondeten",
+          "ik kom om 6 uur naar huis en kook avondeten",
+          "ik kom om 6 uur naar huis en maak het avondeten",
+          "ik kom om 6 uur naar huis en maak avondeten"
+        ],
+        "uitleg": "*kan-*: ik.",
+        "tr": "kanrjəʿ l-d-dār mʿa s-sətta u kanṭəyyəb l-ʿša.",
+        "woord": "da-j1-p2-l18-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-naam",
+        "bron": "Ik heet Tom.",
+        "antwoorden": [
+          "سميتي توم",
+          "أنا سميتي توم"
+        ],
+        "uitleg": "*smiyti Tom*.",
+        "woord": "da-j1-p1-l02-w08"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-herkomst",
+        "bron": "Ik kom uit Nederland.",
+        "antwoorden": [
+          "من هولندا",
+          "أنا من هولندا"
+        ],
+        "uitleg": "*āna mən hulanda*.",
+        "woord": "da-j1-p1-l03-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-hebben",
+        "bron": "Ik heb een vraag.",
+        "antwoorden": [
+          "عندي سؤال"
+        ],
+        "uitleg": "*ʿəndi suʾāl*.",
+        "woord": "da-j1-p1-l10-w15"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-heden",
+        "bron": "Wij spreken Darija.",
+        "antwoorden": [
+          "كانهضرو الدارجة",
+          "كانهضرو بالدارجة",
+          "كانهضرو دارجة",
+          "حنا كانهضرو الدارجة",
+          "حنا كانهضرو بالدارجة",
+          "حنا كانهضرو دارجة"
+        ],
+        "uitleg": "*kanhəḍru d-dārija*.",
+        "woord": "da-j1-p2-l19-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-willen",
+        "bron": "Ik wil thee, alsjeblieft.",
+        "antwoorden": [
+          "بغيت أتاي عافاك",
+          "بغيت أتاي الله يخليك"
+        ],
+        "uitleg": "*bġīt atāy, ʿāfāk*.",
+        "woord": "da-j1-p1-l08-w19"
+      }
+    ]
+  }
+}

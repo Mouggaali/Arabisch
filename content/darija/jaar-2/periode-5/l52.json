@@ -1,0 +1,1022 @@
+{
+  "id": "da-j2-p5-l52",
+  "code": "L52",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Eerst, daarna, uiteindelijk",
+  "thema": "Een verhaal in volgorde vertellen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een verhaal in de goede volgorde vertellen.",
+    "*voordat, nadat* en *totdat* gebruiken.",
+    "afwisselen met verschillende wegwijzers."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p5-l52-w01",
+      "ar": "قبل ما",
+      "tr": "qbəl ma",
+      "nl": [
+        "voordat"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w02",
+      "ar": "بعد ما",
+      "tr": "bəʿd ma",
+      "nl": [
+        "nadat"
+      ],
+      "soort": "voegwoord",
+      "alt": [
+        "من بعد ما",
+        "مورا ما"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l52-w03",
+      "ar": "حتى",
+      "tr": "ḥtta",
+      "nl": [
+        "totdat",
+        "zelfs"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w04",
+      "ar": "على ما",
+      "tr": "ʿla ma",
+      "nl": [
+        "tegen de tijd dat"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w05",
+      "ar": "بينما",
+      "tr": "binama",
+      "nl": [
+        "terwijl"
+      ],
+      "soort": "voegwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w06",
+      "ar": "أول حاجة",
+      "tr": "ʾuwwəl ḥāja",
+      "nl": [
+        "het eerste, om te beginnen"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "اول حاجة"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l52-w07",
+      "ar": "من بعدها",
+      "tr": "mən bəʿdha",
+      "nl": [
+        "daarna"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w08",
+      "ar": "ف التالي",
+      "tr": "f t-tāli",
+      "nl": [
+        "uiteindelijk, aan het eind"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "فالتالي"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l52-w09",
+      "ar": "ديك اللحظة",
+      "tr": "dīk l-ləḥḍa",
+      "nl": [
+        "op dat moment"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p5-l52-w10",
+      "ar": "شوية بشوية",
+      "tr": "šwiyya b-šwiyya",
+      "nl": [
+        "stap voor stap, geleidelijk"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p5-l52-w11",
+      "ar": "بالزربة",
+      "tr": "b z-zərba",
+      "nl": [
+        "gehaast, snel"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w12",
+      "ar": "خطوة",
+      "tr": "xəṭwa",
+      "nl": [
+        "stap"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w13",
+      "ar": "وجدت",
+      "tr": "wəjjədt",
+      "nl": [
+        "ik maakte klaar, ik bereidde voor"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Familie van {ar|واجد}."
+    },
+    {
+      "id": "da-j2-p5-l52-w14",
+      "ar": "رتبت",
+      "tr": "rəttəbt",
+      "nl": [
+        "ik ruimde op"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w15",
+      "ar": "نقيت",
+      "tr": "nəqqīt",
+      "nl": [
+        "ik maakte schoon"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Familie van {ar|نقي}."
+    },
+    {
+      "id": "da-j2-p5-l52-w16",
+      "ar": "غسلت",
+      "tr": "ġsəlt",
+      "nl": [
+        "ik waste"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w17",
+      "ar": "لبست",
+      "tr": "lbəst",
+      "nl": [
+        "ik trok aan"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w18",
+      "ar": "تعشيت",
+      "tr": "tʿəššīt",
+      "nl": [
+        "ik at 's avonds"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w19",
+      "ar": "ساليت",
+      "tr": "sālīt",
+      "nl": [
+        "ik was klaar, ik rondde af"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l52-w20",
+      "ar": "سالا",
+      "tr": "sāla",
+      "nl": [
+        "het was afgelopen, hij was klaar"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "سالى"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Voordat, nadat, totdat",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "غسلت يدي قبل ما ناكل.",
+              "tr": "ġsəlt yəddi qbəl ma nākul.",
+              "nl": "Ik waste mijn handen voordat ik ging eten."
+            },
+            {
+              "ar": "خرجنا بعد ما كلينا.",
+              "tr": "xrəjna bəʿd ma klīna.",
+              "nl": "We gingen weg nadat we hadden gegeten."
+            },
+            {
+              "ar": "تسنيت حتى جا الطوبيس.",
+              "tr": "tsənnīt ḥtta ja ṭ-ṭūbīs.",
+              "nl": "Ik wachtte totdat de bus kwam."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Woord",
+            "Wat volgt?",
+            "Voorbeeld"
+          ],
+          "rijen": [
+            [
+              "قبل ما|qbəl ma",
+              "kaal werkwoord",
+              "قبل ما نمشي|qbəl ma nəmši"
+            ],
+            [
+              "بعد ما|bəʿd ma",
+              "verleden tijd",
+              "بعد ما مشيت|bəʿd ma mšīt"
+            ],
+            [
+              "حتى|ḥtta",
+              "verleden: gebeurd",
+              "حتى جا|ḥtta ja"
+            ],
+            [
+              "حتى|ḥtta",
+              "kaal: moet nog",
+              "حتى يجي|ḥtta yji"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Denk aan het moment zelf. Bij *voordat* is het tweede ding nog niet gebeurd: kaal werkwoord, ook als het hele verhaal gisteren was. Bij *nadat* is het al klaar: verleden tijd. Bij *totdat* kan het allebei."
+        },
+        {
+          "type": "letop",
+          "md": "Het {ar|ما} in {ar|قبل ما} is **niet** *niet*. Er komt ook geen {ar|ش} achter."
+        }
+      ]
+    },
+    {
+      "titel": "De wegwijzers van een verhaal",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Plaats",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "begin",
+              "أول حاجة|ʾuwwəl ḥāja",
+              "om te beginnen"
+            ],
+            [
+              "midden",
+              "من بعد، من بعدها|mən bəʿd, mən bəʿdha",
+              "daarna"
+            ],
+            [
+              "tegelijk",
+              "ديك اللحظة|dīk l-ləḥḍa",
+              "op dat moment"
+            ],
+            [
+              "tegelijk",
+              "بينما|binama",
+              "terwijl"
+            ],
+            [
+              "langzaam",
+              "شوية بشوية|šwiyya b-šwiyya",
+              "geleidelijk"
+            ],
+            [
+              "eind",
+              "ف التالي، ف اللخر|f t-tāli, f l-ləxxər",
+              "uiteindelijk"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Beginners vertellen met *en toen, en toen, en toen* (*u mən bəʿd, u mən bəʿd*). Met drie verschillende wegwijzers klinkt hetzelfde verhaal ineens volwassen."
+        }
+      ]
+    },
+    {
+      "titel": "Klaar zijn: sālīt",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ملي ساليت الخدمة، مشيت للدار.",
+              "tr": "məlli sālīt l-xədma, mšīt l-d-dār.",
+              "nl": "Toen ik klaar was met werken, ging ik naar huis."
+            },
+            {
+              "ar": "الفيلم سالا مع الحداش.",
+              "tr": "l-film sāla mʿa l-ḥḍāš.",
+              "nl": "De film was om elf uur afgelopen."
+            },
+            {
+              "ar": "على ما وصلنا، سالات الحفلة.",
+              "tr": "ʿla ma wṣəlna, sālāt l-ḥəfla.",
+              "nl": "Tegen de tijd dat we aankwamen, was het feest afgelopen."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|سالا} is een echt werkwoord: een mens **rondt af**, een film **loopt af**. Het hoort bij {ar|مسالي} (*klaar, vrij*) uit les 45. Eén familie, drie keer nuttig."
+        }
+      ]
+    },
+    {
+      "titel": "Een dag die misging, in volgorde",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أول حاجة، فقت معطل حيت التيليفون كان طافي.",
+              "tr": "ʾuwwəl ḥāja, fəqt mʿəṭṭəl ḥīt t-tilifūn kān ṭāfi.",
+              "nl": "Om te beginnen werd ik te laat wakker omdat mijn telefoon uit stond."
+            },
+            {
+              "ar": "لبست حوايجي بالزربة وخرجت قبل ما نفطر.",
+              "tr": "lbəst ḥwāyji b z-zərba u xrəjt qbəl ma nəfṭər.",
+              "nl": "Ik trok gehaast mijn kleren aan en ging weg zonder te ontbijten."
+            },
+            {
+              "ar": "على ما وصلت للمحطة، مشا التران.",
+              "tr": "ʿla ma wṣəlt l-l-məḥəṭṭa, mša t-trān.",
+              "nl": "Tegen de tijd dat ik op het station was, was de trein weg."
+            },
+            {
+              "ar": "تسنيت ساعة، ومن بعدها صبات الشتا.",
+              "tr": "tsənnīt sāʿa, u mən bəʿdha ṣəbbat š-šta.",
+              "nl": "Ik wachtte een uur en daarna begon het te regenen."
+            },
+            {
+              "ar": "ف التالي وصلت للخدمة، ولقيت الباب مسدود. كان نهار الحد!",
+              "tr": "f t-tāli wṣəlt l-l-xədma, u lqīt l-bāb məsdūd. kān nhār l-ḥədd!",
+              "nl": "Uiteindelijk kwam ik op mijn werk aan en vond ik de deur dicht. Het was zondag!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|قبل ما نفطر} vertaal je hier het best met *zonder te ontbijten*: ik ging weg vóór het ontbijt, en dat kwam er niet meer van."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-volgorde",
+          "paren": [
+            {
+              "ar": "قبل ما",
+              "nl": "voordat",
+              "woord": "da-j2-p5-l52-w01"
+            },
+            {
+              "ar": "بعد ما",
+              "nl": "nadat",
+              "woord": "da-j2-p5-l52-w02"
+            },
+            {
+              "ar": "بينما",
+              "nl": "terwijl",
+              "woord": "da-j2-p5-l52-w05"
+            },
+            {
+              "ar": "ف التالي",
+              "nl": "uiteindelijk",
+              "woord": "da-j2-p5-l52-w08"
+            },
+            {
+              "ar": "أول حاجة",
+              "nl": "om te beginnen",
+              "woord": "da-j2-p5-l52-w06"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "وجدت",
+              "nl": "ik maakte klaar",
+              "woord": "da-j2-p5-l52-w13"
+            },
+            {
+              "ar": "رتبت",
+              "nl": "ik ruimde op",
+              "woord": "da-j2-p5-l52-w14"
+            },
+            {
+              "ar": "نقيت",
+              "nl": "ik maakte schoon",
+              "woord": "da-j2-p5-l52-w15"
+            },
+            {
+              "ar": "لبست",
+              "nl": "ik trok aan",
+              "woord": "da-j2-p5-l52-w17"
+            },
+            {
+              "ar": "ساليت",
+              "nl": "ik was klaar",
+              "woord": "da-j2-p5-l52-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-volgorde",
+          "tekst": "شوية بشوية",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "stap voor stap",
+            "gehaast",
+            "op dat moment"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *šwiyya b-šwiyya*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-volgorde",
+          "vraag": "Welk woord is het tegenovergestelde van {ar|بشوية}?",
+          "opties": [
+            "بالزربة",
+            "بينما",
+            "حتى"
+          ],
+          "juist": 0,
+          "uitleg": "Rustig en gehaast.",
+          "woord": "da-j2-p5-l52-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Voordat, nadat, totdat",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-volgorde",
+          "zin": "طفيت الضو قبل ما ___.",
+          "nl": "Ik deed het licht uit voordat ik wegging.",
+          "antwoord": [
+            "نخرج"
+          ],
+          "uitleg": "Na {ar|قبل ما}: kaal werkwoord.",
+          "woordbank": [
+            "نخرج",
+            "خرجت",
+            "كانخرج"
+          ],
+          "woord": "da-j2-p5-l52-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-volgorde",
+          "zin": "بعد ما ___، غسلنا الطباسل.",
+          "nl": "Nadat we hadden gegeten, deden we de afwas.",
+          "antwoord": [
+            "كلينا"
+          ],
+          "uitleg": "Na {ar|بعد ما}: verleden tijd.",
+          "woordbank": [
+            "كلينا",
+            "ناكلو",
+            "كاناكلو"
+          ],
+          "woord": "da-j2-p5-l52-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-volgorde",
+          "zin": "گلس هنا حتى ___ الطبيب.",
+          "nl": "Blijf hier zitten tot de dokter komt.",
+          "antwoord": [
+            "يجي"
+          ],
+          "uitleg": "Moet nog gebeuren: kaal.",
+          "woordbank": [
+            "يجي",
+            "جا",
+            "كايجي"
+          ],
+          "woord": "da-j2-p5-l52-w03"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-volgorde",
+          "zin": "بقينا ف القهوة حتى ___ الماتش.",
+          "nl": "We bleven in het café tot de wedstrijd was afgelopen.",
+          "antwoord": [
+            "سالا"
+          ],
+          "uitleg": "Al gebeurd: verleden tijd.",
+          "woordbank": [
+            "سالا",
+            "يسالي",
+            "كايسالي"
+          ],
+          "woord": "da-j2-p5-l52-w20"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-volgorde",
+          "vraag": "Wat betekent {ar|قبل ما ننعس}?",
+          "opties": [
+            "voordat ik ga slapen",
+            "voordat ik niet slaap",
+            "ik slaap eerder niet"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|ما} is hier geen *niet*.",
+          "woord": "da-j2-p5-l52-w01"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-zwak",
+          "instructie": "Zet {ar|سالا} (klaar zijn) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "ساليت",
+              "tr": "sālīt"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "سالات",
+              "tr": "sālāt"
+            },
+            {
+              "label": "wij",
+              "antwoord": "سالينا",
+              "tr": "sālīna"
+            }
+          ],
+          "uitleg": "*sālīt, sālāt, sālīna*."
+        }
+      ]
+    },
+    {
+      "titel": "In volgorde",
+      "items": [
+        {
+          "type": "luisteren",
+          "tag": "da-volgorde",
+          "tekst": "أول حاجة نقيت الدار، ومن بعدها طيبت",
+          "vraag": "Wat deed deze persoon eerst?",
+          "opties": [
+            "schoonmaken",
+            "koken",
+            "eten"
+          ],
+          "juist": 0,
+          "uitleg": "*ʾuwwəl ḥāja nəqqīt d-dār*."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-volgorde",
+          "tekst": "قبل ما نمشي للسوق، دزت عند جداتي",
+          "vraag": "Waar ging deze persoon eerst heen?",
+          "opties": [
+            "naar oma",
+            "naar de markt",
+            "naar huis"
+          ],
+          "juist": 0,
+          "uitleg": "Vóór de markt: langs oma."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-volgorde",
+          "nl": "Terwijl mijn moeder kookte, ruimde ik de kamer op.",
+          "woorden": [
+            "بينما",
+            "كانت",
+            "مي",
+            "كاتطيب،",
+            "رتبت",
+            "البيت."
+          ],
+          "uitleg": "Achtergrond na {ar|بينما}.",
+          "ook": [
+            [
+              "رتبت",
+              "البيت.",
+              "بينما",
+              "كانت",
+              "مي",
+              "كاتطيب،"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-volgorde",
+          "nl": "Uiteindelijk vonden we de weg.",
+          "woorden": [
+            "ف",
+            "التالي",
+            "لقينا",
+            "الطريق."
+          ],
+          "uitleg": "Het slot van een verhaal.",
+          "ook": [
+            [
+              "لقينا",
+              "الطريق.",
+              "ف",
+              "التالي"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-volgorde",
+          "bron": "وجدت كلشي قبل ما يجيو الضياف.",
+          "antwoorden": [
+            "ik maakte alles klaar voordat de gasten kwamen",
+            "ik maakte alles klaar voordat de gasten aankwamen",
+            "ik heb alles klaargemaakt voordat de gasten kwamen",
+            "ik heb alles klaargemaakt voordat de gasten aankwamen",
+            "ik had alles klaargemaakt voordat de gasten kwamen",
+            "ik had alles klaargemaakt voordat de gasten aankwamen",
+            "ik bereidde alles voor voordat de gasten kwamen",
+            "ik bereidde alles voor voordat de gasten aankwamen"
+          ],
+          "uitleg": "Kaal werkwoord, maar in het Nederlands verleden tijd.",
+          "tr": "wəjjədt kulši qbəl ma yjiw ḍ-ḍyāf.",
+          "woord": "da-j2-p5-l52-w13"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-volgorde",
+          "bron": "على ما فقت، كانو خرجو كاملين.",
+          "antwoorden": [
+            "tegen de tijd dat ik wakker werd, waren ze allemaal weg",
+            "tegen de tijd dat ik wakker werd, waren ze allemaal vertrokken",
+            "tegen de tijd dat ik wakker werd, waren ze allemaal weggegaan",
+            "tegen de tijd dat ik wakker werd, waren ze allemaal naar buiten gegaan",
+            "tegen de tijd dat ik wakker werd, waren ze allen weg",
+            "tegen de tijd dat ik wakker werd, waren ze allen vertrokken",
+            "tegen de tijd dat ik wakker werd, waren ze allen weggegaan",
+            "tegen de tijd dat ik wakker werd, waren ze allen naar buiten gegaan",
+            "tegen de tijd dat ik wakker werd waren ze allemaal weg",
+            "tegen de tijd dat ik wakker werd waren ze allemaal vertrokken",
+            "tegen de tijd dat ik wakker werd waren ze allemaal weggegaan",
+            "tegen de tijd dat ik wakker werd waren ze allemaal naar buiten gegaan",
+            "tegen de tijd dat ik wakker werd waren ze allen weg",
+            "tegen de tijd dat ik wakker werd waren ze allen vertrokken",
+            "tegen de tijd dat ik wakker werd waren ze allen weggegaan",
+            "tegen de tijd dat ik wakker werd waren ze allen naar buiten gegaan"
+          ],
+          "uitleg": "{ar|كانو خرجو}: ze waren al weg.",
+          "tr": "ʿla ma fəqt, kānu xərju kāmlīn.",
+          "woord": "da-j2-p5-l52-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-volgorde",
+          "bron": "Ik waste mijn handen voordat ik at.",
+          "antwoorden": [
+            "غسلت يدي قبل ما ناكل",
+            "أنا غسلت يدي قبل ما ناكل"
+          ],
+          "uitleg": "*ġsəlt yəddi qbəl ma nākul*.",
+          "woord": "da-j2-p5-l52-w16"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-volgorde",
+          "bron": "Toen ik klaar was, ging ik naar huis.",
+          "antwoorden": [
+            "ملي ساليت، مشيت للدار",
+            "ملي ساليت، مشيت لدارنا",
+            "ملي ساليت، مشيت ل الدار",
+            "ملي ساليت مشيت للدار",
+            "ملي ساليت مشيت لدارنا",
+            "ملي ساليت مشيت ل الدار",
+            "بعد ما ساليت، مشيت للدار",
+            "بعد ما ساليت، مشيت لدارنا",
+            "بعد ما ساليت، مشيت ل الدار",
+            "بعد ما ساليت مشيت للدار",
+            "بعد ما ساليت مشيت لدارنا",
+            "بعد ما ساليت مشيت ل الدار"
+          ],
+          "uitleg": "*məlli sālīt, mšīt l-d-dār*.",
+          "woord": "da-j2-p5-l52-w19"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-volgorde",
+          "bron": "Daarna aten we.",
+          "antwoorden": [
+            "من بعدها كلينا",
+            "من بعدها حنا كلينا",
+            "من بعد كلينا",
+            "من بعد حنا كلينا",
+            "ومن بعد كلينا",
+            "ومن بعد حنا كلينا"
+          ],
+          "uitleg": "*mən bəʿdha klīna*.",
+          "woord": "da-j2-p5-l52-w07"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-volgorde",
+          "opdracht": "Vertel hardop wat je gisteren deed, van wakker worden tot slapen, in de goede volgorde. Gebruik geen enkele keer twee keer achter elkaar *u mən bəʿd*.",
+          "model": [
+            {
+              "ar": "أول حاجة درت الدوش، ومن بعدها فطرت مع الدراري.",
+              "tr": "ʾuwwəl ḥāja dərt d-dūš, u mən bəʿdha fṭərt mʿa d-drāri.",
+              "nl": "Eerst nam ik een douche en daarna ontbeet ik met de kinderen."
+            },
+            {
+              "ar": "قبل ما ندخل للدار، شريت الخبز. ف التالي نعست بكري.",
+              "tr": "qbəl ma ndxəl l-d-dār, šrīt l-xubz. f t-tāli nʿəst bəkri.",
+              "nl": "Voordat ik naar huis ging, kocht ik brood. Uiteindelijk ging ik vroeg slapen."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte vijf verschillende wegwijzers.",
+            "Na *qbəl ma* gebruikte ik de kale vorm.",
+            "Na *bəʿd ma* gebruikte ik de verleden tijd.",
+            "Mijn verhaal had een duidelijk eind."
+          ],
+          "uitleg": "Schrijf de zes wegwijzers op een kaartje en leg het naast je. Vink ze af terwijl je vertelt."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-volgorde",
+        "paren": [
+          {
+            "ar": "على ما",
+            "nl": "tegen de tijd dat",
+            "woord": "da-j2-p5-l52-w04"
+          },
+          {
+            "ar": "ديك اللحظة",
+            "nl": "op dat moment",
+            "woord": "da-j2-p5-l52-w09"
+          },
+          {
+            "ar": "من بعدها",
+            "nl": "daarna",
+            "woord": "da-j2-p5-l52-w07"
+          },
+          {
+            "ar": "خطوة",
+            "nl": "stap",
+            "woord": "da-j2-p5-l52-w12"
+          },
+          {
+            "ar": "تعشيت",
+            "nl": "ik at 's avonds",
+            "woord": "da-j2-p5-l52-w18"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-volgorde",
+        "vraag": "Welke vorm volgt op {ar|قبل ما}?",
+        "opties": [
+          "het kale werkwoord",
+          "de verleden tijd",
+          "het heden met *ka-*"
+        ],
+        "juist": 0,
+        "uitleg": "Het was nog niet gebeurd.",
+        "woord": "da-j2-p5-l52-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-volgorde",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "بعد ما ساليت، خرجت",
+          "بعد ما نسالي، خرجت",
+          "بعد ما كانسالي، خرجت"
+        ],
+        "juist": 0,
+        "uitleg": "Na {ar|بعد ما}: verleden tijd.",
+        "woord": "da-j2-p5-l52-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-volgorde",
+        "vraag": "Welk woord sluit een verhaal af?",
+        "opties": [
+          "ف التالي",
+          "أول حاجة",
+          "بينما"
+        ],
+        "juist": 0,
+        "uitleg": "*Uiteindelijk.*",
+        "woord": "da-j2-p5-l52-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-volgorde",
+        "vraag": "Wat betekent {ar|تسنى حتى نجي}?",
+        "opties": [
+          "Wacht tot ik kom.",
+          "Hij wachtte tot ik kwam.",
+          "Wacht, ik kom niet."
+        ],
+        "juist": 0,
+        "uitleg": "Opdracht + kale vorm.",
+        "woord": "da-j2-p5-l52-w03"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-volgorde",
+        "tekst": "بعد ما تعشينا، تفرجنا ف واحد الفيلم",
+        "vraag": "Wat deden ze na de film?",
+        "opties": [
+          "Dat hoor je niet.",
+          "Ze aten.",
+          "Ze gingen slapen."
+        ],
+        "juist": 0,
+        "uitleg": "Eerst eten, dan de film; daarna hoor je niets."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-volgorde",
+        "tekst": "الدرس كايسالي مع الربعة ونص",
+        "vraag": "Hoe laat is de les afgelopen?",
+        "opties": [
+          "half vijf",
+          "half vier",
+          "vier uur"
+        ],
+        "juist": 0,
+        "uitleg": "*r-rəbʿa u nəṣṣ*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-volgorde",
+        "zin": "غسلي سنانك قبل ما ___.",
+        "nl": "Poets je tanden voordat je gaat slapen. (tegen een vrouw)",
+        "antwoord": [
+          "تنعسي"
+        ],
+        "uitleg": "Kaal, jij-vrouw.",
+        "woordbank": [
+          "تنعسي",
+          "نعستي",
+          "كاتنعسي"
+        ],
+        "woord": "da-j1-p3-l31-w07"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-volgorde",
+        "zin": "___ كنت كانقرا، ختي كانت كاتلعب.",
+        "nl": "Terwijl ik leerde, speelde mijn zus.",
+        "antwoord": [
+          "بينما"
+        ],
+        "uitleg": "*Terwijl*.",
+        "woordbank": [
+          "بينما",
+          "قبل ما",
+          "باش"
+        ],
+        "woord": "da-j2-p5-l52-w05"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-volgorde",
+        "nl": "Nadat het feest was afgelopen, maakten we het huis schoon.",
+        "woorden": [
+          "بعد",
+          "ما",
+          "سالات",
+          "الحفلة،",
+          "نقينا",
+          "الدار."
+        ],
+        "uitleg": "{ar|حفلة} is vrouwelijk.",
+        "ook": [
+          [
+            "نقينا",
+            "الدار.",
+            "بعد",
+            "ما",
+            "سالات",
+            "الحفلة،"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-volgorde",
+        "bron": "تعلمت الدارجة شوية بشوية.",
+        "antwoorden": [
+          "ik heb stap voor stap Darija geleerd",
+          "ik leerde stap voor stap Darija",
+          "ik heb Darija stap voor stap geleerd",
+          "ik leerde Darija stap voor stap",
+          "ik heb geleidelijk Darija geleerd",
+          "ik leerde geleidelijk Darija"
+        ],
+        "uitleg": "{ar|شوية بشوية}: stap voor stap.",
+        "tr": "tʿəlləmt d-dārija šwiyya b-šwiyya.",
+        "woord": "da-j2-p5-l52-w10"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-volgorde",
+        "bron": "Bel me voordat je komt. (tegen een man)",
+        "antwoorden": [
+          "عيط ليا قبل ما تجي"
+        ],
+        "uitleg": "*ʿəyyəṭ liya qbəl ma tji*.",
+        "woord": "da-j1-p4-l45-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-volgorde",
+        "bron": "Ik wachtte tot hij kwam.",
+        "antwoorden": [
+          "تسنيت حتى جا",
+          "تسنيتو حتى جا",
+          "أنا تسنيت حتى جا",
+          "أنا تسنيتو حتى جا"
+        ],
+        "uitleg": "*tsənnīt ḥtta ja*.",
+        "woord": "da-j2-p5-l52-w03"
+      }
+    ]
+  }
+}

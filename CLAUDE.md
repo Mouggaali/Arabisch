@@ -1,5 +1,26 @@
 # CLAUDE.md: Darb, Arabische leeromgeving
 
+## Twee cursussen (sinds 2026-12-25)
+De app heeft twee losse cursussen: **Fusha** (alles hieronder, tenzij anders vermeld) en **Marokkaans Darija**. Register: `js/core/course.js`.
+
+| | Fusha | Darija |
+|---|---|---|
+| Leerplan | `leerplan.md` (3 jaar, 228 eenheden) | `leerplan-darija.md` (2 jaar, 132 eenheden) |
+| Inhoud | `content/` | `content/darija/` (zelfde bestanden en schema) |
+| Id's | `j1-p1-l01` | `da-j1-p1-l01` |
+| Voortgang (localStorage) | `arabisch.v1` | `arabisch.darija.v1` |
+| Vervoeging | `conjugate.js`, 13 personen | `conjugate-darija.js`, 8 personen, stammen per werkwoord |
+| Status | compleet | compleet (132 eenheden: L01–L96, H01–H24, PT1–PT8, NE1–NE4; 2.030 woordkaarten, 110 werkwoorden); nog niet nagekeken door een moedertaalspreker, nog geen opnames |
+
+- **Keuzescherm** (`#/cursus`, `views/choose.js`): bij het openen van de app, en via het merk linksboven. `sessionStorage['darb.gekozen']` voorkomt het bij herladen. Een link naar een les van de andere cursus wisselt vanzelf.
+- **Open cursus:** `course` uit `store.js` (sleutel `darb.cursus`). Wisselen herlaadt de app, dus `course` verandert nooit tijdens het gebruik. Gebruik `course.id`/`course.dialect`, geen vaste `'fusha'`.
+- **Instellingen:** `SHARED` in `store.js` (thema, stem, snelheid, herinnering, rustdagen) geldt voor beide cursussen, de rest per cursus. Export, import en wissen gelden voor de open cursus.
+- **Nakijken in Darija:** `setSpelling('darija')` maakt `checkArabic` los (hamza, ة/ه/ا, ى/ي, ذ/د, ث/ت, گ/ك). Andere varianten: `alt: [...]` op de woordkaart en extra antwoorden in het item.
+- **Darija-lessen** hebben `dialect: "darija"`, geen vergelijking met Fusha, een gesprek als laatste grammaticapunt en een spreekopdracht. خ = x. `review` alleen bij echte twijfel. Tabelcellen kennen geen mini-opmaak.
+- **Darija-lessen maken:** één script per blok in `tools/darija/` (bijv. `p1_blok2.py`), met de hulpfuncties uit `dlib.py`: `«عربي»` wordt `{ar|…}`, `{a/b}` in een antwoord geeft alle varianten, `x="woord"` koppelt een item aan de woordkaart, `vh(…)`/`vt(…)`/`vtabel(…)` maken vervoegoefeningen en tabellen uit de stammen van een trainer-werkwoord (`vorm()` geeft dezelfde vormen als `conjugate-darija.js`; houd die twee gelijk). Nieuwe werkwoorden: `werkwoorden_p<n>.py`. Daarna `build-curriculum`, `build-search-index` en `validate`; die drie verwerken altijd beide cursussen. Pas bij correcties het script aan, niet de JSON.
+- **Blok testen:** `node tools/build-dist.mjs`, dan `node tools/test-blok.mjs <id> <id> …` (goed, fout, weergave en tabelbreedte op 375 px, resten van mini-opmaak, console).
+- **Werkwoorden:** `content/darija/werkwoorden.json` met `stammen` (uitleg bovenaan `conjugate-darija.js`).
+
 Interactieve leermethode Arabisch voor een Nederlandstalige leerling: schrift beheerst, A0 voor grammatica en woordenschat, doel minimaal B1.
 Opgezet als schoolmethode, met een vaste lesopbouw, een systematische grammaticalijn, thematische woordenschat en veel herhaling.
 **Alle UI-teksten, uitleg en vertalingen zijn Nederlands.**
@@ -7,7 +28,7 @@ Opgezet als schoolmethode, met een vaste lesopbouw, een systematische grammatica
 ## Vastgelegde keuzes (stap 1, 2026-11-01)
 | Onderwerp | Keuze |
 |---|---|
-| Variant | **Fusha** als hoofdspoor, met een **Marokkaans Darija**-spoor vanaf jaar 1 periode 3 (D-lessen) |
+| Variant (Fusha-cursus) | **Fusha** als hoofdspoor, met een **Marokkaans Darija**-spoor vanaf jaar 1 periode 3 (D-lessen) |
 | Techniek | Vanilla HTML, CSS en JS (ES-modules), **geen build-stap en geen backend**. Voortgang in `localStorage` met export en import (JSON). Lokale server via `start.bat` |
 | Tijd | 5–7 uur per week. Ongeveer 1,5 eenheid per week, 40 studieweken per jaar. B1 na 3 jaar |
 | Transliteratie | **Optioneel.** Instelling `auto` volgt de les (`translitStandaard`): aan in jaar 1 periode 1–2, daarna uit. Bij Darija altijd aan |
@@ -60,8 +81,9 @@ js/
     content.js          laadt content/*.json (curriculum, lessen, werkwoorden), cache
     arabic.js           normaliseren/vergelijken (harakat, hamza-hints, eindklinker), Nederlands vergelijken,
                         rootKey/looksLikeRoot, pattern(ar, wortel) → patroon (wazn) met ف ع ل
-    srs.js              SM-2 spaced repetition (kaarten, dueToday, grade, lapseWord)
-    speech.js           Web Speech API (Arabische stem kiezen, fallback)
+    srs.js              SM-2 spaced repetition met een planning per richting (herkennen/actief): grade(kaart, q, richting), dueToday({dir}), dueCount, lapseWord
+    speech.js           uitspraak: eerst een opname uit content/audio/, anders de Web Speech API (Arabische stem kiezen); speakAll, canSpeak
+    audio-key.js        sleutel en pad van een opname (tekst + dialect → content/audio/<xx>/<sleutel>.mp3), gedeeld met tools/build-audio.mjs
     conjugate.js        generator māḍī/muḍāriʿ/manṣūb/majzūm/gebiedende wijs (amr) voor regelmatige werkwoorden van vorm I–VIII en X; expliciete tabellen (vormen) voor zwakke werkwoorden
   ui/                   components.js (playButton, answerField, textArea, meter, reviewFlag, rootChip), keyboard.js,
                         world.js (signature), translit.js, theme.js
@@ -76,13 +98,16 @@ content/
   tags.json             labels van grammatica-tags (voor dashboard en toetsuitslag)
   werkwoorden.json      werkwoorden voor de trainer
   zoekindex.json        GEGENEREERD door tools/build-search-index.mjs (woorden met wortel en patroon, grammatica, lessen, werkwoorden), niet met de hand bewerken
+  zinnen.json           GEGENEREERD door tools/build-search-index.mjs: echte zinnen per woord voor zinskaarten, niet met de hand bewerken
   teksten/index.json    lijst van de 24 leesteksten (2 per periode); teksten/jaar-<j>/<id>.json, bijv. jaar-1/j1-p2-t1.json
   jaar-<j>/periode-<p>/<code>.json   uitgewerkte eenheden, bijv. jaar-1/periode-1/l01.json
 tools/build-curriculum.mjs   leerplan.md + content/tags.json → content/curriculum.json
 tools/selftest.js            browsertest: run() (alles goed), runFout() (alles fout: feedback, uitleg, tag, flashcard), runTrainer(),
-                             runLezen() (leesteksten), runHerhalen() (zwakke plekken), runWortels() (woordfamilies), ids()
-tools/build-dist.mjs         bouwt dist/ voor publicatie en stempelt de cacheversie in sw.js (bouwt eerst de zoekindex opnieuw)
-tools/build-search-index.mjs content/*.json → content/zoekindex.json; draai na het wijzigen van lesinhoud
+                             runLezen() (leesteksten), runHerhalen() (zwakke plekken), runWortels() (woordfamilies),
+                             runKaarten() (flashcards per richting, zinskaarten, reeks, statistieken), ids()
+tools/build-dist.mjs         bouwt dist/ voor publicatie en stempelt de cacheversie in sw.js (bouwt eerst de zoekindex en de zinnen opnieuw)
+tools/build-audio.mjs        maakt opnames met Azure Speech (zie "Opnames") en schrijft content/audio/index.json
+tools/build-search-index.mjs content/*.json → content/zoekindex.json en content/zinnen.json; draai na het wijzigen van lesinhoud
 tools/validate.mjs           structuurcontrole van alle lesbestanden (node tools/validate.mjs)
 tools/serve.mjs              statische server voor dist/ (+ tools/selftest.js) voor de Playwright-tests
 tests/darb.spec.mjs          Playwright-browsertests; playwright.config.mjs, package.json (alleen voor de tests)
@@ -176,6 +201,38 @@ In tekstvelden is de mini-opmaak toegestaan:
   - de vragen
 - **Voortgang:** `store.state.teksten[id] = { gelezen, best }`.
 
+### Flashcards (`#/kaarten`)
+- **Twee planningen per kaart (SM-2):**
+  - **Herkennen** (Arabisch → Nederlands, ook **Luisteren**): de velden `ef, interval, reps, lapses, due, last, isNew` op de kaart.
+  - **Actief** (Nederlands → Arabisch, ook zinskaarten): `kaart.actief = { ef, interval, reps, lapses, due, last }`. Ontstaat pas als het woord voor het eerst herkend is (beoordeling ≥ 3).
+  - `lapseWord` (fout in een oefening) zet beide richtingen op vandaag.
+- **Typen** (instelling `kaartTypen`, standaard aan): bij Nl → Ar typt de leerling het Arabisch; `checkArabic` kijkt na en zet de focus op Goed of Opnieuw. De leerling kiest daarna zelf de knop.
+- **Zinskaarten:** om de beurt, als het woord een zin heeft in `content/zinnen.json` uit een les die de leerling begonnen is. De leerling vult het woord in zoals het in de zin staat.
+  - **Generator** (`buildSentences` in `tools/build-search-index.mjs`): zinnen uit de `voorbeelden` van de grammatica (zonder `review`) en uit de leesteksten; geen Darija.
+  - **Koppeling:** de letters moeten gelijk zijn (hamzavormen verschillen), de klinkers en shadda in de stam moeten kloppen, de naamvalsuitgang mag verschillen en ة mag erachter. Toegestane voorvoegsels: وَ/فَ, بِ/كَ, لِ, het lidwoord. Een woord met lidwoord vraagt een lidwoord in de zin.
+  - Hooguit 4 zinnen per woord, de vroegste les eerst. Formaat: `{ zinnen: [[ar, tr, nl, lesId]], woorden: { id: [[zin, begin, lengte]] } }`.
+- **Luisteren:** alleen met een Arabische stem; anders is de knop uit.
+
+### Opnames (`content/audio/`)
+- **Waarom:** veel apparaten hebben geen Arabische stem. Daarom heeft de app eigen mp3-opnames van neurale Azure-stemmen: Fusha ar-SA (Hamed/Zariyah), Darija ar-MA (Jamal/Mouna). Darija blijft op de controlelijst.
+- **Wat:** luistervragen, woordkaarten, grammaticavoorbeelden, Arabische vraagteksten (meerkeuze, vertalen ar→nl), modellen van schrijfopdrachten en de zinnen van de leesteksten. Ongeveer 5.500 teksten, ± 129.000 tekens (de gratis Azure-laag F0 is genoeg).
+- **Maken:** sleutel en regio als omgevingsvariabele (`$env:AZURE_SPEECH_KEY`, `$env:AZURE_SPEECH_REGION`; nooit in de repository), dan `node tools/build-audio.mjs` (`--dry` telt alleen, `--soort=luisteren`, `--limit=20`, `--opruimen`). Bestaande opnames worden overgeslagen; draai het opnieuw na het wijzigen van lesinhoud.
+- **Sleutel:** `audioKey(tekst, dialect)` in `js/core/audio-key.js` (hash van de tekst met harakat). Een andere tekst krijgt dus vanzelf een nieuwe opname.
+- **Index:** `content/audio/index.json` (GEGENEREERD, ook door `build-dist.mjs`) bevat alleen sleutels waarvan het bestand bestaat. De app speelt alleen af wat daarin staat; de rest gaat via de stem van de browser, of de knop staat uit.
+- **Afspelen:** `speech.speak` kiest de opname; de snelheid volgt de instelling (`playbackRate`, opnames zijn op 0,8 gemaakt). `sw.js` bewaart opnames cache-first en beantwoordt Range-verzoeken (Safari) uit de cache. Instellingen → "Ook alle opnames" zet ze allemaal offline.
+
+### Statistieken en reeks (`progress-model.js`, Voortgang → "Geheugen en tempo")
+- **Per dag** in `store.state.dagen[datum]`: `kaarten, oefen, nieuw`, plus:
+  - `herhaald`/`onthouden`: herhalingen van kaarten die je al kende (≥ 3 = onthouden), via `store.countReview`
+  - `beheerst`: momentopname van het aantal beheerste kaarten
+  - `sec`: studietijd. `trackStudyTime()` in `app.js` telt seconden met zichtbaar tabblad en input in de laatste 60 s, en schrijft elke 30 s weg.
+- **Functies:** `retention(dagen)`, `forecast(dagen)`, `vocabGrowth(weken)`, `studyTime(weken)`.
+- **Reeks:** `streak()` slaat rustdagen (instelling `rustdagen`, weekdagnummers, hooguit 3) en bevroren dagen over.
+  - **Bevriezingen** (`store.state.reeks = { bevriezingen, gebruikt, verdiend }`): elke 7e actieve dag van de reeks levert er een op (hooguit 2).
+  - `applyFreezes()` draait bij het opstarten, bij terugkeer naar het tabblad en op Vandaag. Gemiste dagen direct vóór vandaag (geen rustdag) worden bevroren als er genoeg bevriezingen zijn; anders breekt de reeks en blijven ze bewaard.
+  - `sw.js` stuurt op een rustdag geen herinnering.
+- **Grafiekkleuren:** `--chart-1`/`--chart-2` in `css/app.css`, per thema gevalideerd met de dataviz-validator. Elke grafiek heeft een verborgen tabel (`srTable`) voor schermlezers.
+
 ### Zwakke plekken oefenen (`#/herhalen`)
 - **Zwakke punten:** `weakTags()` in `progress-model.js` geeft de tags met minstens 3 antwoorden en minder dan 85% goed.
   - Het percentage telt de laatste 10 antwoorden (`tags[tag].laatste`, vanaf 5 antwoorden).
@@ -244,7 +301,8 @@ In tekstvelden is de mini-opmaak toegestaan:
 
 ## Architectuurafspraken
 - **Inhoud ≠ code.** Geen Arabische lesinhoud in JS. Nieuwe inhoud vraagt geen codewijziging.
-- **Voortgang ≠ inhoud.** `store.js` (versie 2) bewaart alleen id's, scores, SRS-kaarten (met een kopie van ar/tr/nl, zodat flashcards zonder de lesbestanden werken), tags (met `laatste`: de laatste 10 antwoorden) en gelezen teksten.
+- **Voortgang ≠ inhoud.** `store.js` (versie 3) bewaart alleen id's, scores, SRS-kaarten (met een kopie van ar/tr/nl, zodat flashcards zonder de lesbestanden werken; met `actief` voor de tweede richting), tags (met `laatste`: de laatste 10 antwoorden), dagtellingen, gelezen teksten en de reeks (`reeks`).
+  - Migratie 2 → 3: gekende kaarten krijgen een actieve planning, gespreid over de komende 14 dagen.
   - Verandert het formaat, verhoog dan `VERSION` en schrijf een stap in `migrate()`.
 - **Views** schrijven alleen naar `main`. Afgeleide cijfers horen in `progress-model.js`.
 - **Oefentype toevoegen:**
@@ -303,6 +361,11 @@ In tekstvelden is de mini-opmaak toegestaan:
   - de pool (alleen de gekozen tag, ≤ 3 per les)
   - dat er 10 + 5 vragen zijn
   - dat `laatste` bijgewerkt wordt
+- `await t.runKaarten()` importeert een voortgang van versie 2 en controleert:
+  - de migratie en de aparte planning per richting
+  - Nl → Ar met typen (goed en fout, focus, planning), zinskaarten met het juiste woord en de retentietelling
+  - de luistermodus
+  - de reeks met rustdag en bevriezing, en retentie, prognose en groei op bekende getallen
 
 **Browsertests met Playwright** (`tests/darb.spec.mjs`, `playwright.config.mjs`, `tools/serve.mjs`):
 - Ze testen de gebouwde versie (`dist/`, met service worker), op poort 4173.
@@ -314,6 +377,7 @@ In tekstvelden is de mini-opmaak toegestaan:
   - `runTrainer`
   - `runLezen` op 3 teksten (met `DARB_FULL=1` alle 24) en `runHerhalen`
   - `runWortels` op 45 wortels (met `DARB_FULL=1` alle) en het wortellabel in L04
+  - `runKaarten`
   - offline na "Alle lessen offline beschikbaar maken", inclusief een leestekst (alleen Chromium)
 - `DARB_FULL=1 npx playwright test --project=chromium` test alle 228 eenheden (PowerShell: `$env:DARB_FULL=1`). Dat duurt een paar uur.
 - **In GitHub Actions:**
@@ -332,5 +396,5 @@ In tekstvelden is de mini-opmaak toegestaan:
 - Controlelijst bijgewerkt.
 
 **Bekende beperkingen:**
-- Audio werkt alleen als het systeem of de browser een Arabische stem heeft. Zonder stem tonen de luisteroefeningen de tekst als terugval.
+- Audio zonder opname werkt alleen als het systeem of de browser een Arabische stem heeft. Zonder opname en stem tonen de luisteroefeningen de tekst als terugval.
 - Darija-TTS is onbetrouwbaar.

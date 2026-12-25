@@ -2,8 +2,10 @@
 // Letters in alfabetische volgorde (abjad hijāʾī), daarna hamza-vormen, harakat en leestekens.
 
 import { h } from '../core/util.js';
+import { course } from '../core/store.js';
 
-const LETTERS = 'ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي ة ى ء أ إ آ ؤ ئ'.split(' ');
+const LETTERS = 'ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي ة ى ء أ إ آ ؤ ئ'.split(' ')
+  .concat(course.id === 'darija' ? ['گ', 'ڤ', 'پ'] : []); // g, v en p in Darija en leenwoorden
 const MARKS = [
   ['َ', 'fatḥa'], ['ُ', 'ḍamma'], ['ِ', 'kasra'], ['ْ', 'sukūn'], ['ّ', 'shadda'],
   ['ً', 'tanwīn fatḥ'], ['ٌ', 'tanwīn ḍamm'], ['ٍ', 'tanwīn kasr'],

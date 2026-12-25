@@ -1,0 +1,1034 @@
+{
+  "id": "da-j2-p6-l67",
+  "code": "L67",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Bank, post en geld",
+  "thema": "Geld regelen en grote bedragen begrijpen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "bedragen tot een miljoen zeggen en verstaan.",
+    "omrekenen tussen dirham, rial en centime.",
+    "geld opnemen, sturen en over schulden praten."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p6-l67-w01",
+      "ar": "حساب بنكي",
+      "tr": "ḥsāb bənki",
+      "nl": [
+        "bankrekening"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "كونط"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l67-w02",
+      "ar": "گيشي أوطوماتيك",
+      "tr": "giši uṭumaṭīk",
+      "nl": [
+        "geldautomaat"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Uit het Frans."
+    },
+    {
+      "id": "da-j2-p6-l67-w03",
+      "ar": "كود سري",
+      "tr": "kūd sirri",
+      "nl": [
+        "pincode"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l67-w04",
+      "ar": "حوالة",
+      "tr": "ḥawāla",
+      "nl": [
+        "overschrijving, geldzending"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "ڤيرمون"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l67-w05",
+      "ar": "سحبت",
+      "tr": "sḥəbt",
+      "nl": [
+        "ik nam op (geld)"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w06",
+      "ar": "حطيت الفلوس",
+      "tr": "ḥəṭṭīt l-flūs",
+      "nl": [
+        "ik stortte geld"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l67-w07",
+      "ar": "كريدي",
+      "tr": "krīdi",
+      "nl": [
+        "lening, krediet"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans."
+    },
+    {
+      "id": "da-j2-p6-l67-w08",
+      "ar": "دين",
+      "tr": "dīn",
+      "nl": [
+        "schuld"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w09",
+      "ar": "كانوفر",
+      "tr": "kanwəffər",
+      "nl": [
+        "ik spaar"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w10",
+      "ar": "مصروف",
+      "tr": "məṣrūf",
+      "nl": [
+        "uitgaven, zakgeld"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w11",
+      "ar": "فلوس العائلة",
+      "tr": "flūs l-ʿāʾila",
+      "nl": [
+        "geld voor de familie"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p6-l67-w12",
+      "ar": "كومسيون",
+      "tr": "kumisyūn",
+      "nl": [
+        "commissie, kosten"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans."
+    },
+    {
+      "id": "da-j2-p6-l67-w13",
+      "ar": "ورو",
+      "tr": "uru",
+      "nl": [
+        "euro"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "أورو",
+        "اورو"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l67-w14",
+      "ar": "سنتيم",
+      "tr": "santīm",
+      "nl": [
+        "centime"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w15",
+      "ar": "كولية",
+      "tr": "kulya",
+      "nl": [
+        "pakketje"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*colis*).",
+      "alt": [
+        "كولي",
+        "كولية"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l67-w16",
+      "ar": "جوا",
+      "tr": "jwa",
+      "nl": [
+        "envelop"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w17",
+      "ar": "ميات",
+      "tr": "myāt",
+      "nl": [
+        "honderden"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w18",
+      "ar": "وصل",
+      "tr": "wəṣl",
+      "nl": [
+        "bon, ontvangstbewijs"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "روسي"
+      ]
+    },
+    {
+      "id": "da-j2-p6-l67-w19",
+      "ar": "آلاف",
+      "tr": "ālāf",
+      "nl": [
+        "duizenden"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w20",
+      "ar": "مليار",
+      "tr": "məlyār",
+      "nl": [
+        "miljard"
+      ],
+      "soort": "telwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w21",
+      "ar": "غالط",
+      "tr": "ġāləṭ",
+      "nl": [
+        "fout, vergist"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p6-l67-w22",
+      "ar": "مزور",
+      "tr": "mzəwwər",
+      "nl": [
+        "vals, nagemaakt"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Grote getallen lezen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Getal",
+            "Darija",
+            "Uitspraak"
+          ],
+          "rijen": [
+            [
+              "200",
+              "ميتين",
+              "mītayn"
+            ],
+            [
+              "1.500",
+              "ألف وخمسمية",
+              "ʾalf u xəmsmyya"
+            ],
+            [
+              "3.000",
+              "تلت آلاف",
+              "tlət ālāf"
+            ],
+            [
+              "12.000",
+              "طناش ألف",
+              "ṭnāš ʾalf"
+            ],
+            [
+              "25.000",
+              "خمسة وعشرين ألف",
+              "xəmsa u ʿəšrīn ʾalf"
+            ],
+            [
+              "100.000",
+              "ميات ألف",
+              "myāt ʾalf"
+            ],
+            [
+              "1.000.000",
+              "مليون",
+              "məlyūn"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Van 3 tot en met 10 zeg je **ālāf**, daarboven weer **ʾalf**. Tussen de delen komt steeds {ar|و}: *ʾalf u xəmsmyya u ʿəšrīn* (1.520)."
+        },
+        {
+          "type": "waarom",
+          "md": "Dezelfde regel als bij *tlata d l-ktūba*: 3 tot en met 10 vragen meervoud, daarna enkelvoud. Eén regel die je al kende, alleen met meer nullen."
+        }
+      ]
+    },
+    {
+      "titel": "Rial, dirham, frank: goed rekenen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Bedrag",
+            "In rial",
+            "In frank (centime)"
+          ],
+          "rijen": [
+            [
+              "1 dirham",
+              "20",
+              "100"
+            ],
+            [
+              "50 dirham",
+              "1.000",
+              "5.000"
+            ],
+            [
+              "100 dirham",
+              "2.000",
+              "10.000"
+            ],
+            [
+              "1.000 dirham",
+              "20.000",
+              "100.000"
+            ],
+            [
+              "10.000 dirham",
+              "200.000",
+              "1 miljoen"
+            ]
+          ],
+          "arKolommen": []
+        },
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شراها بمليون.",
+              "tr": "šrāha b-məlyūn.",
+              "nl": "Hij kocht hem voor een miljoen (centimes), dus 10.000 dirham."
+            },
+            {
+              "ar": "هادي بألفين ريال.",
+              "tr": "hādi b-ʾalfayn ryāl.",
+              "nl": "Dit kost tweeduizend rial, dus honderd dirham."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Vroeger rekenden mensen in rial en frank. Hun hoofd doet dat nog steeds, ook al staat er *dirham* op het briefje. Op de markt hoor je rial, bij auto's en huizen frank. Hoor je een schrikbarend bedrag, deel dan eerst door 20 of door 100."
+        },
+        {
+          "type": "letop",
+          "md": "Twijfel je? Vraag: {ar|بالدرهم ولا بالريال؟} (*in dirham of in rial?*). Dat vraagt iedereen, ook Marokkanen."
+        }
+      ]
+    },
+    {
+      "titel": "Geld sturen, opnemen en lenen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بغيت نصيفط ميتين أورو لمي.",
+              "tr": "bġīt nṣīfəṭ mītayn uru l-mmi.",
+              "nl": "Ik wil tweehonderd euro naar mijn moeder sturen."
+            },
+            {
+              "ar": "شحال الكومسيون؟",
+              "tr": "šḥāl l-kumisyūn?",
+              "nl": "Hoeveel zijn de kosten?"
+            },
+            {
+              "ar": "كانتسال ليه ألف درهم.",
+              "tr": "kantsāl līh ʾalf dərhəm.",
+              "nl": "Hij is me duizend dirham schuldig."
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Schuld gaat in het Darija over wie **recht** heeft: {ar|كانتسال ليه} is *ik heb van hem tegoed*. Andersom zeg je {ar|كايتسال ليا} (*hij heeft van mij tegoed, ik ben hem schuldig*). Kijk dus altijd wie de persoon van het werkwoord is."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: de geldautomaat werkt niet",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام. الگيشي أوطوماتيك كلا ليا الكارط!",
+              "tr": "s-salām. l-giši uṭumaṭīk kla liya l-kāṛṭ!",
+              "nl": "Hallo. De geldautomaat heeft mijn pas ingeslikt!"
+            },
+            {
+              "ar": "واش دخلتي الكود السري غالط؟",
+              "tr": "wāš dəxxəlti l-kūd s-sirri ġāləṭ?",
+              "nl": "Hebt u een verkeerde pincode ingevoerd?"
+            },
+            {
+              "ar": "يمكن. كنت بغيت نسحب تلت آلاف درهم.",
+              "tr": "yəmkən. kunt bġīt nəsḥəb tlət ālāf dərhəm.",
+              "nl": "Misschien. Ik wilde drieduizend dirham opnemen."
+            },
+            {
+              "ar": "ما تخافش. عطيني لاكارط، ونعطيك الفلوس من الشباك.",
+              "tr": "ma txāfš. ʿṭīni la-kāṛṭ, u nəʿṭīk l-flūs mən š-šəbbāk.",
+              "nl": "Maakt u zich geen zorgen. Geef me uw identiteitskaart, dan geef ik u het geld aan het loket."
+            },
+            {
+              "ar": "الله يخليك. وواش نقدر نصيفط حوالة لهولندا؟",
+              "tr": "ḷḷāh yxəllīk. u wāš nəqdər nṣīfəṭ ḥawāla l-hulanda?",
+              "nl": "Dank u. En kan ik geld overmaken naar Nederland?"
+            },
+            {
+              "ar": "إييه، عمر هاد المطبوع. الكومسيون ستين درهم.",
+              "tr": "iyyəh, ʿəmmər had l-məṭbūʿ. l-kumisyūn səttīn dərhəm.",
+              "nl": "Ja, vul dit formulier in. De kosten zijn zestig dirham."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|كلا ليا الكارط}: *hij at me de kaart op*. Met {ar|ليا} laat je horen dat het **jou** overkwam."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-geld",
+          "paren": [
+            {
+              "ar": "حوالة",
+              "nl": "overschrijving",
+              "woord": "da-j2-p6-l67-w04"
+            },
+            {
+              "ar": "كريدي",
+              "nl": "lening",
+              "woord": "da-j2-p6-l67-w07"
+            },
+            {
+              "ar": "دين",
+              "nl": "schuld",
+              "woord": "da-j2-p6-l67-w08"
+            },
+            {
+              "ar": "مصروف",
+              "nl": "uitgaven",
+              "woord": "da-j2-p6-l67-w10"
+            },
+            {
+              "ar": "كومسيون",
+              "nl": "commissie, kosten",
+              "woord": "da-j2-p6-l67-w12"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-geld",
+          "paren": [
+            {
+              "ar": "كود سري",
+              "nl": "pincode",
+              "woord": "da-j2-p6-l67-w03"
+            },
+            {
+              "ar": "وصل",
+              "nl": "bon",
+              "woord": "da-j2-p6-l67-w18"
+            },
+            {
+              "ar": "جوا",
+              "nl": "envelop",
+              "woord": "da-j2-p6-l67-w16"
+            },
+            {
+              "ar": "مزور",
+              "nl": "vals",
+              "woord": "da-j2-p6-l67-w22"
+            },
+            {
+              "ar": "غالط",
+              "nl": "fout",
+              "woord": "da-j2-p6-l67-w21"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-geld",
+          "tekst": "سحبت ألف وخمسمية درهم",
+          "vraag": "Hoeveel nam deze persoon op?",
+          "opties": [
+            "1500 dirham",
+            "1050 dirham",
+            "500 dirham"
+          ],
+          "juist": 0,
+          "uitleg": "*ʾalf u xəmsmyya*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-geld",
+          "vraag": "Je legt elke maand geld opzij. Wat zeg je?",
+          "opties": [
+            "كانوفر",
+            "كانسحب",
+            "كانخسر"
+          ],
+          "juist": 0,
+          "uitleg": "Sparen.",
+          "woord": "da-j2-p6-l67-w09"
+        }
+      ]
+    },
+    {
+      "titel": "Rekenen met grote getallen",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-geld",
+          "vraag": "Hoe zeg je 5.000?",
+          "opties": [
+            "خمس آلاف",
+            "خمسة ألف",
+            "خمسين ألف"
+          ],
+          "juist": 0,
+          "uitleg": "3 tot en met 10: *ālāf*.",
+          "woord": "da-j2-p6-l67-w19"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-geld",
+          "vraag": "Hoe zeg je 15.000?",
+          "opties": [
+            "خمسطاش ألف",
+            "خمسطاش آلاف",
+            "خمسة وعشرة ألف"
+          ],
+          "juist": 0,
+          "uitleg": "Boven 10: *ʾalf*.",
+          "woord": "da-j1-p4-l42-w09"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-geld",
+          "vraag": "{ar|بألف ريال} — hoeveel dirham is dat?",
+          "opties": [
+            "50",
+            "100",
+            "20"
+          ],
+          "juist": 0,
+          "uitleg": "Delen door 20.",
+          "woord": "da-j1-p2-l17-w20"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-geld",
+          "vraag": "Iemand kocht een auto voor {ar|تلاتة د المليون} (in centimes). Hoeveel dirham is dat?",
+          "opties": [
+            "30.000",
+            "3.000",
+            "300.000"
+          ],
+          "juist": 0,
+          "uitleg": "Eén miljoen centimes is 10.000 dirham.",
+          "woord": "da-j2-p6-l62-w06"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-geld",
+          "zin": "بالدرهم ولا ___؟",
+          "nl": "In dirham of in rial?",
+          "antwoord": [
+            "بالريال"
+          ],
+          "uitleg": "De redding op de markt.",
+          "woordbank": [
+            "بالريال",
+            "بالكيلو",
+            "بالحساب"
+          ],
+          "woord": "da-j1-p2-l17-w20"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-geld",
+          "tekst": "الدار بميات ألف أورو",
+          "vraag": "Wat kost het huis?",
+          "opties": [
+            "100.000 euro",
+            "1.000 euro",
+            "1.000.000 euro"
+          ],
+          "juist": 0,
+          "uitleg": "*myāt ʾalf*."
+        }
+      ]
+    },
+    {
+      "titel": "Bij de bank en de post",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-geld",
+          "nl": "Ik wil een pakketje naar Nederland sturen.",
+          "woorden": [
+            "بغيت",
+            "نصيفط",
+            "كولية",
+            "لهولندا."
+          ],
+          "uitleg": "{ar|بغيت} + kale vorm."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-geld",
+          "zin": "عافاك عطيني ___ باش نرجع إلا كان شي مشكل.",
+          "nl": "Geef me de bon alstublieft, zodat ik terug kan komen als er een probleem is.",
+          "antwoord": [
+            "الوصل"
+          ],
+          "uitleg": "Het ontvangstbewijs.",
+          "woordbank": [
+            "الوصل",
+            "الجوا",
+            "الدين"
+          ],
+          "woord": "da-j2-p6-l67-w18"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-geld",
+          "tekst": "الحوالة غادي توصل من دابا تلت أيام",
+          "vraag": "Wanneer komt het geld aan?",
+          "opties": [
+            "over drie dagen",
+            "over drie uur",
+            "vandaag"
+          ],
+          "juist": 0,
+          "uitleg": "*tlət iyyām*: drie dagen."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-geld",
+          "bron": "كل شهر كانوفر شوية باش نشري الطوموبيل.",
+          "antwoorden": [
+            "elke maand spaar ik een beetje om een auto te kopen",
+            "elke maand spaar ik een beetje om de auto te kopen",
+            "elke maand spaar ik een beetje geld om een auto te kopen",
+            "elke maand spaar ik een beetje geld om de auto te kopen",
+            "elke maand spaar ik wat om een auto te kopen",
+            "elke maand spaar ik wat om de auto te kopen",
+            "elke maand spaar ik wat geld om een auto te kopen",
+            "elke maand spaar ik wat geld om de auto te kopen",
+            "iedere maand spaar ik een beetje om een auto te kopen",
+            "iedere maand spaar ik een beetje om de auto te kopen",
+            "iedere maand spaar ik een beetje geld om een auto te kopen",
+            "iedere maand spaar ik een beetje geld om de auto te kopen",
+            "iedere maand spaar ik wat om een auto te kopen",
+            "iedere maand spaar ik wat om de auto te kopen",
+            "iedere maand spaar ik wat geld om een auto te kopen",
+            "iedere maand spaar ik wat geld om de auto te kopen",
+            "ik spaar elke maand een beetje om een auto te kopen",
+            "ik spaar elke maand een beetje om de auto te kopen",
+            "ik spaar elke maand een beetje geld om een auto te kopen",
+            "ik spaar elke maand een beetje geld om de auto te kopen",
+            "ik spaar elke maand wat om een auto te kopen",
+            "ik spaar elke maand wat om de auto te kopen",
+            "ik spaar elke maand wat geld om een auto te kopen",
+            "ik spaar elke maand wat geld om de auto te kopen",
+            "ik spaar iedere maand een beetje om een auto te kopen",
+            "ik spaar iedere maand een beetje om de auto te kopen",
+            "ik spaar iedere maand een beetje geld om een auto te kopen",
+            "ik spaar iedere maand een beetje geld om de auto te kopen",
+            "ik spaar iedere maand wat om een auto te kopen",
+            "ik spaar iedere maand wat om de auto te kopen",
+            "ik spaar iedere maand wat geld om een auto te kopen",
+            "ik spaar iedere maand wat geld om de auto te kopen"
+          ],
+          "uitleg": "{ar|باش}: doel.",
+          "tr": "kul šhər kanwəffər šwiyya bāš nəšri ṭ-ṭumubīl.",
+          "woord": "da-j2-p6-l67-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-geld",
+          "bron": "نسيت الكود السري ديالي.",
+          "antwoorden": [
+            "ik ben mijn pincode vergeten",
+            "ik ben mijn code vergeten",
+            "ik vergat mijn pincode",
+            "ik vergat mijn code"
+          ],
+          "uitleg": "{ar|سري}: geheim.",
+          "tr": "nsīt l-kūd s-sirri dyāli.",
+          "woord": "da-j2-p6-l67-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-geld",
+          "bron": "Ik wil geld opnemen.",
+          "antwoorden": [
+            "بغيت نسحب الفلوس",
+            "بغيت نسحب شي فلوس",
+            "بغيت نسحب فلوس",
+            "بغيت نجبد الفلوس",
+            "بغيت نجبد شي فلوس",
+            "بغيت نجبد فلوس",
+            "بغيت ناخد الفلوس",
+            "بغيت ناخد شي فلوس",
+            "بغيت ناخد فلوس",
+            "أنا بغيت نسحب الفلوس",
+            "أنا بغيت نسحب شي فلوس",
+            "أنا بغيت نسحب فلوس",
+            "أنا بغيت نجبد الفلوس",
+            "أنا بغيت نجبد شي فلوس",
+            "أنا بغيت نجبد فلوس",
+            "أنا بغيت ناخد الفلوس",
+            "أنا بغيت ناخد شي فلوس",
+            "أنا بغيت ناخد فلوس"
+          ],
+          "uitleg": "*bġīt nəsḥəb l-flūs*.",
+          "woord": "da-j2-p6-l67-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-geld",
+          "bron": "Hoeveel zijn de kosten?",
+          "antwoorden": [
+            "شحال الكومسيون",
+            "شحال المصاريف",
+            "شحال هو الكومسيون",
+            "شحال هو المصاريف",
+            "شحال هي الكومسيون",
+            "شحال هي المصاريف",
+            "بشحال الكومسيون",
+            "بشحال المصاريف",
+            "بشحال هو الكومسيون",
+            "بشحال هو المصاريف",
+            "بشحال هي الكومسيون",
+            "بشحال هي المصاريف"
+          ],
+          "uitleg": "*šḥāl l-kumisyūn?*",
+          "woord": "da-j2-p6-l67-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-geld",
+          "bron": "drieduizend dirham",
+          "antwoorden": [
+            "تلت آلاف درهم",
+            "تلت آلاف د الدراهم",
+            "تلتالاف درهم",
+            "تلتالاف د الدراهم",
+            "3000 درهم",
+            "3000 د الدراهم",
+            "تلات آلاف درهم",
+            "تلات آلاف د الدراهم"
+          ],
+          "uitleg": "*tlət ālāf dərhəm*.",
+          "woord": "da-j2-p6-l67-w19"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-geld",
+          "opdracht": "Speel hardop een bezoek aan de bank: je wilt geld opnemen, geld sturen naar familie en vragen over een lening. Noem alle bedragen hardop in dirham en in rial.",
+          "model": [
+            {
+              "ar": "بغيت نصيفط ألفين وخمسمية درهم لجداتي. هادي خمسين ألف ريال!",
+              "tr": "bġīt nṣīfəṭ ʾalfayn u xəmsmyya dərhəm l-jəddāti. hādi xəmsīn ʾalf ryāl!",
+              "nl": "Ik wil 2.500 dirham naar mijn oma sturen. Dat is vijftigduizend rial!"
+            },
+            {
+              "ar": "واش ممكن تشرح ليا الكريدي؟ شحال غادي نخلص ف الشهر؟",
+              "tr": "wāš mumkin təšrəḥ liya l-krīdi? šḥāl ġādi nxəlləṣ f š-šhər?",
+              "nl": "Zou u me de lening kunnen uitleggen? Hoeveel ga ik per maand betalen?"
+            }
+          ],
+          "checklist": [
+            "Ik noemde minstens zes bedragen boven de duizend.",
+            "Ik rekende minstens twee bedragen om naar rial.",
+            "Ik vroeg naar de kosten.",
+            "Ik gebruikte *wāš mumkin*."
+          ],
+          "uitleg": "Oefen met kassabonnen: lees elk bedrag voor en reken het om naar rial. Na twintig bonnen gaat het vanzelf."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-geld",
+        "paren": [
+          {
+            "ar": "حساب بنكي",
+            "nl": "bankrekening",
+            "woord": "da-j2-p6-l67-w01"
+          },
+          {
+            "ar": "گيشي أوطوماتيك",
+            "nl": "geldautomaat",
+            "woord": "da-j2-p6-l67-w02"
+          },
+          {
+            "ar": "كولية",
+            "nl": "pakketje",
+            "woord": "da-j2-p6-l67-w15"
+          },
+          {
+            "ar": "ورو",
+            "nl": "euro",
+            "woord": "da-j2-p6-l67-w13"
+          },
+          {
+            "ar": "مليار",
+            "nl": "miljard",
+            "woord": "da-j2-p6-l67-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geld",
+        "vraag": "Hoe zeg je 8.000?",
+        "opties": [
+          "تمن آلاف",
+          "تمنية ألف",
+          "تمانين ألف"
+        ],
+        "juist": 0,
+        "uitleg": "3 tot en met 10: *ālāf*.",
+        "woord": "da-j2-p6-l67-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geld",
+        "vraag": "{ar|هادي بميتين ريال}. Hoeveel dirham?",
+        "opties": [
+          "10",
+          "20",
+          "200"
+        ],
+        "juist": 0,
+        "uitleg": "200 gedeeld door 20.",
+        "woord": "da-j1-p2-l17-w20"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geld",
+        "vraag": "Wie krijgt nog geld als je zegt {ar|كانتسال ليه ميات درهم}?",
+        "opties": [
+          "ik",
+          "hij",
+          "niemand"
+        ],
+        "juist": 0,
+        "uitleg": "Ik heb van hem tegoed.",
+        "woord": "da-j2-p6-l67-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geld",
+        "vraag": "Iemand zegt dat een appartement {ar|ستين مليون} kost (in centimes). Hoeveel dirham is dat?",
+        "opties": [
+          "600.000",
+          "60.000",
+          "6.000.000"
+        ],
+        "juist": 0,
+        "uitleg": "60 keer 10.000.",
+        "woord": "da-j2-p6-l62-w06"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-geld",
+        "tekst": "هاد الورقة مزورة!",
+        "vraag": "Wat is er met het biljet?",
+        "opties": [
+          "Het is vals.",
+          "Het is oud.",
+          "Het is gescheurd."
+        ],
+        "juist": 0,
+        "uitleg": "*mzəwwra*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-geld",
+        "tekst": "خلصت سبعطاش ألف درهم ف الرحلة",
+        "vraag": "Wat kostte de reis?",
+        "opties": [
+          "17.000 dirham",
+          "7.000 dirham",
+          "70.000 dirham"
+        ],
+        "juist": 0,
+        "uitleg": "*sbəʿṭāš ʾalf*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-geld",
+        "zin": "الگيشي كلا ___ الكارط.",
+        "nl": "De automaat heeft mijn pas ingeslikt.",
+        "antwoord": [
+          "ليا"
+        ],
+        "uitleg": "Het overkwam mij.",
+        "woordbank": [
+          "ليا",
+          "معايا",
+          "عليا"
+        ],
+        "woord": "da-j2-p6-l67-w02"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-geld",
+        "zin": "دخلت الكود ___ وحبسات الكارط.",
+        "nl": "Ik voerde de code verkeerd in en de pas werd geblokkeerd.",
+        "antwoord": [
+          "غالط"
+        ],
+        "uitleg": "Fout.",
+        "woordbank": [
+          "غالط",
+          "مزور",
+          "ناقص"
+        ],
+        "woord": "da-j2-p6-l67-w21"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-geld",
+        "nl": "Hoeveel gaat het kosten om tweehonderd euro te sturen?",
+        "woorden": [
+          "شحال",
+          "غادي",
+          "نخلص",
+          "باش",
+          "نصيفط",
+          "ميتين",
+          "أورو؟"
+        ],
+        "uitleg": "Doel met {ar|باش}."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-geld",
+        "bron": "خويا سلف ليا الفلوس، والشهر الجاي غادي نردهم ليه.",
+        "antwoorden": [
+          "mijn broer leende me geld, en volgende maand geef ik het hem terug",
+          "mijn broer leende me geld, en volgende maand geef ik het aan hem terug",
+          "mijn broer leende me geld, en volgende maand ga ik het hem teruggeven",
+          "mijn broer leende me geld en volgende maand geef ik het hem terug",
+          "mijn broer leende me geld en volgende maand geef ik het aan hem terug",
+          "mijn broer leende me geld en volgende maand ga ik het hem teruggeven",
+          "mijn broer heeft me geld geleend, en volgende maand geef ik het hem terug",
+          "mijn broer heeft me geld geleend, en volgende maand geef ik het aan hem terug",
+          "mijn broer heeft me geld geleend, en volgende maand ga ik het hem teruggeven",
+          "mijn broer heeft me geld geleend en volgende maand geef ik het hem terug",
+          "mijn broer heeft me geld geleend en volgende maand geef ik het aan hem terug",
+          "mijn broer heeft me geld geleend en volgende maand ga ik het hem teruggeven"
+        ],
+        "uitleg": "{ar|الفلوس} is meervoud: *-hum*.",
+        "tr": "xūya sləf liya l-flūs, u š-šhər j-jāy ġādi nrəddhum līh.",
+        "woord": "da-j1-p4-l38-w11"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-geld",
+        "bron": "Ik spaar elke maand.",
+        "antwoorden": [
+          "كانوفر كل شهر",
+          "أنا كانوفر كل شهر"
+        ],
+        "uitleg": "*kanwəffər kul šhər*.",
+        "woord": "da-j2-p6-l67-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-geld",
+        "bron": "Geef me de bon. (tegen een man)",
+        "antwoorden": [
+          "عطيني الوصل",
+          "عطيني الروسي"
+        ],
+        "uitleg": "*ʿṭīni l-wəṣl*.",
+        "woord": "da-j2-p6-l67-w18"
+      }
+    ]
+  }
+}

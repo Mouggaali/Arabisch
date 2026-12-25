@@ -1,16 +1,20 @@
 // Vandaag: wat staat er nu klaar? Te herhalen kaarten, de volgende les en je zwakste punt.
 
-import { h, icon, pct, formatDate } from '../core/util.js';
+import { h, icon, pct, formatDate, today } from '../core/util.js';
 import { content } from '../core/content.js';
-import { store } from '../core/store.js';
+import { store, course } from '../core/store.js';
 import { dueToday, difficult } from '../core/srs.js';
 import { ar, tr, meter } from '../ui/components.js';
 import { PARTS, sizeParts } from '../ui/world.js';
-import { unitStatus, planProgress, partLevels, weakTags, todayGoal, streak, weekPlan } from './progress-model.js';
+import { unitStatus, planProgress, partLevels, weakTags, todayGoal, streak, weekPlan, applyFreezes, isRestDay, PACE } from './progress-model.js';
 
 export async function renderToday(main) {
   const c = await content.curriculum();
-  const due = dueToday();
+  applyFreezes();
+  const dueHerk = dueToday().length;
+  const dueAct = dueToday({ dir: 'actief' }).length;
+  const due = { length: dueHerk + dueAct };
+  const vries = store.state.reeks?.bevriezingen || 0;
   const next = c.order.find((u) => u.bestand && unitStatus(u).key !== 'afgerond');
   const plan = planProgress(c);
   const levels = partLevels(c);
@@ -41,10 +45,13 @@ export async function renderToday(main) {
         h('div.btn-row',
           due.length ? h('a.btn', { href: '#/kaarten' }, icon('cards'), `Herhaal ${due.length} kaarten`) : null,
           next ? h('a.btn' + (due.length ? '.btn--ghost' : ''), { href: `#/les/${next.id}/${nextPart}` }, icon('book'), nextStatus.key === 'nieuw' ? 'Begin les' : 'Ga verder') : null),
+        dueAct ? h('p.soft.small', { style: { margin: '8px 0 0' } }, `${dueHerk} om te herkennen · ${dueAct} om zelf te geven (Nl → Ar)`) : null,
         h('div.goal', { style: { marginTop: '16px' } },
           h('div.kv',
             h('span.small', goal.gehaald ? 'Dagdoel gehaald' : 'Dagdoel', ` · ${goal.gedaan} / ${goal.doel}`),
-            h('span.small.streak', { title: 'Dagen op rij geoefend' }, icon('flame'), reeks === 1 ? '1 dag op rij' : `${reeks} dagen op rij`)),
+            h('span.small.streak', { title: 'Dagen op rij geoefend' }, icon('flame'), reeks === 1 ? '1 dag op rij' : `${reeks} dagen op rij`,
+              vries ? h('span.freeze', { title: 'Een bevriezing vangt één gemiste dag op. Je verdient er een na elke 7 dagen op rij (hooguit 2).' }, ` · ❄ ${vries}`) : '',
+              isRestDay(today()) ? h('span.soft', ' · rustdag') : '')),
           meter(goal.ratio, goal.gehaald ? 'var(--good)' : null, true)))),
 
     weekPanel(week, tekst),
@@ -52,7 +59,7 @@ export async function renderToday(main) {
     h('div.grid-2', { style: { marginTop: '18px' } },
       h('section.panel.glass',
         h('h2', 'Jouw meerjarenplan'),
-        h('p.sub', `${plan.done} van ${plan.total} eenheden afgerond (jaar 1 tot en met 3).`),
+        h('p.sub', `${plan.done} van ${plan.total} eenheden afgerond (jaar 1 tot en met ${c.jaren.length}).`),
         meter(plan.ratio),
         h('h3', 'Beheersing per lesonderdeel'),
         h('div', Object.entries(PARTS).map(([k, p]) =>
@@ -78,7 +85,7 @@ function weekPanel(w, tekst) {
   return h('section.panel.glass', { style: { marginTop: '18px' } },
     h('div.kv', h('h2', { style: { margin: 0 } }, icon('calendar'), ` Week ${w.week}`),
       h('span.soft.small', `gestart op ${formatDate(w.start)}`)),
-    h('p.sub', `${status} Volgens het leerplan (± 1,5 eenheid per week) had je nu ${w.expected} van de ${w.total} eenheden af; je hebt er ${w.done}.`),
+    h('p.sub', `${status} Volgens het leerplan (± ${String(PACE).replace('.', ',')} eenheid per week) had je nu ${w.expected} van de ${w.total} eenheden af; je hebt er ${w.done}.`),
     w.next.length
       ? h('ul.list.rows', w.next.map((u) => h('li', h('a.result-link', { href: `#/les/${u.id}` }, h('span.code', u.code), h('span', u.titel)))))
       : h('p.soft', 'Alle eenheden zijn afgerond.'),
@@ -89,6 +96,11 @@ function weekPanel(w, tekst) {
 
 function greeting() {
   const hr = new Date().getHours();
+  if (course.id === 'darija') {
+    if (hr < 12) return 'Ṣbāḥ l-xīr. Klaar voor vandaag?';
+    if (hr < 18) return 'Slām. Tijd voor Darija.';
+    return 'Msa l-xīr. Nog even oefenen?';
+  }
   if (hr < 12) return 'Ṣabāḥ al-ḫayr. Klaar voor vandaag?';
   if (hr < 18) return 'Marḥaban. Tijd voor Arabisch.';
   return 'Masāʾ al-ḫayr. Nog even oefenen?';

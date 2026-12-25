@@ -1,0 +1,1098 @@
+{
+  "id": "da-j1-p4-l43",
+  "code": "L43",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Reizen",
+  "thema": "Een kaartje kopen en een reis beschrijven",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen dat iemand onderweg is, zit, staat of slaapt.",
+    "beschrijven wat iemand aanheeft en bij zich heeft.",
+    "een kaartje kopen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p4-l43-w01",
+      "ar": "جاي",
+      "tr": "jāy",
+      "nl": [
+        "onderweg hierheen",
+        "komend"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w02",
+      "ar": "جاية",
+      "tr": "jāyya",
+      "nl": [
+        "onderweg hierheen (over een vrouw)",
+        "komend (vrouwelijk)"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w03",
+      "ar": "راجع",
+      "tr": "rājəʿ",
+      "nl": [
+        "onderweg terug"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w04",
+      "ar": "راجعة",
+      "tr": "rājʿa",
+      "nl": [
+        "onderweg terug (over een vrouw)"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w05",
+      "ar": "گالس",
+      "tr": "gāləs",
+      "nl": [
+        "(is) aan het zitten, zit"
+      ],
+      "soort": "deelwoord",
+      "alt": [
+        "جالس",
+        "كالس"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l43-w06",
+      "ar": "واقف",
+      "tr": "wāqəf",
+      "nl": [
+        "(is) aan het staan, staat"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w07",
+      "ar": "ناعس",
+      "tr": "nāʿəs",
+      "nl": [
+        "(is) aan het slapen, slaapt"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w08",
+      "ar": "راكب",
+      "tr": "rākəb",
+      "nl": [
+        "zit in (een voertuig)"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w09",
+      "ar": "نازل",
+      "tr": "nāzəl",
+      "nl": [
+        "stapt uit, gaat omlaag"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w10",
+      "ar": "لابس",
+      "tr": "lābəs",
+      "nl": [
+        "heeft aan, draagt"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w11",
+      "ar": "هاز",
+      "tr": "hāzz",
+      "nl": [
+        "draagt, heeft bij zich"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w12",
+      "ar": "مسافر",
+      "tr": "msāfər",
+      "nl": [
+        "op reis",
+        "reiziger"
+      ],
+      "soort": "deelwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w13",
+      "ar": "كار",
+      "tr": "kār",
+      "nl": [
+        "reisbus, streekbus"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Een stadsbus is {ar|طوبيس}."
+    },
+    {
+      "id": "da-j1-p4-l43-w14",
+      "ar": "باطو",
+      "tr": "baṭu",
+      "nl": [
+        "boot"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*bateau*)."
+    },
+    {
+      "id": "da-j1-p4-l43-w15",
+      "ar": "مينا",
+      "tr": "mīna",
+      "nl": [
+        "haven"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "مرسى"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l43-w16",
+      "ar": "حدود",
+      "tr": "ḥudūd",
+      "nl": [
+        "grens"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w17",
+      "ar": "ديوانة",
+      "tr": "dīwāna",
+      "nl": [
+        "douane"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w18",
+      "ar": "فيزا",
+      "tr": "viza",
+      "nl": [
+        "visum"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l43-w19",
+      "ar": "روطار",
+      "tr": "ruṭār",
+      "nl": [
+        "vertraging"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*retard*).",
+      "alt": [
+        "روتار"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l43-w20",
+      "ar": "گيشي",
+      "tr": "gīši",
+      "nl": [
+        "loket"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*guichet*).",
+      "alt": [
+        "كيشي"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l43-w21",
+      "ar": "ألي روتور",
+      "tr": "ali-rutūr",
+      "nl": [
+        "retour"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Uit het Frans (*aller-retour*).",
+      "alt": [
+        "الي روتور",
+        "أليروتور"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l43-w22",
+      "ar": "طريق السلامة",
+      "tr": "ṭrīq s-salāma",
+      "nl": [
+        "goede reis"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Nu bezig of onderweg: gāləs, jāy, rājəʿ",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أنا جاي!",
+              "tr": "āna jāy!",
+              "nl": "Ik kom eraan! (een man)"
+            },
+            {
+              "ar": "سلمى گالسة حدا السرجم.",
+              "tr": "Salma gālsa ḥda s-sərjəm.",
+              "nl": "Salma zit bij het raam."
+            },
+            {
+              "ar": "الدراري ناعسين.",
+              "tr": "d-drāri nāʿsīn.",
+              "nl": "De kinderen slapen."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Voor *onderweg zijn, zitten, staan, slapen* en *aanhebben* gebruik je op dit moment geen *ka-*, maar het **deelwoord**. Het patroon: een lange **ā** na de eerste letter."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Werkwoord",
+            "Man",
+            "Vrouw",
+            "Groep"
+          ],
+          "rijen": [
+            [
+              "zitten",
+              "گالس|gāləs",
+              "گالسة|gālsa",
+              "گالسين|gālsīn"
+            ],
+            [
+              "slapen",
+              "ناعس|nāʿəs",
+              "ناعسة|nāʿsa",
+              "ناعسين|nāʿsīn"
+            ],
+            [
+              "terug",
+              "راجع|rājəʿ",
+              "راجعة|rājʿa",
+              "راجعين|rājʿīn"
+            ],
+            [
+              "komen",
+              "جاي|jāy",
+              "جاية|jāyya",
+              "جايين|jāyyīn"
+            ],
+            [
+              "gaan",
+              "غادي|ġādi",
+              "غادية|ġādya",
+              "غاديين|ġādyīn"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Een deelwoord is een bijvoeglijk naamwoord: het beschrijft hoe iemand er **nu bij zit**. Daarom krijgt het geen *ik* of *jij*, maar wel *‑a* en *‑īn*, net als *ʿəyyān*. Je kent het al zonder het te weten: *sākən* (wonend) en *xəddām* (werkend)."
+        }
+      ]
+    },
+    {
+      "titel": "Het verschil met ka-",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Altijd, vaak (ka-)",
+            "Nu (deelwoord)"
+          ],
+          "rijen": [
+            [
+              "كاننعس بكري|kannʿəs bəkri",
+              "أنا ناعس|āna nāʿəs"
+            ],
+            [
+              "كانلبس الجلابة|kanlbəs j-jəllāba",
+              "أنا لابس الجلابة|āna lābəs j-jəllāba"
+            ],
+            [
+              "كانمشي للسوق|kanmši l-s-sūq",
+              "أنا غادي للسوق|āna ġādi l-s-sūq"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Links staat een **gewoonte**: *ik slaap vroeg, ik draag weleens een djellaba, ik ga (altijd) naar de markt*. Rechts zie je het nu gebeuren."
+        },
+        {
+          "type": "waarom",
+          "md": "Bij *eten* en *schrijven* kan *ka-* ook *nu* betekenen: daar gebeurt iets. Bij *zitten, slapen, aanhebben* gebeurt er niets, het is een **toestand**. En *onderweg zijn* voelt voor het Darija ook als een toestand. Toestand is dus deelwoord."
+        },
+        {
+          "type": "letop",
+          "md": "Zo snap je ook {ar|غادي} beter. *āna ġādi* is *ik ben onderweg*, *āna ġādi nākul* is *ik ga eten*. Eerst was het lopen, daarna werd het de toekomst."
+        }
+      ]
+    },
+    {
+      "titel": "Niet: māši of ma…š",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أنا ماشي ناعس!",
+              "tr": "āna māši nāʿəs!",
+              "nl": "Ik slaap niet!"
+            },
+            {
+              "ar": "هو ماشي جاي.",
+              "tr": "huwa māši jāy.",
+              "nl": "Hij komt niet."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Een deelwoord ontken je zoals een bijvoeglijk naamwoord: met **{ar|ماشي}**."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|ماشي} hoort bij wat iets of iemand **is**, {ar|ما … ش} bij wat iemand **doet**. Het deelwoord zegt hoe iemand is."
+        },
+        {
+          "type": "letop",
+          "md": "Bij *ġādi* als toekomst weet je al dat het {ar|ما غاديش} is: daar is het een hulpwerkwoord geworden. Je hoort ook {ar|ما جايش} voor *hij komt niet*."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: een kaartje kopen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سلام، بغيت تيكي لمراكش، عافاك.",
+              "tr": "slām, bġīt tiki l-Mərrākəš, ʿāfāk.",
+              "nl": "Hallo, ik wil graag een kaartje naar Marrakesh."
+            },
+            {
+              "ar": "ماشي ولا ألي روتور؟",
+              "tr": "māši wəlla ali-rutūr?",
+              "nl": "Enkele reis of retour?"
+            },
+            {
+              "ar": "ألي روتور. فوقاش كايخرج التران؟",
+              "tr": "ali-rutūr. fuqāš kayxrəj t-trān?",
+              "nl": "Retour. Hoe laat vertrekt de trein?"
+            },
+            {
+              "ar": "مع الجوج، ولكن فيه روطار د ربع ساعة.",
+              "tr": "mʿa j-jūj, walākin fīh ruṭār d rbəʿ sāʿa.",
+              "nl": "Om twee uur, maar hij heeft een kwartier vertraging."
+            },
+            {
+              "ar": "ماشي مشكل. واش هاد البلاصة خاوية؟",
+              "tr": "māši muškil. wāš had l-blāṣa xāwya?",
+              "nl": "Geen probleem. Is deze plaats vrij?"
+            },
+            {
+              "ar": "لا، واحد السيد گالس هنا.",
+              "tr": "la, wāḥəd s-siyyəd gāləs hna.",
+              "nl": "Nee, hier zit een meneer."
+            },
+            {
+              "ar": "واخا، شكرا. طريق السلامة!",
+              "tr": "wāxxa, šukran. ṭrīq s-salāma!",
+              "nl": "Oké, bedankt. Goede reis!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Hier is {ar|ماشي} (*māši*) het deelwoord van *gaan*: *alleen heen*. Het klinkt net als {ar|ماشي} van *niet*; de situatie maakt het duidelijk. {ar|خاوي} (*xāwi*), vrouwelijk {ar|خاوية}, is *leeg, vrij*."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "كار",
+              "nl": "reisbus",
+              "woord": "da-j1-p4-l43-w13"
+            },
+            {
+              "ar": "باطو",
+              "nl": "boot",
+              "woord": "da-j1-p4-l43-w14"
+            },
+            {
+              "ar": "حدود",
+              "nl": "grens",
+              "woord": "da-j1-p4-l43-w16"
+            },
+            {
+              "ar": "ديوانة",
+              "nl": "douane",
+              "woord": "da-j1-p4-l43-w17"
+            },
+            {
+              "ar": "روطار",
+              "nl": "vertraging",
+              "woord": "da-j1-p4-l43-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-bezig",
+          "paren": [
+            {
+              "ar": "گالس",
+              "nl": "zit",
+              "woord": "da-j1-p4-l43-w05"
+            },
+            {
+              "ar": "واقف",
+              "nl": "staat",
+              "woord": "da-j1-p4-l43-w06"
+            },
+            {
+              "ar": "ناعس",
+              "nl": "slaapt",
+              "woord": "da-j1-p4-l43-w07"
+            },
+            {
+              "ar": "لابس",
+              "nl": "heeft aan",
+              "woord": "da-j1-p4-l43-w10"
+            },
+            {
+              "ar": "راجع",
+              "nl": "onderweg terug",
+              "woord": "da-j1-p4-l43-w03"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-bezig",
+          "tekst": "أنا جاية",
+          "vraag": "Wie zegt dit?",
+          "opties": [
+            "een vrouw",
+            "een man",
+            "een groep"
+          ],
+          "juist": 0,
+          "uitleg": "*jāyya*: vrouwelijk."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-gesprek",
+          "vraag": "Iemand vertrekt op reis. Wat zeg je?",
+          "opties": [
+            "طريق السلامة",
+            "بصحتك",
+            "الله يشافيك"
+          ],
+          "juist": 0,
+          "uitleg": "*Goede reis!*",
+          "woord": "da-j1-p4-l43-w22"
+        }
+      ]
+    },
+    {
+      "titel": "Het deelwoord",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-bezig",
+          "instructie": "Geef het deelwoord van \"zitten\":",
+          "rijen": [
+            {
+              "label": "man",
+              "antwoord": "گالس",
+              "tr": "gāləs"
+            },
+            {
+              "label": "vrouw",
+              "antwoord": "گالسة",
+              "tr": "gālsa"
+            },
+            {
+              "label": "groep",
+              "antwoord": "گالسين",
+              "tr": "gālsīn"
+            }
+          ],
+          "uitleg": "*-a* en *-īn*, zoals bij een bijvoeglijk naamwoord."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-bezig",
+          "instructie": "Geef het deelwoord van \"terugkomen\":",
+          "rijen": [
+            {
+              "label": "man",
+              "antwoord": "راجع",
+              "tr": "rājəʿ"
+            },
+            {
+              "label": "vrouw",
+              "antwoord": "راجعة",
+              "tr": "rājʿa"
+            },
+            {
+              "label": "groep",
+              "antwoord": "راجعين",
+              "tr": "rājʿīn"
+            }
+          ],
+          "uitleg": "Lange *ā* na de eerste letter."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-bezig",
+          "zin": "سكتو! البنت ___.",
+          "nl": "Stil! Het meisje slaapt.",
+          "antwoord": [
+            "ناعسة"
+          ],
+          "uitleg": "Nu, een toestand: het deelwoord.",
+          "woordbank": [
+            "ناعسة",
+            "كاتنعس",
+            "ناعس"
+          ],
+          "woord": "da-j1-p4-l43-w07"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-bezig",
+          "zin": "شكون هاد السيد اللي ___ كاسكيطة؟",
+          "nl": "Wie is die meneer die een pet op heeft?",
+          "antwoord": [
+            "لابس"
+          ],
+          "uitleg": "Hij heeft aan: *lābəs*.",
+          "woordbank": [
+            "لابس",
+            "لابسة",
+            "راكب"
+          ],
+          "woord": "da-j1-p4-l43-w10"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bezig",
+          "vraag": "Welke zin gaat over **nu**?",
+          "opties": [
+            "أنا غادي للخدمة",
+            "كانمشي للخدمة",
+            "مشيت للخدمة"
+          ],
+          "juist": 0,
+          "uitleg": "*Ik ben onderweg.*",
+          "woord": "da-j1-p3-l33-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bezig",
+          "vraag": "Hoe zeg je \"Ze slaapt niet\"?",
+          "opties": [
+            "ماشي ناعسة",
+            "ما ناعسة",
+            "ما نعستش"
+          ],
+          "juist": 0,
+          "uitleg": "Deelwoord: {ar|ماشي}. {ar|ما نعستش} is *ik sliep niet*.",
+          "woord": "da-j1-p4-l43-w07"
+        }
+      ]
+    },
+    {
+      "titel": "Op reis",
+      "items": [
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "التران فيه روطار د نص ساعة",
+          "vraag": "Hoeveel vertraging?",
+          "opties": [
+            "een half uur",
+            "een kwartier",
+            "een uur"
+          ],
+          "juist": 0,
+          "uitleg": "*nəṣṣ sāʿa*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-woorden",
+          "zin": "شري التيكي من ___.",
+          "nl": "Koop het kaartje bij het loket.",
+          "antwoord": [
+            "الگيشي"
+          ],
+          "uitleg": "{ar|گيشي}: loket.",
+          "woordbank": [
+            "الگيشي",
+            "الباطو",
+            "الحدود"
+          ],
+          "woord": "da-j1-p4-l43-w20"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-bezig",
+          "nl": "De reizigers staan voor de bus.",
+          "woorden": [
+            "المسافرين",
+            "واقفين",
+            "قدام",
+            "الكار."
+          ],
+          "uitleg": "Groep: *-īn*.",
+          "ook": [
+            [
+              "قدام",
+              "الكار.",
+              "المسافرين",
+              "واقفين"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-bezig",
+          "nl": "We zijn onderweg terug uit Spanje met de boot.",
+          "woorden": [
+            "حنا",
+            "راجعين",
+            "من",
+            "إسپانيا",
+            "ف",
+            "الباطو."
+          ],
+          "uitleg": "{ar|راجعين من}: terug uit.",
+          "ook": [
+            [
+              "حنا",
+              "راجعين",
+              "ف",
+              "الباطو.",
+              "من",
+              "إسپانيا"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-bezig",
+          "bron": "فين نتا؟ — أنا راكب ف الطوبيس.",
+          "antwoorden": [
+            "waar ben je? — ik zit in de bus",
+            "waar ben je? - ik zit in de bus",
+            "waar ben je? ik zit in de bus",
+            "waar ben jij? — ik zit in de bus",
+            "waar ben jij? - ik zit in de bus",
+            "waar ben jij? ik zit in de bus",
+            "waar ben je? ik zit in de bus",
+            "waar ben jij? ik zit in de bus"
+          ],
+          "uitleg": "{ar|راكب}: in een voertuig zitten.",
+          "tr": "fīn nta? — āna rākəb f ṭ-ṭūbīs.",
+          "woord": "da-j1-p4-l43-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-bezig",
+          "bron": "هاز باليزة كبيرة.",
+          "antwoorden": [
+            "hij draagt een grote koffer",
+            "hij draag een grote koffer",
+            "ik draagt een grote koffer",
+            "ik draag een grote koffer",
+            "hij heeft een grote koffer bij zich"
+          ],
+          "uitleg": "{ar|هاز}: dragen, bij je hebben.",
+          "tr": "hāzz bālīza kbīra.",
+          "woord": "da-j1-p4-l43-w11"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bezig",
+          "bron": "Ik kom eraan! (een man)",
+          "antwoorden": [
+            "جاي",
+            "أنا جاي"
+          ],
+          "uitleg": "*āna jāy*.",
+          "woord": "da-j1-p4-l43-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bezig",
+          "bron": "De kinderen slapen. (nu)",
+          "antwoorden": [
+            "الدراري ناعسين",
+            "الولاد ناعسين"
+          ],
+          "uitleg": "*d-drāri nāʿsīn*.",
+          "woord": "da-j1-p4-l43-w07"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-woorden",
+          "bron": "Ik wil een retour naar Fes.",
+          "antwoorden": [
+            "بغيت ألي روتور لفاس",
+            "بغيت ألي روتور ل فاس",
+            "بغيت اليروتور لفاس",
+            "بغيت اليروتور ل فاس",
+            "بغيت تيكي ألي روتور لفاس",
+            "بغيت تيكي ألي روتور ل فاس",
+            "بغيت تيكي اليروتور لفاس",
+            "بغيت تيكي اليروتور ل فاس",
+            "أنا بغيت ألي روتور لفاس",
+            "أنا بغيت ألي روتور ل فاس",
+            "أنا بغيت اليروتور لفاس",
+            "أنا بغيت اليروتور ل فاس",
+            "أنا بغيت تيكي ألي روتور لفاس",
+            "أنا بغيت تيكي ألي روتور ل فاس",
+            "أنا بغيت تيكي اليروتور لفاس",
+            "أنا بغيت تيكي اليروتور ل فاس"
+          ],
+          "uitleg": "*bġīt ali-rutūr l-Fās*.",
+          "woord": "da-j1-p4-l43-w21"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-bezig",
+          "opdracht": "Beschrijf hardop een perron of een foto met mensen: wie zit, staat, slaapt, komt aan, wat hebben ze aan en bij zich? Koop daarna een kaartje.",
+          "model": [
+            {
+              "ar": "واحد المرا گالسة ولابسة جلابة زرقة. راجلها واقف وهاز الباليزة.",
+              "tr": "wāḥəd l-mra gālsa u lābsa jəllāba zərqa. rājəlha wāqəf u hāzz l-bālīza.",
+              "nl": "Een vrouw zit en heeft een blauwe djellaba aan. Haar man staat en draagt de koffer."
+            },
+            {
+              "ar": "بغيت جوج تيكيات لطنجة. فوقاش كايوصل التران؟",
+              "tr": "bġīt jūj tikiyāt l-Ṭanja. fuqāš kaywṣəl t-trān?",
+              "nl": "Ik wil twee kaartjes naar Tanger. Hoe laat komt de trein aan?"
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte minstens zes deelwoorden.",
+            "Ik gaf ze *-a* of *-īn* waar dat moest.",
+            "Ik zei wat mensen aanhebben.",
+            "Ik kocht een kaartje en vroeg naar de tijd."
+          ],
+          "uitleg": "Een druk station is de beste oefenplek: beschrijf in je hoofd iedereen die je ziet."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "مينا",
+            "nl": "haven",
+            "woord": "da-j1-p4-l43-w15"
+          },
+          {
+            "ar": "فيزا",
+            "nl": "visum",
+            "woord": "da-j1-p4-l43-w18"
+          },
+          {
+            "ar": "مسافر",
+            "nl": "reiziger",
+            "woord": "da-j1-p4-l43-w12"
+          },
+          {
+            "ar": "نازل",
+            "nl": "stapt uit",
+            "woord": "da-j1-p4-l43-w09"
+          },
+          {
+            "ar": "گيشي",
+            "nl": "loket",
+            "woord": "da-j1-p4-l43-w20"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bezig",
+        "vraag": "Wat betekent {ar|أنا راجع}?",
+        "opties": [
+          "Ik ben onderweg terug.",
+          "Ik ben teruggekomen.",
+          "Ik ga vaak terug."
+        ],
+        "juist": 0,
+        "uitleg": "Een deelwoord: nu onderweg.",
+        "woord": "da-j1-p4-l43-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bezig",
+        "vraag": "Welke zin is een gewoonte?",
+        "opties": [
+          "كانلبس سباط كحل",
+          "أنا لابس سباط كحل",
+          "غادي نلبس سباط كحل"
+        ],
+        "juist": 0,
+        "uitleg": "*Ka-* bij een gewoonte.",
+        "woord": "da-j1-p4-l43-w10"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bezig",
+        "vraag": "Een groep vrienden is onderweg. Wat zeggen ze?",
+        "opties": [
+          "حنا جايين",
+          "حنا جاي",
+          "حنا كانجيو"
+        ],
+        "juist": 0,
+        "uitleg": "Groep: *jāyyīn*.",
+        "woord": "da-j1-p4-l43-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bezig",
+        "vraag": "Hoe ontken je een deelwoord?",
+        "opties": [
+          "met *māši*",
+          "met *ma … š*",
+          "met *la*"
+        ],
+        "juist": 0,
+        "uitleg": "Zoals bij een bijvoeglijk naamwoord."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bezig",
+        "tekst": "الراجل ناعس والمرا واقفة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "De man slaapt en de vrouw staat.",
+          "De man staat en de vrouw slaapt.",
+          "De man slaapt en de vrouw zit."
+        ],
+        "juist": 0,
+        "uitleg": "*nāʿəs … wāqfa*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-woorden",
+        "tekst": "الكار كايوصل مع التسعود ونص",
+        "vraag": "Hoe laat komt de bus aan?",
+        "opties": [
+          "half tien",
+          "half negen",
+          "negen uur"
+        ],
+        "juist": 0,
+        "uitleg": "*Negen en een half* is half tien."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bezig",
+        "zin": "مي ___ حدا با.",
+        "nl": "Mijn moeder zit naast mijn vader.",
+        "antwoord": [
+          "گالسة"
+        ],
+        "uitleg": "Vrouw: *-a*.",
+        "woordbank": [
+          "گالسة",
+          "گالس",
+          "گالسين"
+        ],
+        "woord": "da-j1-p4-l43-w05"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-bezig",
+        "instructie": "Geef het deelwoord van \"komen\":",
+        "rijen": [
+          {
+            "label": "man",
+            "antwoord": "جاي",
+            "tr": "jāy"
+          },
+          {
+            "label": "vrouw",
+            "antwoord": "جاية",
+            "tr": "jāyya"
+          },
+          {
+            "label": "groep",
+            "antwoord": "جايين",
+            "tr": "jāyyīn"
+          }
+        ],
+        "uitleg": "*jāy, jāyya, jāyyīn*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-bezig",
+        "nl": "Wie is dat meisje dat een groene jurk aanheeft?",
+        "woorden": [
+          "شكون",
+          "ديك",
+          "البنت",
+          "اللي",
+          "لابسة",
+          "كسوة",
+          "خضرة؟"
+        ],
+        "uitleg": "{ar|اللي} is hier *die, dat*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-woorden",
+        "bron": "سولونا ف الديوانة شنو هازين ف الباليزة.",
+        "antwoorden": [
+          "bij de douane vroegen ze ons wat we in de koffer hadden",
+          "bij de douane vroegen ze ons wat we in de koffer hebben",
+          "bij de douane vroegen ze ons wat we in de koffer dragen",
+          "bij de douane vroegen ze ons wat we in onze koffer hadden",
+          "bij de douane vroegen ze ons wat we in onze koffer hebben",
+          "bij de douane vroegen ze ons wat we in onze koffer dragen",
+          "bij de douane vroegen ze ons wat wij in de koffer hadden",
+          "bij de douane vroegen ze ons wat wij in de koffer hebben",
+          "bij de douane vroegen ze ons wat wij in de koffer dragen",
+          "bij de douane vroegen ze ons wat wij in onze koffer hadden",
+          "bij de douane vroegen ze ons wat wij in onze koffer hebben",
+          "bij de douane vroegen ze ons wat wij in onze koffer dragen",
+          "ze vroegen ons bij de douane wat we in de koffer hadden",
+          "ze vroegen ons bij de douane wat we in de koffer hebben",
+          "ze vroegen ons bij de douane wat we in de koffer dragen",
+          "ze vroegen ons bij de douane wat we in onze koffer hadden",
+          "ze vroegen ons bij de douane wat we in onze koffer hebben",
+          "ze vroegen ons bij de douane wat we in onze koffer dragen",
+          "ze vroegen ons bij de douane wat wij in de koffer hadden",
+          "ze vroegen ons bij de douane wat wij in de koffer hebben",
+          "ze vroegen ons bij de douane wat wij in de koffer dragen",
+          "ze vroegen ons bij de douane wat wij in onze koffer hadden",
+          "ze vroegen ons bij de douane wat wij in onze koffer hebben",
+          "ze vroegen ons bij de douane wat wij in onze koffer dragen",
+          "bij de douane hebben ze ons gevraagd wat we in de koffer hadden",
+          "bij de douane hebben ze ons gevraagd wat we in de koffer hebben",
+          "bij de douane hebben ze ons gevraagd wat we in de koffer dragen",
+          "bij de douane hebben ze ons gevraagd wat we in onze koffer hadden",
+          "bij de douane hebben ze ons gevraagd wat we in onze koffer hebben",
+          "bij de douane hebben ze ons gevraagd wat we in onze koffer dragen",
+          "bij de douane hebben ze ons gevraagd wat wij in de koffer hadden",
+          "bij de douane hebben ze ons gevraagd wat wij in de koffer hebben",
+          "bij de douane hebben ze ons gevraagd wat wij in de koffer dragen",
+          "bij de douane hebben ze ons gevraagd wat wij in onze koffer hadden",
+          "bij de douane hebben ze ons gevraagd wat wij in onze koffer hebben",
+          "bij de douane hebben ze ons gevraagd wat wij in onze koffer dragen",
+          "ze hebben ons bij de douane gevraagd wat we in de koffer hadden",
+          "ze hebben ons bij de douane gevraagd wat we in de koffer hebben",
+          "ze hebben ons bij de douane gevraagd wat we in de koffer dragen",
+          "ze hebben ons bij de douane gevraagd wat we in onze koffer hadden",
+          "ze hebben ons bij de douane gevraagd wat we in onze koffer hebben",
+          "ze hebben ons bij de douane gevraagd wat we in onze koffer dragen",
+          "ze hebben ons bij de douane gevraagd wat wij in de koffer hadden",
+          "ze hebben ons bij de douane gevraagd wat wij in de koffer hebben",
+          "ze hebben ons bij de douane gevraagd wat wij in de koffer dragen",
+          "ze hebben ons bij de douane gevraagd wat wij in onze koffer hadden",
+          "ze hebben ons bij de douane gevraagd wat wij in onze koffer hebben",
+          "ze hebben ons bij de douane gevraagd wat wij in onze koffer dragen"
+        ],
+        "uitleg": "*hāzzīn*: bij ons hebben.",
+        "tr": "səwwlūna f d-dīwāna šnu hāzzīn f l-bālīza.",
+        "woord": "da-j1-p4-l43-w17"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bezig",
+        "bron": "Zij komt eraan.",
+        "antwoorden": [
+          "جاية",
+          "هي جاية"
+        ],
+        "uitleg": "*hiya jāyya*.",
+        "woord": "da-j1-p4-l43-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-woorden",
+        "bron": "Goede reis!",
+        "antwoorden": [
+          "طريق السلامة",
+          "بالسلامة"
+        ],
+        "uitleg": "*ṭrīq s-salāma*.",
+        "woord": "da-j1-p4-l43-w22"
+      }
+    ]
+  }
+}

@@ -2,6 +2,7 @@
 import io, json, os
 
 import pathlib
+CURSUS = "fusha"  # zet op "darija" voor de Darija-cursus (content/darija, id's met da-)
 ROOT = str(pathlib.Path(__file__).resolve().parent.parent / "content")
 DAR = {"status": "onzeker", "note": "Darija bevestigen."}
 
@@ -67,13 +68,14 @@ def words(lid, rows, darija=False):
 def w(lid, n): return f"{lid}-w{n:02d}"
 
 def save(j, p, code, typ, titel, thema, leerdoelen, woorden, grammatica, oefeningen, toets, darija=False, woordenUitleg=None, translit=None):
-    lid = f"j{j}-p{p}-{code.lower()}"
+    eigen = CURSUS == "darija"
+    lid = f"{'da-' if eigen else ''}j{j}-p{p}-{code.lower()}"
     d = {"id": lid, "code": code, "type": typ}
-    if darija: d["dialect"] = "darija"
-    d.update({"titel": titel, "thema": thema, "translitStandaard": bool(darija) if translit is None else translit, "leerdoelen": leerdoelen, "woorden": woorden})
+    if darija or eigen: d["dialect"] = "darija"
+    d.update({"titel": titel, "thema": thema, "translitStandaard": (bool(darija) or eigen) if translit is None else translit, "leerdoelen": leerdoelen, "woorden": woorden})
     if woordenUitleg: d["woordenUitleg"] = woordenUitleg
     d.update({"grammatica": grammatica, "oefeningen": [{"titel": t, "items": its} for t, its in oefeningen], "toets": {"drempel": 0.7, "items": toets}})
-    folder = f"{ROOT}/jaar-{j}/periode-{p}"
+    folder = f"{ROOT}{'/darija' if eigen else ''}/jaar-{j}/periode-{p}"
     os.makedirs(folder, exist_ok=True)
     io.open(f"{folder}/{code.lower()}.json", "w", encoding="utf-8", newline="\n").write(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
     n_t = len(toets); assert 12 <= n_t <= 15 or 30 <= n_t <= 45, (code, n_t)

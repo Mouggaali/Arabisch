@@ -1,11 +1,11 @@
 // Afgeleide voortgangscijfers uit store + curriculum. Geen DOM.
 
-import { store } from '../core/store.js';
-import { allCards, stage } from '../core/srs.js';
+import { store, course } from '../core/store.js';
+import { allCards, stage, stageActief } from '../core/srs.js';
 import { today, daysBetween, shuffle } from '../core/util.js';
 
-/** Tempo van het leerplan in eenheden per kalenderweek: 228 eenheden in 3 jaar, vakanties meegerekend. */
-export const PACE = 1.5;
+/** Tempo van het leerplan in eenheden per kalenderweek (per cursus, zie course.js). */
+export const PACE = course.tempo;
 
 export function unitStatus(u) {
   if (!u.bestand) return { key: 'gepland', label: 'nog uit te werken' };
@@ -95,9 +95,14 @@ export function tagSource(lessons, tag) {
 
 export function vocabStats() {
   const cards = allCards();
-  const s = { nieuw: 0, lerend: 0, beheerst: 0, totaal: cards.length };
-  cards.forEach((c) => s[stage(c)]++);
+  const s = { nieuw: 0, lerend: 0, beheerst: 0, totaal: cards.length, actief: { nieuw: 0, lerend: 0, beheerst: 0 } };
+  cards.forEach((c) => { s[stage(c)]++; s.actief[stageActief(c)]++; });
   return s;
+}
+
+/** Aantal beheerste kaarten (herkennen), voor de momentopname per dag. */
+export function masteredCount() {
+  return allCards().filter((c) => stage(c) === 'beheerst').length;
 }
 
 /** Activiteit op één dag: herhaalde kaarten + oefenantwoorden. */
@@ -113,15 +118,135 @@ export function todayGoal() {
   return { gedaan, doel, ratio: Math.min(1, gedaan / doel), gehaald: gedaan >= doel };
 }
 
+/** Is deze dag ('JJJJ-MM-DD') een ingestelde rustdag? */
+export function isRestDay(key) {
+  const [y, m, d] = key.split('-').map(Number);
+  return (store.settings.rustdagen || []).includes(new Date(y, m - 1, d).getDay());
+}
+
+/** Is deze dag met een bevriezing gered? */
+function isFrozen(key) {
+  return (store.state.reeks?.gebruikt || []).includes(key);
+}
+
 /**
- * Reeks: aantal dagen op rij met activiteit. Vandaag telt mee zodra je iets gedaan hebt;
- * heb je vandaag nog niets gedaan, dan loopt de reeks van gisteren nog door.
+ * Dagen van de huidige reeks, nieuwste eerst: { actief: [...], overgeslagen: [...] }.
+ * Vandaag telt mee zodra je iets gedaan hebt; heb je vandaag nog niets gedaan, dan loopt de reeks van gisteren nog door.
+ * Een rustdag of een bevroren dag zonder activiteit breekt de reeks niet, maar telt ook niet mee.
  */
+function streakDays() {
+  const first = firstActivity();
+  const actief = [];
+  const overgeslagen = [];
+  if (!first) return { actief, overgeslagen };
+  for (let off = dayTotal(today()) > 0 ? 0 : -1; ; off--) {
+    const key = today(off);
+    if (key < first) break;
+    if (dayTotal(key) > 0) actief.push(key);
+    else if (isRestDay(key) || isFrozen(key)) overgeslagen.push(key);
+    else break;
+  }
+  return { actief, overgeslagen };
+}
+
+/** Reeks: aantal dagen met activiteit op rij (rustdagen en bevroren dagen overgeslagen). */
 export function streak() {
-  let off = dayTotal(today()) > 0 ? 0 : -1;
-  let n = 0;
-  while (dayTotal(today(off)) > 0) { n++; off--; }
-  return n;
+  return streakDays().actief.length;
+}
+
+/**
+ * Bevriezingen bijwerken (bij het opstarten en op Vandaag):
+ * 1. Gemiste dagen sinds de laatste actieve dag (geen rustdag) worden bevroren als er genoeg bevriezingen zijn.
+ *    Zijn er te weinig, dan is de reeks gebroken en blijven de bevriezingen bewaard.
+ * 2. Elke 7e actieve dag van de huidige reeks levert een bevriezing op (hooguit 2 in voorraad).
+ */
+export function applyFreezes() {
+  const first = firstActivity();
+  if (!first) return;
+  const missed = [];
+  for (let off = -1; ; off--) {
+    const key = today(off);
+    if (key < first || off < -60) { missed.length = 0; break; }
+    if (dayTotal(key) > 0) break;
+    if (!isRestDay(key) && !isFrozen(key)) missed.push(key);
+  }
+  if (missed.length && missed.length <= (store.state.reeks?.bevriezingen || 0)) {
+    missed.forEach((key) => store.useFreeze(key));
+  }
+  const days = streakDays().actief.slice().reverse();
+  for (let i = 6; i < days.length; i += 7) store.earnFreeze(days[i]);
+}
+
+/** Retentie: deel van de herhalingen (kaarten die je al kende) dat je nog wist, over de laatste n dagen en per week. */
+export function retention(days = 30) {
+  let herhaald = 0;
+  let onthouden = 0;
+  const weken = [];
+  for (let i = days - 1; i >= 0; i--) {
+    const v = store.state.dagen[today(-i)] || {};
+    herhaald += v.herhaald || 0;
+    onthouden += v.onthouden || 0;
+    const w = Math.floor((days - 1 - i) / 7);
+    weken[w] ||= { herhaald: 0, onthouden: 0, tot: today(-i) };
+    weken[w].herhaald += v.herhaald || 0;
+    weken[w].onthouden += v.onthouden || 0;
+    weken[w].tot = today(-i);
+  }
+  return {
+    herhaald,
+    onthouden,
+    ratio: herhaald ? onthouden / herhaald : null,
+    weken: weken.map((w) => ({ ...w, ratio: w.herhaald ? w.onthouden / w.herhaald : null })),
+  };
+}
+
+/** Prognose: aantal kaarten (beide richtingen) dat de komende n dagen vervalt. Achterstallige tellen op vandaag. */
+export function forecast(days = 14) {
+  const out = Array.from({ length: days }, (_, i) => ({ key: today(i), herkennen: 0, actief: 0 }));
+  const last = out.at(-1).key;
+  const t = today();
+  const add = (due, field) => {
+    if (!due || due > last) return;
+    const i = due <= t ? 0 : daysBetween(t, due);
+    if (out[i]) out[i][field]++;
+  };
+  for (const c of allCards()) {
+    if (!c.isNew) add(c.due, 'herkennen');
+    if (c.actief) add(c.actief.due, 'actief');
+  }
+  return out.map((d) => ({ ...d, totaal: d.herkennen + d.actief }));
+}
+
+/**
+ * Groei van de woordenschat per week over de laatste n weken: aantal kaarten (uit 'added')
+ * en aantal beheerste kaarten (momentopname per dag; ontbrekende dagen nemen de vorige waarde over).
+ */
+export function vocabGrowth(weeks = 12) {
+  const cards = allCards();
+  const keys = Object.keys(store.state.dagen).sort();
+  const out = [];
+  for (let w = weeks - 1; w >= 0; w--) {
+    const key = today(-7 * w);
+    const kaarten = cards.filter((c) => c.added && c.added <= key).length;
+    let beheerst = null;
+    for (let i = keys.length - 1; i >= 0; i--) {
+      if (keys[i] <= key && store.state.dagen[keys[i]].beheerst != null) { beheerst = store.state.dagen[keys[i]].beheerst; break; }
+    }
+    out.push({ key, kaarten, beheerst: w === 0 ? masteredCount() : beheerst ?? 0 });
+  }
+  return out;
+}
+
+/** Studietijd in minuten per week over de laatste n weken (nieuwste rechts), plus het totaal. */
+export function studyTime(weeks = 8) {
+  const out = [];
+  for (let w = weeks - 1; w >= 0; w--) {
+    let sec = 0;
+    for (let d = 0; d < 7; d++) sec += store.state.dagen[today(-7 * w - d)]?.sec || 0;
+    out.push({ tot: today(-7 * w), min: Math.round(sec / 60) });
+  }
+  const totaal = Math.round(Object.values(store.state.dagen).reduce((s, v) => s + (v.sec || 0), 0) / 60);
+  return { weken: out, totaal };
 }
 
 /** Eerste dag met activiteit (dagen of afgeronde onderdelen), of null. */

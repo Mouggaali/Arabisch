@@ -1,0 +1,1013 @@
+{
+  "id": "da-j1-p4-pt4",
+  "code": "PT4",
+  "type": "periodetoets",
+  "dialect": "darija",
+  "titel": "Periodetoets 4",
+  "thema": "Alle leerdoelen van periode 4 (les 37 tot en met 48)",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Getoetst:** *hem, haar* en *aan wie* (L37, L38).",
+    "**Getoetst:** kopen en vergelijken (L39, L40).",
+    "**Getoetst:** meervoud, aantallen, leeftijd en data (L41, L42).",
+    "**Getoetst:** onderweg zijn en het weer (L43, L44).",
+    "**Getoetst:** bellen, werk, bezoek en je eigen verhaal (L45–L48).",
+    "Geslaagd vanaf 70%. Maak eerst H12 en herhaal je flashcards."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-meervoudsvormen",
+        "paren": [
+          {
+            "ar": "بيبان",
+            "nl": "deuren",
+            "woord": "da-j1-p4-l41-w05"
+          },
+          {
+            "ar": "عيالات",
+            "nl": "vrouwen",
+            "woord": "da-j1-p4-l41-w02"
+          },
+          {
+            "ar": "حوانت",
+            "nl": "winkels",
+            "woord": "da-j1-p4-l41-w13"
+          },
+          {
+            "ar": "تصاور",
+            "nl": "foto's",
+            "woord": "da-j1-p4-l41-w15"
+          },
+          {
+            "ar": "قطوط",
+            "nl": "katten",
+            "woord": "da-j1-p4-l41-w17"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "عنوان",
+            "nl": "adres",
+            "woord": "da-j1-p4-l38-w20"
+          },
+          {
+            "ar": "ميزان",
+            "nl": "weegschaal",
+            "woord": "da-j1-p4-l39-w13"
+          },
+          {
+            "ar": "جلد",
+            "nl": "leer",
+            "woord": "da-j1-p4-l40-w24"
+          },
+          {
+            "ar": "حدود",
+            "nl": "grens",
+            "woord": "da-j1-p4-l43-w16"
+          },
+          {
+            "ar": "تقاليد",
+            "nl": "tradities",
+            "woord": "da-j1-p4-l48-w14"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-werk",
+        "paren": [
+          {
+            "ar": "نجار",
+            "nl": "timmerman",
+            "woord": "da-j1-p4-l46-w16"
+          },
+          {
+            "ar": "طباخ",
+            "nl": "kok",
+            "woord": "da-j1-p4-l46-w19"
+          },
+          {
+            "ar": "مدير",
+            "nl": "directeur",
+            "woord": "da-j1-p4-l46-w04"
+          },
+          {
+            "ar": "محامي",
+            "nl": "advocaat",
+            "woord": "da-j1-p4-l46-w14"
+          },
+          {
+            "ar": "فلاح",
+            "nl": "boer",
+            "woord": "da-j1-p4-l46-w21"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-weer",
+        "paren": [
+          {
+            "ar": "ريح",
+            "nl": "wind",
+            "woord": "da-j1-p4-l44-w06"
+          },
+          {
+            "ar": "تلج",
+            "nl": "sneeuw",
+            "woord": "da-j1-p4-l44-w07"
+          },
+          {
+            "ar": "رعد",
+            "nl": "donder",
+            "woord": "da-j1-p4-l44-w10"
+          },
+          {
+            "ar": "الربيع",
+            "nl": "de lente",
+            "woord": "da-j1-p4-l44-w16"
+          },
+          {
+            "ar": "الخريف",
+            "nl": "de herfst",
+            "woord": "da-j1-p4-l44-w17"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-hem-haar",
+        "instructie": "Zeg het met {ar|شاف} (hij zag …):",
+        "rijen": [
+          {
+            "label": "hij zag mij",
+            "antwoord": "شافني",
+            "tr": "šāfni"
+          },
+          {
+            "label": "hij zag hem",
+            "antwoord": "شافو",
+            "tr": "šāfu"
+          },
+          {
+            "label": "hij zag hen",
+            "antwoord": "شافهم",
+            "tr": "šāfhum"
+          }
+        ],
+        "uitleg": "*-ni, -u, -hum*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-hem-haar",
+        "zin": "فين الباليزة؟ — ___ ف الطوموبيل.",
+        "nl": "Waar is de koffer? — Ik heb hem in de auto gelaten.",
+        "antwoord": [
+          "خليتها"
+        ],
+        "uitleg": "{ar|باليزة} is vrouwelijk.",
+        "woordbank": [
+          "خليتها",
+          "خليتو",
+          "خليتهم"
+        ],
+        "woord": "da-j1-p4-l37-w17"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-hem-haar",
+        "vraag": "Hoe zeg je \"Ik heb je niet gezien\"?",
+        "opties": [
+          "ما شفتكش",
+          "ما شفتش ليك",
+          "ما شافكش"
+        ],
+        "juist": 0,
+        "uitleg": "*ma šəft-k-š*.",
+        "woord": "da-j1-p4-l37-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-hem-haar",
+        "bron": "Ik heb hem gevonden.",
+        "antwoorden": [
+          "لقيتو",
+          "أنا لقيتو"
+        ],
+        "uitleg": "*lqītu*.",
+        "woord": "da-j1-p4-l37-w08"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-aan-wie",
+        "instructie": "Geef de vorm van \"aan\":",
+        "rijen": [
+          {
+            "label": "aan mij",
+            "antwoord": "ليا",
+            "tr": "liya"
+          },
+          {
+            "label": "aan haar",
+            "antwoord": "ليها",
+            "tr": "līha"
+          },
+          {
+            "label": "aan jullie",
+            "antwoord": "ليكم",
+            "tr": "līkum"
+          }
+        ],
+        "uitleg": "*l-* + uitgang."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-aan-wie",
+        "zin": "با، شريت ___ كاسكيطة.",
+        "nl": "Papa, ik heb een pet voor je gekocht.",
+        "antwoord": [
+          "ليك"
+        ],
+        "uitleg": "*Voor jou*: {ar|ليك}.",
+        "woordbank": [
+          "ليك",
+          "ليه",
+          "معاك"
+        ],
+        "woord": "da-j1-p4-l40-w15"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-aan-wie",
+        "nl": "Mijn broer heeft me de foto's laten zien.",
+        "woorden": [
+          "خويا",
+          "ورى",
+          "ليا",
+          "التصاور."
+        ],
+        "uitleg": "Werkwoord, ontvanger, ding.",
+        "ook": [
+          [
+            "ورى",
+            "ليا",
+            "خويا",
+            "التصاور."
+          ]
+        ]
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-souk",
+        "vraag": "Hoe zeg je \"dit overhemd\"?",
+        "opties": [
+          "هاد القميجة",
+          "هادي قميجة",
+          "هاد قميجة"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|هاد} + lidwoord.",
+        "woord": "da-j1-p4-l39-w17"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-souk",
+        "zin": "عبر ليا كيلو ___ التمر.",
+        "nl": "Weeg een kilo dadels voor me af.",
+        "antwoord": [
+          "د"
+        ],
+        "uitleg": "Hoeveelheid + {ar|د}.",
+        "woordbank": [
+          "د",
+          "من",
+          "ب"
+        ],
+        "woord": "da-j1-p4-l39-w20"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-souk",
+        "tekst": "آخر تمن تلاتمية درهم",
+        "vraag": "Wat is de laatste prijs?",
+        "opties": [
+          "300 dirham",
+          "200 dirham",
+          "130 dirham"
+        ],
+        "juist": 0,
+        "uitleg": "*tlātmyya*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-souk",
+        "bron": "Doe er iets af!",
+        "antwoorden": [
+          "نقص شوية",
+          "نقص ليا شوية",
+          "نقص ليا",
+          "نقصي شوية",
+          "نقصي ليا شوية",
+          "نقصي ليا"
+        ],
+        "uitleg": "*nqəṣ šwiyya*.",
+        "woord": "da-j1-p4-l39-w05"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-vergelijken",
+        "instructie": "Maak de vergelijkende vorm (met {ar|من}):",
+        "rijen": [
+          {
+            "label": "كبير",
+            "antwoord": "كبر من",
+            "tr": "kbər mən"
+          },
+          {
+            "label": "رخيص",
+            "antwoord": "رخص من",
+            "tr": "rxəṣ mən"
+          },
+          {
+            "label": "مزيان",
+            "antwoord": "حسن من",
+            "tr": "ḥsən mən"
+          }
+        ],
+        "uitleg": "Kort, en gelijk voor iedereen."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-vergelijken",
+        "bron": "ختي صغر مني ولكن طول مني.",
+        "antwoorden": [
+          "mijn zus is jonger dan ik, maar langer",
+          "mijn zus is jonger dan ik, maar langer dan ik",
+          "mijn zus is jonger dan ik, maar langer dan mij",
+          "mijn zus is jonger dan ik, maar groter",
+          "mijn zus is jonger dan ik, maar groter dan ik",
+          "mijn zus is jonger dan ik, maar groter dan mij",
+          "mijn zus is jonger dan ik, maar ze is langer",
+          "mijn zus is jonger dan ik, maar ze is langer dan ik",
+          "mijn zus is jonger dan ik, maar ze is langer dan mij",
+          "mijn zus is jonger dan ik, maar ze is groter",
+          "mijn zus is jonger dan ik, maar ze is groter dan ik",
+          "mijn zus is jonger dan ik, maar ze is groter dan mij",
+          "mijn zus is jonger dan ik, maar zij is langer",
+          "mijn zus is jonger dan ik, maar zij is langer dan ik",
+          "mijn zus is jonger dan ik, maar zij is langer dan mij",
+          "mijn zus is jonger dan ik, maar zij is groter",
+          "mijn zus is jonger dan ik, maar zij is groter dan ik",
+          "mijn zus is jonger dan ik, maar zij is groter dan mij",
+          "mijn zus is jonger dan ik maar langer",
+          "mijn zus is jonger dan ik maar langer dan ik",
+          "mijn zus is jonger dan ik maar langer dan mij",
+          "mijn zus is jonger dan ik maar groter",
+          "mijn zus is jonger dan ik maar groter dan ik",
+          "mijn zus is jonger dan ik maar groter dan mij",
+          "mijn zus is jonger dan ik maar ze is langer",
+          "mijn zus is jonger dan ik maar ze is langer dan ik",
+          "mijn zus is jonger dan ik maar ze is langer dan mij",
+          "mijn zus is jonger dan ik maar ze is groter",
+          "mijn zus is jonger dan ik maar ze is groter dan ik",
+          "mijn zus is jonger dan ik maar ze is groter dan mij",
+          "mijn zus is jonger dan ik maar zij is langer",
+          "mijn zus is jonger dan ik maar zij is langer dan ik",
+          "mijn zus is jonger dan ik maar zij is langer dan mij",
+          "mijn zus is jonger dan ik maar zij is groter",
+          "mijn zus is jonger dan ik maar zij is groter dan ik",
+          "mijn zus is jonger dan ik maar zij is groter dan mij",
+          "mijn zus is jonger dan mij, maar langer",
+          "mijn zus is jonger dan mij, maar langer dan ik",
+          "mijn zus is jonger dan mij, maar langer dan mij",
+          "mijn zus is jonger dan mij, maar groter",
+          "mijn zus is jonger dan mij, maar groter dan ik",
+          "mijn zus is jonger dan mij, maar groter dan mij",
+          "mijn zus is jonger dan mij, maar ze is langer",
+          "mijn zus is jonger dan mij, maar ze is langer dan ik",
+          "mijn zus is jonger dan mij, maar ze is langer dan mij",
+          "mijn zus is jonger dan mij, maar ze is groter",
+          "mijn zus is jonger dan mij, maar ze is groter dan ik",
+          "mijn zus is jonger dan mij, maar ze is groter dan mij",
+          "mijn zus is jonger dan mij, maar zij is langer",
+          "mijn zus is jonger dan mij, maar zij is langer dan ik",
+          "mijn zus is jonger dan mij, maar zij is langer dan mij",
+          "mijn zus is jonger dan mij, maar zij is groter",
+          "mijn zus is jonger dan mij, maar zij is groter dan ik",
+          "mijn zus is jonger dan mij, maar zij is groter dan mij",
+          "mijn zus is jonger dan mij maar langer",
+          "mijn zus is jonger dan mij maar langer dan ik",
+          "mijn zus is jonger dan mij maar langer dan mij",
+          "mijn zus is jonger dan mij maar groter",
+          "mijn zus is jonger dan mij maar groter dan ik",
+          "mijn zus is jonger dan mij maar groter dan mij",
+          "mijn zus is jonger dan mij maar ze is langer",
+          "mijn zus is jonger dan mij maar ze is langer dan ik",
+          "mijn zus is jonger dan mij maar ze is langer dan mij",
+          "mijn zus is jonger dan mij maar ze is groter",
+          "mijn zus is jonger dan mij maar ze is groter dan ik",
+          "mijn zus is jonger dan mij maar ze is groter dan mij",
+          "mijn zus is jonger dan mij maar zij is langer",
+          "mijn zus is jonger dan mij maar zij is langer dan ik",
+          "mijn zus is jonger dan mij maar zij is langer dan mij",
+          "mijn zus is jonger dan mij maar zij is groter",
+          "mijn zus is jonger dan mij maar zij is groter dan ik",
+          "mijn zus is jonger dan mij maar zij is groter dan mij",
+          "mijn zus is kleiner dan ik, maar langer",
+          "mijn zus is kleiner dan ik, maar langer dan ik",
+          "mijn zus is kleiner dan ik, maar langer dan mij",
+          "mijn zus is kleiner dan ik, maar groter",
+          "mijn zus is kleiner dan ik, maar groter dan ik",
+          "mijn zus is kleiner dan ik, maar groter dan mij",
+          "mijn zus is kleiner dan ik, maar ze is langer",
+          "mijn zus is kleiner dan ik, maar ze is langer dan ik",
+          "mijn zus is kleiner dan ik, maar ze is langer dan mij",
+          "mijn zus is kleiner dan ik, maar ze is groter",
+          "mijn zus is kleiner dan ik, maar ze is groter dan ik",
+          "mijn zus is kleiner dan ik, maar ze is groter dan mij",
+          "mijn zus is kleiner dan ik, maar zij is langer",
+          "mijn zus is kleiner dan ik, maar zij is langer dan ik",
+          "mijn zus is kleiner dan ik, maar zij is langer dan mij",
+          "mijn zus is kleiner dan ik, maar zij is groter",
+          "mijn zus is kleiner dan ik, maar zij is groter dan ik",
+          "mijn zus is kleiner dan ik, maar zij is groter dan mij",
+          "mijn zus is kleiner dan ik maar langer",
+          "mijn zus is kleiner dan ik maar langer dan ik",
+          "mijn zus is kleiner dan ik maar langer dan mij",
+          "mijn zus is kleiner dan ik maar groter",
+          "mijn zus is kleiner dan ik maar groter dan ik",
+          "mijn zus is kleiner dan ik maar groter dan mij",
+          "mijn zus is kleiner dan ik maar ze is langer",
+          "mijn zus is kleiner dan ik maar ze is langer dan ik",
+          "mijn zus is kleiner dan ik maar ze is langer dan mij",
+          "mijn zus is kleiner dan ik maar ze is groter",
+          "mijn zus is kleiner dan ik maar ze is groter dan ik",
+          "mijn zus is kleiner dan ik maar ze is groter dan mij",
+          "mijn zus is kleiner dan ik maar zij is langer",
+          "mijn zus is kleiner dan ik maar zij is langer dan ik",
+          "mijn zus is kleiner dan ik maar zij is langer dan mij",
+          "mijn zus is kleiner dan ik maar zij is groter",
+          "mijn zus is kleiner dan ik maar zij is groter dan ik",
+          "mijn zus is kleiner dan ik maar zij is groter dan mij",
+          "mijn zus is kleiner dan mij, maar langer",
+          "mijn zus is kleiner dan mij, maar langer dan ik",
+          "mijn zus is kleiner dan mij, maar langer dan mij",
+          "mijn zus is kleiner dan mij, maar groter",
+          "mijn zus is kleiner dan mij, maar groter dan ik",
+          "mijn zus is kleiner dan mij, maar groter dan mij",
+          "mijn zus is kleiner dan mij, maar ze is langer",
+          "mijn zus is kleiner dan mij, maar ze is langer dan ik",
+          "mijn zus is kleiner dan mij, maar ze is langer dan mij",
+          "mijn zus is kleiner dan mij, maar ze is groter",
+          "mijn zus is kleiner dan mij, maar ze is groter dan ik",
+          "mijn zus is kleiner dan mij, maar ze is groter dan mij",
+          "mijn zus is kleiner dan mij, maar zij is langer",
+          "mijn zus is kleiner dan mij, maar zij is langer dan ik",
+          "mijn zus is kleiner dan mij, maar zij is langer dan mij",
+          "mijn zus is kleiner dan mij, maar zij is groter",
+          "mijn zus is kleiner dan mij, maar zij is groter dan ik",
+          "mijn zus is kleiner dan mij, maar zij is groter dan mij",
+          "mijn zus is kleiner dan mij maar langer",
+          "mijn zus is kleiner dan mij maar langer dan ik",
+          "mijn zus is kleiner dan mij maar langer dan mij",
+          "mijn zus is kleiner dan mij maar groter",
+          "mijn zus is kleiner dan mij maar groter dan ik",
+          "mijn zus is kleiner dan mij maar groter dan mij",
+          "mijn zus is kleiner dan mij maar ze is langer",
+          "mijn zus is kleiner dan mij maar ze is langer dan ik",
+          "mijn zus is kleiner dan mij maar ze is langer dan mij",
+          "mijn zus is kleiner dan mij maar ze is groter",
+          "mijn zus is kleiner dan mij maar ze is groter dan ik",
+          "mijn zus is kleiner dan mij maar ze is groter dan mij",
+          "mijn zus is kleiner dan mij maar zij is langer",
+          "mijn zus is kleiner dan mij maar zij is langer dan ik",
+          "mijn zus is kleiner dan mij maar zij is langer dan mij",
+          "mijn zus is kleiner dan mij maar zij is groter",
+          "mijn zus is kleiner dan mij maar zij is groter dan ik",
+          "mijn zus is kleiner dan mij maar zij is groter dan mij",
+          "mijn zusje is jonger dan ik, maar langer",
+          "mijn zusje is jonger dan ik, maar langer dan ik",
+          "mijn zusje is jonger dan ik, maar langer dan mij",
+          "mijn zusje is jonger dan ik, maar groter",
+          "mijn zusje is jonger dan ik, maar groter dan ik",
+          "mijn zusje is jonger dan ik, maar groter dan mij",
+          "mijn zusje is jonger dan ik, maar ze is langer",
+          "mijn zusje is jonger dan ik, maar ze is langer dan ik",
+          "mijn zusje is jonger dan ik, maar ze is langer dan mij",
+          "mijn zusje is jonger dan ik, maar ze is groter",
+          "mijn zusje is jonger dan ik, maar ze is groter dan ik",
+          "mijn zusje is jonger dan ik, maar ze is groter dan mij",
+          "mijn zusje is jonger dan ik, maar zij is langer",
+          "mijn zusje is jonger dan ik, maar zij is langer dan ik",
+          "mijn zusje is jonger dan ik, maar zij is langer dan mij",
+          "mijn zusje is jonger dan ik, maar zij is groter",
+          "mijn zusje is jonger dan ik, maar zij is groter dan ik",
+          "mijn zusje is jonger dan ik, maar zij is groter dan mij",
+          "mijn zusje is jonger dan ik maar langer",
+          "mijn zusje is jonger dan ik maar langer dan ik",
+          "mijn zusje is jonger dan ik maar langer dan mij",
+          "mijn zusje is jonger dan ik maar groter",
+          "mijn zusje is jonger dan ik maar groter dan ik",
+          "mijn zusje is jonger dan ik maar groter dan mij",
+          "mijn zusje is jonger dan ik maar ze is langer",
+          "mijn zusje is jonger dan ik maar ze is langer dan ik",
+          "mijn zusje is jonger dan ik maar ze is langer dan mij",
+          "mijn zusje is jonger dan ik maar ze is groter",
+          "mijn zusje is jonger dan ik maar ze is groter dan ik",
+          "mijn zusje is jonger dan ik maar ze is groter dan mij",
+          "mijn zusje is jonger dan ik maar zij is langer",
+          "mijn zusje is jonger dan ik maar zij is langer dan ik",
+          "mijn zusje is jonger dan ik maar zij is langer dan mij",
+          "mijn zusje is jonger dan ik maar zij is groter",
+          "mijn zusje is jonger dan ik maar zij is groter dan ik",
+          "mijn zusje is jonger dan ik maar zij is groter dan mij",
+          "mijn zusje is jonger dan mij, maar langer",
+          "mijn zusje is jonger dan mij, maar langer dan ik",
+          "mijn zusje is jonger dan mij, maar langer dan mij",
+          "mijn zusje is jonger dan mij, maar groter",
+          "mijn zusje is jonger dan mij, maar groter dan ik",
+          "mijn zusje is jonger dan mij, maar groter dan mij",
+          "mijn zusje is jonger dan mij, maar ze is langer",
+          "mijn zusje is jonger dan mij, maar ze is langer dan ik",
+          "mijn zusje is jonger dan mij, maar ze is langer dan mij",
+          "mijn zusje is jonger dan mij, maar ze is groter",
+          "mijn zusje is jonger dan mij, maar ze is groter dan ik",
+          "mijn zusje is jonger dan mij, maar ze is groter dan mij",
+          "mijn zusje is jonger dan mij, maar zij is langer",
+          "mijn zusje is jonger dan mij, maar zij is langer dan ik",
+          "mijn zusje is jonger dan mij, maar zij is langer dan mij",
+          "mijn zusje is jonger dan mij, maar zij is groter",
+          "mijn zusje is jonger dan mij, maar zij is groter dan ik",
+          "mijn zusje is jonger dan mij, maar zij is groter dan mij",
+          "mijn zusje is jonger dan mij maar langer",
+          "mijn zusje is jonger dan mij maar langer dan ik",
+          "mijn zusje is jonger dan mij maar langer dan mij",
+          "mijn zusje is jonger dan mij maar groter",
+          "mijn zusje is jonger dan mij maar groter dan ik",
+          "mijn zusje is jonger dan mij maar groter dan mij",
+          "mijn zusje is jonger dan mij maar ze is langer",
+          "mijn zusje is jonger dan mij maar ze is langer dan ik",
+          "mijn zusje is jonger dan mij maar ze is langer dan mij",
+          "mijn zusje is jonger dan mij maar ze is groter",
+          "mijn zusje is jonger dan mij maar ze is groter dan ik",
+          "mijn zusje is jonger dan mij maar ze is groter dan mij",
+          "mijn zusje is jonger dan mij maar zij is langer",
+          "mijn zusje is jonger dan mij maar zij is langer dan ik",
+          "mijn zusje is jonger dan mij maar zij is langer dan mij",
+          "mijn zusje is jonger dan mij maar zij is groter",
+          "mijn zusje is jonger dan mij maar zij is groter dan ik",
+          "mijn zusje is jonger dan mij maar zij is groter dan mij",
+          "mijn zusje is kleiner dan ik, maar langer",
+          "mijn zusje is kleiner dan ik, maar langer dan ik",
+          "mijn zusje is kleiner dan ik, maar langer dan mij",
+          "mijn zusje is kleiner dan ik, maar groter",
+          "mijn zusje is kleiner dan ik, maar groter dan ik",
+          "mijn zusje is kleiner dan ik, maar groter dan mij",
+          "mijn zusje is kleiner dan ik, maar ze is langer",
+          "mijn zusje is kleiner dan ik, maar ze is langer dan ik",
+          "mijn zusje is kleiner dan ik, maar ze is langer dan mij",
+          "mijn zusje is kleiner dan ik, maar ze is groter",
+          "mijn zusje is kleiner dan ik, maar ze is groter dan ik",
+          "mijn zusje is kleiner dan ik, maar ze is groter dan mij",
+          "mijn zusje is kleiner dan ik, maar zij is langer",
+          "mijn zusje is kleiner dan ik, maar zij is langer dan ik",
+          "mijn zusje is kleiner dan ik, maar zij is langer dan mij",
+          "mijn zusje is kleiner dan ik, maar zij is groter",
+          "mijn zusje is kleiner dan ik, maar zij is groter dan ik",
+          "mijn zusje is kleiner dan ik, maar zij is groter dan mij",
+          "mijn zusje is kleiner dan ik maar langer",
+          "mijn zusje is kleiner dan ik maar langer dan ik",
+          "mijn zusje is kleiner dan ik maar langer dan mij",
+          "mijn zusje is kleiner dan ik maar groter",
+          "mijn zusje is kleiner dan ik maar groter dan ik",
+          "mijn zusje is kleiner dan ik maar groter dan mij",
+          "mijn zusje is kleiner dan ik maar ze is langer",
+          "mijn zusje is kleiner dan ik maar ze is langer dan ik",
+          "mijn zusje is kleiner dan ik maar ze is langer dan mij",
+          "mijn zusje is kleiner dan ik maar ze is groter",
+          "mijn zusje is kleiner dan ik maar ze is groter dan ik",
+          "mijn zusje is kleiner dan ik maar ze is groter dan mij",
+          "mijn zusje is kleiner dan ik maar zij is langer",
+          "mijn zusje is kleiner dan ik maar zij is langer dan ik",
+          "mijn zusje is kleiner dan ik maar zij is langer dan mij",
+          "mijn zusje is kleiner dan ik maar zij is groter",
+          "mijn zusje is kleiner dan ik maar zij is groter dan ik",
+          "mijn zusje is kleiner dan ik maar zij is groter dan mij",
+          "mijn zusje is kleiner dan mij, maar langer",
+          "mijn zusje is kleiner dan mij, maar langer dan ik",
+          "mijn zusje is kleiner dan mij, maar langer dan mij",
+          "mijn zusje is kleiner dan mij, maar groter",
+          "mijn zusje is kleiner dan mij, maar groter dan ik",
+          "mijn zusje is kleiner dan mij, maar groter dan mij",
+          "mijn zusje is kleiner dan mij, maar ze is langer",
+          "mijn zusje is kleiner dan mij, maar ze is langer dan ik",
+          "mijn zusje is kleiner dan mij, maar ze is langer dan mij",
+          "mijn zusje is kleiner dan mij, maar ze is groter",
+          "mijn zusje is kleiner dan mij, maar ze is groter dan ik",
+          "mijn zusje is kleiner dan mij, maar ze is groter dan mij",
+          "mijn zusje is kleiner dan mij, maar zij is langer",
+          "mijn zusje is kleiner dan mij, maar zij is langer dan ik",
+          "mijn zusje is kleiner dan mij, maar zij is langer dan mij",
+          "mijn zusje is kleiner dan mij, maar zij is groter",
+          "mijn zusje is kleiner dan mij, maar zij is groter dan ik",
+          "mijn zusje is kleiner dan mij, maar zij is groter dan mij",
+          "mijn zusje is kleiner dan mij maar langer",
+          "mijn zusje is kleiner dan mij maar langer dan ik",
+          "mijn zusje is kleiner dan mij maar langer dan mij",
+          "mijn zusje is kleiner dan mij maar groter",
+          "mijn zusje is kleiner dan mij maar groter dan ik",
+          "mijn zusje is kleiner dan mij maar groter dan mij",
+          "mijn zusje is kleiner dan mij maar ze is langer",
+          "mijn zusje is kleiner dan mij maar ze is langer dan ik",
+          "mijn zusje is kleiner dan mij maar ze is langer dan mij",
+          "mijn zusje is kleiner dan mij maar ze is groter",
+          "mijn zusje is kleiner dan mij maar ze is groter dan ik",
+          "mijn zusje is kleiner dan mij maar ze is groter dan mij",
+          "mijn zusje is kleiner dan mij maar zij is langer",
+          "mijn zusje is kleiner dan mij maar zij is langer dan ik",
+          "mijn zusje is kleiner dan mij maar zij is langer dan mij",
+          "mijn zusje is kleiner dan mij maar zij is groter",
+          "mijn zusje is kleiner dan mij maar zij is groter dan ik",
+          "mijn zusje is kleiner dan mij maar zij is groter dan mij"
+        ],
+        "uitleg": "*mənni*: dan ik.",
+        "tr": "xti ṣġər mənni walākin ṭwəl mənni.",
+        "woord": "da-j1-p4-l40-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-meervoudsvormen",
+        "instructie": "Geef het meervoud:",
+        "rijen": [
+          {
+            "label": "دار",
+            "antwoord": "ديور",
+            "tr": "dyūr"
+          },
+          {
+            "label": "راجل",
+            "antwoord": "رجال",
+            "tr": "rjāl"
+          },
+          {
+            "label": "باب",
+            "antwoord": "بيبان",
+            "tr": "bībān"
+          }
+        ],
+        "uitleg": "Vanbinnen veranderen."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aantallen",
+        "vraag": "Welke vorm is goed?",
+        "opties": [
+          "خمسة د الكيسان",
+          "خمسة كاس",
+          "خمسة د الكاس"
+        ],
+        "juist": 0,
+        "uitleg": "3 tot en met 10: {ar|د} + lidwoord + meervoud.",
+        "woord": "da-j1-p4-l41-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-aantallen",
+        "vraag": "Welke vorm is goed?",
+        "opties": [
+          "عشرين كاس",
+          "عشرين كيسان",
+          "عشرين د الكيسان"
+        ],
+        "juist": 0,
+        "uitleg": "Vanaf 11: enkelvoud.",
+        "woord": "da-j1-p1-l06-w18"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-datum",
+        "zin": "ولدي عندو ___ سنين.",
+        "nl": "Mijn zoon is acht.",
+        "antwoord": [
+          "تمن"
+        ],
+        "uitleg": "Kort getal voor {ar|سنين}.",
+        "woordbank": [
+          "تمن",
+          "تمنية",
+          "تمانين"
+        ],
+        "woord": "da-j1-p4-l42-w06"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-datum",
+        "instructie": "Geef het tweetal:",
+        "rijen": [
+          {
+            "label": "عام",
+            "antwoord": "عامين",
+            "tr": "ʿāmayn"
+          },
+          {
+            "label": "يوم",
+            "antwoord": "يومين",
+            "tr": "yūmayn"
+          }
+        ],
+        "uitleg": "*-ayn*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-datum",
+        "tekst": "تزاديت ف تلاتين مارس",
+        "vraag": "Wanneer is deze persoon geboren?",
+        "opties": [
+          "30 maart",
+          "3 maart",
+          "30 mei"
+        ],
+        "juist": 0,
+        "uitleg": "*tlātīn mārs*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-datum",
+        "bron": "Hoe oud ben je?",
+        "antwoorden": [
+          "شحال ف عمرك",
+          "شحال فعمرك",
+          "شحال عندك ف عمرك",
+          "شحال عندك من عام"
+        ],
+        "uitleg": "*šḥāl f ʿəmrək?*",
+        "woord": "da-j1-p4-l42-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-bezig",
+        "instructie": "Geef het deelwoord van \"zitten\":",
+        "rijen": [
+          {
+            "label": "man",
+            "antwoord": "گالس",
+            "tr": "gāləs"
+          },
+          {
+            "label": "vrouw",
+            "antwoord": "گالسة",
+            "tr": "gālsa"
+          },
+          {
+            "label": "groep",
+            "antwoord": "گالسين",
+            "tr": "gālsīn"
+          }
+        ],
+        "uitleg": "Lange *ā*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bezig",
+        "zin": "الدراري ___، ما ديرش الصوت!",
+        "nl": "De kinderen slapen, maak geen lawaai!",
+        "antwoord": [
+          "ناعسين"
+        ],
+        "uitleg": "Een toestand, nu: het deelwoord.",
+        "woordbank": [
+          "ناعسين",
+          "كاينعسو",
+          "نعسو"
+        ],
+        "woord": "da-j1-p4-l43-w07"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bezig",
+        "tekst": "أنا راجع من الخدمة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Ik ben op de terugweg van mijn werk.",
+          "Ik ga naar mijn werk.",
+          "Ik ben op mijn werk."
+        ],
+        "juist": 0,
+        "uitleg": "*rājəʿ mən*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weer",
+        "vraag": "Hoe zeg je \"Het waait\"?",
+        "opties": [
+          "كاين الريح",
+          "كايريح",
+          "هو الريح"
+        ],
+        "juist": 0,
+        "uitleg": "*Er is wind.*",
+        "woord": "da-j1-p4-l44-w06"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-weer",
+        "bron": "Het regent.",
+        "antwoorden": [
+          "كاتصب الشتا",
+          "الشتا كاتصب",
+          "كاطيح الشتا",
+          "كاتطيح الشتا"
+        ],
+        "uitleg": "*katṣəbb š-šta*.",
+        "woord": "da-j1-p4-l44-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-chat",
+        "vraag": "Wat vraagt **fin nta daba?**",
+        "opties": [
+          "Waar ben je nu?",
+          "Hoe gaat het nu?",
+          "Wat doe je nu?"
+        ],
+        "juist": 0,
+        "uitleg": "*fīn nta dāba?*"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-chat",
+        "vraag": "Wat betekent **3yit liya ghda**?",
+        "opties": [
+          "Bel me morgen.",
+          "Ik ben morgen moe.",
+          "Kom morgen naar me toe."
+        ],
+        "juist": 0,
+        "uitleg": "*ʿəyyəṭ liya ġədda*: 3 is ع, gh is غ."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bellen",
+        "tekst": "ما كانسمعكش، الريزو خايب",
+        "vraag": "Wat is het probleem?",
+        "opties": [
+          "slecht bereik",
+          "een lege batterij",
+          "een verkeerd nummer"
+        ],
+        "juist": 0,
+        "uitleg": "*r-rīzu xāyb*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-bellen",
+        "nl": "Stuur me een bericht als je er bent.",
+        "woorden": [
+          "صيفط",
+          "ليا",
+          "ميساج",
+          "ملي",
+          "توصل."
+        ],
+        "uitleg": "Na {ar|ملي} over straks: kale vorm.",
+        "ook": [
+          [
+            "ملي",
+            "توصل.",
+            "صيفط",
+            "ليا",
+            "ميساج"
+          ]
+        ]
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verbinden",
+        "zin": "كانقرا ___ نولي مهندس.",
+        "nl": "Ik studeer om ingenieur te worden.",
+        "antwoord": [
+          "باش"
+        ],
+        "uitleg": "Een doel.",
+        "woordbank": [
+          "باش",
+          "حيت",
+          "ولكن"
+        ],
+        "woord": "da-j1-p3-l34-w10"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verbinden",
+        "vraag": "Welk woord past: \"Ik ben ziek, … blijf ik thuis\"?",
+        "opties": [
+          "داكشي علاش",
+          "حيت",
+          "باش"
+        ],
+        "juist": 0,
+        "uitleg": "*Daarom*.",
+        "woord": "da-j1-p4-l46-w24"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bezoek",
+        "vraag": "Iemand zegt {ar|على سلامتك}. Wat antwoord je?",
+        "opties": [
+          "الله يسلمك",
+          "بسم الله",
+          "تفضل"
+        ],
+        "juist": 0,
+        "uitleg": "*slāma* krijgt *ysəlləmk*.",
+        "woord": "da-j1-p4-l47-w18"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bezoek",
+        "vraag": "Je hebt genoeg gegeten. Wat zeg je?",
+        "opties": [
+          "شبعت، الحمد لله",
+          "زيد شوية",
+          "مبروك"
+        ],
+        "juist": 0,
+        "uitleg": "*Ik zit vol.*",
+        "woord": "da-j1-p4-l47-w16"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verhaal",
+        "zin": "كنت ___ ف مطعم ملي تلاقيت معاها.",
+        "nl": "Ik werkte in een restaurant toen ik haar ontmoette.",
+        "antwoord": [
+          "كانخدم"
+        ],
+        "uitleg": "Achtergrond: *kunt* + *kan-*.",
+        "woordbank": [
+          "كانخدم",
+          "خدمت",
+          "نخدم"
+        ],
+        "woord": "da-j1-p3-l28-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-verhaal",
+        "instructie": "Zet {ar|ولى} (worden) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "وليت",
+            "tr": "wəllīt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "ولات",
+            "tr": "wəllāt"
+          },
+          {
+            "label": "wij",
+            "antwoord": "ولينا",
+            "tr": "wəllīna"
+          }
+        ],
+        "uitleg": "*wəllīt, wəllāt, wəllīna*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-verhaal",
+        "bron": "هاجرو الواليدين ديالي هادي ربعين عام.",
+        "antwoorden": [
+          "mijn ouders emigreerden veertig jaar geleden",
+          "mijn ouders zijn veertig jaar geleden geëmigreerd",
+          "mijn ouders emigreerden 40 jaar geleden",
+          "mijn ouders zijn 40 jaar geleden geëmigreerd"
+        ],
+        "uitleg": "{ar|هادي}: geleden.",
+        "tr": "hājru l-wālidīn dyāli hādi rəbʿīn ʿām.",
+        "woord": "da-j1-p4-l48-w03"
+      }
+    ]
+  }
+}

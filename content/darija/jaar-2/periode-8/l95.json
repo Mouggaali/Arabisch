@@ -1,0 +1,929 @@
+{
+  "id": "da-j2-p8-l95",
+  "code": "L95",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Examentraining lezen en schrijven",
+  "thema": "Een berichtenreeks lezen en beantwoorden",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een tekst lezen met een vraag in mijn hoofd.",
+    "een bericht schrijven volgens een vast skelet.",
+    "zinnen verbinden tot een echte tekst."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p8-l95-w01",
+      "ar": "فقرة",
+      "tr": "fəqra",
+      "nl": [
+        "alinea"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w02",
+      "ar": "جملة",
+      "tr": "jumla",
+      "nl": [
+        "zin"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w03",
+      "ar": "سطر",
+      "tr": "sṭər",
+      "nl": [
+        "regel"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w04",
+      "ar": "بداية",
+      "tr": "bidāya",
+      "nl": [
+        "begin"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w05",
+      "ar": "مسودة",
+      "tr": "muswədda",
+      "nl": [
+        "kladversie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w06",
+      "ar": "كانراجع",
+      "tr": "kanrājəʿ",
+      "nl": [
+        "ik kijk na, ik herhaal"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w07",
+      "ar": "كانصحح",
+      "tr": "kanṣəḥḥəḥ",
+      "nl": [
+        "ik verbeter"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w08",
+      "ar": "أولا",
+      "tr": "ʾuwwalan",
+      "nl": [
+        "ten eerste"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w09",
+      "ar": "ثانيا",
+      "tr": "tāniyan",
+      "nl": [
+        "ten tweede"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "تانيا"
+      ]
+    },
+    {
+      "id": "da-j2-p8-l95-w10",
+      "ar": "وف اللخر",
+      "tr": "u f l-lxər",
+      "nl": [
+        "en tot slot"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l95-w11",
+      "ar": "بالإضافة ل",
+      "tr": "b l-ʾiḍāfa l",
+      "nl": [
+        "behalve, naast"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l95-w12",
+      "ar": "عزيزي",
+      "tr": "ʿzīzi",
+      "nl": [
+        "beste (in een brief)"
+      ],
+      "soort": "aanspreking",
+      "notitie": "Vrouw: {ar|عزيزتي}."
+    },
+    {
+      "id": "da-j2-p8-l95-w13",
+      "ar": "تحياتي",
+      "tr": "taḥiyyāti",
+      "nl": [
+        "groeten"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l95-w14",
+      "ar": "وصف",
+      "tr": "wəṣf",
+      "nl": [
+        "beschrijving"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p8-l95-w15",
+      "ar": "رد",
+      "tr": "rədd",
+      "nl": [
+        "antwoord, reactie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Lezen: eerst de kaart, dan de weg",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Stap",
+            "Vraag",
+            "Hoe?"
+          ],
+          "rijen": [
+            [
+              "1",
+              "شنو هادشي؟|šnu hādši?",
+              "bericht, advertentie, verhaal?"
+            ],
+            [
+              "2",
+              "شكون وعلاش؟|škūn u ʿlāš?",
+              "eerste en laatste zin lezen"
+            ],
+            [
+              "3",
+              "شنو السؤال؟|šnu s-suʾāl?",
+              "eerst de vraag, dan pas zoeken"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Darija heeft geen vaste spelling. Lees dus met je **oren**: zeg het woord zachtjes en je herkent het, ook als het anders geschreven is dan in deze cursus. *Kan9ra*, كنقرا en كانقرا klinken alle drie hetzelfde."
+        }
+      ]
+    },
+    {
+      "titel": "Schrijven: een skelet voor elk bericht",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم أ سي حسن. أنا الجار ديالكم من الطابق التاني.",
+              "tr": "s-salāmu ʿlīkum a si Ḥasan. āna j-jār dyālkum mən ṭ-ṭābəq t-tāni.",
+              "nl": "Goedendag meneer Hassan. Ik ben uw buurman van de tweede verdieping."
+            },
+            {
+              "ar": "كانكتب ليكم على ود الصداع اللي كاين بالليل.",
+              "tr": "kanktəb līkum ʿla wədd ṣ-ṣdāʿ lli kāyn b l-līl.",
+              "nl": "Ik schrijf u vanwege het lawaai 's nachts."
+            },
+            {
+              "ar": "واش ممكن تنقصو من الصوت من بعد الحداش؟",
+              "tr": "wāš mumkin tnəqṣu mən ṣ-ṣūt mən bəʿd l-ḥḍāš?",
+              "nl": "Zou het geluid na elf uur wat zachter kunnen?"
+            },
+            {
+              "ar": "شكرا على التفهم ديالكم. تحياتي.",
+              "tr": "šukran ʿla t-tafahhum dyālkum. taḥiyyāti.",
+              "nl": "Bedankt voor uw begrip. Groeten."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "**Wie ben ik – waarom schrijf ik – wat vraag ik – dank en groet.** Vier zinnen, vier taken."
+        },
+        {
+          "type": "waarom",
+          "md": "Een lezer wil binnen twee zinnen weten wat je van hem wilt. Met dit skelet kun je elk bericht aan: een klacht, een uitnodiging, een sollicitatie. Alleen de aanspreking en de toon veranderen."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen aan elkaar knopen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Functie",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "volgorde",
+              "أولا، ثانيا، وف اللخر|ʾuwwalan, tāniyan, u f l-lxər",
+              "ten eerste, ten tweede, tot slot"
+            ],
+            [
+              "erbij",
+              "بالإضافة لهادشي|b l-ʾiḍāfa l-hādši",
+              "daarnaast"
+            ],
+            [
+              "maar",
+              "ولكن، واخا هاكداك|walākin, wāxxa hākdāk",
+              "maar, toch"
+            ],
+            [
+              "dus",
+              "داكشي علاش|dākši ʿlāš",
+              "daarom"
+            ],
+            [
+              "slot",
+              "باختصار|b-xtiṣār",
+              "kortom"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Losse zinnen zijn stenen, verbindingswoorden zijn het cement. Een lezer die ze ziet, weet vooraf wat er komt: *ten eerste* belooft een *ten tweede*. Drie goede knopen maken van een lijstje een tekst."
+        }
+      ]
+    },
+    {
+      "titel": "Leestekst: een berichtenreeks",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عزيزتي نادية، هادي عام ما تلاقينا وتوحشتك بزاف.",
+              "tr": "ʿzīzti Nadya, hādi ʿām ma tlāqīna u twəḥḥəštək bəzzāf.",
+              "nl": "Lieve Nadia, we hebben elkaar al een jaar niet gezien en ik mis je erg."
+            },
+            {
+              "ar": "أولا، عندي خبار زوين: قبلوني ف الخدمة اللي هضرت ليك عليها!",
+              "tr": "ʾuwwalan, ʿəndi xbār zwīn: qəbluni f l-xədma lli hḍərt līk ʿlīha!",
+              "nl": "Ten eerste heb ik goed nieuws: ik ben aangenomen voor de baan waar ik je over vertelde!"
+            },
+            {
+              "ar": "ثانيا، غادي نتحول لطنجة ف شتنبر. يعني غادي نكونو قراب!",
+              "tr": "tāniyan, ġādi ntḥəwwəl l-Ṭanja f šutanbir. yəʿni ġādi nkūnu qrāb!",
+              "nl": "Ten tweede verhuis ik in september naar Tanger. Dan wonen we dicht bij elkaar!"
+            },
+            {
+              "ar": "كون غير كنتي معايا باش نحتافلو.",
+              "tr": "kūn ġīr kunti mʿāya bāš nḥtāflu.",
+              "nl": "Was je maar hier om het te vieren."
+            },
+            {
+              "ar": "وف اللخر، سؤال: واش كاتعرفي شي برطمة للكرا؟ تحياتي للواليدين.",
+              "tr": "u f l-lxər, suʾāl: wāš katʿərfi ši bərṭma l-l-kra? taḥiyyāti l-l-wālidīn.",
+              "nl": "En tot slot een vraag: weet jij een appartement te huur? Groeten aan je ouders."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Zoek per zin het verbindingswoord en de tijd. Schrijf daarna Nadia's antwoord: feliciteren, reageren op de verhuizing, helpen met de woning."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-examen-schrijven",
+          "paren": [
+            {
+              "ar": "فقرة",
+              "nl": "alinea",
+              "woord": "da-j2-p8-l95-w01"
+            },
+            {
+              "ar": "جملة",
+              "nl": "zin",
+              "woord": "da-j2-p8-l95-w02"
+            },
+            {
+              "ar": "سطر",
+              "nl": "regel",
+              "woord": "da-j2-p8-l95-w03"
+            },
+            {
+              "ar": "بداية",
+              "nl": "begin",
+              "woord": "da-j2-p8-l95-w04"
+            },
+            {
+              "ar": "مسودة",
+              "nl": "kladversie",
+              "woord": "da-j2-p8-l95-w05"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-examen-schrijven",
+          "paren": [
+            {
+              "ar": "أولا",
+              "nl": "ten eerste",
+              "woord": "da-j2-p8-l95-w08"
+            },
+            {
+              "ar": "ثانيا",
+              "nl": "ten tweede",
+              "woord": "da-j2-p8-l95-w09"
+            },
+            {
+              "ar": "وف اللخر",
+              "nl": "en tot slot",
+              "woord": "da-j2-p8-l95-w10"
+            },
+            {
+              "ar": "تحياتي",
+              "nl": "groeten",
+              "woord": "da-j2-p8-l95-w13"
+            },
+            {
+              "ar": "عزيزي",
+              "nl": "beste (in een brief)",
+              "woord": "da-j2-p8-l95-w12"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-examen-schrijven",
+          "vraag": "Waar zet je {ar|تحياتي}?",
+          "opties": [
+            "aan het eind",
+            "aan het begin",
+            "in het midden"
+          ],
+          "juist": 0,
+          "uitleg": "Groeten.",
+          "woord": "da-j2-p8-l95-w13"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-examen-schrijven",
+          "tekst": "كتب المسودة اللولة وصححها من بعد",
+          "vraag": "Wat is het advies?",
+          "opties": [
+            "eerst een klad schrijven, dan verbeteren",
+            "meteen in het net schrijven",
+            "eerst verbeteren, dan schrijven"
+          ],
+          "juist": 0,
+          "uitleg": "*l-muswədda*."
+        }
+      ]
+    },
+    {
+      "titel": "Het bericht aan Nadia",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-examen-schrijven",
+          "vraag": "Hoelang hebben ze elkaar niet gezien?",
+          "opties": [
+            "een jaar",
+            "sinds september",
+            "een maand"
+          ],
+          "juist": 0,
+          "uitleg": "*hādi ʿām ma tlāqīna*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-examen-schrijven",
+          "vraag": "Waarom gaan ze dicht bij elkaar wonen?",
+          "opties": [
+            "De schrijver verhuist naar Tanger.",
+            "Nadia verhuist naar Tanger.",
+            "Ze gaan samenwonen."
+          ],
+          "juist": 0,
+          "uitleg": "*ġādi ntḥəwwəl l-Ṭanja*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-examen-schrijven",
+          "vraag": "Is Nadia bij de schrijver?",
+          "opties": [
+            "nee",
+            "ja",
+            "morgen"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|كون غير كنتي}: was je maar."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-examen-schrijven",
+          "vraag": "Welke hulp vraagt de schrijver?",
+          "opties": [
+            "een woning vinden",
+            "een baan vinden",
+            "helpen verhuizen"
+          ],
+          "juist": 0,
+          "uitleg": "*ši bərṭma l-l-kra*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-examen-schrijven",
+          "zin": "نادية: مبروك عليك الخدمة! ___ عندي ليك خبار حتى أنا.",
+          "nl": "Nadia: gefeliciteerd met je baan! Daarnaast heb ik ook nieuws voor je.",
+          "antwoord": [
+            "بالإضافة لهادشي"
+          ],
+          "uitleg": "Erbij.",
+          "woordbank": [
+            "بالإضافة لهادشي",
+            "على ود هادشي",
+            "بلا هادشي"
+          ],
+          "woord": "da-j2-p8-l95-w11"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-examen-schrijven",
+          "zin": "نادية: كانعرف واحد البرطمة، ___ الكرا غالي شوية.",
+          "nl": "Nadia: ik weet een appartement, maar de huur is wat hoog.",
+          "antwoord": [
+            "ولكن"
+          ],
+          "uitleg": "Tegenstelling.",
+          "woordbank": [
+            "ولكن",
+            "حيت",
+            "باش"
+          ],
+          "woord": "da-j1-p1-l03-w20"
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen verbinden",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-examen-schrijven",
+          "nl": "Ten eerste is het te ver, ten tweede heb ik geen tijd.",
+          "woorden": [
+            "أولا",
+            "بعيد",
+            "بزاف،",
+            "ثانيا",
+            "ما",
+            "عنديش",
+            "الوقت."
+          ],
+          "uitleg": "Twee argumenten."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-examen-schrijven",
+          "nl": "Ik schrijf u vanwege de advertentie die ik zag.",
+          "woorden": [
+            "كانكتب",
+            "ليكم",
+            "على",
+            "ود",
+            "الإعلان",
+            "اللي",
+            "شفت."
+          ],
+          "uitleg": "Reden + bijzin."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-examen-schrijven",
+          "vraag": "Welke zin past het best in een klacht aan de gemeente?",
+          "opties": [
+            "كانكتب ليكم على ود الضو اللي خاسر ف الزنقة",
+            "سلام، الضو ما خدامش، صاوبوه!",
+            "ولاه تا الضو خاسر أ عشيري"
+          ],
+          "juist": 0,
+          "uitleg": "Netjes en duidelijk."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-examen-schrijven",
+          "bron": "راجع الرسالة قبل ما تصيفطها.",
+          "antwoorden": [
+            "kijk de brief na voordat je hem verstuurt",
+            "kijk de brief na voordat je hem stuurt",
+            "kijk de brief na voordat je hem opstuurt",
+            "kijk de brief na voordat je die verstuurt",
+            "kijk de brief na voordat je die stuurt",
+            "kijk de brief na voordat je die opstuurt",
+            "lees de brief na voordat je hem verstuurt",
+            "lees de brief na voordat je hem stuurt",
+            "lees de brief na voordat je hem opstuurt",
+            "lees de brief na voordat je die verstuurt",
+            "lees de brief na voordat je die stuurt",
+            "lees de brief na voordat je die opstuurt",
+            "lees de brief nog eens door voordat je hem verstuurt",
+            "lees de brief nog eens door voordat je hem stuurt",
+            "lees de brief nog eens door voordat je hem opstuurt",
+            "lees de brief nog eens door voordat je die verstuurt",
+            "lees de brief nog eens door voordat je die stuurt",
+            "lees de brief nog eens door voordat je die opstuurt",
+            "controleer de brief voordat je hem verstuurt",
+            "controleer de brief voordat je hem stuurt",
+            "controleer de brief voordat je hem opstuurt",
+            "controleer de brief voordat je die verstuurt",
+            "controleer de brief voordat je die stuurt",
+            "controleer de brief voordat je die opstuurt"
+          ],
+          "uitleg": "{ar|قبل ما} + kaal.",
+          "tr": "rājəʿ r-risāla qbəl ma tṣīfəṭha.",
+          "woord": "da-j2-p8-l95-w06"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-examen-schrijven",
+          "bron": "الجملة قصيرة، ولكن الفكرة واضحة.",
+          "antwoorden": [
+            "de zin is kort, maar het idee is duidelijk",
+            "de zin is kort, maar het idee is helder",
+            "de zin is kort, maar de gedachte is duidelijk",
+            "de zin is kort, maar de gedachte is helder",
+            "de zin is kort, maar de boodschap is duidelijk",
+            "de zin is kort, maar de boodschap is helder",
+            "de zin is kort maar het idee is duidelijk",
+            "de zin is kort maar het idee is helder",
+            "de zin is kort maar de gedachte is duidelijk",
+            "de zin is kort maar de gedachte is helder",
+            "de zin is kort maar de boodschap is duidelijk",
+            "de zin is kort maar de boodschap is helder"
+          ],
+          "uitleg": "Zo schrijf je goed.",
+          "tr": "l-jumla qṣīra, walākin l-fikra wāḍḥa.",
+          "woord": "da-j2-p8-l95-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-examen-schrijven",
+          "bron": "Groeten aan je ouders.",
+          "antwoorden": [
+            "تحياتي للواليدين",
+            "تحياتي لواليديك",
+            "سلامي للواليدين",
+            "سلامي لواليديك"
+          ],
+          "uitleg": "*taḥiyyāti l-l-wālidīn*.",
+          "woord": "da-j2-p8-l95-w13"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-examen-schrijven",
+          "bron": "Bedankt voor uw antwoord.",
+          "antwoorden": [
+            "شكرا على الرد ديالكم",
+            "شكرا على الرد ديالك",
+            "شكرا على الجواب ديالكم",
+            "شكرا على الجواب ديالك"
+          ],
+          "uitleg": "*šukran ʿla r-rədd dyālkum*.",
+          "woord": "da-j2-p8-l95-w15"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-examen-schrijven",
+          "bron": "Ik schrijf je omdat ik je mis. (aan een vrouw)",
+          "antwoorden": [
+            "كانكتب ليك حيت توحشتك",
+            "أنا كانكتب ليك حيت توحشتك"
+          ],
+          "uitleg": "*kanktəb līk ḥīt twəḥḥəštək*.",
+          "woord": "da-j1-p4-l37-w13"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-examen-schrijven",
+          "opdracht": "Schrijf op papier een bericht van tien zinnen: een antwoord aan Nadia of een nette brief aan je buurman. Gebruik het skelet en vijf verbindingswoorden. Kijk het na en lees het daarna hardop voor.",
+          "model": [
+            {
+              "ar": "ألف مبروك على الخدمة! فرحت ليك بزاف.",
+              "tr": "ʾalf məbrūk ʿla l-xədma! frəḥt līk bəzzāf.",
+              "nl": "Van harte gefeliciteerd met je baan! Ik ben heel blij voor je."
+            },
+            {
+              "ar": "على ذكر البرطمة، خالتي عندها وحدة خاوية. نهضر معاها ونرد عليك.",
+              "tr": "ʿla dikr l-bərṭma, xālti ʿəndha wəḥda xāwya. nhḍər mʿāha u nrədd ʿlīk.",
+              "nl": "Over het appartement gesproken, mijn tante heeft er een leeg staan. Ik praat met haar en laat het je weten."
+            }
+          ],
+          "checklist": [
+            "Mijn tekst had tien zinnen en een duidelijk skelet.",
+            "Ik gebruikte vijf verbindingswoorden.",
+            "De toon paste bij de lezer.",
+            "Ik keek na: persoon, tijd en *ma … š*.",
+            "Ik las hem vloeiend voor."
+          ],
+          "uitleg": "Stuur je bericht echt naar iemand. Een antwoord is de beste nakijkpen."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-examen-schrijven",
+        "paren": [
+          {
+            "ar": "كانراجع",
+            "nl": "ik kijk na",
+            "woord": "da-j2-p8-l95-w06"
+          },
+          {
+            "ar": "كانصحح",
+            "nl": "ik verbeter",
+            "woord": "da-j2-p8-l95-w07"
+          },
+          {
+            "ar": "بالإضافة ل",
+            "nl": "behalve, naast",
+            "woord": "da-j2-p8-l95-w11"
+          },
+          {
+            "ar": "وصف",
+            "nl": "beschrijving",
+            "woord": "da-j2-p8-l95-w14"
+          },
+          {
+            "ar": "رد",
+            "nl": "antwoord, reactie",
+            "woord": "da-j2-p8-l95-w15"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-examen-schrijven",
+        "vraag": "Wat lees je eerst bij een examentekst?",
+        "opties": [
+          "de vraag",
+          "elk woord apart",
+          "de laatste alinea"
+        ],
+        "juist": 0,
+        "uitleg": "Dan weet je wat je zoekt."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-examen-schrijven",
+        "vraag": "{ar|كنمشي} en {ar|كانمشي}: wat is het verschil?",
+        "opties": [
+          "alleen de spelling",
+          "de tijd",
+          "de persoon"
+        ],
+        "juist": 0,
+        "uitleg": "Geen vaste spelling."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-examen-schrijven",
+        "vraag": "In welke volgorde staat een net bericht?",
+        "opties": [
+          "wie, waarom, vraag, dank en groet",
+          "vraag, groet, wie, waarom",
+          "dank, waarom, wie, vraag"
+        ],
+        "juist": 0,
+        "uitleg": "Het skelet."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-examen-schrijven",
+        "vraag": "Welk woord belooft dat er nog een punt komt?",
+        "opties": [
+          "أولا",
+          "باختصار",
+          "تحياتي"
+        ],
+        "juist": 0,
+        "uitleg": "*Ten eerste*.",
+        "woord": "da-j2-p8-l95-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-examen-schrijven",
+        "vraag": "Wat vraagt deze persoon?",
+        "opties": [
+          "of de fiets nog te koop is",
+          "of de fiets gemaakt is",
+          "wat de fiets kostte"
+        ],
+        "juist": 0,
+        "uitleg": "*māzāl kāyna l-l-bīʿ*.",
+        "ar": "السلام، شفت الإعلان ديالك على البيسكليت. واش مازال كاينة للبيع؟"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-examen-schrijven",
+        "vraag": "Wat is er veranderd?",
+        "opties": [
+          "de dag van de afspraak",
+          "de plaats van de afspraak",
+          "niets"
+        ],
+        "juist": 0,
+        "uitleg": "*nbəddlu l-xmīs b j-jəmʿa*.",
+        "ar": "سمحي ليا، واش ممكن نبدلو الخميس بالجمعة؟ نفس البلاصة ونفس الوقت."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-examen-schrijven",
+        "tekst": "الفقرة اللولة فيها الوصف ديال الدار",
+        "vraag": "Waar gaat de eerste alinea over?",
+        "opties": [
+          "hoe het huis eruitziet",
+          "wie er in het huis woont",
+          "wat het huis kost"
+        ],
+        "juist": 0,
+        "uitleg": "*l-wəṣf*: de beschrijving."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-examen-schrijven",
+        "zin": "الجو كان خايب، ___ خرجنا.",
+        "nl": "Het weer was slecht en toch gingen we naar buiten.",
+        "antwoord": [
+          "واخا هاكداك"
+        ],
+        "uitleg": "Toch.",
+        "woordbank": [
+          "واخا هاكداك",
+          "داكشي علاش",
+          "أولا"
+        ],
+        "woord": "da-j2-p6-l72-w17"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-examen-schrijven",
+        "zin": "___ سي أحمد، شكرا على الرسالة ديالك.",
+        "nl": "Beste meneer Ahmed, bedankt voor uw brief.",
+        "antwoord": [
+          "عزيزي"
+        ],
+        "uitleg": "Aanhef.",
+        "woordbank": [
+          "عزيزي",
+          "تحياتي",
+          "ثانيا"
+        ],
+        "woord": "da-j2-p8-l95-w12"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-examen-schrijven",
+        "nl": "Tot slot wil ik u bedanken voor uw tijd.",
+        "woorden": [
+          "وف",
+          "اللخر،",
+          "بغيت",
+          "نشكركم",
+          "على",
+          "وقتكم."
+        ],
+        "uitleg": "Afsluiten."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-examen-schrijven",
+        "bron": "كتبت ليه تلاتة د الرسائل وما جاني حتى رد.",
+        "antwoorden": [
+          "ik schreef hem drie brieven en kreeg geen enkel antwoord",
+          "ik schreef hem drie brieven en kreeg geen enkel antwoord gekregen",
+          "ik schreef hem drie brieven en kreeg geen antwoord",
+          "ik schreef hem drie brieven en kreeg geen antwoord gekregen",
+          "ik schreef hem drie brieven en kreeg geen enkele reactie",
+          "ik schreef hem drie brieven en kreeg geen enkele reactie gekregen",
+          "ik schreef hem drie brieven en kreeg geen reactie",
+          "ik schreef hem drie brieven en kreeg geen reactie gekregen",
+          "ik schreef hem drie brieven en heb geen enkel antwoord",
+          "ik schreef hem drie brieven en heb geen enkel antwoord gekregen",
+          "ik schreef hem drie brieven en heb geen antwoord",
+          "ik schreef hem drie brieven en heb geen antwoord gekregen",
+          "ik schreef hem drie brieven en heb geen enkele reactie",
+          "ik schreef hem drie brieven en heb geen enkele reactie gekregen",
+          "ik schreef hem drie brieven en heb geen reactie",
+          "ik schreef hem drie brieven en heb geen reactie gekregen",
+          "ik heb hem drie brieven geschreven en kreeg geen enkel antwoord",
+          "ik heb hem drie brieven geschreven en kreeg geen enkel antwoord gekregen",
+          "ik heb hem drie brieven geschreven en kreeg geen antwoord",
+          "ik heb hem drie brieven geschreven en kreeg geen antwoord gekregen",
+          "ik heb hem drie brieven geschreven en kreeg geen enkele reactie",
+          "ik heb hem drie brieven geschreven en kreeg geen enkele reactie gekregen",
+          "ik heb hem drie brieven geschreven en kreeg geen reactie",
+          "ik heb hem drie brieven geschreven en kreeg geen reactie gekregen",
+          "ik heb hem drie brieven geschreven en heb geen enkel antwoord",
+          "ik heb hem drie brieven geschreven en heb geen enkel antwoord gekregen",
+          "ik heb hem drie brieven geschreven en heb geen antwoord",
+          "ik heb hem drie brieven geschreven en heb geen antwoord gekregen",
+          "ik heb hem drie brieven geschreven en heb geen enkele reactie",
+          "ik heb hem drie brieven geschreven en heb geen enkele reactie gekregen",
+          "ik heb hem drie brieven geschreven en heb geen reactie",
+          "ik heb hem drie brieven geschreven en heb geen reactie gekregen",
+          "ik schreef hem drie berichten en kreeg geen enkel antwoord",
+          "ik schreef hem drie berichten en kreeg geen enkel antwoord gekregen",
+          "ik schreef hem drie berichten en kreeg geen antwoord",
+          "ik schreef hem drie berichten en kreeg geen antwoord gekregen",
+          "ik schreef hem drie berichten en kreeg geen enkele reactie",
+          "ik schreef hem drie berichten en kreeg geen enkele reactie gekregen",
+          "ik schreef hem drie berichten en kreeg geen reactie",
+          "ik schreef hem drie berichten en kreeg geen reactie gekregen",
+          "ik schreef hem drie berichten en heb geen enkel antwoord",
+          "ik schreef hem drie berichten en heb geen enkel antwoord gekregen",
+          "ik schreef hem drie berichten en heb geen antwoord",
+          "ik schreef hem drie berichten en heb geen antwoord gekregen",
+          "ik schreef hem drie berichten en heb geen enkele reactie",
+          "ik schreef hem drie berichten en heb geen enkele reactie gekregen",
+          "ik schreef hem drie berichten en heb geen reactie",
+          "ik schreef hem drie berichten en heb geen reactie gekregen"
+        ],
+        "uitleg": "{ar|حتى} + naamwoord: geen enkel.",
+        "tr": "ktəbt līh tlāta d r-rasāʾil u ma jāni ḥtta rədd.",
+        "woord": "da-j2-p8-l95-w15"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-examen-schrijven",
+        "bron": "Ten eerste, ik ben blij.",
+        "antwoorden": [
+          "أولا، فرحان",
+          "أولا، فرحانة",
+          "أولا، أنا فرحان",
+          "أولا، أنا فرحانة",
+          "أولا فرحان",
+          "أولا فرحانة",
+          "أولا أنا فرحان",
+          "أولا أنا فرحانة"
+        ],
+        "uitleg": "*ʾuwwalan, āna fərḥān(a)*.",
+        "woord": "da-j2-p8-l95-w08"
+      }
+    ]
+  }
+}

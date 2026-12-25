@@ -1,5 +1,6 @@
 // Luisteren. Item: { type: 'luisteren', vraag, tekst (Arabisch, wordt uitgesproken), opties, juist, uitleg }
-// Zonder Arabische stem kan de tekst getoond worden; dat telt dan als leesoefening.
+// Eerst de opname uit content/audio/, anders de stem van de browser. Is er geen van beide, dan kan de tekst
+// getoond worden; dat telt dan als leesoefening.
 
 import { h, icon, rich } from '../core/util.js';
 import { speech } from '../core/speech.js';
@@ -15,25 +16,35 @@ export function render(item, ctx) {
     type: 'button',
     onclick: () => { shown.classList.remove('hidden'); fallback.remove(); },
   }, icon('eye'), 'Toon tekst');
+  const note = h('p.soft.small.hidden', { style: { textAlign: 'center' } },
+    'Er is geen opname van deze tekst en geen Arabische stem in deze browser. Lees de tekst in plaats daarvan (zie Instellingen).');
 
   function play(rate) {
     speech.speak(item.tekst, { dialect: ctx.dialect, rate });
   }
 
-  const noVoice = !speech.available;
-  if (noVoice) {
-    big.disabled = true;
-    slow.disabled = true;
-  }
+  // De lijst met opnames laadt bij het opstarten; is die er nog niet, dan worden de knoppen aangezet zodra hij er is.
+  let played = false;
+  const sync = () => {
+    const ok = speech.canSpeak(item.tekst, ctx.dialect);
+    big.disabled = !ok;
+    slow.disabled = !ok;
+    note.classList.toggle('hidden', ok);
+    if (ok && !played && el.isConnected) { played = true; setTimeout(() => { if (el.isConnected) play(); }, 250); }
+  };
 
   const el = h('div',
     h('p.ex-q', { html: rich(item.vraag || 'Wat hoor je?') }),
     h('div.btn-row', { style: { justifyContent: 'center', marginBottom: '16px' } }, big, slow, fallback),
-    noVoice ? h('p.soft.small', { style: { textAlign: 'center' } }, 'Er is geen Arabische stem beschikbaar. Lees de tekst in plaats daarvan (zie Instellingen om een stem te installeren).') : null,
+    note,
     shown,
     list.el);
 
-  if (!noVoice) setTimeout(() => play(), 250);
+  big.disabled = slow.disabled = !speech.canSpeak(item.tekst, ctx.dialect);
+  note.classList.toggle('hidden', !big.disabled);
+  // Afmelden zodra de vraag van de pagina verdwenen is (anders blijft elke vraag luisteren).
+  const off = speech.onVoices(() => (el.isConnected || !played ? sync() : off()));
+  requestAnimationFrame(sync); // na het invoegen in de pagina: eenmaal automatisch afspelen
 
   return {
     el,

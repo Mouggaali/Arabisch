@@ -1,0 +1,716 @@
+{
+  "id": "da-j2-p6-pt6",
+  "code": "PT6",
+  "type": "periodetoets",
+  "dialect": "darija",
+  "titel": "Periodetoets 6",
+  "thema": "Alle leerdoelen van periode 6 (les 61 tot en met 72)",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Getoetst:** voorwaarden, dromen en spijt (L61, L62).",
+    "**Getoetst:** zekerheid en je mening (L63, L64).",
+    "**Getoetst:** doorvertellen, loket, geld en solliciteren (L65–L68).",
+    "**Getoetst:** toelaten, advies, leenwoorden en discussiëren (L69–L72).",
+    "Geslaagd vanaf 70%. Maak eerst de herhalingslessen H16, H17 en H18."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "شرط",
+            "nl": "voorwaarde",
+            "woord": "da-j2-p6-l61-w08"
+          },
+          {
+            "ar": "دليل",
+            "nl": "bewijs",
+            "woord": "da-j2-p6-l63-w14"
+          },
+          {
+            "ar": "فرق",
+            "nl": "verschil",
+            "woord": "da-j2-p6-l64-w21"
+          },
+          {
+            "ar": "كلام",
+            "nl": "woorden",
+            "woord": "da-j2-p6-l65-w17"
+          },
+          {
+            "ar": "مطبوع",
+            "nl": "formulier",
+            "woord": "da-j2-p6-l66-w18"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "حوالة",
+            "nl": "overschrijving",
+            "woord": "da-j2-p6-l67-w04"
+          },
+          {
+            "ar": "خبرة",
+            "nl": "werkervaring",
+            "woord": "da-j2-p6-l68-w05"
+          },
+          {
+            "ar": "عقوبة",
+            "nl": "straf",
+            "woord": "da-j2-p6-l69-w08"
+          },
+          {
+            "ar": "وزن",
+            "nl": "gewicht",
+            "woord": "da-j2-p6-l70-w15"
+          },
+          {
+            "ar": "رويدة",
+            "nl": "wiel, band",
+            "woord": "da-j2-p6-l71-w19"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-misschien",
+        "paren": [
+          {
+            "ar": "أكيد",
+            "nl": "zeker",
+            "woord": "da-j2-p6-l63-w03"
+          },
+          {
+            "ar": "واقيلا",
+            "nl": "waarschijnlijk",
+            "woord": "da-j2-p6-l63-w01"
+          },
+          {
+            "ar": "مستحيل",
+            "nl": "onmogelijk",
+            "woord": "da-j2-p6-l63-w11"
+          },
+          {
+            "ar": "باينة",
+            "nl": "dat is duidelijk",
+            "woord": "da-j2-p6-l63-w04"
+          },
+          {
+            "ar": "الله أعلم",
+            "nl": "geen idee",
+            "woord": "da-j2-p6-l63-w10"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-naamwoord",
+        "paren": [
+          {
+            "ar": "خروج",
+            "nl": "het weggaan",
+            "woord": "da-j2-p6-l68-w11"
+          },
+          {
+            "ar": "دخول",
+            "nl": "het binnengaan",
+            "woord": "da-j2-p6-l68-w12"
+          },
+          {
+            "ar": "بيع",
+            "nl": "verkoop",
+            "woord": "da-j2-p6-l68-w13"
+          },
+          {
+            "ar": "شرا",
+            "nl": "aankoop",
+            "woord": "da-j2-p6-l68-w14"
+          },
+          {
+            "ar": "سياقة",
+            "nl": "het autorijden",
+            "woord": "da-j2-p6-l68-w15"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-als",
+        "zin": "إلا ___ الشتا، ما نخرجوش.",
+        "nl": "Als het regent, gaan we niet naar buiten.",
+        "antwoord": [
+          "صبات"
+        ],
+        "uitleg": "{ar|إلا} + verleden.",
+        "woordbank": [
+          "صبات",
+          "تصب",
+          "كاتصب"
+        ],
+        "woord": "da-j2-p6-l61-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-als",
+        "zin": "إلا ___ عندك الوقت، عيط ليا.",
+        "nl": "Als je tijd hebt, bel me.",
+        "antwoord": [
+          "كان"
+        ],
+        "uitleg": "Geen werkwoord: *kān*.",
+        "woordbank": [
+          "كان",
+          "كاين",
+          "يكون"
+        ],
+        "woord": "da-j2-p6-l61-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-als",
+        "vraag": "Wat betekent {ar|سير وإلا غادي تتعطل}?",
+        "opties": [
+          "Ga, anders kom je te laat.",
+          "Ga als je te laat bent.",
+          "Ga niet, je bent te laat."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|وإلا}: anders.",
+        "woord": "da-j2-p6-l61-w06"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-als",
+        "bron": "Als je wilt, kom ik. (tegen een man)",
+        "antwoorden": [
+          "إلا بغيتي، نجي",
+          "إلا بغيتي، غادي نجي",
+          "إلا بغيتي، أنا نجي",
+          "إلا بغيتي، أنا غادي نجي",
+          "إلا بغيتي نجي",
+          "إلا بغيتي غادي نجي",
+          "إلا بغيتي أنا نجي",
+          "إلا بغيتي أنا غادي نجي"
+        ],
+        "uitleg": "*īla bġīti, nji*.",
+        "woord": "da-j2-p6-l61-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-zou",
+        "zin": "كون كنت غني، ___ سافرت.",
+        "nl": "Als ik rijk was, zou ik reizen.",
+        "antwoord": [
+          "كون"
+        ],
+        "uitleg": "Twee keer {ar|كون}.",
+        "woordbank": [
+          "كون",
+          "إلا",
+          "باش"
+        ],
+        "woord": "da-j2-p6-l62-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-zou",
+        "vraag": "Welke zin zegt dat je spijt hebt?",
+        "opties": [
+          "كون غير سمعت ليك",
+          "إلا سمعت ليك",
+          "ملي سمعت ليك"
+        ],
+        "juist": 0,
+        "uitleg": "*Had ik maar…*",
+        "woord": "da-j2-p6-l62-w02"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-zou",
+        "nl": "Als ik jou was, zou ik met hem praten.",
+        "woorden": [
+          "كون",
+          "كنت",
+          "ف",
+          "بلاصتك،",
+          "كون",
+          "هضرت",
+          "معاه."
+        ],
+        "uitleg": "Vriendelijk advies.",
+        "ook": [
+          [
+            "كون",
+            "هضرت",
+            "معاه.",
+            "كون",
+            "كنت",
+            "ف",
+            "بلاصتك،"
+          ]
+        ]
+      },
+      {
+        "type": "invullen",
+        "tag": "da-misschien",
+        "zin": "يمكن ___ غدا.",
+        "nl": "Misschien komt ze morgen.",
+        "antwoord": [
+          "تجي"
+        ],
+        "uitleg": "{ar|يمكن} + kaal.",
+        "woordbank": [
+          "تجي",
+          "جات",
+          "كاتجي"
+        ],
+        "woord": "da-j1-p2-l24-w16"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-misschien",
+        "vraag": "Wanneer zeg je {ar|يحساب ليا}?",
+        "opties": [
+          "als je je vergiste",
+          "als je iets zeker weet",
+          "als je iets wilt"
+        ],
+        "juist": 0,
+        "uitleg": "*Ik dacht (ten onrechte).*",
+        "woord": "da-j2-p6-l63-w18"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-misschien",
+        "bron": "Hij is waarschijnlijk ziek.",
+        "antwoorden": [
+          "واقيلا مريض",
+          "واقيلا هو مريض"
+        ],
+        "uitleg": "*wāqīla mrīḍ*.",
+        "woord": "da-j2-p6-l63-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-mening",
+        "zin": "كانضن ___ عندها الحق.",
+        "nl": "Ik denk dat ze gelijk heeft.",
+        "antwoord": [
+          "بلي"
+        ],
+        "uitleg": "{ar|بلي}: dat.",
+        "woordbank": [
+          "بلي",
+          "إلا",
+          "باش"
+        ],
+        "woord": "da-j2-p6-l64-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-mening",
+        "bron": "Je hebt gelijk. (tegen een man)",
+        "antwoorden": [
+          "عندك الحق",
+          "معاك الحق"
+        ],
+        "uitleg": "*ʿəndək l-ḥəqq*.",
+        "woord": "da-j2-p6-l64-w07"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-mening",
+        "vraag": "Hoe vraag je naar iemands mening?",
+        "opties": [
+          "شنو بان ليك؟",
+          "شنو بغيتي؟",
+          "شنو عندك؟"
+        ],
+        "juist": 0,
+        "uitleg": "*Hoe kwam het op je over?*",
+        "woord": "da-j2-p6-l64-w06"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-mening",
+        "tekst": "بالعكس، كايبان ليا مفيد",
+        "vraag": "Wat vindt deze persoon ervan?",
+        "opties": [
+          "nuttig",
+          "saai",
+          "gevaarlijk"
+        ],
+        "juist": 0,
+        "uitleg": "*mufīd*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-doorvertellen",
+        "vraag": "Hassan zegt: {ar|أنا غادي نتعطل}. Wat vertel jij?",
+        "opties": [
+          "حسن قال بلي غادي يتعطل",
+          "حسن قال بلي غادي نتعطل",
+          "حسن قال بلي تعطل"
+        ],
+        "juist": 0,
+        "uitleg": "Persoon om, tijd blijft.",
+        "woord": "da-j2-p6-l65-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-doorvertellen",
+        "zin": "سولاتني ___ مزوج.",
+        "nl": "Ze vroeg me of ik getrouwd was.",
+        "antwoord": [
+          "واش"
+        ],
+        "uitleg": "*Of*: {ar|واش}.",
+        "woordbank": [
+          "واش",
+          "بلي",
+          "باش"
+        ],
+        "woord": "da-j2-p6-l65-w03"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-doorvertellen",
+        "zin": "قال ليا ___ غدا.",
+        "nl": "Hij zei dat ik morgen terug moest komen.",
+        "antwoord": [
+          "نرجع"
+        ],
+        "uitleg": "Opdracht: kaal, ik.",
+        "woordbank": [
+          "نرجع",
+          "رجعت",
+          "يرجع"
+        ],
+        "woord": "da-j2-p6-l65-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-doorvertellen",
+        "bron": "Ze zei dat ze moe was.",
+        "antwoorden": [
+          "قالت بلي عيانة",
+          "قالت بلي هي عيانة",
+          "قالت باللي عيانة",
+          "قالت باللي هي عيانة",
+          "هي قالت بلي عيانة",
+          "هي قالت بلي هي عيانة",
+          "هي قالت باللي عيانة",
+          "هي قالت باللي هي عيانة"
+        ],
+        "uitleg": "*qālət bəlli ʿəyyāna*.",
+        "woord": "da-j2-p6-l65-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-loket",
+        "zin": "إلا سمحتي، واش ممكن ___ ليا هادي؟",
+        "nl": "Pardon, zou u dit voor me kunnen ondertekenen?",
+        "antwoord": [
+          "توقع"
+        ],
+        "uitleg": "{ar|ممكن} + kaal.",
+        "woordbank": [
+          "توقع",
+          "وقعتي",
+          "كاتوقع"
+        ],
+        "woord": "da-j2-p6-l66-w16"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-loket",
+        "tekst": "الملف ناقص، خاصك شهادة السكنى",
+        "vraag": "Wat ontbreekt er?",
+        "opties": [
+          "een bewijs van woonplaats",
+          "een geboorteakte",
+          "een foto"
+        ],
+        "juist": 0,
+        "uitleg": "*šahādat s-sukna*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geld",
+        "vraag": "Hoe zeg je 7.000?",
+        "opties": [
+          "سبع آلاف",
+          "سبعة ألف",
+          "سبعين ألف"
+        ],
+        "juist": 0,
+        "uitleg": "3 tot en met 10: *ālāf*.",
+        "woord": "da-j2-p6-l67-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geld",
+        "vraag": "{ar|بميات ريال}. Hoeveel dirham is dat?",
+        "opties": [
+          "5",
+          "10",
+          "20"
+        ],
+        "juist": 0,
+        "uitleg": "100 gedeeld door 20.",
+        "woord": "da-j1-p2-l17-w20"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-geld",
+        "tekst": "سحبت ألفين وتلاتمية درهم",
+        "vraag": "Hoeveel nam deze persoon op?",
+        "opties": [
+          "2300",
+          "3200",
+          "2030"
+        ],
+        "juist": 0,
+        "uitleg": "*ʾalfayn u tlātmyya*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-solliciteren",
+        "tekst": "عندي ست سنين د الخبرة ف الطياب",
+        "vraag": "Waarin heeft deze persoon ervaring?",
+        "opties": [
+          "koken",
+          "autorijden",
+          "verkopen"
+        ],
+        "juist": 0,
+        "uitleg": "*f ṭ-ṭyāb*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-solliciteren",
+        "bron": "Ze hebben me aangenomen.",
+        "antwoorden": [
+          "قبلوني",
+          "قبلوني ف الخدمة"
+        ],
+        "uitleg": "*qəbluni*.",
+        "woord": "da-j2-p6-l68-w21"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-toelaten",
+        "zin": "با ما كايخلينيش ___ بوحدي.",
+        "nl": "Ik mag van mijn vader niet alleen reizen.",
+        "antwoord": [
+          "نسافر"
+        ],
+        "uitleg": "{ar|خلى} + kaal, ik.",
+        "woordbank": [
+          "نسافر",
+          "سافرت",
+          "يسافر"
+        ],
+        "woord": "da-j2-p6-l69-w04"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-toelaten",
+        "instructie": "Zet {ar|خلى} in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "خليت",
+            "tr": "xəllīt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "خلات",
+            "tr": "xəllāt"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "خلاو",
+            "tr": "xəllāw"
+          }
+        ],
+        "uitleg": "*xəllīt, xəllāt, xəllāw*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-toelaten",
+        "bron": "Laat hem slapen. (tegen een man)",
+        "antwoorden": [
+          "خليه ينعس"
+        ],
+        "uitleg": "*xəllīh ynʿəs*.",
+        "woord": "da-j1-p4-l37-w17"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-advies",
+        "vraag": "Wat betekent {ar|من الأحسن ما تمشيش}?",
+        "opties": [
+          "Je kunt beter niet gaan.",
+          "Je mag niet gaan.",
+          "Je kunt beter gaan."
+        ],
+        "juist": 0,
+        "uitleg": "Advies met {ar|ما … ش}.",
+        "woord": "da-j2-p6-l70-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-advies",
+        "zin": "نعس بلا ما ___ حوايجو.",
+        "nl": "Hij viel in slaap zonder zijn kleren uit te doen.",
+        "antwoord": [
+          "يحيد"
+        ],
+        "uitleg": "{ar|بلا ما} + kaal. {ar|حيد} (*ḥəyyəd*): uitdoen, weghalen.",
+        "woordbank": [
+          "يحيد",
+          "حيد",
+          "كايحيد"
+        ],
+        "woord": "da-j2-p6-l70-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-leenwoorden",
+        "instructie": "Vervoeg {ar|سطاسيونا} (parkeren) in het verleden:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "سطاسيونيت",
+            "tr": "sṭasyunīt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "سطاسيونات",
+            "tr": "sṭasyunāt"
+          },
+          {
+            "label": "wij",
+            "antwoord": "سطاسيونينا",
+            "tr": "sṭasyunīna"
+          }
+        ],
+        "uitleg": "Zoals {ar|خلى}."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-leenwoorden",
+        "vraag": "Wat betekent {ar|عندي الگانة ف شي حاجة حلوة}?",
+        "opties": [
+          "Ik heb trek in iets zoets.",
+          "Ik heb iets zoets gekocht.",
+          "Ik hou niet van zoet."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|گانة}: zin, trek.",
+        "woord": "da-j2-p6-l71-w20"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-discussie",
+        "zin": "___ عيان، خليني نرتاح.",
+        "nl": "Ik ben echt moe, laat me uitrusten. (een man)",
+        "antwoord": [
+          "راني"
+        ],
+        "uitleg": "Ik: *rāni*.",
+        "woordbank": [
+          "راني",
+          "راه",
+          "راك"
+        ],
+        "woord": "da-j2-p6-l72-w02"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-discussie",
+        "nl": "Ook al is het ver, ik kom.",
+        "woorden": [
+          "حتى",
+          "إلا",
+          "كانت",
+          "بعيدة،",
+          "غادي",
+          "نجي."
+        ],
+        "uitleg": "{ar|حتى إلا} + verleden.",
+        "ook": [
+          [
+            "غادي",
+            "نجي",
+            "حتى",
+            "إلا",
+            "كانت",
+            "بعيدة،"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-discussie",
+        "bron": "خليني نكمل، عافاك.",
+        "antwoorden": [
+          "laat me uitpraten, alsjeblieft",
+          "laat me uitpraten, alstublieft",
+          "laat me uitpraten alsjeblieft",
+          "laat me uitpraten alstublieft",
+          "laat me uitspreken, alsjeblieft",
+          "laat me uitspreken, alstublieft",
+          "laat me uitspreken alsjeblieft",
+          "laat me uitspreken alstublieft",
+          "laat me afmaken, alsjeblieft",
+          "laat me afmaken, alstublieft",
+          "laat me afmaken alsjeblieft",
+          "laat me afmaken alstublieft",
+          "laat me alsjeblieft uitpraten",
+          "laat me alsjeblieft uitspreken",
+          "laat me alstublieft uitpraten",
+          "laat me alstublieft uitspreken"
+        ],
+        "uitleg": "{ar|خليني} + kaal.",
+        "tr": "xəllīni nkəmməl, ʿāfāk.",
+        "woord": "da-j2-p6-l72-w08"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-discussie",
+        "tekst": "غادي تعاونني، ياك؟",
+        "vraag": "Wat verwacht deze persoon?",
+        "opties": [
+          "dat je ja zegt",
+          "dat je nee zegt",
+          "dat je om geld vraagt"
+        ],
+        "juist": 0,
+        "uitleg": "*yāk?*: toch?"
+      }
+    ]
+  }
+}

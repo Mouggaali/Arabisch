@@ -1,0 +1,709 @@
+{
+  "id": "da-j2-p8-pt8",
+  "code": "PT8",
+  "type": "periodetoets",
+  "dialect": "darija",
+  "titel": "Periodetoets 8",
+  "thema": "Alle leerdoelen van periode 8 (les 85 tot en met 96)",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Getoetst:** snelle spreektaal, streektaal, toon en chat (L85–L88).",
+    "**Getoetst:** nieuws, milieu, conflict en volksverhaal (L89–L92).",
+    "**Getoetst:** luisteren, spreken, lezen en schrijven op examenniveau (L93–L96).",
+    "Geslaagd vanaf 70%. Maak eerst de herhalingslessen H22, H23 en H24."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "بلاتي",
+            "nl": "wacht even",
+            "woord": "da-j2-p8-l85-w04"
+          },
+          {
+            "ar": "هانيا",
+            "nl": "het zit goed",
+            "woord": "da-j2-p8-l85-w08"
+          },
+          {
+            "ar": "علاه؟",
+            "nl": "hoezo?",
+            "woord": "da-j2-p8-l85-w12"
+          },
+          {
+            "ar": "نيت",
+            "nl": "precies",
+            "woord": "da-j2-p8-l85-w09"
+          },
+          {
+            "ar": "بحالا",
+            "nl": "alsof",
+            "woord": "da-j2-p8-l85-w18"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "احترام",
+            "nl": "respect",
+            "woord": "da-j2-p8-l87-w12"
+          },
+          {
+            "ar": "متابعين",
+            "nl": "volgers",
+            "woord": "da-j2-p8-l88-w05"
+          },
+          {
+            "ar": "منطقة",
+            "nl": "streek",
+            "woord": "da-j2-p8-l86-w20"
+          },
+          {
+            "ar": "رابط",
+            "nl": "link",
+            "woord": "da-j2-p8-l88-w10"
+          },
+          {
+            "ar": "عشيري",
+            "nl": "mijn maat",
+            "woord": "da-j2-p8-l87-w14"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "قانون",
+            "nl": "wet",
+            "woord": "da-j2-p8-l89-w10"
+          },
+          {
+            "ar": "تلوث",
+            "nl": "vervuiling",
+            "woord": "da-j2-p8-l90-w02"
+          },
+          {
+            "ar": "اتفاق",
+            "nl": "afspraak, akkoord",
+            "woord": "da-j2-p8-l91-w16"
+          },
+          {
+            "ar": "كنز",
+            "nl": "schat",
+            "woord": "da-j2-p8-l92-w11"
+          },
+          {
+            "ar": "إضراب",
+            "nl": "staking",
+            "woord": "da-j2-p8-l89-w15"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "كانصوت",
+            "nl": "ik stem",
+            "woord": "da-j2-p8-l89-w09"
+          },
+          {
+            "ar": "كانضيع",
+            "nl": "ik verspil",
+            "woord": "da-j2-p8-l90-w09"
+          },
+          {
+            "ar": "كانعتاذر",
+            "nl": "ik bied mijn excuses aan",
+            "woord": "da-j2-p8-l91-w05"
+          },
+          {
+            "ar": "كانوصف",
+            "nl": "ik beschrijf",
+            "woord": "da-j2-p8-l94-w14"
+          },
+          {
+            "ar": "كانصحح",
+            "nl": "ik verbeter",
+            "woord": "da-j2-p8-l95-w07"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-snel",
+        "instructie": "Schrijf de rustige vorm:",
+        "rijen": [
+          {
+            "label": "غا نرجع",
+            "antwoord": "غادي نرجع",
+            "tr": "ġādi nərjəʿ"
+          },
+          {
+            "label": "تا هي",
+            "antwoord": "حتى هي",
+            "tr": "ḥtta hiya"
+          },
+          {
+            "label": "قاليا",
+            "antwoord": "قال ليا",
+            "tr": "qāl liya"
+          }
+        ],
+        "uitleg": "Klap de kleine woorden uit."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-snel",
+        "tekst": "بلاتي، غا نشوف فيناهو",
+        "vraag": "Wat gaat deze persoon doen?",
+        "opties": [
+          "kijken waar hij is",
+          "wachten tot hij komt",
+          "vragen wie hij is"
+        ],
+        "juist": 0,
+        "uitleg": "*fīnāhuwa*: waar hij is."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-snel",
+        "vraag": "Wat betekent {ar|ما بقا غا جوج}?",
+        "opties": [
+          "Er zijn er nog maar twee over.",
+          "Er blijven er twee.",
+          "Er komen er nog twee."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ما … غا}: alleen nog maar.",
+        "woord": "da-j2-p8-l85-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-streek",
+        "vraag": "Iemand zegt {ar|واه، دروك جاي}. Wat zegt hij in de woorden van het midden?",
+        "opties": [
+          "إييه، دابا جاي",
+          "لا، غدا جاي",
+          "إييه، البارح جا"
+        ],
+        "juist": 0,
+        "uitleg": "Oosten.",
+        "woord": "da-j2-p8-l86-w15"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-streek",
+        "vraag": "Welke letter wisselt in {ar|قال / گال}?",
+        "opties": [
+          "q en g",
+          "k en g",
+          "q en k"
+        ],
+        "juist": 0,
+        "uitleg": "Stad en platteland.",
+        "woord": "da-j2-p8-l86-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-toon",
+        "vraag": "Je baas is een oudere vrouw. Je komt te laat. Wat zeg je?",
+        "opties": [
+          "ما تآخدنيش أ لالة، تعطلت",
+          "هانيا أ الساط، تعطلت",
+          "علاه؟ مازال الوقت"
+        ],
+        "juist": 0,
+        "uitleg": "Excuus en respect.",
+        "woord": "da-j2-p8-l87-w09"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-toon",
+        "zin": "جاب الزبل، ___، وحطو قدام الباب.",
+        "nl": "Hij bracht het vuilnis, met permissie, en zette het voor de deur.",
+        "antwoord": [
+          "حاشاك"
+        ],
+        "uitleg": "Na een onfris woord.",
+        "woordbank": [
+          "حاشاك",
+          "عشيري",
+          "نيت"
+        ],
+        "woord": "da-j2-p8-l87-w10"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-toon",
+        "bron": "met uw toestemming",
+        "antwoorden": [
+          "من بعد إذنك",
+          "بعد إذنك",
+          "بإذنك"
+        ],
+        "uitleg": "*mən bəʿd ʾidnək*.",
+        "woord": "da-j2-p8-l87-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-sociaal",
+        "vraag": "*7na f l9ahwa, aji daba*",
+        "opties": [
+          "Wij zijn in het café, kom nu.",
+          "Wij gaan koffie zetten, kom straks.",
+          "Hij is in het café, wacht even."
+        ],
+        "juist": 0,
+        "uitleg": "7 = ح, 9 = ق."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-sociaal",
+        "vraag": "*wach baghi tchri dik ttomobil?*",
+        "opties": [
+          "Wil je die auto kopen?",
+          "Heb je die auto verkocht?",
+          "Wil je die auto huren?"
+        ],
+        "juist": 0,
+        "uitleg": "ch = ش: *təšri*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-sociaal",
+        "tekst": "حدف الكومنطير حيت كان خايب",
+        "vraag": "Wat deed hij?",
+        "opties": [
+          "een reactie verwijderen",
+          "een account blokkeren",
+          "een foto delen"
+        ],
+        "juist": 0,
+        "uitleg": "*ḥdəf l-kumanṭir*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-nieuws",
+        "tekst": "علنات الحكومة على عطلة نهار التنين",
+        "vraag": "Wat is er maandag?",
+        "opties": [
+          "een vrije dag",
+          "een staking",
+          "verkiezingen"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿuṭla*: vrije dag."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-nieuws",
+        "zin": "___ الجمعية، تعاونو ميات عائلة.",
+        "nl": "Volgens de vereniging zijn er honderd gezinnen geholpen.",
+        "antwoord": [
+          "حسب"
+        ],
+        "uitleg": "Volgens.",
+        "woordbank": [
+          "حسب",
+          "على ود",
+          "بسباب"
+        ],
+        "woord": "da-j2-p8-l89-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-nieuws",
+        "vraag": "{ar|ارتفاع الحرارة ف الجنوب}. Zeg het aan de keukentafel:",
+        "opties": [
+          "الجنوب سخن بزاف",
+          "الجنوب فيه الثلج",
+          "الجنوب بعيد بزاف"
+        ],
+        "juist": 0,
+        "uitleg": "Temperatuurstijging.",
+        "woord": "da-j2-p8-l90-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-nieuws",
+        "bron": "الناس كايطالبو بمدرسة جديدة.",
+        "antwoorden": [
+          "de mensen eisen een nieuwe school",
+          "de mensen vragen om een nieuwe school",
+          "de mensen willen een nieuwe school",
+          "mensen eisen een nieuwe school",
+          "mensen vragen om een nieuwe school",
+          "mensen willen een nieuwe school"
+        ],
+        "uitleg": "{ar|كايطالبو ب}: eisen.",
+        "tr": "n-nās kayṭālbu b-mədrāsa jdīda.",
+        "woord": "da-j2-p8-l89-w21"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-milieu",
+        "zin": "إلا ___ هاكا، البحر غادي يتوسخ.",
+        "nl": "Als we zo doorgaan, raakt de zee vervuild.",
+        "antwoord": [
+          "بقينا"
+        ],
+        "uitleg": "{ar|إلا} + verleden.",
+        "woordbank": [
+          "بقينا",
+          "نبقاو",
+          "غادي نبقاو"
+        ],
+        "woord": "da-j2-p8-l90-w18"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-milieu",
+        "nl": "Over tien jaar rijden alle auto's op stroom.",
+        "woorden": [
+          "من",
+          "هنا",
+          "لعشر",
+          "سنين،",
+          "الطوموبيلات",
+          "كلها",
+          "غادي",
+          "تخدم",
+          "بالضو."
+        ],
+        "uitleg": "{ar|من هنا ل}: over."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-milieu",
+        "bron": "Laten we het strand schoonmaken!",
+        "antwoorden": [
+          "يالاه ننقيو الشاطئ",
+          "يالاه ننقيو البحر",
+          "يالاه ننقيو لاپلاج",
+          "يالاه ننظفو الشاطئ",
+          "يالاه ننظفو البحر",
+          "يالاه ننظفو لاپلاج",
+          "أجيو ننقيو الشاطئ",
+          "أجيو ننقيو البحر",
+          "أجيو ننقيو لاپلاج",
+          "أجيو ننظفو الشاطئ",
+          "أجيو ننظفو البحر",
+          "أجيو ننظفو لاپلاج"
+        ],
+        "uitleg": "*yaḷḷāh nnəqqīw š-šāṭiʾ!*",
+        "woord": "da-j2-p6-l61-w14"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-milieu",
+        "vraag": "Welke zin is het minst zeker?",
+        "opties": [
+          "يمكن يجي",
+          "أكيد غادي يجي",
+          "غادي يجي"
+        ],
+        "juist": 0,
+        "uitleg": "Kaal na {ar|يمكن}.",
+        "woord": "da-j1-p2-l24-w16"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-conflict",
+        "zin": "كان خاصكم ___ قبل ما تدخلو.",
+        "nl": "Jullie hadden moeten kloppen voordat jullie binnenkwamen.",
+        "antwoord": [
+          "تدقو"
+        ],
+        "uitleg": "Kaal: niet gebeurd.",
+        "woordbank": [
+          "تدقو",
+          "دقيتو",
+          "كاتدقو"
+        ],
+        "woord": "da-j2-p8-l91-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-conflict",
+        "instructie": "Zeg \"… had niet moeten\":",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "ما كانش خاصني",
+            "tr": "ma kānš xəṣṣni"
+          },
+          {
+            "label": "hij",
+            "antwoord": "ما كانش خاصو",
+            "tr": "ma kānš xəṣṣu"
+          },
+          {
+            "label": "wij",
+            "antwoord": "ما كانش خاصنا",
+            "tr": "ma kānš xəṣṣna"
+          }
+        ],
+        "uitleg": "{ar|كان} blijft gelijk."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-conflict",
+        "vraag": "Wat zeg je om de ander eerst gelijk te geven?",
+        "opties": [
+          "حقك عليا",
+          "هدن راسك",
+          "عندي شكاية"
+        ],
+        "juist": 0,
+        "uitleg": "*Jouw recht ligt bij mij.*",
+        "woord": "da-j2-p8-l91-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-conflict",
+        "tekst": "تقلقت حيت ما قلتيها ليا حتى فات الوقت",
+        "vraag": "Waarom is deze persoon van streek?",
+        "opties": [
+          "Hij hoorde het pas toen het te laat was.",
+          "Hij was zelf te laat.",
+          "Niemand heeft het hem gezegd."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ما … حتى}: pas."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-conflict",
+        "bron": "Vergeef me. (tegen een man)",
+        "antwoorden": [
+          "سامحني",
+          "سمح ليا"
+        ],
+        "uitleg": "*sāməḥni*.",
+        "woord": "da-j2-p8-l91-w19"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-volksverhaal",
+        "zin": "كان يا ما كان، واحد السلطان ___ عندو تلاتة د البنات.",
+        "nl": "Er was eens een sultan die drie dochters had.",
+        "antwoord": [
+          "كانو"
+        ],
+        "uitleg": "*Hij had*: {ar|كانو عندو} (dochters: meervoud).",
+        "woordbank": [
+          "كانو",
+          "اللي هو",
+          "كاين"
+        ],
+        "woord": "da-j2-p8-l92-w03"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-volksverhaal",
+        "nl": "Tot op een dag de reus aan de deur klopte.",
+        "woorden": [
+          "حتى",
+          "لواحد",
+          "النهار،",
+          "دق",
+          "الغول",
+          "ف",
+          "الباب."
+        ],
+        "uitleg": "De breuk.",
+        "ook": [
+          [
+            "حتى",
+            "لواحد",
+            "النهار،",
+            "الغول",
+            "دق",
+            "ف",
+            "الباب."
+          ]
+        ]
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-volksverhaal",
+        "instructie": "Zet {ar|هرب} (vluchten) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "hij",
+            "antwoord": "هرب",
+            "tr": "hrəb"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "هربات",
+            "tr": "hərbat"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "هربو",
+            "tr": "hərbu"
+          }
+        ],
+        "uitleg": "*hrəb, hərbat, hərbu*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-volksverhaal",
+        "tekst": "والديب ناعس، هز القنفود الجبن ومشا",
+        "vraag": "Wat deed de egel?",
+        "opties": [
+          "de kaas meenemen",
+          "de jakhals wakker maken",
+          "gaan slapen"
+        ],
+        "juist": 0,
+        "uitleg": "*həzz j-jbən*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-examen-luisteren",
+        "tekst": "كنا غادي نسافرو الحد، ولكن الكار عمر",
+        "vraag": "Zijn ze zondag vertrokken?",
+        "opties": [
+          "nee, de bus was vol",
+          "ja, met de bus",
+          "nee, ze waren ziek"
+        ],
+        "juist": 0,
+        "uitleg": "*Kunna ġādi*: we zouden."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-examen-luisteren",
+        "tekst": "التمن كان ميتين، نقص ليا خمسين",
+        "vraag": "Hoeveel betaalde deze persoon?",
+        "opties": [
+          "150",
+          "200",
+          "250"
+        ],
+        "juist": 0,
+        "uitleg": "*nqəṣ liya xəmsīn*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-examen-spreken",
+        "vraag": "{ar|داك الشي اللي كانلبسو ف يدينا ف البرد.} Wat is het?",
+        "opties": [
+          "الليگات",
+          "الصباط",
+          "الجلابة"
+        ],
+        "juist": 0,
+        "uitleg": "Handschoenen: *l-līgāt*.",
+        "woord": "da-j2-p8-l94-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-examen-spreken",
+        "zin": "هربات عليا ___، عاوني!",
+        "nl": "Het woord ontschiet me, help me!",
+        "antwoord": [
+          "الكلمة"
+        ],
+        "uitleg": "Het woord.",
+        "woordbank": [
+          "الكلمة",
+          "الجملة",
+          "الفقرة"
+        ],
+        "woord": "da-j2-p8-l94-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-examen-schrijven",
+        "vraag": "Wat wil de schrijver?",
+        "opties": [
+          "de afspraak verzetten",
+          "de afspraak bevestigen",
+          "een nieuwe dokter"
+        ],
+        "juist": 0,
+        "uitleg": "*nbəddəl r-rəndivu*.",
+        "ar": "السلام عليكم. أنا عندي رونديڤو غدا مع العشرة، ولكن ولدي مريض. واش ممكن نبدلو لنهار آخر؟ شكرا، تحياتي."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-examen-schrijven",
+        "nl": "Ten eerste wil ik u bedanken voor de uitnodiging.",
+        "woorden": [
+          "أولا،",
+          "بغيت",
+          "نشكركم",
+          "على",
+          "العراضة."
+        ],
+        "uitleg": "Opening van een net bericht."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-terugblik",
+        "bron": "من نهار تلاقينا، ما بقيتش كانحس براسي بوحدي.",
+        "antwoorden": [
+          "sinds de dag dat we elkaar ontmoetten, voel ik me niet meer alleen",
+          "sinds de dag dat we elkaar ontmoetten, voel ik me niet meer eenzaam",
+          "sinds de dag dat we elkaar ontmoetten voel ik me niet meer alleen",
+          "sinds de dag dat we elkaar ontmoetten voel ik me niet meer eenzaam",
+          "sinds we elkaar ontmoetten, voel ik me niet meer alleen",
+          "sinds we elkaar ontmoetten, voel ik me niet meer eenzaam",
+          "sinds we elkaar ontmoetten voel ik me niet meer alleen",
+          "sinds we elkaar ontmoetten voel ik me niet meer eenzaam",
+          "sinds we elkaar ontmoet hebben, voel ik me niet meer alleen",
+          "sinds we elkaar ontmoet hebben, voel ik me niet meer eenzaam",
+          "sinds we elkaar ontmoet hebben voel ik me niet meer alleen",
+          "sinds we elkaar ontmoet hebben voel ik me niet meer eenzaam",
+          "sinds de dag dat we elkaar hebben ontmoet, voel ik me niet meer alleen",
+          "sinds de dag dat we elkaar hebben ontmoet, voel ik me niet meer eenzaam",
+          "sinds de dag dat we elkaar hebben ontmoet voel ik me niet meer alleen",
+          "sinds de dag dat we elkaar hebben ontmoet voel ik me niet meer eenzaam"
+        ],
+        "uitleg": "{ar|ما بقيتش}: niet meer.",
+        "tr": "mən nhār tlāqīna, ma bqītš kanḥəss b-rāsi b-wəḥdi.",
+        "woord": "da-j2-p8-l96-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-terugblik",
+        "bron": "Ik beloof het je.",
+        "antwoorden": [
+          "كانوعدك",
+          "كانوعدك بهادشي",
+          "أنا كانوعدك",
+          "أنا كانوعدك بهادشي"
+        ],
+        "uitleg": "*kanwəʿdək*.",
+        "woord": "da-j2-p8-l96-w04"
+      }
+    ]
+  }
+}

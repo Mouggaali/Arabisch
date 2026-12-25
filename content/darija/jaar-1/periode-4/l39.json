@@ -1,0 +1,1066 @@
+{
+  "id": "da-j1-p4-l39",
+  "code": "L39",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Op de souk",
+  "thema": "Afdingen en betalen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een ding aanwijzen met *deze* en *die*.",
+    "zeggen hoeveel ik van iets wil.",
+    "afdingen en een koop afsluiten."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p4-l39-w01",
+      "ar": "هاد",
+      "tr": "had",
+      "nl": [
+        "deze, dit (met een woord erachter)"
+      ],
+      "soort": "aanwijzend woord",
+      "notitie": "Voor alles gelijk: man, vrouw en meervoud."
+    },
+    {
+      "id": "da-j1-p4-l39-w02",
+      "ar": "داك",
+      "tr": "dāk",
+      "nl": [
+        "die, dat (mannelijk, met een woord erachter)"
+      ],
+      "soort": "aanwijzend woord",
+      "alt": [
+        "هداك"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l39-w03",
+      "ar": "ديك",
+      "tr": "dīk",
+      "nl": [
+        "die, dat (vrouwelijk, met een woord erachter)"
+      ],
+      "soort": "aanwijzend woord",
+      "alt": [
+        "هديك"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l39-w04",
+      "ar": "دوك",
+      "tr": "dūk",
+      "nl": [
+        "die (meer dan één, met een woord erachter)"
+      ],
+      "soort": "aanwijzend woord",
+      "alt": [
+        "هدوك"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l39-w05",
+      "ar": "نقص شوية",
+      "tr": "nqəṣ šwiyya",
+      "nl": [
+        "doe er iets af"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Tegen een vrouw: {ar|نقصي شوية} (*nəqṣi šwiyya*)."
+    },
+    {
+      "id": "da-j1-p4-l39-w06",
+      "ar": "آخر تمن",
+      "tr": "āxir taman",
+      "nl": [
+        "laatste prijs"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "اخر تمن",
+        "اللخر"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l39-w07",
+      "ar": "مول الحانوت",
+      "tr": "mūl l-ḥānūt",
+      "nl": [
+        "winkelier"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|مول} is *eigenaar van*."
+    },
+    {
+      "id": "da-j1-p4-l39-w08",
+      "ar": "بياع",
+      "tr": "bəyyāʿ",
+      "nl": [
+        "verkoper"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w09",
+      "ar": "كليان",
+      "tr": "kliyān",
+      "nl": [
+        "klant"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans."
+    },
+    {
+      "id": "da-j1-p4-l39-w10",
+      "ar": "كيلو",
+      "tr": "kīlu",
+      "nl": [
+        "kilo"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w11",
+      "ar": "نص كيلو",
+      "tr": "nəṣṣ kīlu",
+      "nl": [
+        "een halve kilo, een pond"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p4-l39-w12",
+      "ar": "عبر",
+      "tr": "ʿbər",
+      "nl": [
+        "weeg af!"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w13",
+      "ar": "ميزان",
+      "tr": "mīzān",
+      "nl": [
+        "weegschaal"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w14",
+      "ar": "ميكة",
+      "tr": "mīka",
+      "nl": [
+        "plastic zak"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Sinds 2016 verboden in winkels. Neem een eigen tas mee."
+    },
+    {
+      "id": "da-j1-p4-l39-w15",
+      "ar": "كاش",
+      "tr": "kāš",
+      "nl": [
+        "contant"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w16",
+      "ar": "كارط",
+      "tr": "kārṭ",
+      "nl": [
+        "bankpas"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "لاكارط"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l39-w17",
+      "ar": "قميجة",
+      "tr": "qmijja",
+      "nl": [
+        "overhemd"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "قاميجة"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l39-w18",
+      "ar": "فرماج",
+      "tr": "fərmāj",
+      "nl": [
+        "kaas"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w19",
+      "ar": "عنب",
+      "tr": "ʿnəb",
+      "nl": [
+        "druiven"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w20",
+      "ar": "تمر",
+      "tr": "tmər",
+      "nl": [
+        "dadels"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w21",
+      "ar": "لوز",
+      "tr": "lūz",
+      "nl": [
+        "amandelen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w22",
+      "ar": "عطرية",
+      "tr": "ʿəṭriyya",
+      "nl": [
+        "kruiden"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w23",
+      "ar": "كمون",
+      "tr": "kəmmūn",
+      "nl": [
+        "komijn"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w24",
+      "ar": "صابون",
+      "tr": "ṣābūn",
+      "nl": [
+        "zeep"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l39-w25",
+      "ar": "طري",
+      "tr": "ṭri",
+      "nl": [
+        "vers"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouwelijk: {ar|طرية} (*ṭriyya*)."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Deze en die: had, dāk, dīk",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بشحال هاد القميجة؟",
+              "tr": "bəšḥāl had l-qmijja?",
+              "nl": "Hoeveel kost dit overhemd?"
+            },
+            {
+              "ar": "وريني داك السباط.",
+              "tr": "wərrīni dāk ṣ-ṣəbbāṭ.",
+              "nl": "Laat me die schoenen zien."
+            },
+            {
+              "ar": "ديك الزربية زوينة.",
+              "tr": "dīk z-zərbiyya zwīna.",
+              "nl": "Dat tapijt is mooi."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Deze* of *dit* voor een woord is altijd **{ar|هاد} + lidwoord**. *Die* of *dat* past zich wel aan: {ar|داك} mannelijk, {ar|ديك} vrouwelijk, {ar|دوك} meervoud."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Los (dit is …)",
+            "Voor een woord",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "هادا كتاب|hāda ktāb",
+              "هاد الكتاب|had l-ktāb",
+              "dit is een boek / dit boek"
+            ],
+            [
+              "هادي دار|hādi dār",
+              "هاد الدار|had d-dār",
+              "dit is een huis / dit huis"
+            ],
+            [
+              "هداك راجل|hadāk rājəl",
+              "داك الراجل|dāk r-rājəl",
+              "dat is een man / die man"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|هادا} en {ar|هادي} ken je uit les 8. Daar was het een hele zin: *dit is …* Nu hoort het bij het woord, en dan slijt het af tot *had*. Het lidwoord erachter is het signaal: *hāda ktāb* (dit **is** een boek) tegenover *had l-ktāb* (**dit** boek)."
+        },
+        {
+          "type": "letop",
+          "md": "Vergeet het lidwoord niet. {ar|هاد كتاب} bestaat niet."
+        }
+      ]
+    },
+    {
+      "titel": "Hoeveel wil je? Maten en gewichten",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عطيني كيلو د العنب.",
+              "tr": "ʿṭīni kīlu d l-ʿnəb.",
+              "nl": "Geef me een kilo druiven."
+            },
+            {
+              "ar": "بغيت نص كيلو د الفرماج.",
+              "tr": "bġīt nəṣṣ kīlu d l-fərmāj.",
+              "nl": "Ik wil een pond kaas."
+            },
+            {
+              "ar": "شوية د الكمون، عافاك.",
+              "tr": "šwiyya d l-kəmmūn, ʿāfāk.",
+              "nl": "Een beetje komijn, alsjeblieft."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Tussen de hoeveelheid en het product staat **{ar|د} + lidwoord**: {ar|جوج كيلو د البطاطا}, {ar|قرعة د الزيت}, {ar|بزاف د الناس}."
+        },
+        {
+          "type": "waarom",
+          "md": "Het Nederlands zet hoeveelheid en product gewoon naast elkaar: *een kilo druiven*. Het Darija zegt *een kilo van de druiven*, zoals het Frans *un kilo de*. Je kent de {ar|د} al van {ar|تلاتة د الدراهم}."
+        }
+      ]
+    },
+    {
+      "titel": "Afdingen in vier stappen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بشحال هادي؟ بميتين؟ غالية بزاف!",
+              "tr": "bəšḥāl hādi? b-myatayn? ġālya bəzzāf!",
+              "nl": "Hoeveel kost deze? Tweehonderd? Veel te duur!"
+            },
+            {
+              "ar": "نقص شوية، الله يخليك.",
+              "tr": "nqəṣ šwiyya, ḷḷāh yxəllīk.",
+              "nl": "Doe er iets af, alstublieft."
+            },
+            {
+              "ar": "شنو آخر تمن؟",
+              "tr": "šnu āxir taman?",
+              "nl": "Wat is de laatste prijs?"
+            },
+            {
+              "ar": "واخا، غادي ناخدها.",
+              "tr": "wāxxa, ġādi nāxudha.",
+              "nl": "Goed, ik neem hem."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Vraag de prijs, schrik een beetje, vraag om korting en noem zelf een bedrag. Loop je weg en roept de verkoper je terug, dan zit je goed."
+        },
+        {
+          "type": "waarom",
+          "md": "Afdingen is een gesprek, geen ruzie. Je toont dat je de waarde kent en de verkoper toont dat hij je graag helpt. In supermarkten, bakkerijen en cafés zijn de prijzen vast. Bied alleen als je echt wilt kopen: een geaccepteerd bod trek je niet terug."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: op de souk",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم. بشحال هاد البلغة؟",
+              "tr": "s-salāmu ʿlīkum. bəšḥāl had l-bəlġa?",
+              "nl": "Goedendag. Hoeveel kosten deze sloffen?"
+            },
+            {
+              "ar": "مرحبا! بميتين وخمسين. جلد مزيان!",
+              "tr": "mərḥba! b-myatayn u xəmsīn. jəld məzyān!",
+              "nl": "Welkom! Tweehonderdvijftig. Goed leer!"
+            },
+            {
+              "ar": "لا، غالية عليا. نقص شوية.",
+              "tr": "la, ġālya ʿliya. nqəṣ šwiyya.",
+              "nl": "Nee, dat is me te duur. Doe er iets af."
+            },
+            {
+              "ar": "شحال بغيتي تعطي؟",
+              "tr": "šḥāl bġīti təʿṭi?",
+              "nl": "Hoeveel wil je geven?"
+            },
+            {
+              "ar": "مية وعشرين.",
+              "tr": "myya u ʿəšrīn.",
+              "nl": "Honderdtwintig."
+            },
+            {
+              "ar": "لا أ خويا! مية وتمانين، آخر تمن.",
+              "tr": "la a xūya! myya u tmānīn, āxir taman.",
+              "nl": "Nee joh! Honderdtachtig, laatste prijs."
+            },
+            {
+              "ar": "مية وخمسين، وناخد جوج.",
+              "tr": "myya u xəmsīn, u nāxud jūj.",
+              "nl": "Honderdvijftig, en dan neem ik er twee."
+            },
+            {
+              "ar": "واخا، الله يربح. هاك الميكة.",
+              "tr": "wāxxa, ḷḷāh yrəbbəḥ. hāk l-mīka.",
+              "nl": "Goed, afgesproken. Hier is je tasje."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|الله يربح} (*ḷḷāh yrəbbəḥ*) is *moge God winst geven*: zo sluit je een koop af. Koper en verkoper zeggen het allebei."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "عنب",
+              "nl": "druiven",
+              "woord": "da-j1-p4-l39-w19"
+            },
+            {
+              "ar": "تمر",
+              "nl": "dadels",
+              "woord": "da-j1-p4-l39-w20"
+            },
+            {
+              "ar": "لوز",
+              "nl": "amandelen",
+              "woord": "da-j1-p4-l39-w21"
+            },
+            {
+              "ar": "فرماج",
+              "nl": "kaas",
+              "woord": "da-j1-p4-l39-w18"
+            },
+            {
+              "ar": "كمون",
+              "nl": "komijn",
+              "woord": "da-j1-p4-l39-w23"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-souk",
+          "paren": [
+            {
+              "ar": "مول الحانوت",
+              "nl": "winkelier",
+              "woord": "da-j1-p4-l39-w07"
+            },
+            {
+              "ar": "كليان",
+              "nl": "klant",
+              "woord": "da-j1-p4-l39-w09"
+            },
+            {
+              "ar": "ميزان",
+              "nl": "weegschaal",
+              "woord": "da-j1-p4-l39-w13"
+            },
+            {
+              "ar": "كاش",
+              "nl": "contant",
+              "woord": "da-j1-p4-l39-w15"
+            },
+            {
+              "ar": "آخر تمن",
+              "nl": "laatste prijs",
+              "woord": "da-j1-p4-l39-w06"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-souk",
+          "tekst": "نقص شوية",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Doe er iets af.",
+            "Doe er iets bij.",
+            "Weeg het af."
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *nqəṣ šwiyya*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat zeg je over goede vis op de markt?",
+          "opties": [
+            "طري",
+            "قديم",
+            "خاسر"
+          ],
+          "juist": 0,
+          "uitleg": "*ṭri* is *vers*.",
+          "woord": "da-j1-p4-l39-w25"
+        }
+      ]
+    },
+    {
+      "titel": "Deze en die",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-souk",
+          "zin": "بشحال ___ الصابون؟",
+          "nl": "Hoeveel kost deze zeep?",
+          "antwoord": [
+            "هاد"
+          ],
+          "uitleg": "*Deze* voor een woord: {ar|هاد}.",
+          "woordbank": [
+            "هاد",
+            "ديك",
+            "دوك"
+          ],
+          "woord": "da-j1-p4-l39-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-souk",
+          "zin": "شفتي ___ المرا؟",
+          "nl": "Zie je die vrouw?",
+          "antwoord": [
+            "ديك"
+          ],
+          "uitleg": "*Die* bij een vrouwelijk woord.",
+          "woordbank": [
+            "ديك",
+            "داك",
+            "دوك"
+          ],
+          "woord": "da-j1-p4-l39-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-souk",
+          "vraag": "Wat betekent {ar|هاد القميجة زوينة}?",
+          "opties": [
+            "Dit overhemd is mooi.",
+            "Dit is een mooi overhemd.",
+            "Die overhemden zijn mooi."
+          ],
+          "juist": 0,
+          "uitleg": "{ar|هاد} + lidwoord: *dit overhemd*.",
+          "woord": "da-j1-p4-l39-w17"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-souk",
+          "vraag": "Hoe zeg je \"die kinderen\"?",
+          "opties": [
+            "دوك الولاد",
+            "داك الولاد",
+            "هادو ولاد"
+          ],
+          "juist": 0,
+          "uitleg": "Meer dan één: {ar|دوك}.",
+          "woord": "da-j1-p4-l39-w04"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-souk",
+          "tekst": "داك الراجل بياع",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Die man is verkoper.",
+            "Deze man is verkoper.",
+            "Die man is klant."
+          ],
+          "juist": 0,
+          "uitleg": "*dāk r-rājəl … bəyyāʿ*."
+        }
+      ]
+    },
+    {
+      "titel": "Hoeveelheden en afdingen",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-souk",
+          "zin": "عطيني جوج كيلو ___ البطاطا.",
+          "nl": "Geef me twee kilo aardappelen.",
+          "antwoord": [
+            "د"
+          ],
+          "uitleg": "Hoeveelheid + {ar|د} + lidwoord.",
+          "woordbank": [
+            "د",
+            "من",
+            "ف"
+          ],
+          "woord": "da-j1-p4-l39-w10"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-souk",
+          "nl": "Weeg een pond druiven voor me af, alsjeblieft.",
+          "woorden": [
+            "عبر",
+            "ليا",
+            "نص",
+            "كيلو",
+            "د",
+            "العنب،",
+            "عافاك."
+          ],
+          "uitleg": "*Voor me*: {ar|ليا}.",
+          "ook": [
+            [
+              "عافاك.",
+              "عبر",
+              "ليا",
+              "نص",
+              "كيلو",
+              "د",
+              "العنب،"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-souk",
+          "nl": "Deze kaas is te duur, doe er iets af.",
+          "woorden": [
+            "هاد",
+            "الفرماج",
+            "غالي",
+            "بزاف،",
+            "نقص",
+            "شوية."
+          ],
+          "uitleg": "Eerst de reden, dan de vraag."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-prijzen",
+          "tekst": "آخر تمن مية وستين درهم",
+          "vraag": "Wat is de laatste prijs?",
+          "opties": [
+            "160 dirham",
+            "106 dirham",
+            "600 dirham"
+          ],
+          "juist": 0,
+          "uitleg": "*myya u səttīn*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-souk",
+          "vraag": "De koop is rond. Wat zeg je?",
+          "opties": [
+            "الله يربح",
+            "الله يشافيك",
+            "بصحتك"
+          ],
+          "juist": 0,
+          "uitleg": "Zo sluit je een koop af."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-souk",
+          "zin": "غادي نخلص ب___، ما عنديش الكاش.",
+          "nl": "Ik betaal met de pas, ik heb geen contant geld.",
+          "antwoord": [
+            "الكارط"
+          ],
+          "uitleg": "Pas of contant.",
+          "woordbank": [
+            "الكارط",
+            "الميكة",
+            "الميزان"
+          ],
+          "woord": "da-j1-p4-l39-w16"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-souk",
+          "bron": "هاد التمر طري وحلو.",
+          "antwoorden": [
+            "deze dadels zijn vers en zoet"
+          ],
+          "uitleg": "{ar|تمر} is in het Darija enkelvoud.",
+          "tr": "had t-tmər ṭri u ḥlu.",
+          "woord": "da-j1-p4-l39-w20"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-souk",
+          "bron": "واش كاين شي حاجة رخيصة؟",
+          "antwoorden": [
+            "is er iets goedkoops?",
+            "is u iets goedkoops?",
+            "is je iets goedkoops?",
+            "is er iets goedkoop?",
+            "hebt er iets goedkoops?",
+            "hebt u iets goedkoops?",
+            "hebt je iets goedkoops?",
+            "hebt er iets goedkoop?",
+            "heeft er iets goedkoops?",
+            "heeft u iets goedkoops?",
+            "heeft je iets goedkoops?",
+            "heeft er iets goedkoop?",
+            "heb er iets goedkoops?",
+            "heb u iets goedkoops?",
+            "heb je iets goedkoops?",
+            "heb er iets goedkoop?",
+            "is er iets goedkopers?",
+            "is er iets goedkoper?"
+          ],
+          "uitleg": "{ar|شي حاجة}: iets.",
+          "tr": "wāš kāyn ši ḥāja rxīṣa?",
+          "woord": "da-j1-p1-l08-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-souk",
+          "bron": "Hoeveel kost dit overhemd?",
+          "antwoorden": [
+            "بشحال هاد القميجة",
+            "شحال هاد القميجة"
+          ],
+          "uitleg": "*bəšḥāl had l-qmijja?*",
+          "woord": "da-j1-p4-l39-w17"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-souk",
+          "bron": "Geef me een kilo dadels.",
+          "antwoorden": [
+            "عطيني كيلو د التمر",
+            "عطيني كيلو ديال التمر",
+            "عطيني واحد الكيلو د التمر",
+            "عطيني واحد الكيلو ديال التمر"
+          ],
+          "uitleg": "*ʿṭīni kīlu d t-tmər*.",
+          "woord": "da-j1-p4-l39-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-souk",
+          "bron": "die man",
+          "antwoorden": [
+            "داك الراجل",
+            "هداك الراجل"
+          ],
+          "uitleg": "*dāk r-rājəl*.",
+          "woord": "da-j1-p4-l39-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-souk",
+          "opdracht": "Speel hardop een aankoop op de souk: groet, vraag naar drie producten met *had*, koop iets per kilo en ding af op iets anders. Speel ook de verkoper.",
+          "model": [
+            {
+              "ar": "بشحال هاد اللوز؟ — تمانين درهم للكيلو. — عبر ليا نص كيلو.",
+              "tr": "bəšḥāl had l-lūz? — tmānīn dərhəm l-l-kīlu. — ʿbər liya nəṣṣ kīlu.",
+              "nl": "Hoeveel kosten deze amandelen? — Tachtig dirham per kilo. — Weeg een pond voor me af."
+            },
+            {
+              "ar": "وديك الزربية؟ — ألف درهم. — نقص شوية، الله يخليك!",
+              "tr": "u dīk z-zərbiyya? — ʾaləf dərhəm. — nqəṣ šwiyya, ḷḷāh yxəllīk!",
+              "nl": "En dat tapijt? — Duizend dirham. — Doe er iets af, alstublieft!"
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *had*, *dāk* en *dīk* met een lidwoord.",
+            "Ik gebruikte *kīlu d l-…*",
+            "Ik vroeg om korting en noemde een bedrag.",
+            "Ik sloot af met *ḷḷāh yrəbbəḥ*."
+          ],
+          "uitleg": "Oefen vooraf je getallen; op de souk gaan ze snel."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "ميكة",
+            "nl": "plastic zak",
+            "woord": "da-j1-p4-l39-w14"
+          },
+          {
+            "ar": "عطرية",
+            "nl": "kruiden",
+            "woord": "da-j1-p4-l39-w22"
+          },
+          {
+            "ar": "صابون",
+            "nl": "zeep",
+            "woord": "da-j1-p4-l39-w24"
+          },
+          {
+            "ar": "بياع",
+            "nl": "verkoper",
+            "woord": "da-j1-p4-l39-w08"
+          },
+          {
+            "ar": "نص كيلو",
+            "nl": "een pond",
+            "woord": "da-j1-p4-l39-w11"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-souk",
+        "vraag": "Hoe zeg je \"dit huis\"?",
+        "opties": [
+          "هاد الدار",
+          "هادي دار",
+          "هاد دار"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|هاد} + lidwoord.",
+        "woord": "da-j1-p4-l39-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-souk",
+        "vraag": "Wat betekent {ar|هادي دار}?",
+        "opties": [
+          "Dit is een huis.",
+          "dit huis",
+          "dat huis"
+        ],
+        "juist": 0,
+        "uitleg": "Zonder lidwoord is het een hele zin.",
+        "woord": "da-j1-p1-l08-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-souk",
+        "vraag": "Wat hoort bij {ar|شنو آخر تمن؟}",
+        "opties": [
+          "vragen naar de laagste prijs",
+          "vragen naar het gewicht",
+          "vragen of het vers is"
+        ],
+        "juist": 0,
+        "uitleg": "*Laatste prijs*.",
+        "woord": "da-j1-p4-l39-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-souk",
+        "vraag": "Welk woord past: \"… الكتوبة\" (die boeken)?",
+        "opties": [
+          "دوك",
+          "ديك",
+          "داك"
+        ],
+        "juist": 0,
+        "uitleg": "Meervoud.",
+        "woord": "da-j1-p4-l39-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-souk",
+        "tekst": "بغيت كيلو د المطيشة وشوية د الكمون",
+        "vraag": "Wat koopt deze persoon?",
+        "opties": [
+          "tomaten en komijn",
+          "tomaten en kaas",
+          "uien en komijn"
+        ],
+        "juist": 0,
+        "uitleg": "*l-maṭīša … l-kəmmūn*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-prijzen",
+        "tekst": "هاد السباط بتلاتمية درهم",
+        "vraag": "Hoeveel kosten de schoenen?",
+        "opties": [
+          "300 dirham",
+          "130 dirham",
+          "200 dirham"
+        ],
+        "juist": 0,
+        "uitleg": "*tlātmyya*: drie-honderd."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-souk",
+        "zin": "عطيني قرعة ___ الزيت.",
+        "nl": "Geef me een fles olie.",
+        "antwoord": [
+          "د"
+        ],
+        "uitleg": "Hoeveelheid + {ar|د}.",
+        "woordbank": [
+          "د",
+          "ب",
+          "مع"
+        ],
+        "woord": "da-j1-p2-l21-w13"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-souk",
+        "instructie": "Geef het aanwijswoord (met een woord erachter):",
+        "rijen": [
+          {
+            "label": "deze",
+            "antwoord": "هاد",
+            "tr": "had"
+          },
+          {
+            "label": "die (vrouwelijk)",
+            "antwoord": "ديك",
+            "tr": "dīk"
+          },
+          {
+            "label": "die (meervoud)",
+            "antwoord": "دوك",
+            "tr": "dūk"
+          }
+        ],
+        "uitleg": "Alleen *die* past zich aan."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-souk",
+        "nl": "Laat me dat groene overhemd zien.",
+        "woorden": [
+          "وريني",
+          "ديك",
+          "القميجة",
+          "الخضرة."
+        ],
+        "uitleg": "{ar|قميجة} is vrouwelijk: {ar|ديك … الخضرة}."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-souk",
+        "bron": "مول الحانوت نقص ليا عشرين درهم.",
+        "antwoorden": [
+          "de winkelier deed er twintig dirham af",
+          "de winkelier deed er twintig dirham voor me af",
+          "de winkelier deed er twintig dirham voor mij af",
+          "de winkelier deed er 20 dirham af",
+          "de winkelier deed er 20 dirham voor me af",
+          "de winkelier deed er 20 dirham voor mij af",
+          "de winkelier gaf me twintig dirham korting",
+          "de winkelier gaf me twintig dirham korting gegeven",
+          "de winkelier gaf me 20 dirham korting",
+          "de winkelier gaf me 20 dirham korting gegeven",
+          "de winkelier heeft me twintig dirham korting",
+          "de winkelier heeft me twintig dirham korting gegeven",
+          "de winkelier heeft me 20 dirham korting",
+          "de winkelier heeft me 20 dirham korting gegeven"
+        ],
+        "uitleg": "*nqəṣ*: hij deed eraf.",
+        "tr": "mūl l-ḥānūt nqəṣ liya ʿəšrīn dərhəm.",
+        "woord": "da-j1-p4-l39-w07"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-souk",
+        "bron": "Doe er iets af!",
+        "antwoorden": [
+          "نقص شوية",
+          "نقص ليا شوية",
+          "نقص ليا",
+          "نقصي شوية",
+          "نقصي ليا شوية",
+          "نقصي ليا"
+        ],
+        "uitleg": "*nqəṣ šwiyya*.",
+        "woord": "da-j1-p4-l39-w05"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-souk",
+        "bron": "Dit brood is vers.",
+        "antwoorden": [
+          "هاد الخبز طري"
+        ],
+        "uitleg": "*had l-xubz ṭri*.",
+        "woord": "da-j1-p4-l39-w25"
+      }
+    ]
+  }
+}

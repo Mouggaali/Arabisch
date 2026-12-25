@@ -1,0 +1,1038 @@
+{
+  "id": "da-j2-p5-l53",
+  "code": "L53",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "In de keuken",
+  "thema": "Een recept uitleggen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een recept stap voor stap uitleggen.",
+    "werkwoorden met een dubbele middelste letter gebruiken.",
+    "*erin, erbij, ermee* zeggen met *fīh, ʿlīh, bīh*."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p5-l53-w01",
+      "ar": "وصفة",
+      "tr": "wəṣfa",
+      "nl": [
+        "recept"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w02",
+      "ar": "مقادير",
+      "tr": "maqādīr",
+      "nl": [
+        "ingrediënten, hoeveelheden"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j2-p5-l53-w03",
+      "ar": "قطع",
+      "tr": "qəṭṭəʿ",
+      "nl": [
+        "snijd"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w04",
+      "ar": "قشر",
+      "tr": "qəššər",
+      "nl": [
+        "schil"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w05",
+      "ar": "خلط",
+      "tr": "xəlləṭ",
+      "nl": [
+        "meng, roer"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w06",
+      "ar": "قلي",
+      "tr": "qli",
+      "nl": [
+        "bak, frituur"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w07",
+      "ar": "سلق",
+      "tr": "sləq",
+      "nl": [
+        "kook (in water)"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w08",
+      "ar": "فور",
+      "tr": "fuwwər",
+      "nl": [
+        "stoom"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Couscous stoom je drie keer."
+    },
+    {
+      "id": "da-j2-p5-l53-w09",
+      "ar": "ذوق",
+      "tr": "dūq",
+      "nl": [
+        "proef"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "دوق"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l53-w10",
+      "ar": "توم",
+      "tr": "tūma",
+      "nl": [
+        "knoflook"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "تومة"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l53-w11",
+      "ar": "قزبر",
+      "tr": "qəzbur",
+      "nl": [
+        "koriander"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "قصبر"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l53-w12",
+      "ar": "معدنوس",
+      "tr": "mʿədnus",
+      "nl": [
+        "peterselie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w13",
+      "ar": "سكينجبير",
+      "tr": "skinjbīr",
+      "nl": [
+        "gember"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "سكنجبير"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l53-w14",
+      "ar": "زعفران",
+      "tr": "zəʿfrān",
+      "nl": [
+        "saffraan"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w15",
+      "ar": "قرفة",
+      "tr": "qərfa",
+      "nl": [
+        "kaneel"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w16",
+      "ar": "دقيق",
+      "tr": "dqīq",
+      "nl": [
+        "meel"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "طحين"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l53-w17",
+      "ar": "عجين",
+      "tr": "ʿjīn",
+      "nl": [
+        "deeg"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "عجينة"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l53-w18",
+      "ar": "طنجرة",
+      "tr": "ṭənjra",
+      "nl": [
+        "kookpan"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w19",
+      "ar": "مقلة",
+      "tr": "məqla",
+      "nl": [
+        "koekenpan"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "مقلى"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l53-w20",
+      "ar": "كوكوط",
+      "tr": "kukuṭ",
+      "nl": [
+        "snelkookpan"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*cocotte*)."
+    },
+    {
+      "id": "da-j2-p5-l53-w21",
+      "ar": "موس",
+      "tr": "mūs",
+      "nl": [
+        "mes"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w22",
+      "ar": "فرشيطة",
+      "tr": "fəršīṭa",
+      "nl": [
+        "vork"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l53-w23",
+      "ar": "عافية",
+      "tr": "ʿāfya",
+      "nl": [
+        "vuur"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Betekent letterlijk *welzijn*: men noemt het vuur liever niet bij zijn naam."
+    },
+    {
+      "id": "da-j2-p5-l53-w24",
+      "ar": "بنة",
+      "tr": "bənna",
+      "nl": [
+        "lekkere smaak"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Familie van {ar|بنين}."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Een dubbele letter in het midden",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "قطع البصلة وقشر البطاطا.",
+              "tr": "qəṭṭəʿ l-bəṣla u qəššər l-baṭāṭa.",
+              "nl": "Snijd de ui en schil de aardappelen."
+            },
+            {
+              "ar": "خلط الدقيق مع الما.",
+              "tr": "xəlləṭ d-dqīq mʿa l-ma.",
+              "nl": "Meng het meel met het water."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Veel keukenwerkwoorden hebben een **dubbele middelste letter**: *qəṭṭəʿ, qəššər, xəlləṭ, ṭəyyəb, fuwwər*. Ze vervoegen heel regelmatig:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Heden",
+            "Verleden"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "كانقطع|kanqəṭṭəʿ",
+              "قطعت|qəṭṭəʿt"
+            ],
+            [
+              "jij (vrouw)",
+              "كاتقطعي|katqəṭṭʿi",
+              "قطعتي|qəṭṭəʿti"
+            ],
+            [
+              "hij",
+              "كايقطع|kayqəṭṭəʿ",
+              "قطع|qəṭṭəʿ"
+            ],
+            [
+              "wij",
+              "كانقطعو|kanqəṭṭʿu",
+              "قطعنا|qəṭṭəʿna"
+            ],
+            [
+              "zij (groep)",
+              "كايقطعو|kayqəṭṭʿu",
+              "قطعو|qəṭṭʿu"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "De dubbele letter maakt een werkwoord **krachtiger of vaker**. Snijden is geen enkele haal, maar hak-hak-hak. Je herkent het patroon van de beroepen uit les 46: een *xəbbāz* bakt steeds weer."
+        },
+        {
+          "type": "letop",
+          "md": "Zeg de letter echt twee keer zo lang. *Qṭəʿ* (oversteken, afbreken) is een ander werkwoord dan *qəṭṭəʿ* (in stukken snijden)."
+        }
+      ]
+    },
+    {
+      "titel": "Een recept vertellen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Manier",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "opdracht",
+              "قطع اللحم|qəṭṭəʿ l-lḥəm",
+              "snijd het vlees"
+            ],
+            [
+              "jij-vorm",
+              "كاتقطع اللحم|kaṭqəṭṭəʿ l-lḥəm",
+              "je snijdt het vlees"
+            ],
+            [
+              "wij-vorm",
+              "كانقطعو اللحم|kanqəṭṭʿu l-lḥəm",
+              "we snijden het vlees"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Alle drie zijn goed. In een filmpje hoor je meestal de *wij*‑vorm, aan de telefoon met je moeder de opdracht."
+        },
+        {
+          "type": "waarom",
+          "md": "Een recept is niets anders dan een verhaal in volgorde. Gebruik dus je wegwijzers uit les 52: {ar|أول حاجة}, {ar|من بعد}, {ar|حتى}, {ar|ف اللخر}."
+        }
+      ]
+    },
+    {
+      "titel": "Erbij, eruit, erop: korte woorden met een uitgang",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "خود الطنجرة ودير فيها الزيت.",
+              "tr": "xūd ṭ-ṭənjra u dīr fīha z-zīt.",
+              "nl": "Neem de pan en doe er olie in."
+            },
+            {
+              "ar": "زيد عليه شوية د الملحة.",
+              "tr": "zīd ʿlīh šwiyya d l-məlḥa.",
+              "nl": "Voeg er een beetje zout aan toe."
+            },
+            {
+              "ar": "خليه يطيب نص ساعة.",
+              "tr": "xəllīh yṭīb nəṣṣ sāʿa.",
+              "nl": "Laat het een half uur koken."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Erin* is **fīh / fīha**, *erbij, erop* is **ʿlīh / ʿlīha**, *ermee* is **bīh / bīha**. Je kiest naar het geslacht van het ding."
+        },
+        {
+          "type": "waarom",
+          "md": "Het Nederlandse *er* is een joker. Het Darija zegt precies waarin: *fīha* wijst naar de pan (vrouwelijk), *fīh* naar het deeg (mannelijk)."
+        },
+        {
+          "type": "letop",
+          "md": "*Koken* heeft twee kanten: {ar|كانطيب اللحم} (*ik kook het vlees*), {ar|اللحم كايطيب} (*het vlees kookt, wordt gaar*). In het eerste is de letter dubbel, in het tweede niet. In les 54 lees je waarom."
+        }
+      ]
+    },
+    {
+      "titel": "Recept: kip met citroen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أول حاجة، قطعي البصلة وقشري التوم.",
+              "tr": "ʾuwwəl ḥāja, qəṭṭʿi l-bəṣla u qəššri t-tūma.",
+              "nl": "Snijd eerst de ui en pel de knoflook. (tegen een vrouw)"
+            },
+            {
+              "ar": "ديري الزيت ف الطنجرة، ومن بعد الدجاج.",
+              "tr": "dīri z-zīt f ṭ-ṭənjra, u mən bəʿd d-djāj.",
+              "nl": "Doe olie in de pan en daarna de kip."
+            },
+            {
+              "ar": "زيدي عليه السكينجبير، الزعفران والقزبر.",
+              "tr": "zīdi ʿlīh s-skinjbīr, z-zəʿfrān u l-qəzbur.",
+              "nl": "Voeg er gember, saffraan en koriander aan toe."
+            },
+            {
+              "ar": "شحال ديال الما؟",
+              "tr": "šḥāl dyāl l-ma?",
+              "nl": "Hoeveel water?"
+            },
+            {
+              "ar": "غير كاس. خليه يطيب بشوية حتى يولي رطب.",
+              "tr": "ġīr kās. xəllīh yṭīb b-šwiyya ḥtta ywəlli rṭəb.",
+              "nl": "Maar één glas. Laat het zachtjes koken tot het mals is."
+            },
+            {
+              "ar": "ف اللخر زيدي الزيتون والليمون. ما تنسايش تذوقي!",
+              "tr": "f l-ləxxər zīdi z-zītūn u l-līmūn. ma tənsāyš tdūqi!",
+              "nl": "Voeg op het eind de olijven en de citroen toe. Vergeet niet te proeven!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Vraag nooit naar grammen. Het antwoord is altijd {ar|شوية}, {ar|قبطة} (*qəbṭa*, een bosje) of {ar|على حساب} (*ʿla ḥsāb*, op gevoel)."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-recept",
+          "paren": [
+            {
+              "ar": "توم",
+              "nl": "knoflook",
+              "woord": "da-j2-p5-l53-w10"
+            },
+            {
+              "ar": "قرفة",
+              "nl": "kaneel",
+              "woord": "da-j2-p5-l53-w15"
+            },
+            {
+              "ar": "معدنوس",
+              "nl": "peterselie",
+              "woord": "da-j2-p5-l53-w12"
+            },
+            {
+              "ar": "دقيق",
+              "nl": "meel",
+              "woord": "da-j2-p5-l53-w16"
+            },
+            {
+              "ar": "عجين",
+              "nl": "deeg",
+              "woord": "da-j2-p5-l53-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-recept",
+          "paren": [
+            {
+              "ar": "طنجرة",
+              "nl": "kookpan",
+              "woord": "da-j2-p5-l53-w18"
+            },
+            {
+              "ar": "موس",
+              "nl": "mes",
+              "woord": "da-j2-p5-l53-w21"
+            },
+            {
+              "ar": "فرشيطة",
+              "nl": "vork",
+              "woord": "da-j2-p5-l53-w22"
+            },
+            {
+              "ar": "عافية",
+              "nl": "vuur",
+              "woord": "da-j2-p5-l53-w23"
+            },
+            {
+              "ar": "وصفة",
+              "nl": "recept",
+              "woord": "da-j2-p5-l53-w01"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-recept",
+          "tekst": "قشر البطاطا",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Schil de aardappelen.",
+            "Snijd de aardappelen.",
+            "Kook de aardappelen."
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *qəššər*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-recept",
+          "vraag": "Hoe maak je couscous gaar?",
+          "opties": [
+            "كاتفورو",
+            "كاتقليه",
+            "كاتقشرو"
+          ],
+          "juist": 0,
+          "uitleg": "Stomen: *fuwwər*.",
+          "woord": "da-j2-p5-l53-w08"
+        }
+      ]
+    },
+    {
+      "titel": "De dubbele letter",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-recept",
+          "instructie": "Vervoeg in het heden: {ar|قطع} (snijden)",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "كانقطع",
+              "tr": "kanqəṭṭəʿ"
+            },
+            {
+              "label": "jij (vrouw)",
+              "antwoord": "كاتقطعي",
+              "tr": "katqəṭṭʿi"
+            },
+            {
+              "label": "hij",
+              "antwoord": "كايقطع",
+              "tr": "kayqəṭṭəʿ"
+            }
+          ],
+          "uitleg": "De dubbele *ṭ* blijft."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-recept",
+          "instructie": "Vervoeg in het verleden: {ar|خلط} (mengen)",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "خلطت",
+              "tr": "xəlləṭt"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "خلطات",
+              "tr": "xəllṭat"
+            },
+            {
+              "label": "wij",
+              "antwoord": "خلطنا",
+              "tr": "xəlləṭna"
+            }
+          ],
+          "uitleg": "*-t, -at, -na*."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-recept",
+          "instructie": "Geef de opdracht van {ar|قطع}:",
+          "rijen": [
+            {
+              "label": "jij (man)",
+              "antwoord": "قطع",
+              "tr": "qəṭṭəʿ"
+            },
+            {
+              "label": "jij (vrouw)",
+              "antwoord": "قطعي",
+              "tr": "qəṭṭʿi"
+            },
+            {
+              "label": "jullie",
+              "antwoord": "قطعو",
+              "tr": "qəṭṭʿu"
+            }
+          ],
+          "uitleg": "*qəṭṭəʿ, qəṭṭʿi, qəṭṭʿu*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-recept",
+          "zin": "خود المقلة ودير ___ الزبدة.",
+          "nl": "Neem de koekenpan en doe er boter in.",
+          "antwoord": [
+            "فيها"
+          ],
+          "uitleg": "{ar|مقلة} is vrouwelijk.",
+          "woordbank": [
+            "فيها",
+            "فيه",
+            "عليهم"
+          ],
+          "woord": "da-j2-p5-l53-w19"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-recept",
+          "zin": "الحريرة خفيفة، زيد ___ شوية د الدقيق.",
+          "nl": "De soep is dun, doe er wat meel bij.",
+          "antwoord": [
+            "عليها"
+          ],
+          "uitleg": "{ar|حريرة} is vrouwelijk: *ʿlīha*.",
+          "woordbank": [
+            "عليها",
+            "عليه",
+            "منها"
+          ],
+          "woord": "da-j2-p5-l53-w16"
+        }
+      ]
+    },
+    {
+      "titel": "Een recept volgen",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Wat kook je eerst?",
+          "opties": [
+            "de eieren",
+            "de tomaten",
+            "de uien"
+          ],
+          "juist": 0,
+          "uitleg": "*kansəlqu l-bīḍ*.",
+          "ar": "أول حاجة كانسلقو البيض. من بعد كانقطعو المطيشة والبصلة صغار، وكانخلطوهم مع الزيت والكمون. ف اللخر كانزيدو البيض من الفوق. ما كانديروش التوم."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lezen",
+          "vraag": "Wat gaat er **niet** in?",
+          "opties": [
+            "knoflook",
+            "komijn",
+            "olie"
+          ],
+          "juist": 0,
+          "uitleg": "*ma kandīrūš t-tūma*.",
+          "ar": "أول حاجة كانسلقو البيض. من بعد كانقطعو المطيشة والبصلة صغار، وكانخلطوهم مع الزيت والكمون. ف اللخر كانزيدو البيض من الفوق. ما كانديروش التوم."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-recept",
+          "nl": "Laat het vlees een uur koken.",
+          "woorden": [
+            "خلي",
+            "اللحم",
+            "يطيب",
+            "ساعة."
+          ],
+          "uitleg": "{ar|خلي} + kaal werkwoord."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-recept",
+          "nl": "Snijd de tomaten klein en meng ze met de olie.",
+          "woorden": [
+            "قطع",
+            "المطيشة",
+            "صغيرة",
+            "وخلطها",
+            "مع",
+            "الزيت."
+          ],
+          "uitleg": "{ar|مطيشة} is enkelvoud: *-ha*."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-recept",
+          "tekst": "زيد الملحة ف اللخر",
+          "vraag": "Wanneer doe je het zout erbij?",
+          "opties": [
+            "op het eind",
+            "aan het begin",
+            "halverwege"
+          ],
+          "juist": 0,
+          "uitleg": "*f l-ləxxər*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-recept",
+          "bron": "شنو هي المقادير ديال هاد الوصفة؟",
+          "antwoorden": [
+            "wat zijn de ingrediënten van dit recept?",
+            "wat zijn de ingrediënten voor dit recept?"
+          ],
+          "uitleg": "{ar|مقادير}: ingrediënten.",
+          "tr": "šnu hiya l-maqādīr dyāl had l-wəṣfa?",
+          "woord": "da-j2-p5-l53-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-recept",
+          "bron": "الطاجين طاب على العافية بشوية.",
+          "antwoorden": [
+            "de tajine is langzaam op het vuur gaar geworden",
+            "de tajine kookte langzaam op het vuur",
+            "de tajine werd langzaam gaar op het vuur",
+            "de tajine heeft langzaam op het vuur gekookt",
+            "de tajine is langzaam gaar geworden op het vuur"
+          ],
+          "uitleg": "{ar|طاب}: het werd gaar.",
+          "tr": "ṭ-ṭājīn ṭāb ʿla l-ʿāfya b-šwiyya.",
+          "woord": "da-j2-p5-l53-w23"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-recept",
+          "bron": "Snijd de ui. (tegen een man)",
+          "antwoorden": [
+            "قطع البصلة",
+            "قطع البصل"
+          ],
+          "uitleg": "*qəṭṭəʿ l-bəṣla*.",
+          "woord": "da-j2-p5-l53-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-recept",
+          "bron": "Ik meng het meel met water.",
+          "antwoorden": [
+            "كانخلط الدقيق مع الما",
+            "كانخلط الدقيق بالما",
+            "كانخلط الدقيق مع ما",
+            "كانخلط الطحين مع الما",
+            "كانخلط الطحين بالما",
+            "كانخلط الطحين مع ما",
+            "أنا كانخلط الدقيق مع الما",
+            "أنا كانخلط الدقيق بالما",
+            "أنا كانخلط الدقيق مع ما",
+            "أنا كانخلط الطحين مع الما",
+            "أنا كانخلط الطحين بالما",
+            "أنا كانخلط الطحين مع ما"
+          ],
+          "uitleg": "*kanxəlləṭ d-dqīq mʿa l-ma*.",
+          "woord": "da-j2-p5-l53-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-recept",
+          "bron": "Proef! (tegen een vrouw)",
+          "antwoorden": [
+            "ذوقي",
+            "دوقي"
+          ],
+          "uitleg": "*dūqi*.",
+          "woord": "da-j2-p5-l53-w09"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-recept",
+          "opdracht": "Leg hardop een recept uit dat je goed kent, van boodschappen tot opdienen, alsof je iemand belt. Minstens tien stappen met wegwijzers.",
+          "model": [
+            {
+              "ar": "أول حاجة غسلي الخضرة وقطعيها كبيرة.",
+              "tr": "ʾuwwəl ḥāja ġəsli l-xəḍra u qəṭṭʿīha kbīra.",
+              "nl": "Was eerst de groente en snijd die grof."
+            },
+            {
+              "ar": "من بعد ديريها ف الطنجرة وزيدي عليها الما. خليها تطيب حتى توجد.",
+              "tr": "mən bəʿd dīrīha f ṭ-ṭənjra u zīdi ʿlīha l-ma. xəllīha ṭṭīb ḥtta tūjəd.",
+              "nl": "Doe hem daarna in de pan en voeg water toe. Laat koken tot het klaar is."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte minstens zes keukenwerkwoorden.",
+            "Ik gebruikte *fīh / fīha* en *ʿlīh / ʿlīha*.",
+            "Ik zei hoelang het moet koken met *xəllīh*.",
+            "Ik gebruikte vier wegwijzers."
+          ],
+          "uitleg": "Kook een keer met een Marokkaans filmpje zonder ondertiteling. Je ziet wat je hoort."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-recept",
+        "paren": [
+          {
+            "ar": "قزبر",
+            "nl": "koriander",
+            "woord": "da-j2-p5-l53-w11"
+          },
+          {
+            "ar": "سكينجبير",
+            "nl": "gember",
+            "woord": "da-j2-p5-l53-w13"
+          },
+          {
+            "ar": "زعفران",
+            "nl": "saffraan",
+            "woord": "da-j2-p5-l53-w14"
+          },
+          {
+            "ar": "مقلة",
+            "nl": "koekenpan",
+            "woord": "da-j2-p5-l53-w19"
+          },
+          {
+            "ar": "بنة",
+            "nl": "lekkere smaak",
+            "woord": "da-j2-p5-l53-w24"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-recept",
+        "vraag": "Wat doe je met een {ar|موس}?",
+        "opties": [
+          "snijden",
+          "roeren",
+          "stomen"
+        ],
+        "juist": 0,
+        "uitleg": "Een mes.",
+        "woord": "da-j2-p5-l53-w21"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-recept",
+        "vraag": "Wat geeft de dubbele letter in *qəṭṭəʿ* aan?",
+        "opties": [
+          "krachtiger of vaker",
+          "verleden tijd",
+          "dat een vrouw het doet"
+        ],
+        "juist": 0,
+        "uitleg": "Hak-hak-hak."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-recept",
+        "vraag": "Hoe zeg je \"Doe er zout in\" (in de pan, {ar|طنجرة})?",
+        "opties": [
+          "دير فيها الملحة",
+          "دير فيه الملحة",
+          "دير عليه الملحة"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|طنجرة} is vrouwelijk.",
+        "woord": "da-j2-p5-l53-w18"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-recept",
+        "vraag": "Wat betekent {ar|خليه يبرد}?",
+        "opties": [
+          "Laat het afkoelen.",
+          "Het is afgekoeld.",
+          "Zet het in de koelkast."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|خلي} + kaal werkwoord.",
+        "woord": "da-j1-p4-l37-w17"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-recept",
+        "tekst": "قلي الحوت ف الزيت سخونة",
+        "vraag": "Wat doe je met de vis?",
+        "opties": [
+          "bakken in hete olie",
+          "koken in water",
+          "stomen"
+        ],
+        "juist": 0,
+        "uitleg": "*qli … f z-zīt sxūna*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-recept",
+        "tekst": "خاصنا نص كيلو د الدقيق وجوج بيضات",
+        "vraag": "Wat is er nodig?",
+        "opties": [
+          "een pond meel en twee eieren",
+          "een kilo meel en twee eieren",
+          "een pond meel en tien eieren"
+        ],
+        "juist": 0,
+        "uitleg": "*nəṣṣ kīlu … jūj bīḍāt*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-recept",
+        "zin": "___ البطاطا قبل ما تقطعيها.",
+        "nl": "Schil de aardappelen voordat je ze snijdt. (tegen een vrouw)",
+        "antwoord": [
+          "قشري"
+        ],
+        "uitleg": "Opdracht, vrouw.",
+        "woordbank": [
+          "قشري",
+          "قشر",
+          "كاتقشري"
+        ],
+        "woord": "da-j2-p5-l53-w04"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-recept",
+        "instructie": "Zet {ar|قطع} (snijden) in de toekomst:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "غادي نقطع",
+            "tr": "ġādi nqəṭṭəʿ"
+          },
+          {
+            "label": "hij",
+            "antwoord": "غادي يقطع",
+            "tr": "ġādi yqəṭṭəʿ"
+          },
+          {
+            "label": "wij",
+            "antwoord": "غادي نقطعو",
+            "tr": "ġādi nqəṭṭʿu"
+          }
+        ],
+        "uitleg": "*ġādi nqəṭṭəʿ, yqəṭṭəʿ, nqəṭṭʿu*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-recept",
+        "nl": "Kook de eieren tien minuten.",
+        "woorden": [
+          "سلق",
+          "البيض",
+          "عشرة",
+          "د",
+          "الدقايق."
+        ],
+        "uitleg": "3 tot en met 10: {ar|د} + meervoud."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-recept",
+        "bron": "العجين خاصو يرتاح ساعة.",
+        "antwoorden": [
+          "het deeg moet een uur rusten",
+          "het deeg moet één uur rusten"
+        ],
+        "uitleg": "Het deeg *moet hij-rust*.",
+        "tr": "l-ʿjīn xəṣṣu yərtāḥ sāʿa.",
+        "woord": "da-j2-p5-l53-w17"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-recept",
+        "bron": "Heb je het recept? (tegen een man)",
+        "antwoorden": [
+          "واش عندك الوصفة",
+          "عندك الوصفة"
+        ],
+        "uitleg": "*wāš ʿəndək l-wəṣfa?*",
+        "woord": "da-j2-p5-l53-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-recept",
+        "bron": "We snijden het vlees.",
+        "antwoorden": [
+          "كانقطعو اللحم",
+          "حنا كانقطعو اللحم"
+        ],
+        "uitleg": "*kanqəṭṭʿu l-lḥəm*.",
+        "woord": "da-j2-p5-l53-w03"
+      }
+    ]
+  }
+}

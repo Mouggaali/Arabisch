@@ -1,0 +1,726 @@
+{
+  "id": "da-j2-p5-pt5",
+  "code": "PT5",
+  "type": "periodetoets",
+  "dialect": "darija",
+  "titel": "Periodetoets 5",
+  "thema": "Alle leerdoelen van periode 5 (les 49 tot en met 60)",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Getoetst:** bijzinnen met *lli* en vertellen over vroeger (L49, L50).",
+    "**Getoetst:** een verhaal beginnen en in volgorde vertellen (L51, L52).",
+    "**Getoetst:** koken, laten doen, wonen en repareren (L53–L56).",
+    "**Getoetst:** *nog, net, nooit*, *elkaar*, karakter en alle verteltijden (L57–L60).",
+    "Geslaagd vanaf 70%. Maak eerst de herhalingslessen H13, H14 en H15."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "طفولة",
+            "nl": "jeugd",
+            "woord": "da-j2-p5-l50-w01"
+          },
+          {
+            "ar": "غابة",
+            "nl": "bos",
+            "woord": "da-j2-p5-l51-w14"
+          },
+          {
+            "ar": "وصفة",
+            "nl": "recept",
+            "woord": "da-j2-p5-l53-w01"
+          },
+          {
+            "ar": "عمارة",
+            "nl": "flatgebouw",
+            "woord": "da-j2-p5-l55-w04"
+          },
+          {
+            "ar": "علاقة",
+            "nl": "relatie",
+            "woord": "da-j2-p5-l58-w16"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "دقيق",
+            "nl": "meel",
+            "woord": "da-j2-p5-l53-w16"
+          },
+          {
+            "ar": "موس",
+            "nl": "mes",
+            "woord": "da-j2-p5-l53-w21"
+          },
+          {
+            "ar": "فاتورة",
+            "nl": "rekening",
+            "woord": "da-j2-p5-l55-w14"
+          },
+          {
+            "ar": "روبيني",
+            "nl": "kraan",
+            "woord": "da-j2-p5-l56-w14"
+          },
+          {
+            "ar": "صحرا",
+            "nl": "woestijn",
+            "woord": "da-j2-p5-l57-w12"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-karakter",
+        "paren": [
+          {
+            "ar": "كريم",
+            "nl": "gul",
+            "woord": "da-j2-p5-l59-w03"
+          },
+          {
+            "ar": "عنيد",
+            "nl": "koppig",
+            "woord": "da-j2-p5-l59-w12"
+          },
+          {
+            "ar": "حزين",
+            "nl": "verdrietig",
+            "woord": "da-j2-p5-l59-w17"
+          },
+          {
+            "ar": "مجتهد",
+            "nl": "ijverig",
+            "woord": "da-j2-p5-l59-w08"
+          },
+          {
+            "ar": "كاعي",
+            "nl": "boos",
+            "woord": "da-j2-p5-l59-w22"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-volgorde",
+        "paren": [
+          {
+            "ar": "قبل ما",
+            "nl": "voordat",
+            "woord": "da-j2-p5-l52-w01"
+          },
+          {
+            "ar": "بعد ما",
+            "nl": "nadat",
+            "woord": "da-j2-p5-l52-w02"
+          },
+          {
+            "ar": "بينما",
+            "nl": "terwijl",
+            "woord": "da-j2-p5-l52-w05"
+          },
+          {
+            "ar": "ف التالي",
+            "nl": "uiteindelijk",
+            "woord": "da-j2-p5-l52-w08"
+          },
+          {
+            "ar": "فجأة",
+            "nl": "plotseling",
+            "woord": "da-j2-p5-l51-w07"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bijzin",
+        "zin": "الطبيب ___ شفت البارح ظريف.",
+        "nl": "De dokter die ik gisteren zag, is aardig.",
+        "antwoord": [
+          "اللي"
+        ],
+        "uitleg": "{ar|اللي}: die.",
+        "woordbank": [
+          "اللي",
+          "هداك",
+          "باش"
+        ],
+        "woord": "da-j2-p5-l49-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bijzin",
+        "zin": "فين التصاور اللي ___؟",
+        "nl": "Waar zijn de foto's die je hebt gemaakt?",
+        "antwoord": [
+          "درتيهم"
+        ],
+        "uitleg": "Meer dan één: *-hum*.",
+        "woordbank": [
+          "درتيهم",
+          "درتيها",
+          "درتيه"
+        ],
+        "woord": "da-j1-p4-l41-w15"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bijzin",
+        "vraag": "Wat betekent {ar|المرا اللي عاونتني}?",
+        "opties": [
+          "de vrouw die mij hielp",
+          "de vrouw die ik hielp",
+          "ik hielp de vrouw"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿāwnəttni*: zij hielp mij.",
+        "woord": "da-j2-p5-l49-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bijzin",
+        "bron": "het huis waarin ik woon",
+        "antwoorden": [
+          "الدار اللي ساكن فيها",
+          "الدار اللي ساكنة فيها",
+          "الدار اللي كانسكن فيها",
+          "الدار اللي أنا ساكن فيها",
+          "الدار اللي أنا ساكنة فيها",
+          "الدار اللي أنا كانسكن فيها"
+        ],
+        "uitleg": "*d-dār lli sākən fīha*.",
+        "woord": "da-j1-p1-l03-w04"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-vroeger",
+        "instructie": "Zeg \"altijd werken\" in het verleden:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كنت كانخدم",
+            "tr": "kunt kanxdəm"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "كانت كاتخدم",
+            "tr": "kānət katxdəm"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كانو كايخدمو",
+            "tr": "kānu kayxədmu"
+          }
+        ],
+        "uitleg": "*Kunt* + *ka-*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vroeger",
+        "vraag": "Hoe zeg je \"Ik speel niet meer\"?",
+        "opties": [
+          "ما بقيتش كانلعب",
+          "ما كنتش كانلعب",
+          "عمرني ما لعبت"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|ما بقيتش}: niet meer.",
+        "woord": "da-j1-p3-l29-w08"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vroeger",
+        "zin": "ملي كنا صغار، كنا ___ من الضلام.",
+        "nl": "Toen we klein waren, waren we bang in het donker.",
+        "antwoord": [
+          "كانخافو"
+        ],
+        "uitleg": "Gewoonte: *kunna kan-*.",
+        "woordbank": [
+          "كانخافو",
+          "خفنا",
+          "نخافو"
+        ],
+        "woord": "da-j2-p5-l50-w13"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-onbepaald",
+        "vraag": "Hoe begin je: \"Een man had een ezel\"?",
+        "opties": [
+          "واحد الراجل كان عندو حمار",
+          "شي راجل كان عندو حمار",
+          "الراجل كان عندو حمار"
+        ],
+        "juist": 0,
+        "uitleg": "De hoofdpersoon: {ar|واحد}.",
+        "woord": "da-j2-p5-l51-w01"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vertellen",
+        "nl": "Op een nacht hoorden we een geluid in de tuin.",
+        "woorden": [
+          "واحد",
+          "الليلة",
+          "سمعنا",
+          "واحد",
+          "الحس",
+          "ف",
+          "الجردة."
+        ],
+        "uitleg": "Tijd vooraan.",
+        "ook": [
+          [
+            "سمعنا",
+            "واحد",
+            "الحس",
+            "ف",
+            "الجردة",
+            "واحد",
+            "الليلة."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-vertellen",
+        "bron": "Wat is er gebeurd?",
+        "antwoorden": [
+          "شنو وقع",
+          "شنو طرا",
+          "آشنو وقع",
+          "آشنو طرا",
+          "آش وقع",
+          "آش طرا"
+        ],
+        "uitleg": "*šnu wqəʿ?*",
+        "woord": "da-j2-p5-l51-w06"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-volgorde",
+        "zin": "كول قبل ما ___ الماكلة.",
+        "nl": "Eet voordat het eten koud wordt.",
+        "antwoord": [
+          "تبرد"
+        ],
+        "uitleg": "Kaal werkwoord.",
+        "woordbank": [
+          "تبرد",
+          "بردات",
+          "كاتبرد"
+        ],
+        "woord": "da-j2-p5-l52-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-volgorde",
+        "zin": "بعد ما ___ الدرس، خرجنا.",
+        "nl": "Nadat de les was afgelopen, gingen we naar buiten.",
+        "antwoord": [
+          "سالا"
+        ],
+        "uitleg": "Verleden tijd.",
+        "woordbank": [
+          "سالا",
+          "يسالي",
+          "كايسالي"
+        ],
+        "woord": "da-j2-p5-l52-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-volgorde",
+        "vraag": "Wat betekent {ar|تسنيتك حتى عييت}?",
+        "opties": [
+          "Ik wachtte op je tot ik moe was.",
+          "Ik wacht op je, ook al ben ik moe.",
+          "Ik was moe en wachtte niet."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|حتى} + verleden: totdat.",
+        "woord": "da-j2-p5-l52-w03"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-recept",
+        "instructie": "Geef de opdracht van {ar|خلط} (mengen):",
+        "rijen": [
+          {
+            "label": "jij (man)",
+            "antwoord": "خلط",
+            "tr": "xəlləṭ"
+          },
+          {
+            "label": "jij (vrouw)",
+            "antwoord": "خلطي",
+            "tr": "xəllṭi"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "خلطو",
+            "tr": "xəllṭu"
+          }
+        ],
+        "uitleg": "*xəlləṭ, xəllṭi, xəllṭu*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-recept",
+        "zin": "سخن الطنجرة ودير ___ الزيت.",
+        "nl": "Verhit de pan en doe er olie in.",
+        "antwoord": [
+          "فيها"
+        ],
+        "uitleg": "{ar|طنجرة} is vrouwelijk.",
+        "woordbank": [
+          "فيها",
+          "فيه",
+          "عليه"
+        ],
+        "woord": "da-j2-p5-l53-w18"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-recept",
+        "tekst": "خليه يطيب نص ساعة على العافية بشوية",
+        "vraag": "Hoelang moet het koken?",
+        "opties": [
+          "een half uur zachtjes",
+          "een uur zachtjes",
+          "een half uur op hoog vuur"
+        ],
+        "juist": 0,
+        "uitleg": "*nəṣṣ sāʿa … b-šwiyya*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verdubbeld",
+        "vraag": "Hoe klinkt \"Ik maakte hem wakker\"?",
+        "opties": [
+          "*fiyyəqtu*",
+          "*fəqt*",
+          "*tfiyyəq*"
+        ],
+        "juist": 0,
+        "uitleg": "Laten: dubbel midden.",
+        "woord": "da-j2-p5-l54-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verdubbeld",
+        "zin": "هاد الفيلم ___ بزاف.",
+        "nl": "Deze film maakte ons erg aan het lachen.",
+        "antwoord": [
+          "ضحكنا"
+        ],
+        "uitleg": "*ḍəḥḥəkna*: hij liet ons lachen.",
+        "woordbank": [
+          "ضحكنا",
+          "ضحكهم",
+          "ضحكو"
+        ],
+        "woord": "da-j2-p5-l54-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verdubbeld",
+        "bron": "Leg het me uit. (tegen een man)",
+        "antwoorden": [
+          "فهمني",
+          "شرح ليا"
+        ],
+        "uitleg": "*fəhhəmni*.",
+        "woord": "da-j2-p5-l54-w06"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-dubbel",
+        "instructie": "Zet {ar|حل} (openen) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "حليت",
+            "tr": "ḥəllīt"
+          },
+          {
+            "label": "hij",
+            "antwoord": "حل",
+            "tr": "ḥəll"
+          },
+          {
+            "label": "wij",
+            "antwoord": "حلينا",
+            "tr": "ḥəllīna"
+          }
+        ],
+        "uitleg": "*ḥəllīt, ḥəll, ḥəllīna*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dubbel",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "سدينا السراجم",
+          "سدنا السراجم",
+          "سداتنا السراجم"
+        ],
+        "juist": 0,
+        "uitleg": "Dubbel eind: *-ī-*.",
+        "woord": "da-j1-p3-l27-w07"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lijdend",
+        "vraag": "Wat betekent {ar|الطوموبيل تسرقات}?",
+        "opties": [
+          "De auto is gestolen.",
+          "Zij stal de auto.",
+          "Steel de auto niet."
+        ],
+        "juist": 0,
+        "uitleg": "*T-*: geen dader.",
+        "woord": "da-j2-p5-l56-w06"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-lijdend",
+        "zin": "الباب ما ___، خاسر.",
+        "nl": "De deur gaat niet dicht, hij is kapot.",
+        "antwoord": [
+          "كايتسدش"
+        ],
+        "uitleg": "Heden met *t-*.",
+        "woordbank": [
+          "كايتسدش",
+          "كايسدش",
+          "تسدش"
+        ],
+        "woord": "da-j2-p5-l56-w01"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-reparatie",
+        "tekst": "الشوفو ما كايخدمش، عيط للپلومبي",
+        "vraag": "Wie moet je bellen?",
+        "opties": [
+          "de loodgieter",
+          "de elektricien",
+          "de monteur"
+        ],
+        "juist": 0,
+        "uitleg": "*l-plumbi*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-wonen",
+        "tekst": "برطمة مفروشة، قريبة من البحر، بتلت آلاف درهم",
+        "vraag": "Wat hoor je over het appartement?",
+        "opties": [
+          "gemeubileerd en dicht bij zee",
+          "leeg en dicht bij zee",
+          "gemeubileerd en dicht bij het station"
+        ],
+        "juist": 0,
+        "uitleg": "*məfrūša, qrība mən l-bḥər*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-wonen",
+        "bron": "Hoeveel is de huur?",
+        "antwoorden": [
+          "شحال الكرا",
+          "شحال هو الكرا",
+          "بشحال الكرا",
+          "بشحال هو الكرا"
+        ],
+        "uitleg": "*šḥāl l-kra?*",
+        "woord": "da-j2-p5-l55-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-nog",
+        "bron": "Ik heb nog niet gegeten.",
+        "antwoorden": [
+          "مازال ما كليت",
+          "مازال ما كليتش",
+          "مازال أنا ما كليت",
+          "مازال أنا ما كليتش",
+          "باقي ما كليت",
+          "باقي ما كليتش",
+          "باقي أنا ما كليت",
+          "باقي أنا ما كليتش"
+        ],
+        "uitleg": "*māzāl ma klīt*.",
+        "woord": "da-j2-p5-l57-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-nog",
+        "zin": "تسنى شوية، ___ وصلت.",
+        "nl": "Wacht even, ik kom net binnen.",
+        "antwoord": [
+          "عاد"
+        ],
+        "uitleg": "*Net*: {ar|عاد}.",
+        "woordbank": [
+          "عاد",
+          "مازال",
+          "عمرني"
+        ],
+        "woord": "da-j2-p5-l57-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-nog",
+        "vraag": "Hoe vraag je of iemand ooit in de woestijn is geweest?",
+        "opties": [
+          "واش عمرك مشيتي للصحرا؟",
+          "واش عاد مشيتي للصحرا؟",
+          "واش مازال ف الصحرا؟"
+        ],
+        "juist": 0,
+        "uitleg": "*Ooit*: {ar|عمرك}.",
+        "woord": "da-j2-p5-l57-w06"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-elkaar",
+        "zin": "حنا جيران وكانتعاونو مع ___.",
+        "nl": "We zijn buren en helpen elkaar.",
+        "antwoord": [
+          "بعضياتنا"
+        ],
+        "uitleg": "Wij: *-na*.",
+        "woordbank": [
+          "بعضياتنا",
+          "بعضياتهم",
+          "راسنا"
+        ],
+        "woord": "da-j2-p5-l58-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-elkaar",
+        "instructie": "Zet {ar|تخاصم} (ruziemaken) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "تخاصمت",
+            "tr": "txāṣəmt"
+          },
+          {
+            "label": "wij",
+            "antwoord": "تخاصمنا",
+            "tr": "txāṣəmna"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "تخاصمو",
+            "tr": "txāṣmu"
+          }
+        ],
+        "uitleg": "*txāṣəmt, txāṣəmna, txāṣmu*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-elkaar",
+        "tekst": "طيبت العشا بوحدي",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Ik heb het avondeten in mijn eentje gekookt.",
+          "Ik heb het avondeten alleen gegeten.",
+          "We hebben samen gekookt."
+        ],
+        "juist": 0,
+        "uitleg": "*b-wəḥdi*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-karakter",
+        "bron": "ختي راسها قاصح ولكن قلبها بيض.",
+        "antwoorden": [
+          "mijn zus is koppig, maar ze heeft een goed hart",
+          "mijn zus is koppig, maar zij heeft een goed hart",
+          "mijn zus is koppig maar ze heeft een goed hart",
+          "mijn zus is koppig maar zij heeft een goed hart",
+          "mijn zus is koppig, maar heeft een goed hart",
+          "mijn zus is koppig maar heeft een goed hart"
+        ],
+        "uitleg": "Een hard hoofd en een wit hart.",
+        "tr": "xti rāsha qāṣəḥ walākin qəlbha byəḍ.",
+        "woord": "da-j2-p5-l59-w24"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verteltijden",
+        "zin": "ملي وصلت، ___ الماتش سالا.",
+        "nl": "Toen ik aankwam, was de wedstrijd al afgelopen.",
+        "antwoord": [
+          "كان"
+        ],
+        "uitleg": "*Kān* + verleden.",
+        "woordbank": [
+          "كان",
+          "غادي",
+          "عاد"
+        ],
+        "woord": "da-j2-p5-l52-w20"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verteltijden",
+        "vraag": "Wat betekent {ar|كنت غادي نقول ليك}?",
+        "opties": [
+          "Ik wilde het je vertellen.",
+          "Ik had het je verteld.",
+          "Ik vertelde het je altijd."
+        ],
+        "juist": 0,
+        "uitleg": "*Kunt ġādi*: ik zou.",
+        "woord": "da-j1-p3-l33-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-verteltijden",
+        "bron": "Ik zal die dag nooit vergeten.",
+        "antwoorden": [
+          "عمري ما ننسى هداك النهار",
+          "عمري ما ننسى داك النهار",
+          "عمري ما غادي ننسى هداك النهار",
+          "عمري ما غادي ننسى داك النهار",
+          "عمرني ما ننسى هداك النهار",
+          "عمرني ما ننسى داك النهار",
+          "عمرني ما غادي ننسى هداك النهار",
+          "عمرني ما غادي ننسى داك النهار"
+        ],
+        "uitleg": "*ʿəmmri ma nənsa hadāk n-nhār*.",
+        "woord": "da-j2-p5-l60-w02"
+      }
+    ]
+  }
+}

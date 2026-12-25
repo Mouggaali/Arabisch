@@ -1,0 +1,876 @@
+{
+  "id": "da-j1-p3-pt3",
+  "code": "PT3",
+  "type": "periodetoets",
+  "dialect": "darija",
+  "titel": "Periodetoets 3",
+  "thema": "Alle leerdoelen van periode 3 (les 25 tot en met 36)",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Getoetst:** de verleden tijd, met en zonder ontkenning (L25–L27, L29, L30).",
+    "**Getoetst:** vroeger: *was* en *had* (L28).",
+    "**Getoetst:** het lichaam en de dokter (L31, L32).",
+    "**Getoetst:** toekomst, willen, kunnen en moeten (L33, L34).",
+    "**Getoetst:** opdrachten en de weg (L35, L36).",
+    "Geslaagd vanaf 70%. Maak eerst H09 en herhaal je flashcards."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "طوبيس",
+            "nl": "bus",
+            "woord": "da-j1-p3-l25-w19"
+          },
+          {
+            "ar": "مطعم",
+            "nl": "restaurant",
+            "woord": "da-j1-p3-l26-w15"
+          },
+          {
+            "ar": "بحر",
+            "nl": "zee",
+            "woord": "da-j1-p3-l26-w12"
+          },
+          {
+            "ar": "دوار",
+            "nl": "dorp",
+            "woord": "da-j1-p3-l28-w13"
+          },
+          {
+            "ar": "طيارة",
+            "nl": "vliegtuig",
+            "woord": "da-j1-p3-l29-w12"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-lichaam",
+        "paren": [
+          {
+            "ar": "راس",
+            "nl": "hoofd",
+            "woord": "da-j1-p3-l31-w01"
+          },
+          {
+            "ar": "كرش",
+            "nl": "buik",
+            "woord": "da-j1-p3-l31-w13"
+          },
+          {
+            "ar": "ودن",
+            "nl": "oor",
+            "woord": "da-j1-p3-l31-w04"
+          },
+          {
+            "ar": "ركبة",
+            "nl": "knie",
+            "woord": "da-j1-p3-l31-w21"
+          },
+          {
+            "ar": "ضهر",
+            "nl": "rug",
+            "woord": "da-j1-p3-l31-w11"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "ممنوع",
+            "nl": "verboden",
+            "woord": "da-j1-p3-l35-w22"
+          },
+          {
+            "ar": "ممكن",
+            "nl": "mogelijk",
+            "woord": "da-j1-p3-l34-w09"
+          },
+          {
+            "ar": "مسدود",
+            "nl": "gesloten",
+            "woord": "da-j1-p3-l27-w10"
+          },
+          {
+            "ar": "خاسر",
+            "nl": "kapot",
+            "woord": "da-j1-p3-l27-w09"
+          },
+          {
+            "ar": "غريب",
+            "nl": "vreemd",
+            "woord": "da-j1-p3-l30-w19"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-tijd",
+        "vraag": "Wat betekent {ar|هادي يومين}?",
+        "opties": [
+          "twee dagen geleden",
+          "over twee dagen",
+          "twee dagen lang"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|هادي} + tijd: geleden.",
+        "woord": "da-j1-p3-l25-w17"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|ف اللخر}?",
+        "opties": [
+          "uiteindelijk",
+          "helaas",
+          "op een dag"
+        ],
+        "juist": 0,
+        "uitleg": "*f l-ləxxər*.",
+        "woord": "da-j1-p3-l30-w14"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-verleden",
+        "instructie": "Zet {ar|كتب} (schrijven) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كتبت",
+            "tr": "ktəbt"
+          },
+          {
+            "label": "jij (man of vrouw)",
+            "antwoord": "كتبتي",
+            "tr": "ktəbti"
+          },
+          {
+            "label": "hij",
+            "antwoord": "كتب",
+            "tr": "ktəb"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "كتبات",
+            "tr": "kətbat"
+          }
+        ],
+        "uitleg": "*-t, -ti, niets, -at*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-verleden",
+        "instructie": "Zet {ar|رجع} (terugkomen) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "wij",
+            "antwoord": "رجعنا",
+            "tr": "rjəʿna"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "رجعتو",
+            "tr": "rjəʿtu"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "رجعو",
+            "tr": "rəjʿu"
+          }
+        ],
+        "uitleg": "*-na, -tu, -u*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-zwak",
+        "instructie": "Zet {ar|مشا} (gaan) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "مشيت",
+            "tr": "mšīt"
+          },
+          {
+            "label": "hij",
+            "antwoord": "مشا",
+            "tr": "mša"
+          },
+          {
+            "label": "wij",
+            "antwoord": "مشينا",
+            "tr": "mšīna"
+          }
+        ],
+        "uitleg": "*mšīt, mša, mšīna*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-zwak",
+        "instructie": "Zet {ar|شاف} (zien) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "jij (man of vrouw)",
+            "antwoord": "شفتي",
+            "tr": "šəfti"
+          },
+          {
+            "label": "hij",
+            "antwoord": "شاف",
+            "tr": "šāf"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "شافت",
+            "tr": "šāfət"
+          }
+        ],
+        "uitleg": "*šəfti, šāf, šāfət*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-verleden",
+        "zin": "البارح ___ مع صحابنا.",
+        "nl": "Gisteren hebben we met onze vrienden gegeten.",
+        "antwoord": [
+          "كلينا"
+        ],
+        "uitleg": "Wij, voorbij: *klīna*.",
+        "woordbank": [
+          "كلينا",
+          "كاناكلو",
+          "كلاو"
+        ],
+        "woord": "da-j1-p3-l29-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-verleden",
+        "vraag": "Wie bedoel je met {ar|خرجتي}?",
+        "opties": [
+          "jij (man of vrouw)",
+          "alleen een vrouw",
+          "zij"
+        ],
+        "juist": 0,
+        "uitleg": "*-ti* is altijd *jij*.",
+        "woord": "da-j1-p3-l25-w04"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-vertellen",
+        "tekst": "شرات الباليزة وسافرات",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Zij kocht de koffer en ging op reis.",
+          "Hij kocht de koffer en ging op reis.",
+          "Ik kocht de koffer en ging op reis."
+        ],
+        "juist": 0,
+        "uitleg": "Twee keer *zij*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-vertellen",
+        "nl": "Op een dag verdwaalde mijn broer in de bergen.",
+        "woorden": [
+          "واحد",
+          "النهار",
+          "خويا",
+          "تلف",
+          "ف",
+          "الجبل."
+        ],
+        "uitleg": "*tləf*: hij verdwaalde.",
+        "ook": [
+          [
+            "واحد",
+            "النهار",
+            "تلف",
+            "خويا",
+            "ف",
+            "الجبل."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-vertellen",
+        "bron": "سولتو، ولكن ما قال ليا والو.",
+        "antwoorden": [
+          "ik vroeg het hem, maar hij zei niets tegen mij",
+          "ik vroeg het hem, maar hij zei me niets",
+          "ik vroeg het hem, maar hij heeft niets tegen mij gezegd",
+          "ik vroeg het hem, maar hij zei niets",
+          "ik vroeg het hem, maar hij heeft me niets gezegd",
+          "ik vroeg het hem maar hij zei niets tegen mij",
+          "ik vroeg het hem maar hij zei me niets",
+          "ik vroeg het hem maar hij heeft niets tegen mij gezegd",
+          "ik vroeg het hem maar hij zei niets",
+          "ik vroeg het hem maar hij heeft me niets gezegd",
+          "ik heb het hem gevraagd, maar hij zei niets tegen mij",
+          "ik heb het hem gevraagd, maar hij zei me niets",
+          "ik heb het hem gevraagd, maar hij heeft niets tegen mij gezegd",
+          "ik heb het hem gevraagd, maar hij zei niets",
+          "ik heb het hem gevraagd, maar hij heeft me niets gezegd",
+          "ik heb het hem gevraagd maar hij zei niets tegen mij",
+          "ik heb het hem gevraagd maar hij zei me niets",
+          "ik heb het hem gevraagd maar hij heeft niets tegen mij gezegd",
+          "ik heb het hem gevraagd maar hij zei niets",
+          "ik heb het hem gevraagd maar hij heeft me niets gezegd",
+          "ik heb hem gevraagd, maar hij zei niets tegen mij",
+          "ik heb hem gevraagd, maar hij zei me niets",
+          "ik heb hem gevraagd, maar hij heeft niets tegen mij gezegd",
+          "ik heb hem gevraagd, maar hij zei niets",
+          "ik heb hem gevraagd, maar hij heeft me niets gezegd",
+          "ik heb hem gevraagd maar hij zei niets tegen mij",
+          "ik heb hem gevraagd maar hij zei me niets",
+          "ik heb hem gevraagd maar hij heeft niets tegen mij gezegd",
+          "ik heb hem gevraagd maar hij zei niets",
+          "ik heb hem gevraagd maar hij heeft me niets gezegd",
+          "ik vroeg hem, maar hij zei niets tegen mij",
+          "ik vroeg hem, maar hij zei me niets",
+          "ik vroeg hem, maar hij heeft niets tegen mij gezegd",
+          "ik vroeg hem, maar hij zei niets",
+          "ik vroeg hem, maar hij heeft me niets gezegd",
+          "ik vroeg hem maar hij zei niets tegen mij",
+          "ik vroeg hem maar hij zei me niets",
+          "ik vroeg hem maar hij heeft niets tegen mij gezegd",
+          "ik vroeg hem maar hij zei niets",
+          "ik vroeg hem maar hij heeft me niets gezegd"
+        ],
+        "uitleg": "Bij {ar|والو} geen {ar|ش}.",
+        "tr": "səwwəltu, walākin ma qāl liya wālu.",
+        "woord": "da-j1-p3-l30-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-zwak",
+        "bron": "Wat heb je gedaan?",
+        "antwoorden": [
+          "شنو درتي",
+          "آشنو درتي"
+        ],
+        "uitleg": "*šnu dərti?*",
+        "woord": "da-j1-p3-l30-w04"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-niet-verleden",
+        "instructie": "Maak ontkennend: {ar|فهم} (begrijpen)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "ما فهمتش",
+            "tr": "ma fhəmtš"
+          },
+          {
+            "label": "hij",
+            "antwoord": "ما فهمش",
+            "tr": "ma fhəmš"
+          },
+          {
+            "label": "wij",
+            "antwoord": "ما فهمناش",
+            "tr": "ma fhəmnāš"
+          }
+        ],
+        "uitleg": "{ar|ش} na de uitgang."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-niet-verleden",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "ما لقيت حتى واحد",
+          "ما لقيتش حتى واحد",
+          "لقيت حتى واحد"
+        ],
+        "juist": 0,
+        "uitleg": "Bij *niemand* geen {ar|ش}.",
+        "woord": "da-j1-p3-l27-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-niet-verleden",
+        "bron": "Ik heb niet geslapen.",
+        "antwoorden": [
+          "ما نعستش",
+          "مانعستش",
+          "أنا ما نعستش",
+          "أنا مانعستش"
+        ],
+        "uitleg": "*ma nʿəstš*.",
+        "woord": "da-j1-p3-l25-w07"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-vroeger",
+        "instructie": "Geef de vorm van \"was / waren\":",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كنت",
+            "tr": "kunt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "كانت",
+            "tr": "kānət"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كانو",
+            "tr": "kānu"
+          }
+        ],
+        "uitleg": "*kunt, kānət, kānu*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-vroeger",
+        "zin": "زمان ___ عندنا حمار.",
+        "nl": "Vroeger hadden we een ezel.",
+        "antwoord": [
+          "كان"
+        ],
+        "uitleg": "*Er was bij ons*: {ar|كان عندنا}.",
+        "woordbank": [
+          "كان",
+          "كنا",
+          "كاين"
+        ],
+        "woord": "da-j1-p3-l28-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-vroeger",
+        "vraag": "Hoe zeg je \"Ik speelde altijd op straat\"?",
+        "opties": [
+          "كنت كانلعب ف الزنقة",
+          "لعبت ف الزنقة",
+          "غادي نلعب ف الزنقة"
+        ],
+        "juist": 0,
+        "uitleg": "Gewoonte: *kunt* + *kan-*.",
+        "woord": "da-j1-p3-l28-w01"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-lichaam",
+        "zin": "___ يدي.",
+        "nl": "Mijn hand doet pijn.",
+        "antwoord": [
+          "كاتضرني"
+        ],
+        "uitleg": "{ar|يد} is vrouwelijk.",
+        "woordbank": [
+          "كاتضرني",
+          "كايضرني",
+          "كايعجبني"
+        ],
+        "woord": "da-j1-p3-l31-w24"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-dokter",
+        "tekst": "فيا الكحة والسخانة",
+        "vraag": "Welke klachten hoor je?",
+        "opties": [
+          "hoest en koorts",
+          "hoest en hoofdpijn",
+          "koorts en duizeligheid"
+        ],
+        "juist": 0,
+        "uitleg": "*l-kəḥḥa … s-sxāna*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dokter",
+        "vraag": "Welk advies geeft een dokter?",
+        "opties": [
+          "خاصك ترتاح",
+          "خاصك تتعطل",
+          "خاصك تطيح"
+        ],
+        "juist": 0,
+        "uitleg": "*Je moet uitrusten.*",
+        "woord": "da-j1-p3-l32-w08"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-lichaam",
+        "bron": "Mijn hoofd doet pijn.",
+        "antwoorden": [
+          "كايضرني راسي",
+          "راسي كايضرني",
+          "فيا حريق الراس"
+        ],
+        "uitleg": "*kayḍərrni rāsi*.",
+        "woord": "da-j1-p3-l31-w01"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-dokter",
+        "nl": "Neem dit medicijn na het eten.",
+        "woorden": [
+          "خود",
+          "هاد",
+          "الدوا",
+          "بعد",
+          "الماكلة."
+        ],
+        "uitleg": "Opdracht: *xūd*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-toekomst",
+        "instructie": "Zet {ar|مشا} (gaan) in de toekomst:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "غادي نمشي",
+            "tr": "ġādi nəmši"
+          },
+          {
+            "label": "hij",
+            "antwoord": "غادي يمشي",
+            "tr": "ġādi yəmši"
+          },
+          {
+            "label": "wij",
+            "antwoord": "غادي نمشيو",
+            "tr": "ġādi nəmšiw"
+          }
+        ],
+        "uitleg": "*ġādi nəmši, yəmši, nəmšiw*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-toekomst",
+        "zin": "بنتي ___ تجي غدا.",
+        "nl": "Mijn dochter komt morgen niet.",
+        "antwoord": [
+          "ما غاديش"
+        ],
+        "uitleg": "De sandwich om {ar|غادي}.",
+        "woordbank": [
+          "ما غاديش",
+          "ماشي غادي",
+          "ما كاينش"
+        ],
+        "woord": "da-j1-p3-l33-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-toekomst",
+        "bron": "العام الجاي غادي نشريو دار جديدة.",
+        "antwoorden": [
+          "volgend jaar gaan we een nieuw huis kopen",
+          "volgend jaar gaan wij een nieuw huis kopen",
+          "volgend jaar zullen we een nieuw huis kopen",
+          "volgend jaar zullen wij een nieuw huis kopen",
+          "volgend jaar kopen we een nieuw huis",
+          "volgend jaar kopen wij een nieuw huis",
+          "we gaan volgend jaar een nieuw huis kopen",
+          "wij gaan volgend jaar een nieuw huis kopen"
+        ],
+        "uitleg": "*nəšriw*: wij kopen.",
+        "tr": "l-ʿām j-jāy ġādi nəšriw dār jdīda.",
+        "woord": "da-j1-p3-l33-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-kaal",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "بغيت نسافر",
+          "بغيت كانسافر",
+          "بغيت سافرت"
+        ],
+        "juist": 0,
+        "uitleg": "Na {ar|بغيت} het kale werkwoord.",
+        "woord": "da-j1-p3-l33-w14"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-kaal",
+        "instructie": "Geef de vorm van \"moeten\":",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "خاصني",
+            "tr": "xəṣṣni"
+          },
+          {
+            "label": "hij",
+            "antwoord": "خاصو",
+            "tr": "xəṣṣu"
+          },
+          {
+            "label": "wij",
+            "antwoord": "خاصنا",
+            "tr": "xəṣṣna"
+          }
+        ],
+        "uitleg": "*xəṣṣ* + *-ni, -u, -na*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-kaal",
+        "nl": "Ik kan niet rijden, ik heb geen rijbewijs.",
+        "woorden": [
+          "ما",
+          "نقدرش",
+          "نسوق،",
+          "ما",
+          "عنديش",
+          "الرخصة."
+        ],
+        "uitleg": "Twee sandwiches.",
+        "ook": [
+          [
+            "ما",
+            "عنديش",
+            "الرخصة.",
+            "ما",
+            "نقدرش",
+            "نسوق،"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-kaal",
+        "bron": "Mag ik binnenkomen?",
+        "antwoorden": [
+          "واش ممكن ندخل",
+          "واش نقدر ندخل",
+          "ممكن ندخل",
+          "نقدر ندخل"
+        ],
+        "uitleg": "*mumkin nədxəl?*",
+        "woord": "da-j1-p3-l34-w09"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-gebiedend",
+        "instructie": "Geef de opdracht van {ar|گلس} (zitten):",
+        "rijen": [
+          {
+            "label": "jij (man)",
+            "antwoord": "گلس",
+            "tr": "gləs"
+          },
+          {
+            "label": "jij (vrouw)",
+            "antwoord": "گلسي",
+            "tr": "gəlsi"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "گلسو",
+            "tr": "gəlsu"
+          }
+        ],
+        "uitleg": "*gləs, gəlsi, gəlsu*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-gebiedend",
+        "vraag": "Hoe zeg je \"Ga niet!\" tegen een man?",
+        "opties": [
+          "ما تمشيش",
+          "ما سيرش",
+          "ما كاتمشيش"
+        ],
+        "juist": 0,
+        "uitleg": "Verbod met *t-*.",
+        "woord": "da-j1-p3-l35-w19"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-gebiedend",
+        "tekst": "سدي السرجم، عافاك",
+        "vraag": "Tegen wie praat deze persoon?",
+        "opties": [
+          "een vrouw",
+          "een man",
+          "een groep"
+        ],
+        "juist": 0,
+        "uitleg": "*səddi*: *-i*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-weg",
+        "tekst": "سير نيشان حتى للقنطرة",
+        "vraag": "Wat moet je doen?",
+        "opties": [
+          "rechtdoor tot de brug",
+          "rechtsaf bij de brug",
+          "over de brug en dan links"
+        ],
+        "juist": 0,
+        "uitleg": "*ḥtta l-l-qənṭra*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-weg",
+        "zin": "ف الرومبوان ___ على ليسر.",
+        "nl": "Sla op de rotonde linksaf.",
+        "antwoord": [
+          "دور"
+        ],
+        "uitleg": "*Afslaan*: {ar|دور}.",
+        "woordbank": [
+          "دور",
+          "سير",
+          "جيب"
+        ],
+        "woord": "da-j1-p3-l36-w06"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-weg",
+        "bron": "Waar is het station?",
+        "antwoorden": [
+          "فين المحطة",
+          "فين لاگار",
+          "فين كاينة المحطة",
+          "فين كاينة لاگار",
+          "فين جات المحطة",
+          "فين جات لاگار"
+        ],
+        "uitleg": "*fīn l-məḥəṭṭa?*",
+        "woord": "da-j1-p2-l15-w21"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-weg",
+        "bron": "نزلني حدا الفيروج، الله يخليك.",
+        "antwoorden": [
+          "zet me naast het stoplicht af, alstublieft",
+          "zet me naast het stoplicht af, alsjeblieft",
+          "zet me naast het stoplicht af alstublieft",
+          "zet me naast het stoplicht af alsjeblieft",
+          "zet me naast het verkeerslicht af, alstublieft",
+          "zet me naast het verkeerslicht af, alsjeblieft",
+          "zet me naast het verkeerslicht af alstublieft",
+          "zet me naast het verkeerslicht af alsjeblieft",
+          "zet me bij het stoplicht af, alstublieft",
+          "zet me bij het stoplicht af, alsjeblieft",
+          "zet me bij het stoplicht af alstublieft",
+          "zet me bij het stoplicht af alsjeblieft",
+          "zet me bij het verkeerslicht af, alstublieft",
+          "zet me bij het verkeerslicht af, alsjeblieft",
+          "zet me bij het verkeerslicht af alstublieft",
+          "zet me bij het verkeerslicht af alsjeblieft",
+          "zet me vlak bij het stoplicht af, alstublieft",
+          "zet me vlak bij het stoplicht af, alsjeblieft",
+          "zet me vlak bij het stoplicht af alstublieft",
+          "zet me vlak bij het stoplicht af alsjeblieft",
+          "zet me vlak bij het verkeerslicht af, alstublieft",
+          "zet me vlak bij het verkeerslicht af, alsjeblieft",
+          "zet me vlak bij het verkeerslicht af alstublieft",
+          "zet me vlak bij het verkeerslicht af alsjeblieft",
+          "zet mij naast het stoplicht af, alstublieft",
+          "zet mij naast het stoplicht af, alsjeblieft",
+          "zet mij naast het stoplicht af alstublieft",
+          "zet mij naast het stoplicht af alsjeblieft",
+          "zet mij naast het verkeerslicht af, alstublieft",
+          "zet mij naast het verkeerslicht af, alsjeblieft",
+          "zet mij naast het verkeerslicht af alstublieft",
+          "zet mij naast het verkeerslicht af alsjeblieft",
+          "zet mij bij het stoplicht af, alstublieft",
+          "zet mij bij het stoplicht af, alsjeblieft",
+          "zet mij bij het stoplicht af alstublieft",
+          "zet mij bij het stoplicht af alsjeblieft",
+          "zet mij bij het verkeerslicht af, alstublieft",
+          "zet mij bij het verkeerslicht af, alsjeblieft",
+          "zet mij bij het verkeerslicht af alstublieft",
+          "zet mij bij het verkeerslicht af alsjeblieft",
+          "zet mij vlak bij het stoplicht af, alstublieft",
+          "zet mij vlak bij het stoplicht af, alsjeblieft",
+          "zet mij vlak bij het stoplicht af alstublieft",
+          "zet mij vlak bij het stoplicht af alsjeblieft",
+          "zet mij vlak bij het verkeerslicht af, alstublieft",
+          "zet mij vlak bij het verkeerslicht af, alsjeblieft",
+          "zet mij vlak bij het verkeerslicht af alstublieft",
+          "zet mij vlak bij het verkeerslicht af alsjeblieft",
+          "zet me af naast het stoplicht, alstublieft",
+          "zet me af naast het stoplicht, alsjeblieft",
+          "zet me af naast het stoplicht alstublieft",
+          "zet me af naast het stoplicht alsjeblieft",
+          "zet me af naast het verkeerslicht, alstublieft",
+          "zet me af naast het verkeerslicht, alsjeblieft",
+          "zet me af naast het verkeerslicht alstublieft",
+          "zet me af naast het verkeerslicht alsjeblieft",
+          "zet me af bij het stoplicht, alstublieft",
+          "zet me af bij het stoplicht, alsjeblieft",
+          "zet me af bij het stoplicht alstublieft",
+          "zet me af bij het stoplicht alsjeblieft",
+          "zet me af bij het verkeerslicht, alstublieft",
+          "zet me af bij het verkeerslicht, alsjeblieft",
+          "zet me af bij het verkeerslicht alstublieft",
+          "zet me af bij het verkeerslicht alsjeblieft",
+          "zet me af vlak bij het stoplicht, alstublieft",
+          "zet me af vlak bij het stoplicht, alsjeblieft",
+          "zet me af vlak bij het stoplicht alstublieft",
+          "zet me af vlak bij het stoplicht alsjeblieft",
+          "zet me af vlak bij het verkeerslicht, alstublieft",
+          "zet me af vlak bij het verkeerslicht, alsjeblieft",
+          "zet me af vlak bij het verkeerslicht alstublieft",
+          "zet me af vlak bij het verkeerslicht alsjeblieft",
+          "zet mij af naast het stoplicht, alstublieft",
+          "zet mij af naast het stoplicht, alsjeblieft",
+          "zet mij af naast het stoplicht alstublieft",
+          "zet mij af naast het stoplicht alsjeblieft",
+          "zet mij af naast het verkeerslicht, alstublieft",
+          "zet mij af naast het verkeerslicht, alsjeblieft",
+          "zet mij af naast het verkeerslicht alstublieft",
+          "zet mij af naast het verkeerslicht alsjeblieft",
+          "zet mij af bij het stoplicht, alstublieft",
+          "zet mij af bij het stoplicht, alsjeblieft",
+          "zet mij af bij het stoplicht alstublieft",
+          "zet mij af bij het stoplicht alsjeblieft",
+          "zet mij af bij het verkeerslicht, alstublieft",
+          "zet mij af bij het verkeerslicht, alsjeblieft",
+          "zet mij af bij het verkeerslicht alstublieft",
+          "zet mij af bij het verkeerslicht alsjeblieft",
+          "zet mij af vlak bij het stoplicht, alstublieft",
+          "zet mij af vlak bij het stoplicht, alsjeblieft",
+          "zet mij af vlak bij het stoplicht alstublieft",
+          "zet mij af vlak bij het stoplicht alsjeblieft",
+          "zet mij af vlak bij het verkeerslicht, alstublieft",
+          "zet mij af vlak bij het verkeerslicht, alsjeblieft",
+          "zet mij af vlak bij het verkeerslicht alstublieft",
+          "zet mij af vlak bij het verkeerslicht alsjeblieft"
+        ],
+        "uitleg": "*nəzzəlni*: zet me af.",
+        "tr": "nəzzəlni ḥda l-firūj, ḷḷāh yxəllīk.",
+        "woord": "da-j1-p3-l36-w12"
+      }
+    ]
+  }
+}

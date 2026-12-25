@@ -1,0 +1,948 @@
+{
+  "id": "da-j2-p8-l85",
+  "code": "L85",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Snelle spreektaal",
+  "thema": "Verstaan wat er wegvalt",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "snel gesproken Darija volgen.",
+    "samentrekkingen herkennen en weer uitklappen.",
+    "zelf een paar snelle vormen gebruiken."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p8-l85-w01",
+      "ar": "غا",
+      "tr": "ġa",
+      "nl": [
+        "gaan, zullen (kort voor *ġādi*)",
+        "alleen (kort voor *ġīr*)"
+      ],
+      "soort": "tussenwoord"
+    },
+    {
+      "id": "da-j2-p8-l85-w02",
+      "ar": "تا",
+      "tr": "ta",
+      "nl": [
+        "ook, tot (kort voor *ḥtta*)"
+      ],
+      "soort": "tussenwoord"
+    },
+    {
+      "id": "da-j2-p8-l85-w03",
+      "ar": "نشالله",
+      "tr": "nšāḷḷāh",
+      "nl": [
+        "als God het wil, hopelijk"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Snelle vorm van {ar|إن شاء الله}."
+    },
+    {
+      "id": "da-j2-p8-l85-w04",
+      "ar": "بلاتي",
+      "tr": "blāti",
+      "nl": [
+        "wacht even"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l85-w05",
+      "ar": "قالك",
+      "tr": "qāllək",
+      "nl": [
+        "ze zeggen dat, je zou zeggen"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Begin van veel roddels en moppen."
+    },
+    {
+      "id": "da-j2-p8-l85-w06",
+      "ar": "كيداير؟",
+      "tr": "kidāyər?",
+      "nl": [
+        "hoe gaat het? (tegen een man)"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Tegen een vrouw: {ar|كيدايرة؟}."
+    },
+    {
+      "id": "da-j2-p8-l85-w07",
+      "ar": "آش كاين؟",
+      "tr": "āš kāyn?",
+      "nl": [
+        "wat is er (aan de hand)?"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l85-w08",
+      "ar": "هانيا",
+      "tr": "hānya",
+      "nl": [
+        "het zit goed, geen probleem"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l85-w09",
+      "ar": "نيت",
+      "tr": "nīt",
+      "nl": [
+        "precies, juist"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p8-l85-w10",
+      "ar": "فيناهو؟",
+      "tr": "fīnāhuwa?",
+      "nl": [
+        "waar is hij?"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Vrouw: {ar|فيناهي؟}."
+    },
+    {
+      "id": "da-j2-p8-l85-w11",
+      "ar": "شكونا هو؟",
+      "tr": "škūna huwa?",
+      "nl": [
+        "wie is dat?"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l85-w12",
+      "ar": "علاه؟",
+      "tr": "ʿlāh?",
+      "nl": [
+        "hoezo?"
+      ],
+      "soort": "tussenwoord"
+    },
+    {
+      "id": "da-j2-p8-l85-w13",
+      "ar": "واش بصح؟",
+      "tr": "wāš b-ṣəḥḥ?",
+      "nl": [
+        "echt waar?"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l85-w14",
+      "ar": "دير النية",
+      "tr": "dīr n-niyya",
+      "nl": [
+        "heb vertrouwen"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l85-w15",
+      "ar": "ما كاين لاش",
+      "tr": "ma kāyn lāš",
+      "nl": [
+        "dat hoeft niet, het heeft geen zin"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l85-w16",
+      "ar": "سير تا تجي",
+      "tr": "sīr ta tji",
+      "nl": [
+        "ach kom nou!"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Ongeloof, met een lach. Letterlijk: *ga tot je komt*."
+    },
+    {
+      "id": "da-j2-p8-l85-w17",
+      "ar": "شوف ليا",
+      "tr": "šūf liya",
+      "nl": [
+        "regel … even voor me"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p8-l85-w18",
+      "ar": "بحالا",
+      "tr": "bḥāla",
+      "nl": [
+        "alsof"
+      ],
+      "soort": "voegwoord",
+      "alt": [
+        "بحال إلا"
+      ]
+    },
+    {
+      "id": "da-j2-p8-l85-w19",
+      "ar": "ديك الساع",
+      "tr": "dīk s-sāʿ",
+      "nl": [
+        "op dat moment, dan"
+      ],
+      "soort": "bijwoord"
+    },
+    {
+      "id": "da-j2-p8-l85-w20",
+      "ar": "ولاه",
+      "tr": "wəḷḷāh",
+      "nl": [
+        "echt waar, ik zweer het"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Snelle vorm van {ar|والله}.",
+      "alt": [
+        "والله"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Wat valt er weg?",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Rustig",
+            "Snel",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "غادي نمشي|ġādi nəmši",
+              "غا نمشي|ġa nəmši",
+              "ik ga"
+            ],
+            [
+              "حتى أنا|ḥtta āna",
+              "تا أنا|tāna",
+              "ik ook"
+            ],
+            [
+              "على الطبلة|ʿla ṭ-ṭəbla",
+              "عالطبلة|ʿə-ṭ-ṭəbla",
+              "op de tafel"
+            ],
+            [
+              "من الصباح|mən ṣ-ṣbāḥ",
+              "مالصباح|mə-ṣ-ṣbāḥ",
+              "sinds vanochtend"
+            ],
+            [
+              "قال ليا|qāl liya",
+              "قاليا|qālliya",
+              "hij zei tegen me"
+            ],
+            [
+              "بحال إلا|bḥāl īla",
+              "بحالا|bḥāla",
+              "alsof"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Snelle taal is niet slordig, maar **zuinig**. Kleine woorden die je toch wel verwacht, krimpen; het woord met de informatie blijft heel. Het Nederlands doet het net zo: *kweenie, zo'n, 'k heb 't al*. Je hoeft zo niet te praten, maar je moet het wel kunnen horen."
+        }
+      ]
+    },
+    {
+      "titel": "Van eiland naar eiland luisteren",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "غا نمشي عندو تا نشوف آش كاين.",
+              "tr": "ġa nəmši ʿəndu ta nšūf āš kāyn.",
+              "nl": "Ik ga naar hem toe om te kijken wat er is."
+            },
+            {
+              "ar": "قاليا بلي غا يجي مالصباح.",
+              "tr": "qālliya bəlli ġa yji mə-ṣ-ṣbāḥ.",
+              "nl": "Hij zei me dat hij vanaf vanochtend zou komen."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Luister in drie stappen: **1.** vang de dikke woorden (*nəmši, nšūf, yji*), **2.** kijk naar de persoon (*n-, t-, y-*), **3.** vul de kleine woorden zelf in."
+        },
+        {
+          "type": "waarom",
+          "md": "Je hersenen proberen elk klankje te verstaan en struikelen over de kleine. Maar die kleine woorden kun je **voorspellen**: voor een kale vorm staat bijna altijd *gaan*, *willen* of *moeten*. Laat ze dus gerust langskomen."
+        }
+      ]
+    },
+    {
+      "titel": "Vaste stukjes die je als één klank hoort",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Je hoort",
+            "Het is",
+            "Betekenis"
+          ],
+          "rijen": [
+            [
+              "كيداير|kidāyər",
+              "كي داير|ki dāyər",
+              "hoe gaat het?"
+            ],
+            [
+              "قالك|qāllək",
+              "قال ليك|qāl līk",
+              "ze zeggen dat…"
+            ],
+            [
+              "نشالله|nšāḷḷāh",
+              "إن شاء الله|in šāʾ ḷḷāh",
+              "hopelijk"
+            ],
+            [
+              "فيناهو|fīnāhuwa",
+              "فين هو|fīn huwa",
+              "waar is hij?"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Wat je honderd keer per dag zegt, slijt tot één steen. Ga ze niet meer uit elkaar halen: leer {ar|كيداير} als één woord, zoals *hoessie* voor *hoe is het*."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|قالك} zonder dat er iemand iets zei, is *ze zeggen dat…* of het begin van een grap: {ar|قالك واحد النهار…}."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: twee vrienden, hoog tempo",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كيداير أ صاحبي؟ آش كاين؟",
+              "tr": "kidāyər a ṣāḥbi? āš kāyn?",
+              "nl": "Hoe is het, man? Wat is er?"
+            },
+            {
+              "ar": "هانيا. غا عيان شوية، مالصباح وأنا واقف.",
+              "tr": "hānya. ġa ʿəyyān šwiyya, mə-ṣ-ṣbāḥ u āna wāqəf.",
+              "nl": "Gaat goed. Alleen wat moe, ik sta al sinds vanochtend."
+            },
+            {
+              "ar": "أجي نشربو شي قهوة. تا كريم غا يجي.",
+              "tr": "aji nšərbu ši qəhwa. ta Karīm ġa yji.",
+              "nl": "Kom, we drinken een koffie. Karim komt ook."
+            },
+            {
+              "ar": "بلاتي، نعيط للدار. قاليا الدري بلي ما كاينش الخبز.",
+              "tr": "blāti, nʿəyyəṭ l-d-dār. qālliya d-dərri bəlli ma kāynš l-xubz.",
+              "nl": "Wacht even, ik bel naar huis. Mijn zoontje zei dat er geen brood is."
+            },
+            {
+              "ar": "سير تا تجي! خمس دقايق وصافي.",
+              "tr": "sīr ta tji! xəms dqāyəq u ṣāfi.",
+              "nl": "Ach kom nou! Vijf minuutjes."
+            },
+            {
+              "ar": "ولاه تا خمس دقايق ديالك كاتولي ساعتين!",
+              "tr": "wəḷḷāh ta xəms dqāyəq dyālək katwəlli sāʿtayn!",
+              "nl": "Ik zweer het, die vijf minuten van jou worden altijd twee uur!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Speel dit gesprek eerst langzaam, met alle hele woorden, en daarna snel. Zo hoor je zelf wat er wegvalt."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-snel",
+          "paren": [
+            {
+              "ar": "بلاتي",
+              "nl": "wacht even",
+              "woord": "da-j2-p8-l85-w04"
+            },
+            {
+              "ar": "هانيا",
+              "nl": "het zit goed",
+              "woord": "da-j2-p8-l85-w08"
+            },
+            {
+              "ar": "مالك؟",
+              "nl": "wat heb je?",
+              "woord": "da-j1-p1-l12-w12"
+            },
+            {
+              "ar": "علاه؟",
+              "nl": "hoezo?",
+              "woord": "da-j2-p8-l85-w12"
+            },
+            {
+              "ar": "نيت",
+              "nl": "precies",
+              "woord": "da-j2-p8-l85-w09"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-snel",
+          "paren": [
+            {
+              "ar": "كيداير؟",
+              "nl": "hoe gaat het?",
+              "woord": "da-j2-p8-l85-w06"
+            },
+            {
+              "ar": "آش كاين؟",
+              "nl": "wat is er?",
+              "woord": "da-j2-p8-l85-w07"
+            },
+            {
+              "ar": "فيناهو؟",
+              "nl": "waar is hij?",
+              "woord": "da-j2-p8-l85-w10"
+            },
+            {
+              "ar": "دير النية",
+              "nl": "heb vertrouwen",
+              "woord": "da-j2-p8-l85-w14"
+            },
+            {
+              "ar": "بحالا",
+              "nl": "alsof",
+              "woord": "da-j2-p8-l85-w18"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-snel",
+          "tekst": "تا أنا بغيت نمشي",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Ik wil ook gaan.",
+            "Ik wil niet gaan.",
+            "Ik wil gaan tot het klaar is."
+          ],
+          "juist": 0,
+          "uitleg": "*ta* = *ḥtta*: ook."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-snel",
+          "vraag": "Je vriend beweert dat hij een leeuw heeft gezien. Wat zeg je?",
+          "opties": [
+            "سير تا تجي!",
+            "هانيا",
+            "بلاتي"
+          ],
+          "juist": 0,
+          "uitleg": "Ongeloof met een lach.",
+          "woord": "da-j2-p8-l85-w16"
+        }
+      ]
+    },
+    {
+      "titel": "Snel en rustig",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-snel",
+          "vraag": "Wat is de rustige vorm van {ar|غا نعيط ليك}?",
+          "opties": [
+            "غادي نعيط ليك",
+            "غير عيطت ليك",
+            "حتى نعيط ليك"
+          ],
+          "juist": 0,
+          "uitleg": "*ġa* + kaal: gaan.",
+          "woord": "da-j2-p8-l85-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-snel",
+          "vraag": "Wat is de rustige vorm van {ar|قاليا}?",
+          "opties": [
+            "قال ليا",
+            "قالت ليا",
+            "قلت ليا"
+          ],
+          "juist": 0,
+          "uitleg": "Hij zei tegen me.",
+          "woord": "da-j2-p8-l85-w05"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-snel",
+          "vraag": "Wat betekent {ar|شربت غا الما}?",
+          "opties": [
+            "Ik dronk alleen water.",
+            "Ik ga water drinken.",
+            "Ik dronk ook water."
+          ],
+          "juist": 0,
+          "uitleg": "*ġa* + ding: alleen (*ġīr*).",
+          "woord": "da-j2-p8-l85-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-snel",
+          "zin": "كايهضر ___ هو المدير!",
+          "nl": "Hij praat alsof hij de directeur is!",
+          "antwoord": [
+            "بحالا"
+          ],
+          "uitleg": "*Alsof*.",
+          "woordbank": [
+            "بحالا",
+            "بلاتي",
+            "تا"
+          ],
+          "woord": "da-j2-p8-l85-w18"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-snel",
+          "instructie": "Schrijf de rustige vorm:",
+          "rijen": [
+            {
+              "label": "غا نمشي",
+              "antwoord": "غادي نمشي",
+              "tr": "ġādi nəmši"
+            },
+            {
+              "label": "تا أنا",
+              "antwoord": "حتى أنا",
+              "tr": "ḥtta āna"
+            },
+            {
+              "label": "نشالله",
+              "antwoord": "إن شاء الله",
+              "tr": "in šāʾ ḷḷāh"
+            }
+          ],
+          "uitleg": "Zet de kleine woorden weer uit."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-snel",
+          "tekst": "غا نوصل مع الستة نشالله",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Ik kom hopelijk om zes uur aan.",
+            "Ik kwam om zes uur aan.",
+            "Ik vertrek alleen om zes uur."
+          ],
+          "juist": 0,
+          "uitleg": "*ġa nuwṣəl*: ik zal aankomen."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-snel",
+          "nl": "Wacht even, ik ga mijn telefoon halen.",
+          "woorden": [
+            "بلاتي،",
+            "غا",
+            "نجيب",
+            "التيليفون",
+            "ديالي."
+          ],
+          "uitleg": "{ar|غا} + kaal."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-snel",
+          "nl": "Dat hoeft niet, ik doe het zelf.",
+          "woorden": [
+            "ما",
+            "كاين",
+            "لاش،",
+            "غا",
+            "نديرها",
+            "بوحدي."
+          ],
+          "uitleg": "Beleefd afwijzen."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-snel",
+          "tekst": "فيناهو الريموت؟ ها هو عالطبلة",
+          "vraag": "Waar ligt de afstandsbediening?",
+          "opties": [
+            "op de tafel",
+            "onder de tafel",
+            "naast de tafel"
+          ],
+          "juist": 0,
+          "uitleg": "*ʿə-ṭ-ṭəbla*: op de tafel."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-snel",
+          "bron": "مالك ساكت؟ آش كاين؟",
+          "antwoorden": [
+            "waarom ben je zo stil? wat is er?",
+            "waarom ben je zo stil? wat is er aan de hand?",
+            "waarom ben je stil? wat is er?",
+            "waarom ben je stil? wat is er aan de hand?",
+            "wat ben je zo stil? wat is er?",
+            "wat ben je zo stil? wat is er aan de hand?",
+            "wat ben je stil? wat is er?",
+            "wat ben je stil? wat is er aan de hand?",
+            "wat heb je dat je zo stil bent? wat is er?",
+            "wat heb je dat je zo stil bent? wat is er aan de hand?"
+          ],
+          "uitleg": "{ar|مالك}: wat is er met je.",
+          "tr": "mālək sākət? āš kāyn?",
+          "woord": "da-j1-p1-l12-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-snel",
+          "bron": "قالك الخبز غا يغلى.",
+          "antwoorden": [
+            "ze zeggen dat het brood duurder wordt",
+            "ze zeggen dat het brood duurder gaat worden",
+            "ze zeggen dat het brood duurder zal worden",
+            "ze zeggen dat brood duurder wordt",
+            "ze zeggen dat brood duurder gaat worden",
+            "ze zeggen dat brood duurder zal worden",
+            "het schijnt dat het brood duurder wordt",
+            "het schijnt dat het brood duurder gaat worden",
+            "het schijnt dat het brood duurder zal worden",
+            "het schijnt dat brood duurder wordt",
+            "het schijnt dat brood duurder gaat worden",
+            "het schijnt dat brood duurder zal worden",
+            "men zegt dat het brood duurder wordt",
+            "men zegt dat het brood duurder gaat worden",
+            "men zegt dat het brood duurder zal worden",
+            "men zegt dat brood duurder wordt",
+            "men zegt dat brood duurder gaat worden",
+            "men zegt dat brood duurder zal worden"
+          ],
+          "uitleg": "{ar|قالك}: men zegt.",
+          "tr": "qāllək l-xubz ġa yəġla.",
+          "woord": "da-j2-p8-l85-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-snel",
+          "bron": "Ik ook!",
+          "antwoorden": [
+            "حتى أنا",
+            "تا أنا",
+            "حتا أنا",
+            "حتى انا"
+          ],
+          "uitleg": "*tāna*.",
+          "woord": "da-j2-p8-l85-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-snel",
+          "bron": "Wacht even.",
+          "antwoorden": [
+            "بلاتي",
+            "تسنى",
+            "تسنى شوية"
+          ],
+          "uitleg": "*blāti*.",
+          "woord": "da-j2-p8-l85-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-snel",
+          "bron": "Hoe gaat het? (snel, tegen een man)",
+          "antwoorden": [
+            "كيداير",
+            "كي داير"
+          ],
+          "uitleg": "*kidāyər?*",
+          "woord": "da-j2-p8-l85-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-snel",
+          "opdracht": "Neem zes zinnen uit eerdere lessen met *ġādi, ḥtta, ʿla, mən* en *qāl liya*. Zeg elke zin hardop drie keer: langzaam, gewoon en snel. Speel daarna het gesprek van de twee vrienden in één adem.",
+          "model": [
+            {
+              "ar": "غادي نمشي حتى أنا. — غا نمشي تا أنا.",
+              "tr": "ġādi nəmši ḥtta āna. — ġa nəmši tāna.",
+              "nl": "Ik ga ook. (langzaam en snel)"
+            },
+            {
+              "ar": "قال ليا بلي جا من الصباح. — قاليا بلي جا مالصباح.",
+              "tr": "qāl liya bəlli ja mən ṣ-ṣbāḥ. — qālliya bəlli ja mə-ṣ-ṣbāḥ.",
+              "nl": "Hij zei me dat hij er vanaf vanochtend was. (langzaam en snel)"
+            }
+          ],
+          "checklist": [
+            "Ik zei elke zin in drie snelheden.",
+            "Bij snel bleven de dikke woorden duidelijk.",
+            "Ik gebruikte *ġa, ta* en *qālliya*.",
+            "Ik gebruikte *blāti* of *hānya* in het gesprek."
+          ],
+          "uitleg": "Zet een Marokkaanse video op driekwart snelheid. Versta je het? Zet hem dan op normaal."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-snel",
+        "paren": [
+          {
+            "ar": "نشالله",
+            "nl": "hopelijk",
+            "woord": "da-j2-p8-l85-w03"
+          },
+          {
+            "ar": "ولاه",
+            "nl": "echt waar",
+            "woord": "da-j2-p8-l85-w20"
+          },
+          {
+            "ar": "ما كاين لاش",
+            "nl": "dat hoeft niet",
+            "woord": "da-j2-p8-l85-w15"
+          },
+          {
+            "ar": "ديك الساع",
+            "nl": "op dat moment",
+            "woord": "da-j2-p8-l85-w19"
+          },
+          {
+            "ar": "شكونا هو؟",
+            "nl": "wie is dat?",
+            "woord": "da-j2-p8-l85-w11"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-snel",
+        "vraag": "Welke woorden krimpen in snelle taal?",
+        "opties": [
+          "de kleine, voorspelbare woorden",
+          "de woorden met de informatie",
+          "de namen"
+        ],
+        "juist": 0,
+        "uitleg": "Zuinig praten."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-snel",
+        "vraag": "{ar|غا} kan twee dingen zijn. Welke?",
+        "opties": [
+          "gaan en alleen",
+          "ook en tot",
+          "niet en geen"
+        ],
+        "juist": 0,
+        "uitleg": "*ġādi* en *ġīr*.",
+        "woord": "da-j2-p8-l85-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-snel",
+        "vraag": "Wat betekent {ar|بقا تا الليل}?",
+        "opties": [
+          "Hij bleef tot de avond.",
+          "Hij bleef ook de avond.",
+          "Hij bleef vanaf de avond."
+        ],
+        "juist": 0,
+        "uitleg": "*ta* = *ḥtta*: tot.",
+        "woord": "da-j2-p8-l85-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-snel",
+        "vraag": "Iemand zegt: {ar|هانيا}. Wat bedoelt hij?",
+        "opties": [
+          "Het zit goed.",
+          "Hij is moe.",
+          "Hij is boos."
+        ],
+        "juist": 0,
+        "uitleg": "Geen probleem.",
+        "woord": "da-j2-p8-l85-w08"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-snel",
+        "tekst": "غا نشوف ونرد عليك",
+        "vraag": "Wat gaat deze persoon doen?",
+        "opties": [
+          "kijken en dan antwoorden",
+          "alleen kijken",
+          "nu meteen antwoorden"
+        ],
+        "juist": 0,
+        "uitleg": "*ġa nšūf*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-snel",
+        "tekst": "علاه نتا ما جيتيش؟",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Hoezo, ben jij niet gekomen?",
+          "Waar was je?",
+          "Wanneer kom je?"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿlāh*: hoezo."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-snel",
+        "zin": "شوف ___ شي طاكسي، عافاك.",
+        "nl": "Regel even een taxi voor me, alsjeblieft.",
+        "antwoord": [
+          "ليا"
+        ],
+        "uitleg": "{ar|شوف ليا}.",
+        "woordbank": [
+          "ليا",
+          "ليك",
+          "عليا"
+        ],
+        "woord": "da-j2-p8-l85-w17"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-snel",
+        "zin": "هادشي ___ اللي كنت باغي نقول!",
+        "nl": "Dat is precies wat ik wilde zeggen!",
+        "antwoord": [
+          "نيت"
+        ],
+        "uitleg": "*Precies*.",
+        "woordbank": [
+          "نيت",
+          "بلاتي",
+          "علاه"
+        ],
+        "woord": "da-j2-p8-l85-w09"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-snel",
+        "nl": "Ze zeggen dat hij gaat trouwen.",
+        "woorden": [
+          "قالك",
+          "غا",
+          "يتزوج."
+        ],
+        "uitleg": "{ar|قالك}: men zegt."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-snel",
+        "bron": "تا واحد ما قاليا والو.",
+        "antwoorden": [
+          "niemand heeft me iets gezegd",
+          "niemand heeft mij iets gezegd",
+          "niemand zei me iets",
+          "niemand zei iets tegen me",
+          "niemand zei iets tegen mij",
+          "niemand heeft me iets verteld",
+          "niemand vertelde me iets",
+          "niemand heeft iets tegen me gezegd"
+        ],
+        "uitleg": "*ta wāḥəd ma*: niemand.",
+        "tr": "ta wāḥəd ma qālliya wālu.",
+        "woord": "da-j2-p8-l85-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-snel",
+        "bron": "Wat is er aan de hand?",
+        "antwoorden": [
+          "آش كاين",
+          "شنو كاين",
+          "اش كاين",
+          "شنو واقع"
+        ],
+        "uitleg": "*āš kāyn?*",
+        "woord": "da-j2-p8-l85-w07"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-snel",
+        "bron": "Ik ga eten. (snel of rustig)",
+        "antwoorden": [
+          "غا ناكل",
+          "غادي ناكل",
+          "أنا غادي ناكل"
+        ],
+        "uitleg": "*ġa nākul*.",
+        "woord": "da-j2-p8-l85-w01"
+      }
+    ]
+  }
+}

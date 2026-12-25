@@ -1,0 +1,1052 @@
+{
+  "id": "da-j1-p2-l22",
+  "code": "L22",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "In het café",
+  "thema": "Bestellen en beleefd vragen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "iets bestellen in een café.",
+    "beleefd om iets vragen en iets aanreiken.",
+    "de vaste zinnen aan tafel gebruiken."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p2-l22-w01",
+      "ar": "عطيني",
+      "tr": "ʿṭīni",
+      "nl": [
+        "geef me"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l22-w02",
+      "ar": "جيب ليا",
+      "tr": "jīb liya",
+      "nl": [
+        "breng me"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Tegen een vrouw: {ar|جيبي ليا} (*jībi liya*).",
+      "alt": [
+        "جيبليا"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l22-w03",
+      "ar": "زيدني",
+      "tr": "zīdni",
+      "nl": [
+        "geef me nog wat"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l22-w04",
+      "ar": "هاك",
+      "tr": "hāk",
+      "nl": [
+        "alsjeblieft (als je iets geeft)"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *pak aan*. Tegen een vrouw ook {ar|هاكي} (*hāki*)."
+    },
+    {
+      "id": "da-j1-p2-l22-w05",
+      "ar": "الله يخليك",
+      "tr": "ḷḷāh yxəllīk",
+      "nl": [
+        "alstublieft, wees zo goed"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *moge God je behouden*. Warmer dan {ar|عافاك}."
+    },
+    {
+      "id": "da-j1-p2-l22-w06",
+      "ar": "بصحتك",
+      "tr": "b-ṣəḥḥtək",
+      "nl": [
+        "eet smakelijk",
+        "geniet ervan"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Ook bij een nieuwe jas of een bezoek aan de kapper.",
+      "alt": [
+        "بالصحة",
+        "بالصحة والراحة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l22-w07",
+      "ar": "الله يعطيك الصحة",
+      "tr": "ḷḷāh yəʿṭīk ṣ-ṣəḥḥa",
+      "nl": [
+        "dank je, als iemand je smakelijk eten wenst"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Het vaste antwoord: *moge God je gezondheid geven*. Ook als compliment: *goed gedaan*."
+    },
+    {
+      "id": "da-j1-p2-l22-w08",
+      "ar": "واخا",
+      "tr": "wāxxa",
+      "nl": [
+        "oké, goed"
+      ],
+      "soort": "tussenwerpsel",
+      "alt": [
+        "وخا",
+        "واخة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l22-w09",
+      "ar": "صافي",
+      "tr": "ṣāfi",
+      "nl": [
+        "klaar",
+        "genoeg"
+      ],
+      "soort": "tussenwerpsel"
+    },
+    {
+      "id": "da-j1-p2-l22-w10",
+      "ar": "الحساب",
+      "tr": "l-ḥsāb",
+      "nl": [
+        "de rekening"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l22-w11",
+      "ar": "كانخلص",
+      "tr": "kanxəlləṣ",
+      "nl": [
+        "ik betaal"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l22-w12",
+      "ar": "سيرفور",
+      "tr": "sirfūr",
+      "nl": [
+        "ober"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*serveur*). Je spreekt hem aan met {ar|خويا} of {ar|سمح ليا}.",
+      "alt": [
+        "سربايس",
+        "گارسون"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l22-w13",
+      "ar": "نص نص",
+      "tr": "nəṣṣ nəṣṣ",
+      "nl": [
+        "koffie met half melk"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Letterlijk: *half half*."
+    },
+    {
+      "id": "da-j1-p2-l22-w14",
+      "ar": "نعناع",
+      "tr": "nəʿnāʿ",
+      "nl": [
+        "munt"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l22-w15",
+      "ar": "أتاي بالنعناع",
+      "tr": "atāy b-n-nəʿnāʿ",
+      "nl": [
+        "muntthee"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l22-w16",
+      "ar": "قرعة",
+      "tr": "qərʿa",
+      "nl": [
+        "fles"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|قرعة د الما} (*qərʿa d l-ma*), een fles water."
+    },
+    {
+      "id": "da-j1-p2-l22-w17",
+      "ar": "كرواصة",
+      "tr": "krwāṣa",
+      "nl": [
+        "croissant"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "كرواسة",
+        "كرواصون"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l22-w18",
+      "ar": "مسمن",
+      "tr": "msəmmən",
+      "nl": [
+        "msemen (gelaagd pannenkoekje)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l22-w19",
+      "ar": "حلوة",
+      "tr": "ḥəlwa",
+      "nl": [
+        "koekje, gebakje"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l22-w20",
+      "ar": "طبسيل",
+      "tr": "ṭəbsīl",
+      "nl": [
+        "bord"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "طبصيل"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l22-w21",
+      "ar": "معلقة",
+      "tr": "mʿəlqa",
+      "nl": [
+        "lepel"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "معلقا"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l22-w22",
+      "ar": "مثلج",
+      "tr": "mtəlləj",
+      "nl": [
+        "ijskoud, met ijs"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Familie van {ar|تلاجة}.",
+      "alt": [
+        "متلج"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Bestellen: ʿṭīni, jīb liya, bġīt",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عطيني قرعة د الما، عافاك.",
+              "tr": "ʿṭīni qərʿa d l-ma, ʿāfāk.",
+              "nl": "Geef me een fles water, alsjeblieft."
+            },
+            {
+              "ar": "جيب ليا الحساب، الله يخليك.",
+              "tr": "jīb liya l-ḥsāb, ḷḷāh yxəllīk.",
+              "nl": "Breng me de rekening, alstublieft."
+            },
+            {
+              "ar": "بغيت واحد النص نص.",
+              "tr": "bġīt wāḥəd n-nəṣṣ nəṣṣ.",
+              "nl": "Ik wil graag een koffie half-half."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Je hebt drie manieren om te bestellen. {ar|عطيني} is *geef me*, {ar|جيب ليا} is *breng me* en {ar|بغيت} is *ik wil graag*. Alle drie zijn gewoon beleefd zodra je er {ar|عافاك} of {ar|الله يخليك} bij zegt."
+        },
+        {
+          "type": "waarom",
+          "md": "*Geef me een koffie* klinkt in het Nederlands bot. In het Darija zit de beleefdheid niet in het werkwoord, maar in het woord erachter: een kleine wens voor de ander. Laat die wens dus nooit weg."
+        },
+        {
+          "type": "letop",
+          "md": "*‑ni* is *mij* direct achter een werkwoord ({ar|عطيني}), {ar|ليا} (*liya*) is *voor mij* ({ar|جيب ليا}). Je kent {ar|ليا} uit {ar|سمح ليا}."
+        }
+      ]
+    },
+    {
+      "titel": "Een koffie: wāḥəd l-",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "عطيني واحد القهوة.",
+              "tr": "ʿṭīni wāḥəd l-qəhwa.",
+              "nl": "Geef me een koffie."
+            },
+            {
+              "ar": "كاين واحد السيرفور ظريف.",
+              "tr": "kāyn wāḥəd s-sirfūr ḍrīf.",
+              "nl": "Er is een aardige ober."
+            },
+            {
+              "ar": "جوج أتاي وكرواصة.",
+              "tr": "jūj atāy u krwāṣa.",
+              "nl": "Twee thee en een croissant."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Wil je *een* echt zeggen, dan gebruik je {ar|واحد} **met het lidwoord erachter**: {ar|واحد القهوة}, letterlijk *één de koffie*. Het blijft {ar|واحد}, ook bij vrouwelijke woorden."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|قهوة} alleen kan *koffie* in het algemeen zijn. Met {ar|واحد ال} pak je er één uit de hele verzameling: *één van de koffies*. Zo begin je ook een verhaal: {ar|واحد الراجل…}, *er was eens een man*."
+        },
+        {
+          "type": "letop",
+          "md": "Verwar het niet met {ar|كتاب واحد} uit les 9. Staat {ar|واحد} erachter, dan tel je: *één boek, geen twee*."
+        }
+      ]
+    },
+    {
+      "titel": "Vaste zinnen aan tafel",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بصحتك! — الله يعطيك الصحة.",
+              "tr": "b-ṣəḥḥtək! — ḷḷāh yəʿṭīk ṣ-ṣəḥḥa.",
+              "nl": "Eet smakelijk! — Dank je."
+            },
+            {
+              "ar": "هاك القهوة. — شكرا.",
+              "tr": "hāk l-qəhwa. — šukran.",
+              "nl": "Alsjeblieft, je koffie. — Dank je."
+            },
+            {
+              "ar": "زيدني شوية د أتاي. — صافي، شبعان.",
+              "tr": "zīdni šwiyya d atāy. — ṣāfi, šəbʿān.",
+              "nl": "Geef me nog wat thee. — Genoeg, ik zit vol."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Net als bij groeten horen er vaste paren bij het eten. Let op het verschil: **vraag** je iets, dan zeg je {ar|عافاك}. **Geef** je iets, dan zeg je {ar|هاك}."
+        },
+        {
+          "type": "waarom",
+          "md": "Het Nederlands gebruikt *alsjeblieft* voor allebei. In het Darija zijn het twee tegengestelde momenten: *ʿāfāk* is een wens als je iets nodig hebt, *hāk* is *pak aan*."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: in het café",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم. شنو بغيتو؟",
+              "tr": "s-salāmu ʿlīkum. šnu bġītu?",
+              "nl": "Goedendag. Wat willen jullie?"
+            },
+            {
+              "ar": "أنا بغيت واحد النص نص، عافاك.",
+              "tr": "āna bġīt wāḥəd n-nəṣṣ nəṣṣ, ʿāfāk.",
+              "nl": "Ik wil graag een koffie half-half."
+            },
+            {
+              "ar": "وأنا عطيني أتاي بالنعناع، بلا سكر.",
+              "tr": "u āna ʿṭīni atāy b-n-nəʿnāʿ, bla sukkər.",
+              "nl": "En voor mij muntthee, zonder suiker."
+            },
+            {
+              "ar": "واش بغيتو المسمن؟ سخون دابا.",
+              "tr": "wāš bġītu l-msəmmən? sxūn dāba.",
+              "nl": "Willen jullie msemen? Hij is nu warm."
+            },
+            {
+              "ar": "واخا، جيب لينا جوج.",
+              "tr": "wāxxa, jīb līna jūj.",
+              "nl": "Oké, breng ons er twee."
+            },
+            {
+              "ar": "هاك. بصحتكم!",
+              "tr": "hāk. b-ṣəḥḥətkum!",
+              "nl": "Alsjeblieft. Eet smakelijk!"
+            },
+            {
+              "ar": "خويا، الحساب الله يخليك.",
+              "tr": "xūya, l-ḥsāb ḷḷāh yxəllīk.",
+              "nl": "Ober, de rekening alstublieft."
+            },
+            {
+              "ar": "تلاتين درهم.",
+              "tr": "tlātīn dərhəm.",
+              "nl": "Dertig dirham."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "الحساب",
+              "nl": "de rekening",
+              "woord": "da-j1-p2-l22-w10"
+            },
+            {
+              "ar": "قرعة",
+              "nl": "fles",
+              "woord": "da-j1-p2-l22-w16"
+            },
+            {
+              "ar": "طبسيل",
+              "nl": "bord",
+              "woord": "da-j1-p2-l22-w20"
+            },
+            {
+              "ar": "معلقة",
+              "nl": "lepel",
+              "woord": "da-j1-p2-l22-w21"
+            },
+            {
+              "ar": "نعناع",
+              "nl": "munt",
+              "woord": "da-j1-p2-l22-w14"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "واخا",
+              "nl": "oké",
+              "woord": "da-j1-p2-l22-w08"
+            },
+            {
+              "ar": "صافي",
+              "nl": "klaar, genoeg",
+              "woord": "da-j1-p2-l22-w09"
+            },
+            {
+              "ar": "هاك",
+              "nl": "alsjeblieft (geven)",
+              "woord": "da-j1-p2-l22-w04"
+            },
+            {
+              "ar": "عطيني",
+              "nl": "geef me",
+              "woord": "da-j1-p2-l22-w01"
+            },
+            {
+              "ar": "زيدني",
+              "nl": "geef me nog wat",
+              "woord": "da-j1-p2-l22-w03"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat krijg je als je een {ar|نص نص} bestelt?",
+          "opties": [
+            "koffie met half melk",
+            "een half brood",
+            "twee glazen thee"
+          ],
+          "juist": 0,
+          "uitleg": "*Half half*: koffie en melk.",
+          "woord": "da-j1-p2-l22-w13"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "كرواصة",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "croissant",
+            "fles",
+            "koekje"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|كرواصة} (*krwāṣa*)."
+        }
+      ]
+    },
+    {
+      "titel": "Wat zeg je?",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-bestellen",
+          "vraag": "Je geeft iemand een glas water. Wat zeg je?",
+          "opties": [
+            "هاك",
+            "عافاك",
+            "بلا جميل"
+          ],
+          "juist": 0,
+          "uitleg": "Bij geven: {ar|هاك}.",
+          "woord": "da-j1-p2-l22-w04"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bestellen",
+          "vraag": "Iemand zegt {ar|بصحتك!} Wat antwoord je?",
+          "opties": [
+            "الله يعطيك الصحة",
+            "بصحتك",
+            "الله يشافيك"
+          ],
+          "juist": 0,
+          "uitleg": "Het vaste paar. {ar|الله يشافيك} zeg je tegen een zieke.",
+          "woord": "da-j1-p2-l22-w07"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bestellen",
+          "vraag": "Je hebt genoeg en wilt niet meer. Wat zeg je?",
+          "opties": [
+            "صافي، شبعان",
+            "زيدني، عافاك",
+            "واخا، جيب ليا"
+          ],
+          "juist": 0,
+          "uitleg": "*Klaar, ik zit vol.*",
+          "woord": "da-j1-p2-l22-w09"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-bestellen",
+          "tekst": "جيب ليا الحساب",
+          "vraag": "Wat wil deze persoon?",
+          "opties": [
+            "de rekening",
+            "nog een koffie",
+            "een lepel"
+          ],
+          "juist": 0,
+          "uitleg": "*l-ḥsāb* is de rekening."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-bestellen",
+          "tekst": "زيدني شوية د السكر",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Geef me nog wat suiker.",
+            "Ik wil geen suiker.",
+            "Breng me de suiker."
+          ],
+          "juist": 0,
+          "uitleg": "*zīdni*: geef me nog wat."
+        }
+      ]
+    },
+    {
+      "titel": "Bestellen",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-bestellen",
+          "zin": "عطيني واحد ___.",
+          "nl": "Geef me een koffie.",
+          "antwoord": [
+            "القهوة"
+          ],
+          "uitleg": "Na {ar|واحد} (*een*) komt het lidwoord.",
+          "woordbank": [
+            "القهوة",
+            "قهوة",
+            "القهاوي"
+          ],
+          "woord": "da-j1-p2-l22-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-bestellen",
+          "zin": "عافاك، جيب ___ معلقة.",
+          "nl": "Breng me alsjeblieft een lepel.",
+          "antwoord": [
+            "ليا"
+          ],
+          "uitleg": "*Voor mij* is {ar|ليا}.",
+          "woordbank": [
+            "ليا",
+            "ني",
+            "ديالي"
+          ],
+          "woord": "da-j1-p2-l22-w02"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-bestellen",
+          "nl": "Geef me een fles ijskoud water, alsjeblieft.",
+          "woorden": [
+            "عطيني",
+            "قرعة",
+            "د",
+            "الما",
+            "مثلج،",
+            "عافاك."
+          ],
+          "uitleg": "{ar|عافاك} achteraan maakt het beleefd.",
+          "ook": [
+            [
+              "عافاك.",
+              "عطيني",
+              "قرعة",
+              "د",
+              "الما",
+              "مثلج،"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-bestellen",
+          "nl": "Ik wil muntthee en een koekje.",
+          "woorden": [
+            "بغيت",
+            "أتاي",
+            "بالنعناع",
+            "وحلوة."
+          ],
+          "uitleg": "*Met munt*: {ar|بالنعناع}.",
+          "ook": [
+            [
+              "بغيت",
+              "وحلوة.",
+              "أتاي",
+              "بالنعناع"
+            ]
+          ]
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-bestellen",
+          "instructie": "Geef het Darija:",
+          "rijen": [
+            {
+              "label": "geef me",
+              "antwoord": "عطيني",
+              "tr": "ʿṭīni"
+            },
+            {
+              "label": "breng me",
+              "antwoord": "جيب ليا",
+              "tr": "jīb liya"
+            },
+            {
+              "label": "ik wil",
+              "antwoord": "بغيت",
+              "tr": "bġīt"
+            }
+          ],
+          "uitleg": "De drie manieren om te bestellen."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-bestellen",
+          "bron": "شحال الحساب؟ خمسة وعشرين درهم.",
+          "antwoorden": [
+            "hoeveel is de rekening? vijfentwintig dirham",
+            "hoeveel is de rekening? 25 dirham",
+            "wat is de rekening? vijfentwintig dirham",
+            "wat is de rekening? 25 dirham"
+          ],
+          "uitleg": "{ar|الحساب} is *de rekening*.",
+          "tr": "šḥāl l-ḥsāb? xəmsa u ʿəšrīn dərhəm.",
+          "woord": "da-j1-p2-l22-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-bestellen",
+          "bron": "اليوم أنا كانخلص!",
+          "antwoorden": [
+            "vandaag betaal ik!",
+            "ik betaal vandaag!"
+          ],
+          "uitleg": "Een zin om vrienden mee te maken. {ar|أنا} geeft nadruk.",
+          "tr": "l-yūm āna kanxəlləṣ!",
+          "woord": "da-j1-p2-l22-w11"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bestellen",
+          "bron": "Eet smakelijk!",
+          "antwoorden": [
+            "بصحتك",
+            "بصحتكم",
+            "بالصحة",
+            "بالصحة والراحة"
+          ],
+          "uitleg": "*b-ṣəḥḥtək!*",
+          "woord": "da-j1-p2-l22-w06"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bestellen",
+          "bron": "De rekening, alsjeblieft.",
+          "antwoorden": [
+            "الحساب عافاك",
+            "الحساب الله يخليك"
+          ],
+          "uitleg": "*l-ḥsāb, ʿāfāk*.",
+          "woord": "da-j1-p2-l22-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bestellen",
+          "bron": "Geef me een lepel.",
+          "antwoorden": [
+            "عطيني معلقة",
+            "عطيني واحد المعلقة",
+            "عطيني شي معلقة"
+          ],
+          "uitleg": "*ʿṭīni mʿəlqa*.",
+          "woord": "da-j1-p2-l22-w21"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-bestellen",
+          "opdracht": "Speel hardop een bezoek aan een café: groeten, voor twee personen bestellen, iets extra's vragen, eet smakelijk wensen en betalen. Speel ook de ober.",
+          "model": [
+            {
+              "ar": "سلام خويا. عطيني واحد القهوة وواحد العصير، عافاك.",
+              "tr": "slām xūya. ʿṭīni wāḥəd l-qəhwa u wāḥəd l-ʿaṣīr, ʿāfāk.",
+              "nl": "Hoi. Geef me een koffie en een sap, alsjeblieft."
+            },
+            {
+              "ar": "هاك، بصحتك! — الله يعطيك الصحة. شحال الحساب؟",
+              "tr": "hāk, b-ṣəḥḥtək! — ḷḷāh yəʿṭīk ṣ-ṣəḥḥa. šḥāl l-ḥsāb?",
+              "nl": "Alsjeblieft, eet smakelijk! — Dank je. Hoeveel is de rekening?"
+            }
+          ],
+          "checklist": [
+            "Ik bestelde op twee verschillende manieren.",
+            "Ik gebruikte *ʿāfāk* of *ḷḷāh yxəllīk*.",
+            "Ik gebruikte *hāk* bij het geven.",
+            "Ik gebruikte *b-ṣəḥḥtək* met het antwoord.",
+            "Ik vroeg de rekening en noemde een bedrag."
+          ],
+          "uitleg": "Is er een Marokkaanse bakker of een theehuis in de buurt? Bestel daar deze week echt iets."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "سيرفور",
+            "nl": "ober",
+            "woord": "da-j1-p2-l22-w12"
+          },
+          {
+            "ar": "حلوة",
+            "nl": "koekje",
+            "woord": "da-j1-p2-l22-w19"
+          },
+          {
+            "ar": "مثلج",
+            "nl": "ijskoud",
+            "woord": "da-j1-p2-l22-w22"
+          },
+          {
+            "ar": "كانخلص",
+            "nl": "ik betaal",
+            "woord": "da-j1-p2-l22-w11"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|واخا}?",
+        "opties": [
+          "oké",
+          "genoeg",
+          "alsjeblieft"
+        ],
+        "juist": 0,
+        "uitleg": "*wāxxa* is *oké*.",
+        "woord": "da-j1-p2-l22-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bestellen",
+        "vraag": "Wat is het verschil tussen {ar|عافاك} en {ar|هاك}?",
+        "opties": [
+          "vragen en geven",
+          "geven en vragen",
+          "man en vrouw"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿāfāk* als je vraagt, *hāk* als je geeft.",
+        "woord": "da-j1-p2-l22-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bestellen",
+        "vraag": "Hoe zeg je \"een fles\" als je er één bestelt?",
+        "opties": [
+          "واحد القرعة",
+          "وحدة قرعة ال",
+          "القرعة د واحد"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|واحد} + lidwoord, ook bij vrouwelijke woorden.",
+        "woord": "da-j1-p2-l22-w16"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bestellen",
+        "vraag": "Welke zin is het beleefdst?",
+        "opties": [
+          "عطيني الما، الله يخليك",
+          "عطيني الما",
+          "الما دابا"
+        ],
+        "juist": 0,
+        "uitleg": "De wens erachter maakt het beleefd.",
+        "woord": "da-j1-p2-l22-w05"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bestellen",
+        "tekst": "بغيت أتاي بلا سكر",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Ik wil thee zonder suiker.",
+          "Ik wil thee met suiker.",
+          "Ik wil koffie zonder suiker."
+        ],
+        "juist": 0,
+        "uitleg": "*bla* is *zonder*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bestellen",
+        "tekst": "هاك الحساب",
+        "vraag": "Wat gebeurt er?",
+        "opties": [
+          "Iemand geeft de rekening.",
+          "Iemand vraagt de rekening.",
+          "Iemand betaalt niet."
+        ],
+        "juist": 0,
+        "uitleg": "*hāk*: pak aan."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bestellen",
+        "zin": "___ ليا الطبسيل، عافاك.",
+        "nl": "Breng me het bord, alsjeblieft.",
+        "antwoord": [
+          "جيب"
+        ],
+        "uitleg": "*Breng me*: {ar|جيب ليا}.",
+        "woordbank": [
+          "جيب",
+          "هاك",
+          "كانجيب"
+        ],
+        "woord": "da-j1-p2-l22-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-bestellen",
+        "instructie": "Geef het Darija:",
+        "rijen": [
+          {
+            "label": "geef me",
+            "antwoord": "عطيني",
+            "tr": "ʿṭīni"
+          },
+          {
+            "label": "geef me nog wat",
+            "antwoord": "زيدني",
+            "tr": "zīdni"
+          },
+          {
+            "label": "oké",
+            "antwoord": "واخا",
+            "tr": "wāxxa"
+          }
+        ],
+        "uitleg": "Onmisbaar aan tafel."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-bestellen",
+        "nl": "Breng ons twee koffie en een croissant.",
+        "woorden": [
+          "جيب",
+          "لينا",
+          "جوج",
+          "قهوة",
+          "وكرواصة."
+        ],
+        "uitleg": "*Voor ons* is {ar|لينا}.",
+        "ook": [
+          [
+            "جيب",
+            "لينا",
+            "وكرواصة.",
+            "جوج",
+            "قهوة"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-bestellen",
+        "bron": "عطيني واحد النص نص، الله يخليك.",
+        "antwoorden": [
+          "geef me een koffie half-half, alstublieft",
+          "geef me een koffie half-half, alsjeblieft",
+          "geef me een koffie half-half alstublieft",
+          "geef me een koffie half-half alsjeblieft",
+          "geef me een koffie half half, alstublieft",
+          "geef me een koffie half half, alsjeblieft",
+          "geef me een koffie half half alstublieft",
+          "geef me een koffie half half alsjeblieft",
+          "geef me een half-half, alstublieft",
+          "geef me een half-half, alsjeblieft",
+          "geef me een half-half alstublieft",
+          "geef me een half-half alsjeblieft",
+          "geef me een half half, alstublieft",
+          "geef me een half half, alsjeblieft",
+          "geef me een half half alstublieft",
+          "geef me een half half alsjeblieft",
+          "geef me een koffie met half melk, alstublieft",
+          "geef me een koffie met half melk, alsjeblieft",
+          "geef me een koffie met half melk alstublieft",
+          "geef me een koffie met half melk alsjeblieft",
+          "geef me een koffie met melk, alstublieft",
+          "geef me een koffie met melk, alsjeblieft",
+          "geef me een koffie met melk alstublieft",
+          "geef me een koffie met melk alsjeblieft",
+          "geef me een koffie verkeerd, alstublieft",
+          "geef me een koffie verkeerd, alsjeblieft",
+          "geef me een koffie verkeerd alstublieft",
+          "geef me een koffie verkeerd alsjeblieft",
+          "geef me één koffie half-half, alstublieft",
+          "geef me één koffie half-half, alsjeblieft",
+          "geef me één koffie half-half alstublieft",
+          "geef me één koffie half-half alsjeblieft",
+          "geef me één koffie half half, alstublieft",
+          "geef me één koffie half half, alsjeblieft",
+          "geef me één koffie half half alstublieft",
+          "geef me één koffie half half alsjeblieft",
+          "geef me één half-half, alstublieft",
+          "geef me één half-half, alsjeblieft",
+          "geef me één half-half alstublieft",
+          "geef me één half-half alsjeblieft",
+          "geef me één half half, alstublieft",
+          "geef me één half half, alsjeblieft",
+          "geef me één half half alstublieft",
+          "geef me één half half alsjeblieft",
+          "geef me één koffie met half melk, alstublieft",
+          "geef me één koffie met half melk, alsjeblieft",
+          "geef me één koffie met half melk alstublieft",
+          "geef me één koffie met half melk alsjeblieft",
+          "geef me één koffie met melk, alstublieft",
+          "geef me één koffie met melk, alsjeblieft",
+          "geef me één koffie met melk alstublieft",
+          "geef me één koffie met melk alsjeblieft",
+          "geef me één koffie verkeerd, alstublieft",
+          "geef me één koffie verkeerd, alsjeblieft",
+          "geef me één koffie verkeerd alstublieft",
+          "geef me één koffie verkeerd alsjeblieft"
+        ],
+        "uitleg": "{ar|الله يخليك} is extra beleefd.",
+        "tr": "ʿṭīni wāḥəd n-nəṣṣ nəṣṣ, ḷḷāh yxəllīk.",
+        "woord": "da-j1-p2-l22-w13"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bestellen",
+        "bron": "Geef me water, alsjeblieft.",
+        "antwoorden": [
+          "عطيني الما عافاك",
+          "عطيني الما الله يخليك",
+          "عطيني الماء عافاك",
+          "عطيني الماء الله يخليك",
+          "عطيني شوية د الما عافاك",
+          "عطيني شوية د الما الله يخليك"
+        ],
+        "uitleg": "*ʿṭīni l-ma, ʿāfāk*.",
+        "woord": "da-j1-p2-l22-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bestellen",
+        "bron": "Ik betaal.",
+        "antwoorden": [
+          "كانخلص",
+          "أنا كانخلص"
+        ],
+        "uitleg": "*kanxəlləṣ*.",
+        "woord": "da-j1-p2-l22-w11"
+      }
+    ]
+  }
+}

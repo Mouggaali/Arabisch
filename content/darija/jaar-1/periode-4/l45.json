@@ -1,0 +1,1129 @@
+{
+  "id": "da-j1-p4-l45",
+  "code": "L45",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Bellen en appen",
+  "thema": "Een afspraak maken en een bericht lezen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een telefoongesprek voeren.",
+    "een appje in chatspelling lezen.",
+    "een afspraak maken en verzetten."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p4-l45-w01",
+      "ar": "ألو",
+      "tr": "ʾalu",
+      "nl": [
+        "hallo (aan de telefoon)"
+      ],
+      "soort": "tussenwerpsel",
+      "alt": [
+        "الو"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l45-w02",
+      "ar": "عيط ليا",
+      "tr": "ʿəyyəṭ liya",
+      "nl": [
+        "bel me"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Tegen een vrouw: {ar|عيطي ليا} (*ʿəyyṭi liya*)."
+    },
+    {
+      "id": "da-j1-p4-l45-w03",
+      "ar": "شكون معايا؟",
+      "tr": "škun mʿāya?",
+      "nl": [
+        "met wie spreek ik?"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p4-l45-w04",
+      "ar": "كاتسمعني؟",
+      "tr": "katsməʿni?",
+      "nl": [
+        "hoor je me?"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p4-l45-w05",
+      "ar": "ما كانسمعكش",
+      "tr": "ma kansəmʿəkš",
+      "nl": [
+        "ik hoor je niet"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "ماكانسمعكش"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l45-w06",
+      "ar": "على الخط",
+      "tr": "ʿla l-xəṭṭ",
+      "nl": [
+        "aan de lijn"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p4-l45-w07",
+      "ar": "ريزو",
+      "tr": "rīzu",
+      "nl": [
+        "bereik, netwerk"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*réseau*)."
+    },
+    {
+      "id": "da-j1-p4-l45-w08",
+      "ar": "ميساج",
+      "tr": "misāj",
+      "nl": [
+        "bericht"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*message*)."
+    },
+    {
+      "id": "da-j1-p4-l45-w09",
+      "ar": "فوكال",
+      "tr": "vukāl",
+      "nl": [
+        "spraakbericht"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*vocal*).",
+      "alt": [
+        "ڤوكال"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l45-w10",
+      "ar": "واتساب",
+      "tr": "wāṭsāp",
+      "nl": [
+        "WhatsApp"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "واتساپ"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l45-w11",
+      "ar": "گروب",
+      "tr": "grūp",
+      "nl": [
+        "groep, appgroep"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "جروب"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l45-w12",
+      "ar": "أنترنيت",
+      "tr": "ʾanṭirnit",
+      "nl": [
+        "internet"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "انترنيت",
+        "الانترنيت"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l45-w13",
+      "ar": "كود",
+      "tr": "kud",
+      "nl": [
+        "code, wachtwoord"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l45-w14",
+      "ar": "صيفط ليا",
+      "tr": "ṣīfəṭ liya",
+      "nl": [
+        "stuur me"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l45-w15",
+      "ar": "جاوبني",
+      "tr": "jāwəbni",
+      "nl": [
+        "antwoord me"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l45-w16",
+      "ar": "طافي",
+      "tr": "ṭāfi",
+      "nl": [
+        "uit, uitgezet"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Familie van {ar|طفي}."
+    },
+    {
+      "id": "da-j1-p4-l45-w17",
+      "ar": "غلطتي ف النمرة",
+      "tr": "ġləṭṭi f n-nəmra",
+      "nl": [
+        "je hebt het verkeerde nummer"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p4-l45-w18",
+      "ar": "مسالي",
+      "tr": "msāli",
+      "nl": [
+        "vrij, klaar met werk"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "alt": [
+        "سالي"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l45-w19",
+      "ar": "نأجلو",
+      "tr": "nʾəjjlu",
+      "nl": [
+        "(dat) wij uitstellen, verzetten"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l45-w20",
+      "ar": "تافقنا",
+      "tr": "ttāfəqna",
+      "nl": [
+        "afgesproken"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *we zijn het eens geworden*.",
+      "alt": [
+        "اتافقنا",
+        "تفاهمنا"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l45-w21",
+      "ar": "خلي ليه ميساج",
+      "tr": "xəlli lih misāj",
+      "nl": [
+        "laat een bericht voor hem achter"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p4-l45-w22",
+      "ar": "نعاود نعيط ليك",
+      "tr": "nʿāwəd nʿəyyəṭ līk",
+      "nl": [
+        "ik bel je terug"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Bellen: de vaste zinnen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ألو، شكون معايا؟",
+              "tr": "ʾalu, škun mʿāya?",
+              "nl": "Hallo, met wie spreek ik?"
+            },
+            {
+              "ar": "معاك كريم. واش نادية كاينة؟",
+              "tr": "mʿāk Karīm. wāš Nādya kāyna?",
+              "nl": "Je spreekt met Karim. Is Nadia er?"
+            },
+            {
+              "ar": "الريزو خايب، نعاود نعيط ليك.",
+              "tr": "r-rīzu xāyb, nʿāwəd nʿəyyəṭ līk.",
+              "nl": "Het bereik is slecht, ik bel je terug."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Bellen doe je **naar** iemand: {ar|عيط ل…}. Dus *bel me* is {ar|عيط ليا} en *ik heb haar gebeld* {ar|عيطت ليها}."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Situatie",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "opnemen",
+              "ألو، شكون معايا؟|ʾalu, škun mʿāya?",
+              "hallo, met wie?"
+            ],
+            [
+              "zeggen wie je bent",
+              "معاك سلمى|mʿāk Salma",
+              "je spreekt met Salma"
+            ],
+            [
+              "slecht bereik",
+              "ما كانسمعكش|ma kansəmʿəkš",
+              "ik hoor je niet"
+            ],
+            [
+              "afsluiten",
+              "يالاه، بسلامة|yāḷḷāh, b-slāma",
+              "nou, dag"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|عيط} is eigenlijk *roepen*. Je roept náár iemand, dus er staat een *l-* voor, net als bij *zeggen tegen* uit les 38. De telefoon kreeg gewoon het oude woord."
+        },
+        {
+          "type": "letop",
+          "md": "*Terugbellen* is {ar|نعاود نعيط}: letterlijk *ik herhaal ik bel*. Zo maak je van elk werkwoord *opnieuw*: {ar|عاود قول} (*zeg het nog eens*)."
+        }
+      ]
+    },
+    {
+      "titel": "Chatspelling: 3, 7 en 9",
+      "blokken": [
+        {
+          "type": "tekst",
+          "md": "In berichtjes schrijven veel Marokkanen Darija met Latijnse letters. Voor klanken die wij niet hebben, gebruiken ze **cijfers die op de Arabische letter lijken**:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Chat",
+            "Letter",
+            "Voorbeeld"
+          ],
+          "rijen": [
+            [
+              "3",
+              "ع|ʿ",
+              "3afak = ʿāfāk"
+            ],
+            [
+              "7",
+              "ح|ḥ",
+              "7it = ḥīt"
+            ],
+            [
+              "9",
+              "ق|q",
+              "9ahwa = qəhwa"
+            ],
+            [
+              "kh of 5",
+              "خ|x",
+              "khoya = xūya"
+            ],
+            [
+              "gh",
+              "غ|ġ",
+              "ghda = ġədda"
+            ],
+            [
+              "ch",
+              "ش|š",
+              "chno = šnu"
+            ],
+            [
+              "ou",
+              "و|u, w",
+              "mchghoul = məšġūl"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Draai een **3** om en je ziet ع. Een **7** lijkt op de bovenkant van ح en een **9** op ق. Dit ontstond toen telefoons nog geen Arabisch toetsenbord hadden. Het bleef, want het is snel. *Ch* en *ou* komen uit het Frans."
+        },
+        {
+          "type": "letop",
+          "md": "Er is geen vaste spelling. *Labas, la bas, lbas*: het is allemaal hetzelfde. Lees hardop, dan hoor je het woord."
+        }
+      ]
+    },
+    {
+      "titel": "Een afspraak maken en verzetten",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "واش نتي مسالية غدا؟",
+              "tr": "wāš nti msālya ġədda?",
+              "nl": "Ben je morgen vrij? (tegen een vrouw)"
+            },
+            {
+              "ar": "ما نقدرش غدا. نأجلوها للسبت؟",
+              "tr": "ma nəqdərš ġədda. nʾəjjlūha l-s-səbt?",
+              "nl": "Morgen kan ik niet. Verzetten we het naar zaterdag?"
+            },
+            {
+              "ar": "واخا، تافقنا!",
+              "tr": "wāxxa, ttāfəqna!",
+              "nl": "Goed, afgesproken!"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Een voorstel doe je met de *wij*‑vorm van het **kale werkwoord**: {ar|نتلاقاو؟} (*zullen we afspreken?*), {ar|نأجلوها؟} (*zullen we het verzetten?*)."
+        },
+        {
+          "type": "waarom",
+          "md": "Het is een plan en nog geen feit, dus geen *ka-*. Je kent dit van les 34. Het Nederlands heeft er *zullen we* voor nodig, het Darija alleen een vragende toon."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: eerst bellen, dan appen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ألو كريم؟ كاتسمعني؟",
+              "tr": "ʾalu Karīm? katsməʿni?",
+              "nl": "Hallo Karim? Hoor je me?"
+            },
+            {
+              "ar": "شوية… أنا ف الطوبيس. شنو كاين؟",
+              "tr": "šwiyya… āna f ṭ-ṭūbīs. šnu kāyn?",
+              "nl": "Een beetje… Ik zit in de bus. Wat is er?"
+            },
+            {
+              "ar": "واش غادي تجي العشية؟",
+              "tr": "wāš ġādi tji l-ʿšiyya?",
+              "nl": "Kom je vanavond?"
+            },
+            {
+              "ar": "ما كانسمعكش! صيفطي ليا ميساج ف الواتساب.",
+              "tr": "ma kansəmʿəkš! ṣīfṭi liya misāj f l-wāṭsāp.",
+              "nl": "Ik hoor je niet! Stuur me een appje."
+            },
+            {
+              "ar": "واخا، غادي ندير ليك فوكال.",
+              "tr": "wāxxa, ġādi ndīr līk vukāl.",
+              "nl": "Oké, ik stuur je een spraakbericht."
+            },
+            {
+              "ar": "صافي، ملي نوصل نعاود نعيط ليك.",
+              "tr": "ṣāfi, məlli nəwṣəl nʿāwəd nʿəyyəṭ līk.",
+              "nl": "Goed, als ik er ben bel ik je terug."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Het appje dat volgt, zou er zo uit kunnen zien: *Salam khoya, wach ghadi tji l3chiya? Jawbni 3afak!*"
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-bellen",
+          "paren": [
+            {
+              "ar": "ريزو",
+              "nl": "bereik",
+              "woord": "da-j1-p4-l45-w07"
+            },
+            {
+              "ar": "ميساج",
+              "nl": "bericht",
+              "woord": "da-j1-p4-l45-w08"
+            },
+            {
+              "ar": "فوكال",
+              "nl": "spraakbericht",
+              "woord": "da-j1-p4-l45-w09"
+            },
+            {
+              "ar": "گروب",
+              "nl": "groep",
+              "woord": "da-j1-p4-l45-w11"
+            },
+            {
+              "ar": "طافي",
+              "nl": "uitgezet",
+              "woord": "da-j1-p4-l45-w16"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-bellen",
+          "paren": [
+            {
+              "ar": "جاوبني",
+              "nl": "antwoord me",
+              "woord": "da-j1-p4-l45-w15"
+            },
+            {
+              "ar": "صيفط ليا",
+              "nl": "stuur me",
+              "woord": "da-j1-p4-l45-w14"
+            },
+            {
+              "ar": "عيط ليا",
+              "nl": "bel me",
+              "woord": "da-j1-p4-l45-w02"
+            },
+            {
+              "ar": "مسالي",
+              "nl": "vrij",
+              "woord": "da-j1-p4-l45-w18"
+            },
+            {
+              "ar": "تافقنا",
+              "nl": "afgesproken",
+              "woord": "da-j1-p4-l45-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-bellen",
+          "tekst": "شكون معايا؟",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Met wie spreek ik?",
+            "Wie komt er mee?",
+            "Hoor je me?"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *škun mʿāya?*"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bellen",
+          "vraag": "Je hoort alleen gekraak. Wat zeg je?",
+          "opties": [
+            "ما كانسمعكش",
+            "تافقنا",
+            "أنا مسالي"
+          ],
+          "juist": 0,
+          "uitleg": "*Ik hoor je niet.*",
+          "woord": "da-j1-p4-l45-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Chatspelling",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-chat",
+          "vraag": "Je krijgt een appje: **3afak**. Welk woord is dat?",
+          "opties": [
+            "عافاك",
+            "حافاك",
+            "قافاك"
+          ],
+          "juist": 0,
+          "uitleg": "De 3 is ع.",
+          "woord": "da-j1-p1-l02-w16"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-chat",
+          "vraag": "Wat betekent **7it 3yan**?",
+          "opties": [
+            "omdat ik moe ben",
+            "mijn huis is ver",
+            "ik heb honger"
+          ],
+          "juist": 0,
+          "uitleg": "*ḥīt ʿəyyān*: 7 is ح en 3 is ع."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-chat",
+          "vraag": "Je leest **9ahwa**. Wat wil deze persoon?",
+          "opties": [
+            "koffie",
+            "brood",
+            "hulp"
+          ],
+          "juist": 0,
+          "uitleg": "De 9 is ق: *qəhwa*.",
+          "woord": "da-j1-p2-l16-w19"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-chat",
+          "vraag": "Wat vraagt **chno katdir?**",
+          "opties": [
+            "Wat doe je?",
+            "Waar ben je?",
+            "Wanneer kom je?"
+          ],
+          "juist": 0,
+          "uitleg": "*Ch* is ش: *šnu katdīr?*"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-chat",
+          "vraag": "Wat vraagt **fo9ach ghadi tji?**",
+          "opties": [
+            "Hoe laat of wanneer kom je?",
+            "Waarom kom je niet?",
+            "Met wie kom je?"
+          ],
+          "juist": 0,
+          "uitleg": "*fuqāš ġādi tji?*: 9 is ق, gh is غ."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-chat",
+          "vraag": "Wat staat hier? **Khti mrida, ma n9drch nji.**",
+          "opties": [
+            "Mijn zus is ziek, ik kan niet komen.",
+            "Mijn broer is ziek, hij kan niet komen.",
+            "Mijn zus is ziek, kun jij komen?"
+          ],
+          "juist": 0,
+          "uitleg": "*xti mrīḍa, ma nəqdərš nji*."
+        }
+      ]
+    },
+    {
+      "titel": "Bellen en afspreken",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-bellen",
+          "instructie": "Geef de opdracht van {ar|عيط} (bellen):",
+          "rijen": [
+            {
+              "label": "jij (man)",
+              "antwoord": "عيط",
+              "tr": "ʿəyyəṭ"
+            },
+            {
+              "label": "jij (vrouw)",
+              "antwoord": "عيطي",
+              "tr": "ʿəyyṭi"
+            },
+            {
+              "label": "jullie",
+              "antwoord": "عيطو",
+              "tr": "ʿəyyṭu"
+            }
+          ],
+          "uitleg": "*ʿəyyəṭ, ʿəyyṭi, ʿəyyṭu*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-bellen",
+          "zin": "عيطت ___ البارح ولكن ما جاوباتش.",
+          "nl": "Ik heb haar gisteren gebeld, maar ze nam niet op.",
+          "antwoord": [
+            "ليها"
+          ],
+          "uitleg": "Bellen *naar*: {ar|عيط ل}.",
+          "woordbank": [
+            "ليها",
+            "ليه",
+            "معاها"
+          ],
+          "woord": "da-j1-p4-l45-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-bellen",
+          "zin": "التيليفون ديالو ___.",
+          "nl": "Zijn telefoon staat uit.",
+          "antwoord": [
+            "طافي"
+          ],
+          "uitleg": "{ar|تيليفون} is mannelijk.",
+          "woordbank": [
+            "طافي",
+            "طافية",
+            "مسالي"
+          ],
+          "woord": "da-j1-p4-l45-w16"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-bellen",
+          "nl": "Zullen we de afspraak naar vrijdag verzetten?",
+          "woorden": [
+            "واش",
+            "نأجلو",
+            "الموعد",
+            "للجمعة؟"
+          ],
+          "uitleg": "Kale vorm voor een voorstel."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-bellen",
+          "tekst": "سمح ليا، غلطتي ف النمرة",
+          "vraag": "Wat zegt deze persoon?",
+          "opties": [
+            "dat je verkeerd verbonden bent",
+            "dat je moet terugbellen",
+            "dat de telefoon uit staat"
+          ],
+          "juist": 0,
+          "uitleg": "*ġləṭṭi f n-nəmra*: je hebt je vergist in het nummer."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bellen",
+          "vraag": "Wat moet je doen?",
+          "opties": [
+            "bellen",
+            "een foto sturen",
+            "langskomen"
+          ],
+          "juist": 0,
+          "uitleg": "*ʿəyyəṭ liya məlli tkūn msāli*: bel me als je vrij bent.",
+          "ar": "سلام خويا! فين نتا؟ عيط ليا ملي تكون مسالي، عافاك."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-bellen",
+          "bron": "ما كاينش الريزو ف الجبل.",
+          "antwoorden": [
+            "er is geen bereik in de bergen",
+            "er is geen bereik in het gebergte",
+            "er is geen bereik in de berg",
+            "er is geen netwerk in de bergen",
+            "er is geen netwerk in het gebergte",
+            "er is geen netwerk in de berg",
+            "in de bergen is er geen bereik",
+            "in de bergen is er geen netwerk",
+            "in de bergen is geen bereik",
+            "in de bergen is geen netwerk"
+          ],
+          "uitleg": "{ar|ما كاينش}: er is geen.",
+          "tr": "ma kāynš r-rīzu f j-jbəl.",
+          "woord": "da-j1-p4-l45-w07"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-bellen",
+          "bron": "خلي ليه ميساج، دابا مشغول.",
+          "antwoorden": [
+            "laat een bericht voor hem achter, hij is nu bezig",
+            "laat een bericht voor hem achter, hij is nu bezig nu",
+            "laat een bericht voor hem achter, hij is nu druk",
+            "laat een bericht voor hem achter, hij is nu druk nu",
+            "laat een bericht voor hem achter, hij is bezig",
+            "laat een bericht voor hem achter, hij is bezig nu",
+            "laat een bericht voor hem achter, hij is druk",
+            "laat een bericht voor hem achter, hij is druk nu",
+            "laat een bericht voor hem achter hij is nu bezig",
+            "laat een bericht voor hem achter hij is nu bezig nu",
+            "laat een bericht voor hem achter hij is nu druk",
+            "laat een bericht voor hem achter hij is nu druk nu",
+            "laat een bericht voor hem achter hij is bezig",
+            "laat een bericht voor hem achter hij is bezig nu",
+            "laat een bericht voor hem achter hij is druk",
+            "laat een bericht voor hem achter hij is druk nu",
+            "laat hem een bericht achter, hij is nu bezig",
+            "laat hem een bericht achter, hij is nu bezig nu",
+            "laat hem een bericht achter, hij is nu druk",
+            "laat hem een bericht achter, hij is nu druk nu",
+            "laat hem een bericht achter, hij is bezig",
+            "laat hem een bericht achter, hij is bezig nu",
+            "laat hem een bericht achter, hij is druk",
+            "laat hem een bericht achter, hij is druk nu",
+            "laat hem een bericht achter hij is nu bezig",
+            "laat hem een bericht achter hij is nu bezig nu",
+            "laat hem een bericht achter hij is nu druk",
+            "laat hem een bericht achter hij is nu druk nu",
+            "laat hem een bericht achter hij is bezig",
+            "laat hem een bericht achter hij is bezig nu",
+            "laat hem een bericht achter hij is druk",
+            "laat hem een bericht achter hij is druk nu",
+            "laat een bericht achter voor hem, hij is nu bezig",
+            "laat een bericht achter voor hem, hij is nu bezig nu",
+            "laat een bericht achter voor hem, hij is nu druk",
+            "laat een bericht achter voor hem, hij is nu druk nu",
+            "laat een bericht achter voor hem, hij is bezig",
+            "laat een bericht achter voor hem, hij is bezig nu",
+            "laat een bericht achter voor hem, hij is druk",
+            "laat een bericht achter voor hem, hij is druk nu",
+            "laat een bericht achter voor hem hij is nu bezig",
+            "laat een bericht achter voor hem hij is nu bezig nu",
+            "laat een bericht achter voor hem hij is nu druk",
+            "laat een bericht achter voor hem hij is nu druk nu",
+            "laat een bericht achter voor hem hij is bezig",
+            "laat een bericht achter voor hem hij is bezig nu",
+            "laat een bericht achter voor hem hij is druk",
+            "laat een bericht achter voor hem hij is druk nu"
+          ],
+          "uitleg": "{ar|ليه}: voor hem.",
+          "tr": "xəlli lih misāj, dāba məšġūl.",
+          "woord": "da-j1-p4-l45-w21"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bellen",
+          "bron": "Bel me morgen. (tegen een man)",
+          "antwoorden": [
+            "عيط ليا غدا",
+            "غدا عيط ليا"
+          ],
+          "uitleg": "*ʿəyyəṭ liya ġədda*.",
+          "woord": "da-j1-p4-l45-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bellen",
+          "bron": "Stuur me een bericht. (tegen een man)",
+          "antwoorden": [
+            "صيفط ليا ميساج",
+            "صيفط ليا شي ميساج",
+            "صيفط ليا رسالة"
+          ],
+          "uitleg": "*ṣīfəṭ liya misāj*.",
+          "woord": "da-j1-p4-l45-w14"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bellen",
+          "bron": "Ik hoor je niet.",
+          "antwoorden": [
+            "ما كانسمعكش",
+            "ماكانسمعكش",
+            "أنا ما كانسمعكش",
+            "أنا ماكانسمعكش"
+          ],
+          "uitleg": "*ma kansəmʿəkš*.",
+          "woord": "da-j1-p4-l45-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-bellen",
+          "opdracht": "Speel hardop een telefoongesprek: neem op, vraag wie het is, maak een afspraak, ontdek dat je niet kunt en verzet hem. Spreek daarna een spraakbericht in van een halve minuut.",
+          "model": [
+            {
+              "ar": "ألو، معاك سارة. واش نتا مسالي غدا مع الخمسة؟",
+              "tr": "ʾalu, mʿāk Sāra. wāš nta msāli ġədda mʿa l-xəmsa?",
+              "nl": "Hallo, je spreekt met Sara. Ben je morgen om vijf uur vrij?"
+            },
+            {
+              "ar": "آه، سمح ليا، عندي موعد. نأجلوها للسبت؟ — تافقنا!",
+              "tr": "āh, sməḥ liya, ʿəndi muʿid. nʾəjjlūha l-s-səbt? — ttāfəqna!",
+              "nl": "O, sorry, ik heb een afspraak. Verzetten we het naar zaterdag? — Afgesproken!"
+            }
+          ],
+          "checklist": [
+            "Ik begon met *ʾalu* en zei wie ik was.",
+            "Ik stelde iets voor met de kale *wij*-vorm.",
+            "Ik verzette de afspraak.",
+            "Mijn spraakbericht duurde dertig seconden."
+          ],
+          "uitleg": "Stuur je oefenbericht echt naar iemand die Darija spreekt. Een spraakbericht mag je zo vaak opnieuw opnemen als je wilt."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-bellen",
+        "paren": [
+          {
+            "ar": "ألو",
+            "nl": "hallo",
+            "woord": "da-j1-p4-l45-w01"
+          },
+          {
+            "ar": "على الخط",
+            "nl": "aan de lijn",
+            "woord": "da-j1-p4-l45-w06"
+          },
+          {
+            "ar": "كود",
+            "nl": "code",
+            "woord": "da-j1-p4-l45-w13"
+          },
+          {
+            "ar": "أنترنيت",
+            "nl": "internet",
+            "woord": "da-j1-p4-l45-w12"
+          },
+          {
+            "ar": "نأجلو",
+            "nl": "(dat) wij verzetten",
+            "woord": "da-j1-p4-l45-w19"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-chat",
+        "vraag": "Welke letter is de **7** in een appje?",
+        "opties": [
+          "ح",
+          "ع",
+          "ق"
+        ],
+        "juist": 0,
+        "uitleg": "*7it* is {ar|حيت}."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-chat",
+        "vraag": "Wat betekent **khoya 3ndo mochkil**?",
+        "opties": [
+          "Mijn broer heeft een probleem.",
+          "Mijn broer heeft een auto.",
+          "Mijn zus heeft een probleem."
+        ],
+        "juist": 0,
+        "uitleg": "*xūya ʿəndu muškil*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-chat",
+        "vraag": "Wat vraagt **wach nta f dar?**",
+        "opties": [
+          "Ben je thuis?",
+          "Waar is je huis?",
+          "Kom je naar huis?"
+        ],
+        "juist": 0,
+        "uitleg": "*wāš nta f d-dār?*"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bellen",
+        "vraag": "Je spreekt af en alles is geregeld. Wat zeg je?",
+        "opties": [
+          "تافقنا",
+          "غلطتي ف النمرة",
+          "شكون معايا؟"
+        ],
+        "juist": 0,
+        "uitleg": "*Afgesproken.*",
+        "woord": "da-j1-p4-l45-w20"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bellen",
+        "tekst": "صيفط ليا العنوان ف الواتساب",
+        "vraag": "Wat wil deze persoon?",
+        "opties": [
+          "het adres via WhatsApp",
+          "een foto via WhatsApp",
+          "een telefoontje"
+        ],
+        "juist": 0,
+        "uitleg": "*l-ʿunwān*: het adres."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bellen",
+        "tekst": "دابا ما نقدرش نهضر، نعاود نعيط ليك",
+        "vraag": "Wat gaat deze persoon doen?",
+        "opties": [
+          "later terugbellen",
+          "een bericht sturen",
+          "meteen komen"
+        ],
+        "juist": 0,
+        "uitleg": "*nʿāwəd nʿəyyəṭ līk*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bellen",
+        "zin": "مي، عيطي ___ ملي توصلي.",
+        "nl": "Mama, bel me als je er bent.",
+        "antwoord": [
+          "ليا"
+        ],
+        "uitleg": "Naar mij: {ar|ليا}.",
+        "woordbank": [
+          "ليا",
+          "ليك",
+          "معايا"
+        ],
+        "woord": "da-j1-p4-l45-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-bellen",
+        "instructie": "Zet {ar|صيفط} (sturen) in de toekomst:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "غادي نصيفط",
+            "tr": "ġādi nṣīfəṭ"
+          },
+          {
+            "label": "hij",
+            "antwoord": "غادي يصيفط",
+            "tr": "ġādi yṣīfəṭ"
+          },
+          {
+            "label": "wij",
+            "antwoord": "غادي نصيفطو",
+            "tr": "ġādi nṣīfṭu"
+          }
+        ],
+        "uitleg": "*ġādi nṣīfəṭ, yṣīfəṭ, nṣīfṭu*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-bellen",
+        "nl": "Je telefoon staat uit, ik heb je drie keer gebeld.",
+        "woorden": [
+          "التيليفون",
+          "ديالك",
+          "طافي،",
+          "عيطت",
+          "ليك",
+          "تلاتة",
+          "د",
+          "المرات."
+        ],
+        "uitleg": "*Bellen naar jou*: {ar|ليك}."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-bellen",
+        "bron": "واش كاتسمعني؟ الريزو خايب.",
+        "antwoorden": [
+          "hoor je me? het bereik is slecht",
+          "hoor je me? het netwerk is slecht",
+          "hoor je me horen? het bereik is slecht",
+          "hoor je me horen? het netwerk is slecht",
+          "hoor je mij? het bereik is slecht",
+          "hoor je mij? het netwerk is slecht",
+          "hoor je mij horen? het bereik is slecht",
+          "hoor je mij horen? het netwerk is slecht",
+          "hoor jij me? het bereik is slecht",
+          "hoor jij me? het netwerk is slecht",
+          "hoor jij me horen? het bereik is slecht",
+          "hoor jij me horen? het netwerk is slecht",
+          "hoor jij mij? het bereik is slecht",
+          "hoor jij mij? het netwerk is slecht",
+          "hoor jij mij horen? het bereik is slecht",
+          "hoor jij mij horen? het netwerk is slecht",
+          "kun je me? het bereik is slecht",
+          "kun je me? het netwerk is slecht",
+          "kun je me horen? het bereik is slecht",
+          "kun je me horen? het netwerk is slecht",
+          "kun je mij? het bereik is slecht",
+          "kun je mij? het netwerk is slecht",
+          "kun je mij horen? het bereik is slecht",
+          "kun je mij horen? het netwerk is slecht",
+          "kun jij me? het bereik is slecht",
+          "kun jij me? het netwerk is slecht",
+          "kun jij me horen? het bereik is slecht",
+          "kun jij me horen? het netwerk is slecht",
+          "kun jij mij? het bereik is slecht",
+          "kun jij mij? het netwerk is slecht",
+          "kun jij mij horen? het bereik is slecht",
+          "kun jij mij horen? het netwerk is slecht"
+        ],
+        "uitleg": "*-ni*: mij.",
+        "tr": "wāš katsməʿni? r-rīzu xāyb.",
+        "woord": "da-j1-p4-l45-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bellen",
+        "bron": "Ben je vrij? (tegen een man)",
+        "antwoorden": [
+          "واش نتا مسالي",
+          "واش نتا سالي",
+          "واش مسالي",
+          "واش سالي",
+          "نتا مسالي",
+          "نتا سالي",
+          "مسالي",
+          "سالي"
+        ],
+        "uitleg": "*wāš nta msāli?*",
+        "woord": "da-j1-p4-l45-w18"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bellen",
+        "bron": "Met wie spreek ik?",
+        "antwoorden": [
+          "شكون معايا",
+          "معامن كانهضر",
+          "مع من كانهضر"
+        ],
+        "uitleg": "*škun mʿāya?*",
+        "woord": "da-j1-p4-l45-w03"
+      }
+    ]
+  }
+}

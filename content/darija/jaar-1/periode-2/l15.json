@@ -1,0 +1,1018 @@
+{
+  "id": "da-j1-p2-l15",
+  "code": "L15",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Waar ligt het?",
+  "thema": "Plaatsen en voorzetsels",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "vragen waar iets of iemand is.",
+    "zeggen waar iets ligt, staat of zit.",
+    "een eenvoudige plek in de stad aanwijzen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p2-l15-w01",
+      "ar": "فين",
+      "tr": "fīn",
+      "nl": [
+        "waar"
+      ],
+      "soort": "vraagwoord"
+    },
+    {
+      "id": "da-j1-p2-l15-w02",
+      "ar": "على",
+      "tr": "ʿla",
+      "nl": [
+        "op",
+        "over"
+      ],
+      "soort": "voorzetsel",
+      "alt": [
+        "ع"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w03",
+      "ar": "فوق",
+      "tr": "fūq",
+      "nl": [
+        "boven, bovenop"
+      ],
+      "soort": "voorzetsel"
+    },
+    {
+      "id": "da-j1-p2-l15-w04",
+      "ar": "تحت",
+      "tr": "təḥt",
+      "nl": [
+        "onder"
+      ],
+      "soort": "voorzetsel"
+    },
+    {
+      "id": "da-j1-p2-l15-w05",
+      "ar": "حدا",
+      "tr": "ḥda",
+      "nl": [
+        "naast, vlak bij"
+      ],
+      "soort": "voorzetsel",
+      "alt": [
+        "حدى"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w06",
+      "ar": "قدام",
+      "tr": "qəddām",
+      "nl": [
+        "voor (plaats)"
+      ],
+      "soort": "voorzetsel",
+      "alt": [
+        "گدام"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w07",
+      "ar": "مورا",
+      "tr": "mūra",
+      "nl": [
+        "achter"
+      ],
+      "soort": "voorzetsel",
+      "alt": [
+        "ورا",
+        "مور"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w08",
+      "ar": "بين",
+      "tr": "bīn",
+      "nl": [
+        "tussen"
+      ],
+      "soort": "voorzetsel"
+    },
+    {
+      "id": "da-j1-p2-l15-w09",
+      "ar": "داخل",
+      "tr": "dāxəl",
+      "nl": [
+        "binnen, binnenin"
+      ],
+      "soort": "voorzetsel"
+    },
+    {
+      "id": "da-j1-p2-l15-w10",
+      "ar": "برا",
+      "tr": "bərra",
+      "nl": [
+        "buiten"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "برّا"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w11",
+      "ar": "وسط",
+      "tr": "wəsṭ",
+      "nl": [
+        "midden, in het midden van"
+      ],
+      "soort": "voorzetsel",
+      "alt": [
+        "وسط"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w12",
+      "ar": "قريب",
+      "tr": "qrīb",
+      "nl": [
+        "dichtbij"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "*Dicht bij* iets: {ar|قريب من} (*qrīb mən*)."
+    },
+    {
+      "id": "da-j1-p2-l15-w13",
+      "ar": "بعيد",
+      "tr": "bʿīd",
+      "nl": [
+        "ver"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "*Ver van* iets: {ar|بعيد على} (*bʿīd ʿla*)."
+    },
+    {
+      "id": "da-j1-p2-l15-w14",
+      "ar": "ليمن",
+      "tr": "l-īmən",
+      "nl": [
+        "rechts"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "اليمن",
+        "ليمين"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w15",
+      "ar": "ليسر",
+      "tr": "l-īsər",
+      "nl": [
+        "links"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "اليسر",
+        "ليسار"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w16",
+      "ar": "جيهة",
+      "tr": "jīha",
+      "nl": [
+        "kant"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "جهة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w17",
+      "ar": "قنت",
+      "tr": "qənt",
+      "nl": [
+        "hoek"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l15-w18",
+      "ar": "بنكة",
+      "tr": "bənka",
+      "nl": [
+        "bank (geld)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l15-w19",
+      "ar": "فرماسيان",
+      "tr": "fərmāsyān",
+      "nl": [
+        "apotheek"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*pharmacien*).",
+      "alt": [
+        "فارماسيان",
+        "فرماسي"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w20",
+      "ar": "بوسطة",
+      "tr": "būsṭa",
+      "nl": [
+        "postkantoor"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "بوصطة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l15-w21",
+      "ar": "محطة",
+      "tr": "məḥəṭṭa",
+      "nl": [
+        "station"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Een treinstation heet meestal {ar|لاگار} (*lā-gār*)."
+    },
+    {
+      "id": "da-j1-p2-l15-w22",
+      "ar": "بلاصة",
+      "tr": "blāṣa",
+      "nl": [
+        "plek",
+        "plein"
+      ],
+      "soort": "zelfstandig naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Waar? fīn",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "فين التيليفون ديالي؟",
+              "tr": "fīn t-tilifūn dyāli?",
+              "nl": "Waar is mijn telefoon?"
+            },
+            {
+              "ar": "فين كاين الفرماسيان؟",
+              "tr": "fīn kāyn l-fərmāsyān?",
+              "nl": "Waar is de apotheek?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|فين} zet je vooraan, met het ding of de persoon erachter. Vaak hoor je er {ar|كاين} bij: *waar is er…* Dat is vooral gewoon als je de weg vraagt."
+        },
+        {
+          "type": "waarom",
+          "md": "Je hebt nu twee vragen die op elkaar lijken: {ar|منين} (*mnīn*, waarvandaan) en {ar|فين} (*fīn*, waar). Allebei eindigen ze op *‑īn*: dat stukje is het oude woord voor *waar*. *Mən + īn* is *van waar*, *f + īn* is *in waar*."
+        }
+      ]
+    },
+    {
+      "titel": "Op, onder, naast: de voorzetsels",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "الكتاب فوق الطبلة.",
+              "tr": "l-ktāb fūq ṭ-ṭəbla.",
+              "nl": "Het boek ligt op tafel."
+            },
+            {
+              "ar": "القط تحت السداري.",
+              "tr": "l-qəṭṭ təḥt s-sdāri.",
+              "nl": "De kat zit onder de bank."
+            },
+            {
+              "ar": "البنكة بين الجامع والحانوت.",
+              "tr": "l-bənka bīn j-jāməʿ u l-ḥānūt.",
+              "nl": "De bank is tussen de moskee en het winkeltje."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Darija",
+            "Nederlands",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "فوق|fūq",
+              "op, boven",
+              "تحت|təḥt",
+              "onder"
+            ],
+            [
+              "قدام|qəddām",
+              "voor",
+              "مورا|mūra",
+              "achter"
+            ],
+            [
+              "داخل|dāxəl",
+              "binnen",
+              "برا|bərra",
+              "buiten"
+            ],
+            [
+              "حدا|ḥda",
+              "naast",
+              "بين|bīn",
+              "tussen"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            2
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Een voorzetsel staat vóór het ding, net als in het Nederlands. Er is geen woord voor *ligt, staat* of *zit*: *het boek op de tafel* is genoeg."
+        },
+        {
+          "type": "waarom",
+          "md": "Wij kiezen steeds tussen *liggen, staan, zitten, hangen*. Dat is lastig voor wie Nederlands leert! In het Darija vervalt die keuze helemaal."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|على} (*ʿla*) en {ar|فوق} (*fūq*) kunnen allebei *op* zijn. Voor een plek is {ar|فوق} het duidelijkst. {ar|على} kom je vooral tegen in vaste combinaties, zoals {ar|تصبح على خير}."
+        }
+      ]
+    },
+    {
+      "titel": "Naast mij, voor jou",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كريم حدايا.",
+              "tr": "Karīm ḥdāya.",
+              "nl": "Karim zit naast mij."
+            },
+            {
+              "ar": "الدار ديالنا قريبة من المحطة.",
+              "tr": "d-dār dyālna qrība mən l-məḥəṭṭa.",
+              "nl": "Ons huis is dicht bij het station."
+            },
+            {
+              "ar": "البوسطة على ليمن.",
+              "tr": "l-būsṭa ʿla l-īmən.",
+              "nl": "Het postkantoor is rechts."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Ook voorzetsels krijgen de bekende uitgangen: {ar|حدايا} (*ḥdāya*, naast mij), {ar|حداك} (*ḥdāk*, naast jou), {ar|قدامي} (*qəddāmi*, voor mij), {ar|مورايا} (*mūrāya*, achter mij)."
+        },
+        {
+          "type": "waarom",
+          "md": "Na een klinker wordt *‑i* weer *‑ya*, zoals bij {ar|خويا}: *ḥda + ya → ḥdāya*. Na een medeklinker blijft het *‑i*: *qəddām + i → qəddāmi*."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|قريب} en {ar|بعيد} zijn bijvoeglijke naamwoorden. Bij een vrouwelijk ding krijgen ze dus *‑a*: {ar|المحطة بعيدة}."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: de weg vragen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سمح ليا، فين كاين الفرماسيان؟",
+              "tr": "sməḥ liya, fīn kāyn l-fərmāsyān?",
+              "nl": "Sorry, waar is de apotheek?"
+            },
+            {
+              "ar": "قريب بزاف. حدا البنكة.",
+              "tr": "qrīb bəzzāf. ḥda l-bənka.",
+              "nl": "Heel dichtbij. Naast de bank."
+            },
+            {
+              "ar": "والبنكة فين؟",
+              "tr": "u l-bənka fīn?",
+              "nl": "En waar is de bank?"
+            },
+            {
+              "ar": "قدام الجامع، على ليسر.",
+              "tr": "qəddām j-jāməʿ, ʿla l-īsər.",
+              "nl": "Voor de moskee, links."
+            },
+            {
+              "ar": "شكرا خويا!",
+              "tr": "šukran xūya!",
+              "nl": "Dank je, broer!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "تحت",
+              "nl": "onder",
+              "woord": "da-j1-p2-l15-w04"
+            },
+            {
+              "ar": "فوق",
+              "nl": "boven, op",
+              "woord": "da-j1-p2-l15-w03"
+            },
+            {
+              "ar": "حدا",
+              "nl": "naast",
+              "woord": "da-j1-p2-l15-w05"
+            },
+            {
+              "ar": "مورا",
+              "nl": "achter",
+              "woord": "da-j1-p2-l15-w07"
+            },
+            {
+              "ar": "بين",
+              "nl": "tussen",
+              "woord": "da-j1-p2-l15-w08"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "بنكة",
+              "nl": "bank (geld)",
+              "woord": "da-j1-p2-l15-w18"
+            },
+            {
+              "ar": "فرماسيان",
+              "nl": "apotheek",
+              "woord": "da-j1-p2-l15-w19"
+            },
+            {
+              "ar": "بوسطة",
+              "nl": "postkantoor",
+              "woord": "da-j1-p2-l15-w20"
+            },
+            {
+              "ar": "محطة",
+              "nl": "station",
+              "woord": "da-j1-p2-l15-w21"
+            },
+            {
+              "ar": "قنت",
+              "nl": "hoek",
+              "woord": "da-j1-p2-l15-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "ليسر",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "links",
+            "rechts",
+            "buiten"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|ليسر} (*l-īsər*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat is het tegenovergestelde van {ar|قريب}?",
+          "opties": [
+            "بعيد",
+            "برا",
+            "وسط"
+          ],
+          "juist": 0,
+          "uitleg": "*qrīb* dichtbij, *bʿīd* ver.",
+          "woord": "da-j1-p2-l15-w13"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat is het tegenovergestelde van {ar|داخل}?",
+          "opties": [
+            "برا",
+            "فوق",
+            "قدام"
+          ],
+          "juist": 0,
+          "uitleg": "*dāxəl* binnen, *bərra* buiten.",
+          "woord": "da-j1-p2-l15-w10"
+        }
+      ]
+    },
+    {
+      "titel": "Waar ligt het?",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-plaats",
+          "zin": "القط ___ الطبلة.",
+          "nl": "De kat zit onder de tafel.",
+          "antwoord": [
+            "تحت"
+          ],
+          "uitleg": "*təḥt* is *onder*.",
+          "woordbank": [
+            "تحت",
+            "فوق",
+            "بين"
+          ],
+          "woord": "da-j1-p2-l15-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-plaats",
+          "zin": "الما ___ التلاجة والفران.",
+          "nl": "Het water staat tussen de koelkast en de oven.",
+          "antwoord": [
+            "بين"
+          ],
+          "uitleg": "Twee dingen met {ar|و}: *tussen*.",
+          "woordbank": [
+            "بين",
+            "حدا",
+            "داخل"
+          ],
+          "woord": "da-j1-p2-l15-w08"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-plaats",
+          "zin": "الأستاذ ___ الطلبة.",
+          "nl": "De leraar staat voor de studenten.",
+          "antwoord": [
+            "قدام"
+          ],
+          "uitleg": "*qəddām* is *voor*.",
+          "woordbank": [
+            "قدام",
+            "مورا",
+            "تحت"
+          ],
+          "woord": "da-j1-p2-l15-w06"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-plaats",
+          "nl": "De tas ligt achter de deur.",
+          "woorden": [
+            "الصاك",
+            "مورا",
+            "الباب."
+          ],
+          "uitleg": "Ding + voorzetsel + plaats; geen werkwoord."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-plaats",
+          "tekst": "الكتاب فوق الكرسي",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Het boek ligt op de stoel.",
+            "Het boek ligt onder de stoel.",
+            "Het boek ligt naast de stoel."
+          ],
+          "juist": 0,
+          "uitleg": "*fūq* is *op*."
+        }
+      ]
+    },
+    {
+      "titel": "Vragen en wijzen",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-plaats",
+          "vraag": "Hoe vraag je waar het station is?",
+          "opties": [
+            "فين كاينة المحطة؟",
+            "منين المحطة؟",
+            "شنو المحطة؟"
+          ],
+          "juist": 0,
+          "uitleg": "*Waar?* is {ar|فين}.",
+          "woord": "da-j1-p2-l15-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-plaats",
+          "vraag": "Wat is het verschil tussen {ar|فين} en {ar|منين}?",
+          "opties": [
+            "*waar* en *waarvandaan*",
+            "*waarvandaan* en *waar*",
+            "Er is geen verschil."
+          ],
+          "juist": 0,
+          "uitleg": "{ar|منين} bevat {ar|من} (*van*).",
+          "woord": "da-j1-p2-l15-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-plaats",
+          "zin": "الدار ديالي ___ على المدرسة.",
+          "nl": "Mijn huis is ver van de school.",
+          "antwoord": [
+            "بعيدة"
+          ],
+          "uitleg": "{ar|دار} is vrouwelijk; *ver van* is {ar|بعيد على}.",
+          "woordbank": [
+            "بعيدة",
+            "بعيد",
+            "قريبة"
+          ],
+          "woord": "da-j1-p2-l15-w13"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-plaats",
+          "instructie": "Vul in:",
+          "rijen": [
+            {
+              "label": "naast mij",
+              "antwoord": "حدايا",
+              "tr": "ḥdāya"
+            },
+            {
+              "label": "naast jou",
+              "antwoord": "حداك",
+              "tr": "ḥdāk"
+            },
+            {
+              "label": "voor mij",
+              "antwoord": "قدامي",
+              "tr": "qəddāmi"
+            }
+          ],
+          "uitleg": "Na een klinker *-ya*, na een medeklinker *-i*."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-plaats",
+          "nl": "Het postkantoor is rechts, naast de apotheek.",
+          "woorden": [
+            "البوسطة",
+            "على",
+            "ليمن،",
+            "حدا",
+            "الفرماسيان."
+          ],
+          "uitleg": "Eerst de richting, dan de plek ernaast."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-plaats",
+          "bron": "السوارت داخل البلاكار.",
+          "antwoorden": [
+            "de sleutels zijn in de kast",
+            "de sleutels zijn binnenin de kast",
+            "de sleutels liggen in de kast",
+            "de sleutels liggen binnenin de kast",
+            "de sleutels zitten in de kast",
+            "de sleutels zitten binnenin de kast"
+          ],
+          "uitleg": "{ar|داخل} is *binnenin*.",
+          "tr": "s-swārət dāxəl l-plākār.",
+          "woord": "da-j1-p2-l15-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-plaats",
+          "bron": "الولاد برا، ف الجردة.",
+          "antwoorden": [
+            "de kinderen zijn buiten, in de tuin",
+            "de kinderen zijn buiten in de tuin",
+            "de jongens zijn buiten, in de tuin",
+            "de jongens zijn buiten in de tuin"
+          ],
+          "uitleg": "{ar|برا} is *buiten*.",
+          "tr": "l-wlād bərra, f j-jərda.",
+          "woord": "da-j1-p2-l15-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-plaats",
+          "bron": "Waar is de bank? (geld)",
+          "antwoorden": [
+            "فين البنكة",
+            "فين كاينة البنكة",
+            "فين كاين البنكة"
+          ],
+          "uitleg": "*fīn l-bənka?*",
+          "woord": "da-j1-p2-l15-w18"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-plaats",
+          "bron": "Het boek ligt op tafel.",
+          "antwoorden": [
+            "الكتاب فوق الطبلة",
+            "الكتاب على الطبلة"
+          ],
+          "uitleg": "*l-ktāb fūq ṭ-ṭəbla*.",
+          "woord": "da-j1-p2-l15-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-plaats",
+          "bron": "Karim zit naast mij.",
+          "antwoorden": [
+            "كريم حدايا",
+            "كريم حدا مني"
+          ],
+          "uitleg": "*Karīm ḥdāya*.",
+          "woord": "da-j1-p2-l15-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-plaats",
+          "opdracht": "Kijk om je heen en vertel hardop waar zes dingen zijn, elke keer met een ander voorzetsel. Leg daarna uit waar de dichtstbijzijnde winkel is.",
+          "model": [
+            {
+              "ar": "التيليفون فوق الطبلة والصاك تحت الكرسي. السرجم مورايا.",
+              "tr": "t-tilifūn fūq ṭ-ṭəbla u ṣ-ṣāk təḥt l-kursi. s-sərjəm mūrāya.",
+              "nl": "De telefoon ligt op tafel en de tas onder de stoel. Het raam is achter mij."
+            },
+            {
+              "ar": "الحانوت قريب، حدا المدرسة، على ليمن.",
+              "tr": "l-ḥānūt qrīb, ḥda l-mədrāsa, ʿla l-īmən.",
+              "nl": "Het winkeltje is dichtbij, naast de school, rechts."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte zes verschillende voorzetsels.",
+            "Ik gebruikte geen woord voor *ligt* of *staat*.",
+            "Ik gebruikte één keer een uitgang, zoals *ḥdāya*.",
+            "Ik zei links of rechts."
+          ],
+          "uitleg": "Speel het ook als spel: de ander raadt welk ding je bedoelt."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "فين",
+            "nl": "waar",
+            "woord": "da-j1-p2-l15-w01"
+          },
+          {
+            "ar": "قدام",
+            "nl": "voor",
+            "woord": "da-j1-p2-l15-w06"
+          },
+          {
+            "ar": "ليمن",
+            "nl": "rechts",
+            "woord": "da-j1-p2-l15-w14"
+          },
+          {
+            "ar": "بلاصة",
+            "nl": "plek, plein",
+            "woord": "da-j1-p2-l15-w22"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Waar koop je medicijnen?",
+        "opties": [
+          "ف الفرماسيان",
+          "ف البوسطة",
+          "ف البنكة"
+        ],
+        "juist": 0,
+        "uitleg": "*fərmāsyān* is de apotheek.",
+        "woord": "da-j1-p2-l15-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-plaats",
+        "vraag": "Wat betekent {ar|وسط المدينة}?",
+        "opties": [
+          "in het midden van de stad",
+          "buiten de stad",
+          "ver van de stad"
+        ],
+        "juist": 0,
+        "uitleg": "*wəsṭ* is *midden*.",
+        "woord": "da-j1-p2-l15-w11"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-plaats",
+        "vraag": "Hoe zeg je \"achter het huis\"?",
+        "opties": [
+          "مورا الدار",
+          "قدام الدار",
+          "حدا الدار"
+        ],
+        "juist": 0,
+        "uitleg": "*mūra* is *achter*.",
+        "woord": "da-j1-p2-l15-w07"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-plaats",
+        "vraag": "Wat betekent {ar|قدامي}?",
+        "opties": [
+          "voor mij",
+          "naast mij",
+          "achter mij"
+        ],
+        "juist": 0,
+        "uitleg": "*qəddām + i*.",
+        "woord": "da-j1-p2-l15-w06"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-plaats",
+        "tekst": "الخبز ف الكوزينة، حدا التلاجة",
+        "vraag": "Waar is het brood?",
+        "opties": [
+          "naast de koelkast",
+          "in de koelkast",
+          "op de koelkast"
+        ],
+        "juist": 0,
+        "uitleg": "*ḥda* is *naast*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-plaats",
+        "tekst": "المحطة بعيدة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Het station is ver.",
+          "Het station is dichtbij.",
+          "De bank is ver."
+        ],
+        "juist": 0,
+        "uitleg": "*bʿīda*: ver."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-plaats",
+        "zin": "سلمى ___، ف الجردة.",
+        "nl": "Salma is buiten, in de tuin.",
+        "antwoord": [
+          "برا"
+        ],
+        "uitleg": "*bərra* is *buiten*.",
+        "woordbank": [
+          "برا",
+          "داخل",
+          "تحت"
+        ],
+        "woord": "da-j1-p2-l15-w10"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-plaats",
+        "instructie": "Vul in:",
+        "rijen": [
+          {
+            "label": "naast mij",
+            "antwoord": "حدايا",
+            "tr": "ḥdāya"
+          },
+          {
+            "label": "achter mij",
+            "antwoord": "مورايا",
+            "tr": "mūrāya"
+          },
+          {
+            "label": "voor jou",
+            "antwoord": "قدامك",
+            "tr": "qəddāmək"
+          }
+        ],
+        "uitleg": "*-ya* na een klinker."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-plaats",
+        "nl": "Waar zijn mijn sleutels? Ze liggen onder het kussen.",
+        "woorden": [
+          "فين",
+          "السوارت",
+          "ديالي؟",
+          "تحت",
+          "المخدة."
+        ],
+        "uitleg": "Kort antwoorden met alleen de plek."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-plaats",
+        "bron": "الحانوت قريب من الدار.",
+        "antwoorden": [
+          "het winkeltje is dicht bij het huis",
+          "het winkeltje is dicht bij ons huis",
+          "het winkeltje is dichtbij het huis",
+          "het winkeltje is dichtbij ons huis",
+          "het winkeltje is vlak bij het huis",
+          "het winkeltje is vlak bij ons huis",
+          "de winkel is dicht bij het huis",
+          "de winkel is dicht bij ons huis",
+          "de winkel is dichtbij het huis",
+          "de winkel is dichtbij ons huis",
+          "de winkel is vlak bij het huis",
+          "de winkel is vlak bij ons huis"
+        ],
+        "uitleg": "{ar|قريب من} is *dicht bij*.",
+        "tr": "l-ḥānūt qrīb mən d-dār.",
+        "woord": "da-j1-p2-l15-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-plaats",
+        "bron": "Waar is de wc?",
+        "antwoorden": [
+          "فين الطواليط",
+          "فين كاين الطواليط",
+          "فين كاينة الطواليط"
+        ],
+        "uitleg": "*fīn ṭ-ṭwālīṭ?* Een onmisbare zin.",
+        "woord": "da-j1-p2-l15-w01"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-plaats",
+        "bron": "De kat zit onder de bank.",
+        "antwoorden": [
+          "القط تحت السداري"
+        ],
+        "uitleg": "*l-qəṭṭ təḥt s-sdāri*.",
+        "woord": "da-j1-p2-l15-w04"
+      }
+    ]
+  }
+}

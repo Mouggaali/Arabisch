@@ -1,0 +1,994 @@
+{
+  "id": "da-j1-p1-l02",
+  "code": "L02",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Kennismaken",
+  "thema": "Je naam zeggen en naar een naam vragen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "mijn naam zeggen en vragen hoe iemand heet.",
+    "de juiste vorm van *jij* kiezen voor een man of een vrouw.",
+    "iemand anders voorstellen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p1-l02-w01",
+      "ar": "أنا",
+      "tr": "āna",
+      "nl": [
+        "ik"
+      ],
+      "soort": "voornaamwoord"
+    },
+    {
+      "id": "da-j1-p1-l02-w02",
+      "ar": "نتا",
+      "tr": "nta",
+      "nl": [
+        "jij (tegen een man)"
+      ],
+      "soort": "voornaamwoord",
+      "alt": [
+        "أنتا",
+        "نت"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l02-w03",
+      "ar": "نتي",
+      "tr": "nti",
+      "nl": [
+        "jij (tegen een vrouw)"
+      ],
+      "soort": "voornaamwoord",
+      "alt": [
+        "أنتي"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l02-w04",
+      "ar": "هو",
+      "tr": "huwa",
+      "nl": [
+        "hij"
+      ],
+      "soort": "voornaamwoord",
+      "alt": [
+        "هوا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l02-w05",
+      "ar": "هي",
+      "tr": "hiya",
+      "nl": [
+        "zij (één vrouw)"
+      ],
+      "soort": "voornaamwoord",
+      "alt": [
+        "هيا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l02-w06",
+      "ar": "شنو",
+      "tr": "šnu",
+      "nl": [
+        "wat"
+      ],
+      "soort": "vraagwoord",
+      "notitie": "Ook {ar|آشنو} (*āšnu*).",
+      "alt": [
+        "آشنو",
+        "اشنو"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l02-w07",
+      "ar": "شكون",
+      "tr": "škūn",
+      "nl": [
+        "wie"
+      ],
+      "soort": "vraagwoord"
+    },
+    {
+      "id": "da-j1-p1-l02-w08",
+      "ar": "سميتي",
+      "tr": "smiyti",
+      "nl": [
+        "mijn naam",
+        "ik heet"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "{ar|سمية} (*smiyya*) is *naam*."
+    },
+    {
+      "id": "da-j1-p1-l02-w09",
+      "ar": "سميتك",
+      "tr": "smiytək",
+      "nl": [
+        "jouw naam"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Dezelfde vorm voor een man en een vrouw."
+    },
+    {
+      "id": "da-j1-p1-l02-w10",
+      "ar": "سميتو",
+      "tr": "smiytu",
+      "nl": [
+        "zijn naam",
+        "hij heet"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "سميته"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l02-w11",
+      "ar": "سميتها",
+      "tr": "smiytha",
+      "nl": [
+        "haar naam",
+        "zij heet"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l02-w12",
+      "ar": "متشرفين",
+      "tr": "mətšərrfīn",
+      "nl": [
+        "aangenaam"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *vereerd*. Je zegt het nadat je elkaars naam hoort."
+    },
+    {
+      "id": "da-j1-p1-l02-w13",
+      "ar": "حتى أنا",
+      "tr": "ḥtta āna",
+      "nl": [
+        "ik ook"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p1-l02-w14",
+      "ar": "إييه",
+      "tr": "iyyəh",
+      "nl": [
+        "ja"
+      ],
+      "soort": "partikel",
+      "notitie": "Je hoort ook {ar|آه} (*āh*).",
+      "alt": [
+        "إيه",
+        "آه",
+        "اييه"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l02-w15",
+      "ar": "لا",
+      "tr": "la",
+      "nl": [
+        "nee"
+      ],
+      "soort": "partikel"
+    },
+    {
+      "id": "da-j1-p1-l02-w16",
+      "ar": "عافاك",
+      "tr": "ʿāfāk",
+      "nl": [
+        "alsjeblieft"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Als je iets vraagt. Je zegt het niet als je iets geeft."
+    },
+    {
+      "id": "da-j1-p1-l02-w17",
+      "ar": "سمح ليا",
+      "tr": "sməḥ liya",
+      "nl": [
+        "sorry",
+        "neem me niet kwalijk"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Tegen een vrouw: {ar|سمحي ليا} (*səmḥi liya*).",
+      "alt": [
+        "اسمح ليا"
+      ]
+    },
+    {
+      "id": "da-j1-p1-l02-w18",
+      "ar": "صاحبي",
+      "tr": "ṣāḥbi",
+      "nl": [
+        "mijn vriend"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l02-w19",
+      "ar": "صاحبتي",
+      "tr": "ṣāḥəbti",
+      "nl": [
+        "mijn vriendin"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p1-l02-w20",
+      "ar": "سيدي",
+      "tr": "sīdi",
+      "nl": [
+        "meneer"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Tegen een vrouw: {ar|لالة} (*lālla*), mevrouw."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Ik, jij, hij en zij",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "أنا كريم.",
+              "tr": "āna Karīm.",
+              "nl": "Ik ben Karim."
+            },
+            {
+              "ar": "شكون نتا؟",
+              "tr": "škūn nta?",
+              "nl": "Wie ben jij? (tegen een man)"
+            },
+            {
+              "ar": "هي فاطمة.",
+              "tr": "hiya Fāṭima.",
+              "nl": "Zij is Fatima."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Dit zijn de vijf voornaamwoorden voor één persoon. {ar|نتا} en {ar|نتي} ken je al uit les 1, uit {ar|ونتا؟}."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Nederlands",
+            "Darija",
+            "Let op"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "أنا|āna",
+              "voor man en vrouw"
+            ],
+            [
+              "jij",
+              "نتا|nta",
+              "tegen een man"
+            ],
+            [
+              "jij",
+              "نتي|nti",
+              "tegen een vrouw"
+            ],
+            [
+              "hij",
+              "هو|huwa",
+              ""
+            ],
+            [
+              "zij",
+              "هي|hiya",
+              "één vrouw"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In het Nederlands hoor je pas bij *hij* en *zij* of het om een man of een vrouw gaat. In het Darija hoor je dat ook al bij **jij**. De **‑i** van {ar|نتي} is de klank van het vrouwelijke \"jij\". Die ‑i komt straks ook terug in werkwoorden."
+        },
+        {
+          "type": "letop",
+          "md": "Je hebt misschien gemerkt dat er in {ar|أنا كريم} geen woord voor \"ben\" staat. Dat klopt. In les 4 leer je waarom."
+        }
+      ]
+    },
+    {
+      "titel": "Mijn naam, jouw naam",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو سميتك؟",
+              "tr": "šnu smiytək?",
+              "nl": "Hoe heet je? (letterlijk: wat jouw-naam?)"
+            },
+            {
+              "ar": "سميتي سلمى.",
+              "tr": "smiyti Salma.",
+              "nl": "Ik heet Salma."
+            },
+            {
+              "ar": "سميتو يوسف.",
+              "tr": "smiytu Yūsəf.",
+              "nl": "Hij heet Youssef."
+            },
+            {
+              "ar": "سميتها ليلى.",
+              "tr": "smiytha Layla.",
+              "nl": "Zij heet Layla."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Mijn*, *jouw*, *zijn* en *haar* zijn in het Darija geen losse woorden. Ze plakken als **uitgang** achter het woord. De basis is {ar|سمية} (*smiyya*, naam); met een uitgang wordt dat *smiyt-*:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Uitgang",
+            "Betekenis",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "-i",
+              "mijn",
+              "سميتي|smiyti",
+              "mijn naam"
+            ],
+            [
+              "-ək",
+              "jouw",
+              "سميتك|smiytək",
+              "jouw naam"
+            ],
+            [
+              "-u",
+              "zijn",
+              "سميتو|smiytu",
+              "zijn naam"
+            ],
+            [
+              "-ha",
+              "haar",
+              "سميتها|smiytha",
+              "haar naam"
+            ]
+          ],
+          "arKolommen": [
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Het Darija heeft geen werkwoord \"heten\". Je zegt dus letterlijk \"mijn naam Salma\". Deze vier uitgangen zijn goud waard: je gebruikt ze later ook voor *mijn broer*, *ik heb* en *met jou*."
+        },
+        {
+          "type": "letop",
+          "md": "Bij {ar|سميتك} maakt het niet uit of je tegen een man of een vrouw praat. Bij {ar|نتا} en {ar|نتي} wel."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: twee nieuwe buren",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم. شنو سميتك، عافاك؟",
+              "tr": "s-salāmu ʿlīkum. šnu smiytək, ʿāfāk?",
+              "nl": "Goedendag. Hoe heet je, alsjeblieft?"
+            },
+            {
+              "ar": "سميتي كريم. ونتي؟",
+              "tr": "smiyti Karīm. u nti?",
+              "nl": "Ik heet Karim. En jij?"
+            },
+            {
+              "ar": "أنا سميتي سلمى. متشرفين.",
+              "tr": "āna smiyti Salma. mətšərrfīn.",
+              "nl": "Ik heet Salma. Aangenaam."
+            },
+            {
+              "ar": "متشرفين. وشكون هو؟",
+              "tr": "mətšərrfīn. u škūn huwa?",
+              "nl": "Aangenaam. En wie is hij?"
+            },
+            {
+              "ar": "هو صاحبي، سميتو يوسف.",
+              "tr": "huwa ṣāḥbi, smiytu Yūsəf.",
+              "nl": "Hij is mijn vriend, hij heet Youssef."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|أنا سميتي سلمى} is letterlijk \"ik, mijn naam Salma\". Dat extra {ar|أنا} geeft nadruk: *en ík heet Salma*. Je mag het weglaten."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "أنا",
+              "nl": "ik",
+              "woord": "da-j1-p1-l02-w01"
+            },
+            {
+              "ar": "هو",
+              "nl": "hij",
+              "woord": "da-j1-p1-l02-w04"
+            },
+            {
+              "ar": "هي",
+              "nl": "zij (één vrouw)",
+              "woord": "da-j1-p1-l02-w05"
+            },
+            {
+              "ar": "شكون",
+              "nl": "wie",
+              "woord": "da-j1-p1-l02-w07"
+            },
+            {
+              "ar": "شنو",
+              "nl": "wat",
+              "woord": "da-j1-p1-l02-w06"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Wat betekent {ar|متشرفين}?",
+          "opties": [
+            "aangenaam",
+            "tot ziens",
+            "sorry"
+          ],
+          "juist": 0,
+          "uitleg": "Je zegt het als je iemand leert kennen.",
+          "woord": "da-j1-p1-l02-w12"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Je wilt langs iemand in een volle tram. Wat zeg je?",
+          "opties": [
+            "سمح ليا",
+            "متشرفين",
+            "حتى أنا"
+          ],
+          "juist": 0,
+          "uitleg": "{ar|سمح ليا} (*sməḥ liya*) is *sorry* of *pardon*.",
+          "woord": "da-j1-p1-l02-w17"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "شكون",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "wie",
+            "wat",
+            "ja"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|شكون} (*škūn*)."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "عافاك",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "alsjeblieft",
+            "aangenaam",
+            "ik ook"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|عافاك} (*ʿāfāk*)."
+        }
+      ]
+    },
+    {
+      "titel": "Ik, jij, hij en zij",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-voornaamwoorden",
+          "vraag": "Je vraagt aan Fatima wie ze is. Wat zeg je?",
+          "opties": [
+            "شكون نتي؟",
+            "شكون نتا؟",
+            "شكون هي؟"
+          ],
+          "juist": 0,
+          "uitleg": "Je praat **tegen** een vrouw, dus {ar|نتي}.",
+          "woord": "da-j1-p1-l02-w03"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-voornaamwoorden",
+          "vraag": "Je wijst naar je vriend Karim en vertelt iets over hem. Welk woord gebruik je?",
+          "opties": [
+            "هو",
+            "نتا",
+            "هي"
+          ],
+          "juist": 0,
+          "uitleg": "Over een man praat je met {ar|هو} (*huwa*).",
+          "woord": "da-j1-p1-l02-w04"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-voornaamwoorden",
+          "zin": "___ صاحبتي ليلى.",
+          "nl": "Zij is mijn vriendin Layla.",
+          "antwoord": [
+            "هي"
+          ],
+          "uitleg": "Eén vrouw over wie je praat: {ar|هي}.",
+          "woordbank": [
+            "هي",
+            "هو",
+            "نتي"
+          ],
+          "woord": "da-j1-p1-l02-w05"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-voornaamwoorden",
+          "zin": "___ كريم؟ لا، أنا يوسف.",
+          "nl": "Ben jij Karim? Nee, ik ben Youssef.",
+          "antwoord": [
+            "نتا"
+          ],
+          "uitleg": "Tegen een man: {ar|نتا}.",
+          "woordbank": [
+            "نتا",
+            "نتي",
+            "هي"
+          ],
+          "woord": "da-j1-p1-l02-w02"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-voornaamwoorden",
+          "tekst": "شكون هي؟",
+          "vraag": "Over wie gaat deze vraag?",
+          "opties": [
+            "een vrouw",
+            "een man",
+            "over jou"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *hiya*: zij."
+        }
+      ]
+    },
+    {
+      "titel": "Mijn, jouw, zijn, haar",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-naam",
+          "instructie": "Maak af: \"… naam\"",
+          "rijen": [
+            {
+              "label": "mijn",
+              "antwoord": "سميتي",
+              "tr": "smiyti"
+            },
+            {
+              "label": "jouw",
+              "antwoord": "سميتك",
+              "tr": "smiytək"
+            },
+            {
+              "label": "zijn",
+              "antwoord": "سميتو",
+              "tr": "smiytu"
+            },
+            {
+              "label": "haar",
+              "antwoord": "سميتها",
+              "tr": "smiytha"
+            }
+          ],
+          "uitleg": "*-i* mijn, *-ək* jouw, *-u* zijn, *-ha* haar."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-naam",
+          "zin": "شنو ___؟ سميتي سلمى.",
+          "nl": "Hoe heet je? Ik heet Salma.",
+          "antwoord": [
+            "سميتك"
+          ],
+          "uitleg": "De vraag gaat over **jouw** naam: *-ək*.",
+          "woordbank": [
+            "سميتك",
+            "سميتي",
+            "سميتها"
+          ],
+          "woord": "da-j1-p1-l02-w09"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-naam",
+          "zin": "هو صاحبي، ___ يوسف.",
+          "nl": "Hij is mijn vriend, hij heet Youssef.",
+          "antwoord": [
+            "سميتو"
+          ],
+          "uitleg": "Het gaat over **hem**: *-u*.",
+          "woordbank": [
+            "سميتو",
+            "سميتها",
+            "سميتك"
+          ],
+          "woord": "da-j1-p1-l02-w10"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-naam",
+          "nl": "Hoe heet je, alsjeblieft?",
+          "woorden": [
+            "شنو",
+            "سميتك،",
+            "عافاك؟"
+          ],
+          "uitleg": "Vraagwoord eerst; {ar|عافاك} meestal achteraan.",
+          "ook": [
+            [
+              "عافاك؟",
+              "شنو",
+              "سميتك،"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-gesprek",
+          "nl": "Zij is mijn vriendin, ze heet Layla.",
+          "woorden": [
+            "هي",
+            "صاحبتي،",
+            "سميتها",
+            "ليلى."
+          ],
+          "uitleg": "*Zij – mijn vriendin – haar naam – Layla*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-naam",
+          "bron": "شنو سميتك؟",
+          "antwoorden": [
+            "hoe heet je?",
+            "hoe heet jij?",
+            "wat is je naam?",
+            "wat is jouw naam?"
+          ],
+          "uitleg": "Letterlijk \"wat jouw naam?\".",
+          "tr": "šnu smiytək?",
+          "woord": "da-j1-p1-l02-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-gesprek",
+          "bron": "هو صاحبي، سميتو كريم.",
+          "antwoorden": [
+            "hij is mijn vriend, hij heet karim",
+            "hij is mijn vriend, zijn naam is karim",
+            "hij is mijn vriend en hij heet karim",
+            "hij is mijn vriend en zijn naam is karim",
+            "dat is mijn vriend, hij heet karim",
+            "dat is mijn vriend en hij heet karim"
+          ],
+          "uitleg": "{ar|صاحبي} is *mijn vriend*, {ar|سميتو} *zijn naam*.",
+          "tr": "huwa ṣāḥbi, smiytu Karīm."
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-naam",
+          "bron": "Ik heet Salma.",
+          "antwoorden": [
+            "أنا سميتي سلمى",
+            "سميتي سلمى"
+          ],
+          "uitleg": "*smiyti Salma*. {ar|أنا} ervoor mag.",
+          "woord": "da-j1-p1-l02-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-voornaamwoorden",
+          "bron": "Wie ben jij? (tegen een man)",
+          "antwoorden": [
+            "شكون نتا",
+            "شكون أنتا"
+          ],
+          "uitleg": "*škūn nta?*",
+          "woord": "da-j1-p1-l02-w07"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-woorden",
+          "bron": "Aangenaam.",
+          "antwoorden": [
+            "متشرفين"
+          ],
+          "uitleg": "*mətšərrfīn*.",
+          "woord": "da-j1-p1-l02-w12"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Stel jezelf hardop voor aan een nieuwe buurman en vraag hoe hij heet. Vertel daarna de naam van een vriend of vriendin.",
+          "model": [
+            {
+              "ar": "السلام عليكم. أنا سميتي سارة. شنو سميتك؟",
+              "tr": "s-salāmu ʿlīkum. āna smiyti Sāra. šnu smiytək?",
+              "nl": "Goedendag. Ik heet Sara. Hoe heet je?"
+            },
+            {
+              "ar": "متشرفين. وهي صاحبتي، سميتها نور.",
+              "tr": "mətšərrfīn. u hiya ṣāḥəbti, smiytha Nūr.",
+              "nl": "Aangenaam. En zij is mijn vriendin, ze heet Nour."
+            }
+          ],
+          "checklist": [
+            "Ik begon met een groet.",
+            "Ik zei mijn naam met *smiyti*.",
+            "Ik vroeg *šnu smiytək?*",
+            "Ik zei *mətšərrfīn* na zijn naam.",
+            "Ik gebruikte *smiytu* voor een vriend of *smiytha* voor een vriendin."
+          ],
+          "uitleg": "Let op de lange ī in *mətšərrfīn* en de keelklank in *ʿlīkum*."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "سميتي",
+            "nl": "mijn naam",
+            "woord": "da-j1-p1-l02-w08"
+          },
+          {
+            "ar": "صاحبي",
+            "nl": "mijn vriend",
+            "woord": "da-j1-p1-l02-w18"
+          },
+          {
+            "ar": "حتى أنا",
+            "nl": "ik ook",
+            "woord": "da-j1-p1-l02-w13"
+          },
+          {
+            "ar": "عافاك",
+            "nl": "alsjeblieft",
+            "woord": "da-j1-p1-l02-w16"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|شكون}?",
+        "opties": [
+          "wie",
+          "wat",
+          "waar"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|شكون} is *wie*, {ar|شنو} is *wat*.",
+        "woord": "da-j1-p1-l02-w07"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-voornaamwoorden",
+        "vraag": "Welk woord gebruik je als je tegen een vrouw praat?",
+        "opties": [
+          "نتي",
+          "نتا",
+          "هي"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|هي} is *over* een vrouw, {ar|نتي} *tegen* een vrouw.",
+        "woord": "da-j1-p1-l02-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-naam",
+        "vraag": "Hoe zeg je \"zij heet\"?",
+        "opties": [
+          "سميتها",
+          "سميتو",
+          "سميتك"
+        ],
+        "juist": 0,
+        "uitleg": "*-ha* is *haar*.",
+        "woord": "da-j1-p1-l02-w11"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-gesprek",
+        "vraag": "Iemand zegt: {ar|أنا سميتي كريم}. Wat antwoord je?",
+        "opties": [
+          "متشرفين",
+          "عافاك",
+          "سمح ليا"
+        ],
+        "juist": 0,
+        "uitleg": "Na het horen van een naam: *aangenaam*.",
+        "woord": "da-j1-p1-l02-w12"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-naam",
+        "tekst": "سميتو يوسف",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Hij heet Youssef.",
+          "Ik heet Youssef.",
+          "Heet jij Youssef?"
+        ],
+        "juist": 0,
+        "uitleg": "*-u* is *zijn*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-woorden",
+        "tekst": "شنو",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "wat",
+          "wie",
+          "nee"
+        ],
+        "juist": 0,
+        "uitleg": "Je hoorde {ar|شنو} (*šnu*)."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-voornaamwoorden",
+        "zin": "شكون ___؟ هو صاحبي.",
+        "nl": "Wie is hij? Hij is mijn vriend.",
+        "antwoord": [
+          "هو"
+        ],
+        "uitleg": "Het antwoord begint met {ar|هو}.",
+        "woordbank": [
+          "هو",
+          "هي",
+          "نتي"
+        ],
+        "woord": "da-j1-p1-l02-w04"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-naam",
+        "instructie": "Maak af: \"… naam\"",
+        "rijen": [
+          {
+            "label": "mijn",
+            "antwoord": "سميتي",
+            "tr": "smiyti"
+          },
+          {
+            "label": "jouw",
+            "antwoord": "سميتك",
+            "tr": "smiytək"
+          },
+          {
+            "label": "zijn",
+            "antwoord": "سميتو",
+            "tr": "smiytu"
+          }
+        ],
+        "uitleg": "*-i*, *-ək*, *-u*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-gesprek",
+        "nl": "Ik heet Salma. En jij? (tegen een man)",
+        "woorden": [
+          "أنا",
+          "سميتي",
+          "سلمى.",
+          "ونتا؟"
+        ],
+        "uitleg": "Eerst jezelf, dan de vraag terug."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-voornaamwoorden",
+        "bron": "شكون هي؟",
+        "antwoorden": [
+          "wie is zij?",
+          "wie is ze?",
+          "wie is dat?"
+        ],
+        "uitleg": "{ar|هي} is *zij*.",
+        "tr": "škūn hiya?",
+        "woord": "da-j1-p1-l02-w05"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-naam",
+        "bron": "Hoe heet je?",
+        "antwoorden": [
+          "شنو سميتك",
+          "آشنو سميتك"
+        ],
+        "uitleg": "*šnu smiytək?*",
+        "woord": "da-j1-p1-l02-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-woorden",
+        "bron": "Ik ook.",
+        "antwoorden": [
+          "حتى أنا"
+        ],
+        "uitleg": "*ḥtta āna*.",
+        "woord": "da-j1-p1-l02-w13"
+      }
+    ]
+  }
+}

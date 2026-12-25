@@ -6,7 +6,9 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, statSync, 
 import { join, dirname, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { buildSearchIndex } from './build-search-index.mjs';
+import { buildSearchIndex, buildSentences } from './build-search-index.mjs';
+import { COURSES } from '../js/core/course.js';
+import { writeIndex as writeAudioIndex } from './build-audio.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -15,7 +17,11 @@ const INCLUDE = ['index.html', 'manifest.webmanifest', 'sw.js', 'css', 'js', 've
 const walk = (p) => (statSync(p).isDirectory() ? readdirSync(p).flatMap((f) => walk(join(p, f))) : [p]);
 const rel = (p) => relative(root, p).split(sep).join('/');
 
-buildSearchIndex(); // zoekindex altijd actueel met de lesinhoud
+for (const c of Object.values(COURSES)) {
+  buildSearchIndex(c); // zoekindex altijd actueel met de lesinhoud
+  buildSentences(c); // zinnen voor zinskaarten
+}
+writeAudioIndex(); // lijst van opnames die bij de huidige lesinhoud horen (content/audio/index.json)
 rmSync(dist, { recursive: true, force: true });
 const files = INCLUDE.flatMap((name) => {
   const p = join(root, name);

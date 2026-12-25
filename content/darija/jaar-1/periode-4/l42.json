@@ -1,0 +1,1062 @@
+{
+  "id": "da-j1-p4-l42",
+  "code": "L42",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Datum en leeftijd",
+  "thema": "Mijn leeftijd en geboortedatum",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "vragen en zeggen hoe oud iemand is.",
+    "een datum en een jaartal noemen.",
+    "*twee dagen, maanden, jaren* in één woord zeggen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p4-l42-w01",
+      "ar": "شحال ف عمرك؟",
+      "tr": "šḥāl f ʿəmrək?",
+      "nl": [
+        "hoe oud ben je?"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *hoeveel is er in je leven?*",
+      "alt": [
+        "شحال فعمرك؟"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l42-w02",
+      "ar": "عمري",
+      "tr": "ʿəmri",
+      "nl": [
+        "mijn leeftijd"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w03",
+      "ar": "يومين",
+      "tr": "yūmayn",
+      "nl": [
+        "twee dagen"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w04",
+      "ar": "شهرين",
+      "tr": "šəhrayn",
+      "nl": [
+        "twee maanden"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w05",
+      "ar": "عامين",
+      "tr": "ʿāmayn",
+      "nl": [
+        "twee jaar"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w06",
+      "ar": "سنين",
+      "tr": "snīn",
+      "nl": [
+        "jaren (3 tot en met 10)"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)",
+      "notitie": "Eén: {ar|عام} (*ʿām*)."
+    },
+    {
+      "id": "da-j1-p4-l42-w07",
+      "ar": "تزاديت",
+      "tr": "tzādīt",
+      "nl": [
+        "ik ben geboren"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w08",
+      "ar": "تاريخ",
+      "tr": "tārīx",
+      "nl": [
+        "datum",
+        "geschiedenis"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w09",
+      "ar": "ألف",
+      "tr": "ʾaləf",
+      "nl": [
+        "duizend"
+      ],
+      "soort": "telwoord",
+      "alt": [
+        "الف"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l42-w10",
+      "ar": "ألفين",
+      "tr": "ʾalfayn",
+      "nl": [
+        "tweeduizend"
+      ],
+      "soort": "telwoord",
+      "alt": [
+        "الفين"
+      ]
+    },
+    {
+      "id": "da-j1-p4-l42-w11",
+      "ar": "يناير",
+      "tr": "yanāyər",
+      "nl": [
+        "januari"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w12",
+      "ar": "فبراير",
+      "tr": "fəbrāyər",
+      "nl": [
+        "februari"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w13",
+      "ar": "مارس",
+      "tr": "mārs",
+      "nl": [
+        "maart"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w14",
+      "ar": "أبريل",
+      "tr": "ʾabrīl",
+      "nl": [
+        "april"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w15",
+      "ar": "ماي",
+      "tr": "māy",
+      "nl": [
+        "mei"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w16",
+      "ar": "يونيو",
+      "tr": "yunyu",
+      "nl": [
+        "juni"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w17",
+      "ar": "يوليوز",
+      "tr": "yulyūz",
+      "nl": [
+        "juli"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w18",
+      "ar": "غشت",
+      "tr": "ġušt",
+      "nl": [
+        "augustus"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w19",
+      "ar": "شتنبر",
+      "tr": "šutanbir",
+      "nl": [
+        "september"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w20",
+      "ar": "أكتوبر",
+      "tr": "ʾuktūbər",
+      "nl": [
+        "oktober"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w21",
+      "ar": "نونبر",
+      "tr": "nuwanbir",
+      "nl": [
+        "november"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p4-l42-w22",
+      "ar": "دجنبر",
+      "tr": "dujanbir",
+      "nl": [
+        "december"
+      ],
+      "soort": "zelfstandig naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Twee dagen in één woord",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "بقيت ف فاس يومين.",
+              "tr": "bqīt f Fās yūmayn.",
+              "nl": "Ik ben twee dagen in Fes gebleven."
+            },
+            {
+              "ar": "عندو عامين.",
+              "tr": "ʿəndu ʿāmayn.",
+              "nl": "Hij is twee jaar oud."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Eén",
+            "Twee",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "يوم|yūm",
+              "يومين|yūmayn",
+              "dag, twee dagen"
+            ],
+            [
+              "شهر|šhər",
+              "شهرين|šəhrayn",
+              "maand, twee maanden"
+            ],
+            [
+              "عام|ʿām",
+              "عامين|ʿāmayn",
+              "jaar, twee jaar"
+            ],
+            [
+              "مية|myya",
+              "ميتين|myatayn",
+              "honderd, tweehonderd"
+            ],
+            [
+              "ألف|ʾaləf",
+              "ألفين|ʾalfayn",
+              "duizend, tweeduizend"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Bij tijd en grote getallen plak je **‑ayn** achter het woord. Het getal *twee* is dan niet nodig. Bij al het andere zeg je {ar|جوج د}: {ar|جوج د الكتوبة}."
+        },
+        {
+          "type": "waarom",
+          "md": "Dit is een restje van een oud *tweetal*. Zulke resten blijven hangen in woorden die je elke dag gebruikt, vooral bij tellen en tijd. Je kent er al een paar: *yəddīn* en *rəjlīn* (handen, voeten) komen uit dezelfde hoek."
+        },
+        {
+          "type": "letop",
+          "md": "Niet {ar|جوج يامات} als je *twee dagen* bedoelt. Bij weken zeg je wel {ar|جوج د السيمانات}."
+        }
+      ]
+    },
+    {
+      "titel": "Hoe oud ben je?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شحال ف عمرك؟",
+              "tr": "šḥāl f ʿəmrək?",
+              "nl": "Hoe oud ben je?"
+            },
+            {
+              "ar": "عندي تلاتين عام.",
+              "tr": "ʿəndi tlātīn ʿām.",
+              "nl": "Ik ben dertig."
+            },
+            {
+              "ar": "بنتي عندها ست سنين.",
+              "tr": "bənti ʿəndha sətt snīn.",
+              "nl": "Mijn dochter is zes."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Je **hebt** jaren in het Darija, net als in het Frans. Het woord voor *jaar* hangt af van het aantal:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Aantal",
+            "Vorm",
+            "Voorbeeld"
+          ],
+          "rijen": [
+            [
+              "1",
+              "عام|ʿām",
+              "عندو عام|ʿəndu ʿām"
+            ],
+            [
+              "2",
+              "عامين|ʿāmayn",
+              "عندو عامين|ʿəndu ʿāmayn"
+            ],
+            [
+              "3 – 10",
+              "سنين|snīn",
+              "خمس سنين|xəms snīn"
+            ],
+            [
+              "11 en meer",
+              "عام|ʿām",
+              "عشرين عام|ʿəšrīn ʿām"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Herken je de regel van les 41? Tot en met 10 meervoud, daarna enkelvoud. Alleen valt hier de {ar|د} weg en wordt het getal korter: *xəmsa* maar *xəms snīn*. Woorden die altijd samen staan, slijten aan elkaar vast."
+        },
+        {
+          "type": "letop",
+          "md": "De korte getallen: *tlət, rbəʿ, xəms, sətt, sbəʿ, tmən, tsəʿ, ʿšər* + *snīn*. Bij 11 tot en met 19 hoor je vaak een *‑əl* ertussen: *ṭnāšəl ʿām* (twaalf jaar)."
+        }
+      ]
+    },
+    {
+      "titel": "De datum en je geboortejaar",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شمن نهار ف الشهر اليوم؟",
+              "tr": "šmən nhār f š-šhər l-yūm?",
+              "nl": "De hoeveelste is het vandaag?"
+            },
+            {
+              "ar": "اليوم خمسة وعشرين دجنبر.",
+              "tr": "l-yūm xəmsa u ʿəšrīn dujanbir.",
+              "nl": "Vandaag is het 25 december."
+            },
+            {
+              "ar": "تزاديت ف عشرة ماي، ألف وتسعمية وتسعين.",
+              "tr": "tzādīt f ʿəšra māy, ʾaləf u təsʿmyya u təsʿīn.",
+              "nl": "Ik ben geboren op 10 mei 1990."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Een datum is **getal + maand**, zonder iets ertussen. Een jaartal lees je helemaal uit: 1990 is *duizend en negenhonderd en negentig*, 2005 is {ar|ألفين وخمسة}."
+        },
+        {
+          "type": "waarom",
+          "md": "De maandnamen lijken op de Franse en Nederlandse, want ze gaan allemaal terug op het Latijn. Let op de vier van september tot en met december: *šutanbir, ʾuktūbər, nuwanbir, dujanbir*."
+        },
+        {
+          "type": "letop",
+          "md": "Veel mensen zeggen gewoon het nummer van de maand: {ar|شهر خمسة} (*šhər xəmsa*), maand vijf, is mei."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: aan het loket",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السمية الكاملة، عافاك.",
+              "tr": "s-smiyya l-kāmla, ʿāfāk.",
+              "nl": "Uw volledige naam, alstublieft."
+            },
+            {
+              "ar": "نادية العلوي.",
+              "tr": "Nādya l-ʿAlawi.",
+              "nl": "Nadia Alaoui."
+            },
+            {
+              "ar": "فوقاش تزاديتي؟",
+              "tr": "fuqāš tzādīti?",
+              "nl": "Wanneer bent u geboren?"
+            },
+            {
+              "ar": "تلاتة غشت، ألف وتسعمية وخمسة وتمانين.",
+              "tr": "tlāta ġušt, ʾaləf u təsʿmyya u xəmsa u tmānīn.",
+              "nl": "3 augustus 1985."
+            },
+            {
+              "ar": "عندك الولاد؟ شحال ف عمرهم؟",
+              "tr": "ʿəndək l-wlād? šḥāl f ʿəmrhum?",
+              "nl": "Hebt u kinderen? Hoe oud zijn ze?"
+            },
+            {
+              "ar": "الولد عندو طناش عام والبنت سبع سنين.",
+              "tr": "l-wəld ʿəndu ṭnāš ʿām u l-bənt sbəʿ snīn.",
+              "nl": "De jongen is twaalf en het meisje zeven."
+            },
+            {
+              "ar": "صافي، رجعي من هنا يومين.",
+              "tr": "ṣāfi, rəjʿi mən hna yūmayn.",
+              "nl": "Klaar, kom over twee dagen terug."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|من هنا} + tijd is *over …*: {ar|من هنا شهر} (*over een maand*)."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-datum",
+          "paren": [
+            {
+              "ar": "يناير",
+              "nl": "januari",
+              "woord": "da-j1-p4-l42-w11"
+            },
+            {
+              "ar": "مارس",
+              "nl": "maart",
+              "woord": "da-j1-p4-l42-w13"
+            },
+            {
+              "ar": "يوليوز",
+              "nl": "juli",
+              "woord": "da-j1-p4-l42-w17"
+            },
+            {
+              "ar": "غشت",
+              "nl": "augustus",
+              "woord": "da-j1-p4-l42-w18"
+            },
+            {
+              "ar": "شتنبر",
+              "nl": "september",
+              "woord": "da-j1-p4-l42-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-datum",
+          "paren": [
+            {
+              "ar": "يومين",
+              "nl": "twee dagen",
+              "woord": "da-j1-p4-l42-w03"
+            },
+            {
+              "ar": "شهرين",
+              "nl": "twee maanden",
+              "woord": "da-j1-p4-l42-w04"
+            },
+            {
+              "ar": "عامين",
+              "nl": "twee jaar",
+              "woord": "da-j1-p4-l42-w05"
+            },
+            {
+              "ar": "سنين",
+              "nl": "jaren",
+              "woord": "da-j1-p4-l42-w06"
+            },
+            {
+              "ar": "ألفين",
+              "nl": "tweeduizend",
+              "woord": "da-j1-p4-l42-w10"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-datum",
+          "tekst": "نونبر",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "november",
+            "december",
+            "september"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *nuwanbir*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-datum",
+          "vraag": "Welke maand komt na {ar|أبريل}?",
+          "opties": [
+            "ماي",
+            "مارس",
+            "يونيو"
+          ],
+          "juist": 0,
+          "uitleg": "Na april komt mei.",
+          "woord": "da-j1-p4-l42-w15"
+        }
+      ]
+    },
+    {
+      "titel": "Leeftijd",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-datum",
+          "zin": "ولدي عندو خمس ___.",
+          "nl": "Mijn zoon is vijf.",
+          "antwoord": [
+            "سنين"
+          ],
+          "uitleg": "3 tot en met 10: {ar|سنين}.",
+          "woordbank": [
+            "سنين",
+            "عام",
+            "عامين"
+          ],
+          "woord": "da-j1-p4-l42-w06"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-datum",
+          "zin": "جدي عندو تمانين ___.",
+          "nl": "Mijn opa is tachtig.",
+          "antwoord": [
+            "عام"
+          ],
+          "uitleg": "11 en meer: {ar|عام}.",
+          "woordbank": [
+            "عام",
+            "سنين",
+            "عامين"
+          ],
+          "woord": "da-j1-p1-l10-w18"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-datum",
+          "vraag": "Hoe vraag je hoe oud iemand is?",
+          "opties": [
+            "شحال ف عمرك؟",
+            "شحال ف عندك؟",
+            "شحال ف الساعة؟"
+          ],
+          "juist": 0,
+          "uitleg": "*šḥāl f ʿəmrək?*",
+          "woord": "da-j1-p4-l42-w01"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-datum",
+          "vraag": "Hoe zeg je \"Ik ben twintig\"?",
+          "opties": [
+            "عندي عشرين عام",
+            "أنا عشرين عام",
+            "عندي عشرين سنين"
+          ],
+          "juist": 0,
+          "uitleg": "Je *hebt* jaren.",
+          "woord": "da-j1-p1-l10-w18"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-datum",
+          "tekst": "ختي عندها ربعين عام",
+          "vraag": "Hoe oud is de zus?",
+          "opties": [
+            "40",
+            "14",
+            "4"
+          ],
+          "juist": 0,
+          "uitleg": "*rəbʿīn*: veertig; *rbəʿṭāš*: veertien."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-datum",
+          "instructie": "Geef het tweetal:",
+          "rijen": [
+            {
+              "label": "يوم",
+              "antwoord": "يومين",
+              "tr": "yūmayn"
+            },
+            {
+              "label": "شهر",
+              "antwoord": "شهرين",
+              "tr": "šəhrayn"
+            },
+            {
+              "label": "عام",
+              "antwoord": "عامين",
+              "tr": "ʿāmayn"
+            }
+          ],
+          "uitleg": "*-ayn* erachter."
+        }
+      ]
+    },
+    {
+      "titel": "Data",
+      "items": [
+        {
+          "type": "luisteren",
+          "tag": "da-datum",
+          "tekst": "العرس ف خمسطاش غشت",
+          "vraag": "Wanneer is de bruiloft?",
+          "opties": [
+            "15 augustus",
+            "5 augustus",
+            "15 april"
+          ],
+          "juist": 0,
+          "uitleg": "*xəmsṭāš ġušt*."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-datum",
+          "tekst": "تزاد ف ألفين وعشرة",
+          "vraag": "In welk jaar is hij geboren?",
+          "opties": [
+            "2010",
+            "2020",
+            "1910"
+          ],
+          "juist": 0,
+          "uitleg": "*ʾalfayn u ʿəšra*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-datum",
+          "zin": "___ ف شهر يناير.",
+          "nl": "Ik ben in januari geboren.",
+          "antwoord": [
+            "تزاديت"
+          ],
+          "uitleg": "Ik: *-t* na *ī*.",
+          "woordbank": [
+            "تزاديت",
+            "تزاد",
+            "تزادت"
+          ],
+          "woord": "da-j1-p4-l42-w07"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-datum",
+          "nl": "Mijn verjaardag is op 6 juni.",
+          "woorden": [
+            "عيد",
+            "الميلاد",
+            "ديالي",
+            "ف",
+            "ستة",
+            "يونيو."
+          ],
+          "uitleg": "Getal + maand."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-datum",
+          "nl": "Ik ben twee maanden in Tanger gebleven.",
+          "woorden": [
+            "بقيت",
+            "شهرين",
+            "ف",
+            "طنجة."
+          ],
+          "uitleg": "Het tweetal: {ar|شهرين}.",
+          "ook": [
+            [
+              "بقيت",
+              "ف",
+              "طنجة.",
+              "شهرين"
+            ],
+            [
+              "شهرين",
+              "بقيت",
+              "ف",
+              "طنجة."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-datum",
+          "bron": "تزادت ف الرباط هادي تلاتين عام.",
+          "antwoorden": [
+            "ze is dertig jaar geleden in Rabat geboren",
+            "ze is in Rabat geboren dertig jaar geleden",
+            "ze werd dertig jaar geleden in Rabat geboren",
+            "ze is 30 jaar geleden in Rabat geboren",
+            "zij is dertig jaar geleden in Rabat geboren",
+            "zij is in Rabat geboren dertig jaar geleden",
+            "zij werd dertig jaar geleden in Rabat geboren",
+            "zij is 30 jaar geleden in Rabat geboren"
+          ],
+          "uitleg": "{ar|هادي} + tijd: geleden.",
+          "tr": "tzādət f r-Rbāṭ hādi tlātīn ʿām.",
+          "woord": "da-j1-p4-l42-w07"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-datum",
+          "bron": "شنو التاريخ ديال الامتحان؟",
+          "antwoorden": [
+            "wat is de datum van het examen?",
+            "wat is de examendatum?"
+          ],
+          "uitleg": "{ar|تاريخ}: datum.",
+          "tr": "šnu t-tārīx dyāl l-imtiḥān?",
+          "woord": "da-j1-p4-l42-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-datum",
+          "bron": "Hoe oud ben je?",
+          "antwoorden": [
+            "شحال ف عمرك",
+            "شحال فعمرك",
+            "شحال عندك ف عمرك",
+            "شحال عندك من عام"
+          ],
+          "uitleg": "*šḥāl f ʿəmrək?*",
+          "woord": "da-j1-p4-l42-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-datum",
+          "bron": "Mijn dochter is twee.",
+          "antwoorden": [
+            "بنتي عندها عامين",
+            "بنتي ف عمرها عامين"
+          ],
+          "uitleg": "*bənti ʿəndha ʿāmayn*.",
+          "woord": "da-j1-p4-l42-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-datum",
+          "bron": "Vandaag is het tien maart.",
+          "antwoorden": [
+            "اليوم عشرة مارس",
+            "اليوم عشرة ف مارس",
+            "اليوم هو عشرة مارس",
+            "اليوم هو عشرة ف مارس"
+          ],
+          "uitleg": "*l-yūm ʿəšra mārs*.",
+          "woord": "da-j1-p4-l42-w13"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-datum",
+          "opdracht": "Noem hardop de datum van vandaag, je geboortedatum en je leeftijd. Doe hetzelfde voor drie familieleden en vertel wat jullie op verjaardagen doen.",
+          "model": [
+            {
+              "ar": "تزاديت ف عشرين أكتوبر، ألف وتسعمية وتمانية وتمانين. عندي تمنية وتلاتين عام.",
+              "tr": "tzādīt f ʿəšrīn ʾuktūbər, ʾaləf u təsʿmyya u tmənya u tmānīn. ʿəndi tmənya u tlātīn ʿām.",
+              "nl": "Ik ben geboren op 20 oktober 1988. Ik ben achtendertig."
+            },
+            {
+              "ar": "ولدي تزاد ف فبراير. عندو تسع سنين.",
+              "tr": "wəldi tzād f fəbrāyər. ʿəndu tsəʿ snīn.",
+              "nl": "Mijn zoon is in februari geboren. Hij is negen."
+            }
+          ],
+          "checklist": [
+            "Ik noemde de datum van vandaag.",
+            "Ik las een heel jaartal uit.",
+            "Ik gebruikte *snīn* tot en met 10 en *ʿām* daarboven.",
+            "Ik gebruikte *ʿəndi, ʿəndu* of *ʿəndha* voor de leeftijd."
+          ],
+          "uitleg": "Zeg een maand lang elke ochtend de datum hardop. Dan ken je de maanden en de getallen."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-datum",
+        "paren": [
+          {
+            "ar": "فبراير",
+            "nl": "februari",
+            "woord": "da-j1-p4-l42-w12"
+          },
+          {
+            "ar": "أبريل",
+            "nl": "april",
+            "woord": "da-j1-p4-l42-w14"
+          },
+          {
+            "ar": "يونيو",
+            "nl": "juni",
+            "woord": "da-j1-p4-l42-w16"
+          },
+          {
+            "ar": "أكتوبر",
+            "nl": "oktober",
+            "woord": "da-j1-p4-l42-w20"
+          },
+          {
+            "ar": "دجنبر",
+            "nl": "december",
+            "woord": "da-j1-p4-l42-w22"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-datum",
+        "vraag": "Hoe zeg je \"twee maanden\"?",
+        "opties": [
+          "شهرين",
+          "جوج شهر",
+          "شهور"
+        ],
+        "juist": 0,
+        "uitleg": "*-ayn* erachter.",
+        "woord": "da-j1-p4-l42-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-datum",
+        "vraag": "Welke vorm is goed?",
+        "opties": [
+          "سبع سنين",
+          "سبعين سنين",
+          "سبعة عام"
+        ],
+        "juist": 0,
+        "uitleg": "Zeven jaar: *sbəʿ snīn*.",
+        "woord": "da-j1-p4-l42-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-datum",
+        "vraag": "Wat betekent {ar|من هنا يومين}?",
+        "opties": [
+          "over twee dagen",
+          "twee dagen geleden",
+          "twee dagen lang"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|من هنا} + tijd: over.",
+        "woord": "da-j1-p4-l42-w03"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-datum",
+        "vraag": "Welk jaar is {ar|ألفين وعشرين}?",
+        "opties": [
+          "2020",
+          "1920",
+          "2012"
+        ],
+        "juist": 0,
+        "uitleg": "*ʾalfayn u ʿəšrīn*.",
+        "woord": "da-j1-p4-l42-w10"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-datum",
+        "tekst": "الامتحان نهار تلاتين يناير",
+        "vraag": "Wanneer is het examen?",
+        "opties": [
+          "30 januari",
+          "3 januari",
+          "30 juni"
+        ],
+        "juist": 0,
+        "uitleg": "*tlātīn yanāyər*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-datum",
+        "tekst": "عمي عندو ستين عام",
+        "vraag": "Hoe oud is de oom?",
+        "opties": [
+          "60",
+          "16",
+          "6"
+        ],
+        "juist": 0,
+        "uitleg": "*səttīn*: zestig."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-datum",
+        "zin": "بنتي ف ___ عشر سنين.",
+        "nl": "Mijn dochter is tien.",
+        "antwoord": [
+          "عمرها"
+        ],
+        "uitleg": "*In haar leven*: *f ʿəmrha*.",
+        "woordbank": [
+          "عمرها",
+          "عندها",
+          "عمرك"
+        ],
+        "woord": "da-j1-p4-l42-w02"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-datum",
+        "instructie": "Geef de vorm van \"geboren zijn\":",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "تزاديت",
+            "tr": "tzādīt"
+          },
+          {
+            "label": "hij",
+            "antwoord": "تزاد",
+            "tr": "tzād"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "تزادت",
+            "tr": "tzādət"
+          }
+        ],
+        "uitleg": "Ik: *-īt*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-datum",
+        "nl": "Ik ben geboren in 1995 in Amsterdam.",
+        "woorden": [
+          "تزاديت",
+          "عام",
+          "خمسة",
+          "وتسعين",
+          "ف",
+          "أمستردام."
+        ],
+        "uitleg": "Vaak noem je alleen de laatste twee cijfers.",
+        "ook": [
+          [
+            "تزاديت",
+            "ف",
+            "أمستردام.",
+            "عام",
+            "خمسة",
+            "وتسعين"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-datum",
+        "bron": "سكنت ف بلجيكا عامين.",
+        "antwoorden": [
+          "ik heb twee jaar in België gewoond",
+          "ik woonde twee jaar in België",
+          "ik heb 2 jaar in België gewoond"
+        ],
+        "uitleg": "{ar|عامين}: twee jaar.",
+        "tr": "skənt f bəljīka ʿāmayn.",
+        "woord": "da-j1-p4-l42-w05"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-datum",
+        "bron": "Ik ben dertig.",
+        "antwoorden": [
+          "عندي تلاتين عام",
+          "أنا عندي تلاتين عام"
+        ],
+        "uitleg": "*ʿəndi tlātīn ʿām*.",
+        "woord": "da-j1-p1-l10-w18"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-datum",
+        "bron": "vijf augustus",
+        "antwoorden": [
+          "خمسة غشت",
+          "خمسة ف غشت"
+        ],
+        "uitleg": "*xəmsa ġušt*.",
+        "woord": "da-j1-p4-l42-w18"
+      }
+    ]
+  }
+}

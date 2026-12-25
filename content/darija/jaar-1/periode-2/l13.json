@@ -1,0 +1,1050 @@
+{
+  "id": "da-j1-p2-l13",
+  "code": "L13",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Van wie is het?",
+  "thema": "Bezit met dyāl",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen en vragen van wie iets is.",
+    "*mijn*, *jouw*, *zijn* en *haar* gebruiken bij spullen.",
+    "kiezen tussen *dyāl* en een uitgang."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p2-l13-w01",
+      "ar": "ديال",
+      "tr": "dyāl",
+      "nl": [
+        "van"
+      ],
+      "soort": "voorzetsel",
+      "notitie": "De korte vorm {ar|د} ken je uit les 9."
+    },
+    {
+      "id": "da-j1-p2-l13-w02",
+      "ar": "ديالي",
+      "tr": "dyāli",
+      "nl": [
+        "van mij",
+        "mijn"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l13-w03",
+      "ar": "ديالك",
+      "tr": "dyālək",
+      "nl": [
+        "van jou",
+        "jouw"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l13-w04",
+      "ar": "ديالو",
+      "tr": "dyālu",
+      "nl": [
+        "van hem",
+        "zijn"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "دياله"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l13-w05",
+      "ar": "ديالها",
+      "tr": "dyālha",
+      "nl": [
+        "van haar",
+        "haar (bezit)"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l13-w06",
+      "ar": "ديالنا",
+      "tr": "dyālna",
+      "nl": [
+        "van ons",
+        "ons, onze"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l13-w07",
+      "ar": "ديالكم",
+      "tr": "dyālkum",
+      "nl": [
+        "van jullie",
+        "jullie (bezit)"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l13-w08",
+      "ar": "ديالهم",
+      "tr": "dyālhum",
+      "nl": [
+        "van hen",
+        "hun"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l13-w09",
+      "ar": "ديالمن؟",
+      "tr": "dyālmən?",
+      "nl": [
+        "van wie?"
+      ],
+      "soort": "vraagwoord",
+      "alt": [
+        "ديال من",
+        "ديال شكون"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l13-w10",
+      "ar": "حوايج",
+      "tr": "ḥwāyj",
+      "nl": [
+        "kleren",
+        "spullen"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Meervoud."
+    },
+    {
+      "id": "da-j1-p2-l13-w11",
+      "ar": "سباط",
+      "tr": "ṣəbbāṭ",
+      "nl": [
+        "schoenen, paar schoenen"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "In het Darija enkelvoud en mannelijk.",
+      "alt": [
+        "صباط"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l13-w12",
+      "ar": "جاكيطة",
+      "tr": "jākīṭa",
+      "nl": [
+        "jas"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk.",
+      "alt": [
+        "جاكيتة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l13-w13",
+      "ar": "سوارت",
+      "tr": "swārət",
+      "nl": [
+        "sleutels"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Eén sleutel: {ar|ساروت}."
+    },
+    {
+      "id": "da-j1-p2-l13-w14",
+      "ar": "نضاضر",
+      "tr": "nḍāḍər",
+      "nl": [
+        "bril"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "In het Darija een meervoud.",
+      "alt": [
+        "نظاظر",
+        "نواضر"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l13-w15",
+      "ar": "جيب",
+      "tr": "jīb",
+      "nl": [
+        "zak (in je kleren)"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l13-w16",
+      "ar": "پاسپور",
+      "tr": "pāspūr",
+      "nl": [
+        "paspoort"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "باسبور"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l13-w17",
+      "ar": "مگانة",
+      "tr": "magāna",
+      "nl": [
+        "horloge",
+        "klok"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk.",
+      "alt": [
+        "مكانة",
+        "ماكانة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l13-w18",
+      "ar": "بزطام",
+      "tr": "bəzṭām",
+      "nl": [
+        "portemonnee"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l13-w19",
+      "ar": "شارجور",
+      "tr": "šarjūr",
+      "nl": [
+        "oplader"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*chargeur*).",
+      "alt": [
+        "شارجور",
+        "شرجور"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l13-w20",
+      "ar": "خاتم",
+      "tr": "xātəm",
+      "nl": [
+        "ring"
+      ],
+      "soort": "zelfstandig naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Mijn telefoon: l- … dyāli",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "التيليفون ديالي جديد.",
+              "tr": "t-tilifūn dyāli jdīd.",
+              "nl": "Mijn telefoon is nieuw."
+            },
+            {
+              "ar": "واش هادي الجاكيطة ديالك؟",
+              "tr": "wāš hādi j-jākīṭa dyālək?",
+              "nl": "Is dit jouw jas?"
+            },
+            {
+              "ar": "هادي الدار ديال خويا.",
+              "tr": "hādi d-dār dyāl xūya.",
+              "nl": "Dit is het huis van mijn broer."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Bij de meeste dingen zeg je bezit met {ar|ديال} (*dyāl*, van). Je hebt drie blokjes nodig: **lidwoord + ding + dyāl met uitgang**. Letterlijk: *de telefoon van-mij*."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Van wie?",
+            "Darija",
+            "Uitgang"
+          ],
+          "rijen": [
+            [
+              "van mij",
+              "ديالي|dyāli",
+              "-i"
+            ],
+            [
+              "van jou",
+              "ديالك|dyālək",
+              "-ək"
+            ],
+            [
+              "van hem",
+              "ديالو|dyālu",
+              "-u"
+            ],
+            [
+              "van haar",
+              "ديالها|dyālha",
+              "-ha"
+            ],
+            [
+              "van ons",
+              "ديالنا|dyālna",
+              "-na"
+            ],
+            [
+              "van jullie",
+              "ديالكم|dyālkum",
+              "-kum"
+            ],
+            [
+              "van hen",
+              "ديالهم|dyālhum",
+              "-hum"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "De uitgangen zijn precies die van {ar|عندي}. Het handige van *dyāl* is dat het ding zelf niet verandert. Leenwoorden zoals *tilifūn* of *šarjūr* passen slecht bij een vaste uitgang; met *dyāl* kun je élk woord bezitten, ook een woord dat je net geleerd hebt."
+        },
+        {
+          "type": "letop",
+          "md": "Vergeet het lidwoord niet: {ar|التيليفون ديالي}. Zonder lidwoord klinkt het als *een telefoon van mij*."
+        }
+      ]
+    },
+    {
+      "titel": "dyāl of een uitgang?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ختي عندها الطوموبيل ديالها.",
+              "tr": "xti ʿəndha ṭ-ṭumubīl dyālha.",
+              "nl": "Mijn zus heeft haar eigen auto."
+            },
+            {
+              "ar": "الكتاب ديال الأستاذ",
+              "tr": "l-ktāb dyāl l-ustād",
+              "nl": "het boek van de leraar"
+            },
+            {
+              "ar": "دارنا كبيرة، والجردة ديالنا صغيرة.",
+              "tr": "dārna kbīra, u j-jərda dyālna ṣġīra.",
+              "nl": "Ons huis is groot en onze tuin is klein."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Uitgang aan het woord",
+            "Met dyāl"
+          ],
+          "rijen": [
+            [
+              "ختي|xti",
+              "التيليفون ديالي|t-tilifūn dyāli"
+            ],
+            [
+              "سميتك|smiytək",
+              "الكتاب ديالك|l-ktāb dyālək"
+            ],
+            [
+              "دارنا|dārna",
+              "الطوموبيل ديالنا|ṭ-ṭumubīl dyālna"
+            ],
+            [
+              "صاحبو|ṣāḥbu",
+              "الخدمة ديالو|l-xədma dyālu"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "**Uitgang:** familie, je naam, je huis, vrienden en je lichaam. **dyāl:** bijna al het andere."
+        },
+        {
+          "type": "waarom",
+          "md": "Wat niet van je los te maken is, plakt aan het woord. Een zus blijft je zus. Een telefoon kun je verkopen, dus die staat losser: *de telefoon van mij*."
+        },
+        {
+          "type": "letop",
+          "md": "Twijfel je? Kies *dyāl*. Bij spullen word je dan altijd begrepen."
+        }
+      ]
+    },
+    {
+      "titel": "Van wie is dit?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ديالمن هادو؟",
+              "tr": "dyālmən hādu?",
+              "nl": "Van wie zijn deze?"
+            },
+            {
+              "ar": "ديالي!",
+              "tr": "dyāli!",
+              "nl": "Van mij!"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|ديالمن} (*dyālmən*) is *van* + *wie*. Het antwoord kan heel kort zijn: {ar|ديالي} (*van mij*), {ar|ديال سلمى} (*van Salma*). Ontkennen doe je met {ar|ماشي}: {ar|ماشي ديالي} (*niet van mij*)."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|هادا ديالي} is een gewone zin zonder *zijn*: *dit – van mij*. Daarom hoort er ook *māši* bij en niet *ma … š*."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: gevonden voorwerpen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سمح ليا، ديالمن هادا؟",
+              "tr": "sməḥ liya, dyālmən hāda?",
+              "nl": "Sorry, van wie is dit?"
+            },
+            {
+              "ar": "هادا بزطام. ماشي ديالي.",
+              "tr": "hāda bəzṭām. māši dyāli.",
+              "nl": "Dat is een portemonnee. Niet van mij."
+            },
+            {
+              "ar": "واش ديالك، أ سلمى؟",
+              "tr": "wāš dyālək, a Salma?",
+              "nl": "Is hij van jou, Salma?"
+            },
+            {
+              "ar": "لا، البزطام ديالي ف الجيب. يمكن ديال نادية.",
+              "tr": "la, l-bəzṭām dyāli f j-jīb. yəmkən dyāl Nādya.",
+              "nl": "Nee, mijn portemonnee zit in mijn zak. Misschien van Nadia."
+            },
+            {
+              "ar": "إييه، ديالي! شكرا بزاف.",
+              "tr": "iyyəh, dyāli! šukran bəzzāf.",
+              "nl": "Ja, van mij! Heel erg bedankt."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Met {ar|أ} (*a*) vóór een naam roep je iemand: {ar|أ سلمى!} is *hé Salma!* {ar|يمكن} (*yəmkən*) is *misschien*; dat woord leer je in les 24."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "حوايج",
+              "nl": "kleren",
+              "woord": "da-j1-p2-l13-w10"
+            },
+            {
+              "ar": "سباط",
+              "nl": "schoenen",
+              "woord": "da-j1-p2-l13-w11"
+            },
+            {
+              "ar": "جاكيطة",
+              "nl": "jas",
+              "woord": "da-j1-p2-l13-w12"
+            },
+            {
+              "ar": "نضاضر",
+              "nl": "bril",
+              "woord": "da-j1-p2-l13-w14"
+            },
+            {
+              "ar": "مگانة",
+              "nl": "horloge",
+              "woord": "da-j1-p2-l13-w17"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "سوارت",
+              "nl": "sleutels",
+              "woord": "da-j1-p2-l13-w13"
+            },
+            {
+              "ar": "بزطام",
+              "nl": "portemonnee",
+              "woord": "da-j1-p2-l13-w18"
+            },
+            {
+              "ar": "پاسپور",
+              "nl": "paspoort",
+              "woord": "da-j1-p2-l13-w16"
+            },
+            {
+              "ar": "خاتم",
+              "nl": "ring",
+              "woord": "da-j1-p2-l13-w20"
+            },
+            {
+              "ar": "جيب",
+              "nl": "zak",
+              "woord": "da-j1-p2-l13-w15"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "شارجور",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "oplader",
+            "schoenen",
+            "ring"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|شارجور} (*šarjūr*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Je vindt een tas en vraagt van wie hij is. Wat zeg je?",
+          "opties": [
+            "ديالمن؟",
+            "شكون؟",
+            "شحال؟"
+          ],
+          "juist": 0,
+          "uitleg": "*Van wie?* is {ar|ديالمن؟}.",
+          "woord": "da-j1-p2-l13-w09"
+        }
+      ]
+    },
+    {
+      "titel": "De vormen van dyāl",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-dyal",
+          "instructie": "Van wie? (één persoon)",
+          "rijen": [
+            {
+              "label": "van mij",
+              "antwoord": "ديالي",
+              "tr": "dyāli"
+            },
+            {
+              "label": "van jou",
+              "antwoord": "ديالك",
+              "tr": "dyālək"
+            },
+            {
+              "label": "van hem",
+              "antwoord": "ديالو",
+              "tr": "dyālu"
+            },
+            {
+              "label": "van haar",
+              "antwoord": "ديالها",
+              "tr": "dyālha"
+            }
+          ],
+          "uitleg": "Dezelfde uitgangen als bij *ʿəndi*."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-dyal",
+          "instructie": "Van wie? (groep)",
+          "rijen": [
+            {
+              "label": "van ons",
+              "antwoord": "ديالنا",
+              "tr": "dyālna"
+            },
+            {
+              "label": "van jullie",
+              "antwoord": "ديالكم",
+              "tr": "dyālkum"
+            },
+            {
+              "label": "van hen",
+              "antwoord": "ديالهم",
+              "tr": "dyālhum"
+            }
+          ],
+          "uitleg": "*-na, -kum, -hum*."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-dyal",
+          "zin": "سلمى والتيليفون ___",
+          "nl": "Salma en haar telefoon",
+          "antwoord": [
+            "ديالها"
+          ],
+          "uitleg": "Van haar: *-ha*.",
+          "woordbank": [
+            "ديالها",
+            "ديالو",
+            "ديالي"
+          ],
+          "woord": "da-j1-p2-l13-w05"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-dyal",
+          "zin": "___ ديالي قديم.",
+          "nl": "Mijn paspoort is oud.",
+          "antwoord": [
+            "الپاسپور"
+          ],
+          "uitleg": "Met {ar|ديالي} hoort het lidwoord erbij.",
+          "woordbank": [
+            "الپاسپور",
+            "پاسپور",
+            "المگانة"
+          ],
+          "woord": "da-j1-p2-l13-w16"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-dyal",
+          "tekst": "الجاكيطة ديالو",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "zijn jas",
+            "haar jas",
+            "mijn jas"
+          ],
+          "juist": 0,
+          "uitleg": "*-u* is *van hem*."
+        }
+      ]
+    },
+    {
+      "titel": "dyāl of een uitgang?",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-dyal",
+          "vraag": "Hoe zeg je \"mijn zus\"?",
+          "opties": [
+            "ختي",
+            "الخت ديالي",
+            "الختي"
+          ],
+          "juist": 0,
+          "uitleg": "Familie krijgt de uitgang.",
+          "woord": "da-j1-p1-l11-w07"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-dyal",
+          "vraag": "Hoe zeg je \"mijn oplader\"?",
+          "opties": [
+            "الشارجور ديالي",
+            "شارجور ديال",
+            "ديالي الشارجور"
+          ],
+          "juist": 0,
+          "uitleg": "Een ding: lidwoord + ding + {ar|ديالي}.",
+          "woord": "da-j1-p2-l13-w19"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-dyal",
+          "nl": "Dit is de auto van mijn oom.",
+          "woorden": [
+            "هادي",
+            "الطوموبيل",
+            "ديال",
+            "عمي."
+          ],
+          "uitleg": "Lidwoord + ding + {ar|ديال} + bezitter."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-dyal",
+          "nl": "Dit is niet van mij, dit is van Karim.",
+          "woorden": [
+            "هادا",
+            "ماشي",
+            "ديالي،",
+            "هادا",
+            "ديال",
+            "كريم."
+          ],
+          "uitleg": "{ar|ماشي} vóór *dyāli*.",
+          "ook": [
+            [
+              "هادا",
+              "ديال",
+              "كريم.",
+              "هادا",
+              "ماشي",
+              "ديالي،"
+            ]
+          ]
+        },
+        {
+          "type": "invullen",
+          "tag": "da-dyal",
+          "zin": "الكتاب ___ الأستاذة جديد.",
+          "nl": "Het boek van de lerares is nieuw.",
+          "antwoord": [
+            "ديال"
+          ],
+          "uitleg": "Vóór een naam of persoon staat {ar|ديال} zonder uitgang.",
+          "woordbank": [
+            "ديال",
+            "ديالها",
+            "من"
+          ],
+          "woord": "da-j1-p2-l13-w01"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-dyal",
+          "bron": "السوارت ديالنا ف الدار.",
+          "antwoorden": [
+            "onze sleutels zijn in het huis",
+            "onze sleutels zijn in huis",
+            "onze sleutels zijn thuis",
+            "onze sleutels liggen in het huis",
+            "onze sleutels liggen in huis",
+            "onze sleutels liggen thuis"
+          ],
+          "uitleg": "{ar|سوارت} is het meervoud van {ar|ساروت}.",
+          "tr": "s-swārət dyālna f d-dār.",
+          "woord": "da-j1-p2-l13-w13"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-dyal",
+          "bron": "ديالمن هادي؟ ديال ختك.",
+          "antwoorden": [
+            "van wie is dit? van je zus",
+            "van wie is dit? van jouw zus",
+            "van wie is deze? van je zus",
+            "van wie is deze? van jouw zus"
+          ],
+          "uitleg": "Kort antwoorden mag.",
+          "tr": "dyālmən hādi? dyāl xtək.",
+          "woord": "da-j1-p2-l13-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-dyal",
+          "bron": "mijn telefoon",
+          "antwoorden": [
+            "التيليفون ديالي"
+          ],
+          "uitleg": "*t-tilifūn dyāli*.",
+          "woord": "da-j1-p2-l13-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-dyal",
+          "bron": "Dit is niet van mij.",
+          "antwoorden": [
+            "هادا ماشي ديالي",
+            "هدا ماشي ديالي",
+            "هادي ماشي ديالي"
+          ],
+          "uitleg": "*hāda māši dyāli*.",
+          "woord": "da-j1-p2-l13-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-dyal",
+          "bron": "het boek van Salma",
+          "antwoorden": [
+            "الكتاب ديال سلمى",
+            "الكتاب د سلمى"
+          ],
+          "uitleg": "*l-ktāb dyāl Salma*.",
+          "woord": "da-j1-p2-l13-w01"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-gesprek",
+          "opdracht": "Leeg je tas of zakken op tafel. Zeg hardop van minstens zes dingen van wie ze zijn en hoe ze zijn.",
+          "model": [
+            {
+              "ar": "هادا التيليفون ديالي. قديم، ولكن مزيان.",
+              "tr": "hāda t-tilifūn dyāli. qdīm, walākin məzyān.",
+              "nl": "Dit is mijn telefoon. Hij is oud, maar goed."
+            },
+            {
+              "ar": "هادو السوارت ديال الدار. وهادا ماشي ديالي، هادا ديال ختي.",
+              "tr": "hādu s-swārət dyāl d-dār. u hāda māši dyāli, hāda dyāl xti.",
+              "nl": "Dit zijn de huissleutels. En dit is niet van mij, dit is van mijn zus."
+            }
+          ],
+          "checklist": [
+            "Ik noemde zes dingen.",
+            "Ik gebruikte het lidwoord vóór het ding.",
+            "Ik gebruikte *dyāli* en *dyāl* + een persoon.",
+            "Ik zei één keer *māši dyāli*."
+          ],
+          "uitleg": "Bij familie plak je de uitgang aan het woord, bij spullen gebruik je *dyāl*."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-dyal",
+        "paren": [
+          {
+            "ar": "ديالي",
+            "nl": "van mij",
+            "woord": "da-j1-p2-l13-w02"
+          },
+          {
+            "ar": "ديالها",
+            "nl": "van haar",
+            "woord": "da-j1-p2-l13-w05"
+          },
+          {
+            "ar": "ديالنا",
+            "nl": "van ons",
+            "woord": "da-j1-p2-l13-w06"
+          },
+          {
+            "ar": "ديالهم",
+            "nl": "van hen",
+            "woord": "da-j1-p2-l13-w08"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|حوايج}?",
+        "opties": [
+          "kleren, spullen",
+          "schoenen",
+          "sleutels"
+        ],
+        "juist": 0,
+        "uitleg": "*ḥwāyj* is een meervoud.",
+        "woord": "da-j1-p2-l13-w10"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dyal",
+        "vraag": "Hoe zeg je \"jouw jas\"?",
+        "opties": [
+          "الجاكيطة ديالك",
+          "جاكيطة ديالي",
+          "الجاكيطة ديال"
+        ],
+        "juist": 0,
+        "uitleg": "Lidwoord + ding + *dyālək*.",
+        "woord": "da-j1-p2-l13-w12"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dyal",
+        "vraag": "Welke is juist voor \"mijn broer\"?",
+        "opties": [
+          "خويا",
+          "الخو ديال",
+          "ديالي خويا"
+        ],
+        "juist": 0,
+        "uitleg": "Familie krijgt een uitgang.",
+        "woord": "da-j1-p1-l11-w05"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dyal",
+        "vraag": "{ar|ديالمن هادو؟} Wat is een goed antwoord?",
+        "opties": [
+          "ديال جارتي",
+          "هنا",
+          "جوج"
+        ],
+        "juist": 0,
+        "uitleg": "De vraag is *van wie?*",
+        "woord": "da-j1-p2-l13-w09"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-dyal",
+        "tekst": "الدار ديالهم كبيرة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Hun huis is groot.",
+          "Ons huis is groot.",
+          "Jullie huis is groot."
+        ],
+        "juist": 0,
+        "uitleg": "*-hum* is *van hen*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-woorden",
+        "tekst": "البزطام ف الجيب",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "De portemonnee zit in de zak.",
+          "De ring zit in de zak.",
+          "De portemonnee zit in de tas."
+        ],
+        "juist": 0,
+        "uitleg": "*l-bəzṭām f j-jīb*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-dyal",
+        "zin": "كريم والسباط ___ الجديد",
+        "nl": "Karim en zijn nieuwe schoenen",
+        "antwoord": [
+          "ديالو"
+        ],
+        "uitleg": "Van hem: *-u*.",
+        "woordbank": [
+          "ديالو",
+          "ديالها",
+          "ديالك"
+        ],
+        "woord": "da-j1-p2-l13-w04"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-dyal",
+        "instructie": "Van wie?",
+        "rijen": [
+          {
+            "label": "van jou",
+            "antwoord": "ديالك",
+            "tr": "dyālək"
+          },
+          {
+            "label": "van haar",
+            "antwoord": "ديالها",
+            "tr": "dyālha"
+          },
+          {
+            "label": "van jullie",
+            "antwoord": "ديالكم",
+            "tr": "dyālkum"
+          }
+        ],
+        "uitleg": "*-ək, -ha, -kum*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-dyal",
+        "nl": "Is dit de bril van je vader?",
+        "woorden": [
+          "واش",
+          "هادو",
+          "النضاضر",
+          "ديال",
+          "باك؟"
+        ],
+        "uitleg": "{ar|نضاضر} is meervoud: {ar|هادو}."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-dyal",
+        "bron": "المگانة ديالي غالية.",
+        "antwoorden": [
+          "mijn horloge is duur",
+          "mijn klok is duur"
+        ],
+        "uitleg": "{ar|مگانة} is vrouwelijk.",
+        "tr": "l-magāna dyāli ġālya.",
+        "woord": "da-j1-p2-l13-w17"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-dyal",
+        "bron": "Van wie is dit?",
+        "antwoorden": [
+          "ديالمن هادا",
+          "ديالمن هدا",
+          "ديالمن هادي",
+          "ديال من هادا",
+          "ديال من هدا",
+          "ديال من هادي",
+          "ديال شكون هادا",
+          "ديال شكون هدا",
+          "ديال شكون هادي"
+        ],
+        "uitleg": "*dyālmən hāda?*",
+        "woord": "da-j1-p2-l13-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-dyal",
+        "bron": "onze auto",
+        "antwoorden": [
+          "الطوموبيل ديالنا"
+        ],
+        "uitleg": "*ṭ-ṭumubīl dyālna*.",
+        "woord": "da-j1-p2-l13-w06"
+      }
+    ]
+  }
+}

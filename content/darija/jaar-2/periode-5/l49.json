@@ -1,0 +1,987 @@
+{
+  "id": "da-j2-p5-l49",
+  "code": "L49",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "De man die…",
+  "thema": "Precies zeggen wie of wat ik bedoel",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "een persoon of ding precies aanwijzen met *lli*.",
+    "terugwijzen met *-u, -ha, -hum*.",
+    "iemands uiterlijk beschrijven."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p5-l49-w01",
+      "ar": "اللي",
+      "tr": "lli",
+      "nl": [
+        "die, dat",
+        "wie"
+      ],
+      "soort": "voornaamwoord",
+      "notitie": "Voor alles gelijk: man, vrouw, ding en meervoud.",
+      "alt": [
+        "لي"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l49-w02",
+      "ar": "كانقصد",
+      "tr": "kanqṣəd",
+      "nl": [
+        "ik bedoel"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w03",
+      "ar": "كانهضر على",
+      "tr": "kanhḍər ʿla",
+      "nl": [
+        "ik heb het over"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p5-l49-w04",
+      "ar": "عقلت على",
+      "tr": "ʿqəlt ʿla",
+      "nl": [
+        "ik herinner me"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j2-p5-l49-w05",
+      "ar": "تفكرت",
+      "tr": "tfəkkərt",
+      "nl": [
+        "ik herinnerde me ineens, het schoot me te binnen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w06",
+      "ar": "نفس",
+      "tr": "nəfs",
+      "nl": [
+        "dezelfde, hetzelfde"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Altijd met een lidwoord erachter: {ar|نفس الراجل}."
+    },
+    {
+      "id": "da-j2-p5-l49-w07",
+      "ar": "نوع",
+      "tr": "nūʿ",
+      "nl": [
+        "soort"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w08",
+      "ar": "شكل",
+      "tr": "škəl",
+      "nl": [
+        "vorm, uiterlijk"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w09",
+      "ar": "لاخر",
+      "tr": "l-āxur",
+      "nl": [
+        "de andere (mannelijk)"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "alt": [
+        "الآخر",
+        "اللاخر"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l49-w10",
+      "ar": "لاخرى",
+      "tr": "l-uxra",
+      "nl": [
+        "de andere (vrouwelijk)"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "alt": [
+        "الأخرى",
+        "اللاخرى"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l49-w11",
+      "ar": "اللول",
+      "tr": "l-luwwəl",
+      "nl": [
+        "de eerste"
+      ],
+      "soort": "telwoord",
+      "notitie": "Vrouwelijk: {ar|اللولة} (*l-luwwla*).",
+      "alt": [
+        "الأول"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l49-w12",
+      "ar": "التاني",
+      "tr": "t-tāni",
+      "nl": [
+        "de tweede"
+      ],
+      "soort": "telwoord",
+      "notitie": "Vrouwelijk: {ar|التانية} (*t-tānya*).",
+      "alt": [
+        "الثاني"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l49-w13",
+      "ar": "لحية",
+      "tr": "ləḥya",
+      "nl": [
+        "baard"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w14",
+      "ar": "موسطاش",
+      "tr": "musṭāš",
+      "nl": [
+        "snor"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w15",
+      "ar": "زعر",
+      "tr": "zʿər",
+      "nl": [
+        "blond"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouwelijk: {ar|زعرة} (*zəʿra*)."
+    },
+    {
+      "id": "da-j2-p5-l49-w16",
+      "ar": "سمر",
+      "tr": "smər",
+      "nl": [
+        "donker, getint"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "notitie": "Vrouwelijk: {ar|سمرة} (*səmra*)."
+    },
+    {
+      "id": "da-j2-p5-l49-w17",
+      "ar": "قرع",
+      "tr": "qrəʿ",
+      "nl": [
+        "kaal"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w18",
+      "ar": "ضعيف",
+      "tr": "ḍʿīf",
+      "nl": [
+        "mager, slank"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w19",
+      "ar": "شاب",
+      "tr": "šābb",
+      "nl": [
+        "jongeman"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l49-w20",
+      "ar": "شيباني",
+      "tr": "šībāni",
+      "nl": [
+        "oude man"
+      ],
+      "soort": "zelfstandig naamwoord"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Eén woord voor die, dat en wie: lli",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "الراجل اللي ساكن حدانا طبيب.",
+              "tr": "r-rājəl lli sākən ḥdāna ṭbīb.",
+              "nl": "De man die naast ons woont, is dokter."
+            },
+            {
+              "ar": "الدار اللي ف القنت كبيرة.",
+              "tr": "d-dār lli f l-qənt kbīra.",
+              "nl": "Het huis dat op de hoek staat, is groot."
+            },
+            {
+              "ar": "الناس اللي كايخدمو هنا ظراف.",
+              "tr": "n-nās lli kayxədmu hna ḍrāf.",
+              "nl": "De mensen die hier werken, zijn aardig."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Met **{ar|اللي}** plak je extra uitleg aan een woord. Het verandert nooit: niet voor een vrouw, niet voor een ding en niet voor een groep."
+        },
+        {
+          "type": "waarom",
+          "md": "In het Nederlands kies je tussen *die* en *dat*, en het werkwoord springt naar achteren: *de man die naast ons woont*. In het Darija blijft de zin gewoon zoals hij was: *r-rājəl* + *lli* + *sākən ḥdāna*. Je zet er alleen een haakje tussen."
+        },
+        {
+          "type": "letop",
+          "md": "Er staat bijna altijd een lidwoord voor {ar|اللي}, want je weet om wie het gaat. Bij *een man die …* laat je {ar|اللي} weg: {ar|شفت واحد الراجل كايبكي} (*ik zag een man die huilde*)."
+        }
+      ]
+    },
+    {
+      "titel": "De man die ik zag: lli šəft-u",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "الراجل اللي شفتو البارح جا.",
+              "tr": "r-rājəl lli šəftu l-bārəḥ ja.",
+              "nl": "De man die ik gisteren zag, is gekomen."
+            },
+            {
+              "ar": "الكسوة اللي شريتها غالية.",
+              "tr": "l-kəswa lli šrītha ġālya.",
+              "nl": "De jurk die ik heb gekocht, is duur."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie doet het?",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "de man",
+              "الراجل اللي شافني|r-rājəl lli šāfni",
+              "de man die mij zag"
+            ],
+            [
+              "ik",
+              "الراجل اللي شفتو|r-rājəl lli šəftu",
+              "de man die ik zag"
+            ],
+            [
+              "de vrouw",
+              "المرا اللي شافتني|l-mra lli šāfətni",
+              "de vrouw die mij zag"
+            ],
+            [
+              "ik",
+              "المرا اللي شفتها|l-mra lli šəftha",
+              "de vrouw die ik zag"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Letterlijk zeg je *de man die ik zag hem*. Dat extra *‑u* of *‑ha* wijst terug: het vertelt dat de man niet zelf zag, maar gezien wérd. In korte zinnen laten mensen het soms weg ({ar|الراجل اللي شفت}), maar met het woordje erbij ben je altijd duidelijk."
+        }
+      ]
+    },
+    {
+      "titel": "Met een voorzetsel: over wie, bij wie",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "المرا اللي هضرت معاها أستاذة.",
+              "tr": "l-mra lli hḍərt mʿāha ustāda.",
+              "nl": "De vrouw met wie ik sprak, is lerares."
+            },
+            {
+              "ar": "هادا هو الكتاب اللي قلت ليك عليه.",
+              "tr": "hāda huwa l-ktāb lli qəlt līk ʿlīh.",
+              "nl": "Dit is het boek waarover ik je vertelde."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Het voorzetsel blijft achteraan staan en krijgt de uitgang: *lli … mʿāha*, *lli … ʿlīh*, *lli … fīha*."
+        },
+        {
+          "type": "waarom",
+          "md": "Het Nederlands haalt het voorzetsel naar voren (*met wie, waarover*). Het Darija doet dat niet: eerst *lli*, dan de hele zin, en de uitgang houdt de lijn vast."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|اللي} kan ook los staan: {ar|اللي بغا يجي، يجي} (*wie wil komen, komt*)."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: wie bedoel je?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شفت كريم البارح.",
+              "tr": "šəft Karīm l-bārəḥ.",
+              "nl": "Ik heb Karim gisteren gezien."
+            },
+            {
+              "ar": "شمن كريم؟ اللي عندو لحية؟",
+              "tr": "šmən Karīm? lli ʿəndu ləḥya?",
+              "nl": "Welke Karim? Die met een baard?"
+            },
+            {
+              "ar": "لا، لاخر، الضعيف اللي كايخدم ف البنكة.",
+              "tr": "la, l-āxur, ḍ-ḍʿīf lli kayxdəm f l-bənka.",
+              "nl": "Nee, de andere, die magere die bij de bank werkt."
+            },
+            {
+              "ar": "آه، تفكرت! خو البنت اللي تلاقينا معاها ف العرس.",
+              "tr": "āh, tfəkkərt! xu l-bənt lli tlāqīna mʿāha f l-ʿərs.",
+              "nl": "O, nu weet ik het weer! De broer van het meisje dat we op de bruiloft ontmoetten."
+            },
+            {
+              "ar": "هو هداك! كانقصد هداك.",
+              "tr": "huwa hadāk! kanqṣəd hadāk.",
+              "nl": "Precies die! Die bedoel ik."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|اللي عندو} (*die … heeft*) is de handigste manier om iemand aan te wijzen: {ar|اللي عندو نضاضر}, {ar|اللي عندها شعر طويل}."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-beschrijven",
+          "paren": [
+            {
+              "ar": "لحية",
+              "nl": "baard",
+              "woord": "da-j2-p5-l49-w13"
+            },
+            {
+              "ar": "موسطاش",
+              "nl": "snor",
+              "woord": "da-j2-p5-l49-w14"
+            },
+            {
+              "ar": "قرع",
+              "nl": "kaal",
+              "woord": "da-j2-p5-l49-w17"
+            },
+            {
+              "ar": "زعر",
+              "nl": "blond",
+              "woord": "da-j2-p5-l49-w15"
+            },
+            {
+              "ar": "ضعيف",
+              "nl": "mager",
+              "woord": "da-j2-p5-l49-w18"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "شاب",
+              "nl": "jongeman",
+              "woord": "da-j2-p5-l49-w19"
+            },
+            {
+              "ar": "شيباني",
+              "nl": "oude man",
+              "woord": "da-j2-p5-l49-w20"
+            },
+            {
+              "ar": "نوع",
+              "nl": "soort",
+              "woord": "da-j2-p5-l49-w07"
+            },
+            {
+              "ar": "نفس",
+              "nl": "dezelfde",
+              "woord": "da-j2-p5-l49-w06"
+            },
+            {
+              "ar": "لاخر",
+              "nl": "de andere",
+              "woord": "da-j2-p5-l49-w09"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "كانقصد",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "ik bedoel",
+            "ik herinner me",
+            "ik besluit"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *kanqṣəd*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Ineens weet je het weer. Wat zeg je?",
+          "opties": [
+            "تفكرت",
+            "كانقصد",
+            "نسيت"
+          ],
+          "juist": 0,
+          "uitleg": "*Het schoot me te binnen.*",
+          "woord": "da-j2-p5-l49-w05"
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen met lli",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-bijzin",
+          "zin": "البنت ___ كاتهضر دابا هي ختي.",
+          "nl": "Het meisje dat nu praat, is mijn zus.",
+          "antwoord": [
+            "اللي"
+          ],
+          "uitleg": "Voor alles hetzelfde: {ar|اللي}.",
+          "woordbank": [
+            "اللي",
+            "هادي",
+            "باش"
+          ],
+          "woord": "da-j2-p5-l49-w01"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-bijzin",
+          "zin": "فين الكتاب اللي ___؟",
+          "nl": "Waar is het boek dat ik heb gekocht?",
+          "antwoord": [
+            "شريتو"
+          ],
+          "uitleg": "Terugwijzen naar {ar|الكتاب}: *-u*.",
+          "woordbank": [
+            "شريتو",
+            "شريتها",
+            "شراني"
+          ],
+          "woord": "da-j1-p4-l37-w06"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-bijzin",
+          "zin": "الطوموبيل اللي ___ خاسرة.",
+          "nl": "De auto die ik heb gezien, is kapot.",
+          "antwoord": [
+            "شفتها"
+          ],
+          "uitleg": "{ar|طوموبيل} is vrouwelijk: *-ha*.",
+          "woordbank": [
+            "شفتها",
+            "شفتو",
+            "شافتني"
+          ],
+          "woord": "da-j1-p4-l37-w02"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bijzin",
+          "vraag": "Wat betekent {ar|الراجل اللي شافني}?",
+          "opties": [
+            "de man die mij zag",
+            "de man die ik zag",
+            "ik zag de man"
+          ],
+          "juist": 0,
+          "uitleg": "Hij doet het: *šāf-ni*.",
+          "woord": "da-j1-p4-l37-w05"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-bijzin",
+          "vraag": "Hoe zeg je \"het huis waarin ik woonde\"?",
+          "opties": [
+            "الدار اللي كنت ساكن فيها",
+            "الدار فيها كنت ساكن",
+            "الدار اللي كنت ساكن فيه"
+          ],
+          "juist": 0,
+          "uitleg": "Het voorzetsel achteraan met *-ha*.",
+          "woord": "da-j2-p5-l49-w01"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-bijzin",
+          "tekst": "شكون المرا اللي عيطات ليك؟",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Wie is de vrouw die je belde?",
+            "Wie is de vrouw die jij belde?",
+            "Waar is de vrouw die je belde?"
+          ],
+          "juist": 0,
+          "uitleg": "Zij doet het: *ʿəyyṭat līk*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-bijzin",
+          "nl": "De man die een blauw overhemd draagt, is mijn oom.",
+          "woorden": [
+            "الراجل",
+            "اللي",
+            "لابس",
+            "قميجة",
+            "زرقة",
+            "هو",
+            "عمي."
+          ],
+          "uitleg": "Eerst de hele beschrijving, dan de rest."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-bijzin",
+          "nl": "Dit is de vrouw over wie ik je vertelde.",
+          "woorden": [
+            "هادي",
+            "هي",
+            "المرا",
+            "اللي",
+            "قلت",
+            "ليك",
+            "عليها."
+          ],
+          "uitleg": "{ar|عليها} achteraan."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-bijzin",
+          "zin": "سكنا ف ___ الزنقة.",
+          "nl": "We woonden in dezelfde straat.",
+          "antwoord": [
+            "نفس"
+          ],
+          "uitleg": "{ar|نفس} + lidwoord.",
+          "woordbank": [
+            "نفس",
+            "نوع",
+            "لاخرى"
+          ],
+          "woord": "da-j2-p5-l49-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-bijzin",
+          "bron": "الناس اللي كايسكنو ف الدوار كايعرفو بعضياتهم.",
+          "antwoorden": [
+            "de mensen die in het dorp wonen, kennen elkaar",
+            "de mensen die in het dorp wonen kennen elkaar"
+          ],
+          "uitleg": "{ar|بعضياتهم}: elkaar, letterlijk *hun elkaar*.",
+          "tr": "n-nās lli kaysəknu f d-duwwār kayʿərfu bəʿḍiyyāthum.",
+          "woord": "da-j1-p3-l28-w13"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-bijzin",
+          "bron": "عطيني داكشي اللي قلت ليك.",
+          "antwoorden": [
+            "geef me wat ik je heb gezegd",
+            "geef me wat ik je zei",
+            "geef me wat ik je gezegd heb",
+            "geef me wat ik je heb gevraagd",
+            "geef me wat ik je vroeg",
+            "geef me wat ik jou heb gezegd",
+            "geef me wat ik jou zei",
+            "geef me wat ik jou gezegd heb",
+            "geef me wat ik jou heb gevraagd",
+            "geef me wat ik jou vroeg",
+            "geef me wat ik tegen je heb gezegd",
+            "geef me wat ik tegen je zei",
+            "geef me wat ik tegen je gezegd heb",
+            "geef me wat ik tegen je heb gevraagd",
+            "geef me wat ik tegen je vroeg",
+            "geef me dat wat ik je heb gezegd",
+            "geef me dat wat ik je zei",
+            "geef me dat wat ik je gezegd heb",
+            "geef me dat wat ik je heb gevraagd",
+            "geef me dat wat ik je vroeg",
+            "geef me dat wat ik jou heb gezegd",
+            "geef me dat wat ik jou zei",
+            "geef me dat wat ik jou gezegd heb",
+            "geef me dat wat ik jou heb gevraagd",
+            "geef me dat wat ik jou vroeg",
+            "geef me dat wat ik tegen je heb gezegd",
+            "geef me dat wat ik tegen je zei",
+            "geef me dat wat ik tegen je gezegd heb",
+            "geef me dat wat ik tegen je heb gevraagd",
+            "geef me dat wat ik tegen je vroeg",
+            "geef me datgene wat ik je heb gezegd",
+            "geef me datgene wat ik je zei",
+            "geef me datgene wat ik je gezegd heb",
+            "geef me datgene wat ik je heb gevraagd",
+            "geef me datgene wat ik je vroeg",
+            "geef me datgene wat ik jou heb gezegd",
+            "geef me datgene wat ik jou zei",
+            "geef me datgene wat ik jou gezegd heb",
+            "geef me datgene wat ik jou heb gevraagd",
+            "geef me datgene wat ik jou vroeg",
+            "geef me datgene wat ik tegen je heb gezegd",
+            "geef me datgene wat ik tegen je zei",
+            "geef me datgene wat ik tegen je gezegd heb",
+            "geef me datgene wat ik tegen je heb gevraagd",
+            "geef me datgene wat ik tegen je vroeg"
+          ],
+          "uitleg": "{ar|داكشي اللي}: datgene wat.",
+          "tr": "ʿṭīni dākši lli qəlt līk.",
+          "woord": "da-j2-p5-l49-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bijzin",
+          "bron": "de man die hier woont",
+          "antwoorden": [
+            "الراجل اللي ساكن هنا",
+            "الراجل اللي كايسكن هنا"
+          ],
+          "uitleg": "*r-rājəl lli sākən hna*.",
+          "woord": "da-j1-p1-l03-w04"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bijzin",
+          "bron": "het meisje dat ik heb gezien",
+          "antwoorden": [
+            "البنت اللي شفتها",
+            "البنت اللي شفت"
+          ],
+          "uitleg": "*l-bənt lli šəftha*.",
+          "woord": "da-j1-p4-l37-w02"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-bijzin",
+          "bron": "Ik bedoel de andere. (een man)",
+          "antwoorden": [
+            "كانقصد لاخر",
+            "كانقصد الآخر",
+            "كانقصد اللاخر",
+            "أنا كانقصد لاخر",
+            "أنا كانقصد الآخر",
+            "أنا كانقصد اللاخر"
+          ],
+          "uitleg": "*kanqṣəd l-āxur*.",
+          "woord": "da-j2-p5-l49-w02"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-bijzin",
+          "opdracht": "Beschrijf hardop zes mensen zonder hun naam te noemen: uiterlijk, kleding, werk en waar je ze van kent. Gebruik steeds *lli*. Laat iemand raden wie het is.",
+          "model": [
+            {
+              "ar": "كانقصد الراجل اللي عندو موسطاش كحل، اللي كايبيع الخضرة حدا الجامع.",
+              "tr": "kanqṣəd r-rājəl lli ʿəndu musṭāš kḥəl, lli kaybīʿ l-xəḍra ḥda j-jāmʿ.",
+              "nl": "Ik bedoel de man met de zwarte snor, die groente verkoopt bij de moskee."
+            },
+            {
+              "ar": "والمرا اللي تلاقينا معاها السيمانة اللي فاتت؟",
+              "tr": "u l-mra lli tlāqīna mʿāha s-sīmāna lli fātət?",
+              "nl": "En de vrouw die we vorige week ontmoetten?"
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte minstens acht keer *lli*.",
+            "Ik wees terug met *-u* of *-ha* als ik zelf iets deed.",
+            "Ik gebruikte *lli … mʿāha* of *lli … ʿlīh*.",
+            "Ik beschreef het uiterlijk."
+          ],
+          "uitleg": "Weet je een woord niet? Omschrijf het met {ar|داكشي اللي…} (*dat ding dat …*). Zo kom je altijd verder."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "عقلت على",
+            "nl": "ik herinner me",
+            "woord": "da-j2-p5-l49-w04"
+          },
+          {
+            "ar": "التاني",
+            "nl": "de tweede",
+            "woord": "da-j2-p5-l49-w12"
+          },
+          {
+            "ar": "اللول",
+            "nl": "de eerste",
+            "woord": "da-j2-p5-l49-w11"
+          },
+          {
+            "ar": "شكل",
+            "nl": "vorm",
+            "woord": "da-j2-p5-l49-w08"
+          },
+          {
+            "ar": "سمر",
+            "nl": "donker",
+            "woord": "da-j2-p5-l49-w16"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bijzin",
+        "vraag": "Wanneer verandert {ar|اللي}?",
+        "opties": [
+          "nooit",
+          "bij een vrouw",
+          "bij een groep"
+        ],
+        "juist": 0,
+        "uitleg": "Eén vorm voor alles.",
+        "woord": "da-j2-p5-l49-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bijzin",
+        "vraag": "Wat betekent {ar|المرا اللي شفتها}?",
+        "opties": [
+          "de vrouw die ik zag",
+          "de vrouw die mij zag",
+          "ik zag de vrouw"
+        ],
+        "juist": 0,
+        "uitleg": "*-ha* wijst terug naar de vrouw.",
+        "woord": "da-j1-p4-l37-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bijzin",
+        "vraag": "Hoe zeg je \"de vrienden met wie ik speelde\"?",
+        "opties": [
+          "الصحاب اللي لعبت معاهم",
+          "الصحاب معاهم لعبت",
+          "الصحاب اللي لعبت معاه"
+        ],
+        "juist": 0,
+        "uitleg": "Het voorzetsel achteraan met *-hum*.",
+        "woord": "da-j1-p1-l05-w14"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bijzin",
+        "vraag": "Wat betekent {ar|اللي بغا ياكل، ياكل}?",
+        "opties": [
+          "Wie wil eten, eet.",
+          "Hij wil eten.",
+          "Wat hij eet, wil ik ook."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|اللي} los: *wie*.",
+        "woord": "da-j2-p5-l49-w01"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-bijzin",
+        "tekst": "الشيباني اللي گالس ف القهوة جدي",
+        "vraag": "Wie is de opa?",
+        "opties": [
+          "de oude man die in het café zit",
+          "de oude man die koffie zet",
+          "de jongeman die in het café zit"
+        ],
+        "juist": 0,
+        "uitleg": "*š-šībāni lli gāləs f l-qəhwa*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-beschrijven",
+        "tekst": "هو طويل وقرع وعندو لحية",
+        "vraag": "Hoe ziet hij eruit?",
+        "opties": [
+          "lang, kaal, met een baard",
+          "lang, blond, met een baard",
+          "klein, kaal, met een snor"
+        ],
+        "juist": 0,
+        "uitleg": "*ṭwīl u qrəʿ u ʿəndu ləḥya*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bijzin",
+        "zin": "هادو هوما الصور اللي ___ ف طنجة.",
+        "nl": "Dit zijn de foto's die ik in Tanger heb gemaakt.",
+        "antwoord": [
+          "درتهم"
+        ],
+        "uitleg": "Meer dan één: *-hum*.",
+        "woordbank": [
+          "درتهم",
+          "درتو",
+          "درتها"
+        ],
+        "woord": "da-j1-p3-l30-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bijzin",
+        "zin": "الدوا اللي عطاني ___ مزيان.",
+        "nl": "Het medicijn dat de dokter me gaf, is goed.",
+        "antwoord": [
+          "الطبيب"
+        ],
+        "uitleg": "De dokter is wie het doet.",
+        "woordbank": [
+          "الطبيب",
+          "طبيبة",
+          "للطبيب"
+        ],
+        "woord": "da-j1-p1-l04-w05"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-bijzin",
+        "nl": "Waar is de sleutel die op tafel lag?",
+        "woorden": [
+          "فين",
+          "الساروت",
+          "اللي",
+          "كان",
+          "فوق",
+          "الطبلة؟"
+        ],
+        "uitleg": "{ar|اللي} + gewone zin."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-bijzin",
+        "bron": "ما كانعرفش الشاب اللي كاتهضر عليه.",
+        "antwoorden": [
+          "ik ken de jongeman over wie je praat niet",
+          "ik ken de jongeman over wie jij praat niet",
+          "ik ken de jongeman waarover je praat niet",
+          "ik ken de jongeman over wie je het hebt niet",
+          "ik ken de jongeman waar je het over hebt niet",
+          "ik ken de jongen over wie je praat niet",
+          "ik ken de jongen over wie jij praat niet",
+          "ik ken de jongen waarover je praat niet",
+          "ik ken de jongen over wie je het hebt niet",
+          "ik ken de jongen waar je het over hebt niet",
+          "ik ken de jongeman niet over wie je praat",
+          "ik ken de jongeman niet waarover je praat",
+          "ik ken de jongeman niet over wie je het hebt",
+          "ik ken de jongeman niet waar je het over hebt",
+          "ik ken de jongen niet over wie je praat",
+          "ik ken de jongen niet waarover je praat",
+          "ik ken de jongen niet over wie je het hebt",
+          "ik ken de jongen niet waar je het over hebt"
+        ],
+        "uitleg": "*ʿlīh*: over hem.",
+        "tr": "ma kanʿrəfš š-šābb lli kathḍər ʿlīh.",
+        "woord": "da-j2-p5-l49-w19"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bijzin",
+        "bron": "de vrouw die naast ons woont",
+        "antwoorden": [
+          "المرا اللي ساكنة حدانا",
+          "المرا اللي ساكنة حدا دارنا",
+          "المرا اللي كاتسكن حدانا",
+          "المرا اللي كاتسكن حدا دارنا"
+        ],
+        "uitleg": "*l-mra lli sākna ḥdāna*.",
+        "woord": "da-j1-p1-l03-w05"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-bijzin",
+        "bron": "het boek dat ik heb gelezen",
+        "antwoorden": [
+          "الكتاب اللي قريتو",
+          "الكتاب اللي قريت"
+        ],
+        "uitleg": "*l-ktāb lli qrītu*.",
+        "woord": "da-j1-p3-l29-w06"
+      }
+    ]
+  }
+}

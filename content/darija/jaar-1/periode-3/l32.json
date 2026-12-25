@@ -1,0 +1,1045 @@
+{
+  "id": "da-j1-p3-l32",
+  "code": "L32",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Bij de dokter",
+  "thema": "Klachten beschrijven en advies begrijpen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "klachten beschrijven bij de dokter.",
+    "advies van een dokter of apotheker begrijpen.",
+    "zeggen wat iemand moet doen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p3-l32-w01",
+      "ar": "فيا السخانة",
+      "tr": "fiya s-sxāna",
+      "nl": [
+        "ik heb koorts"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p3-l32-w02",
+      "ar": "فيا الرواح",
+      "tr": "fiya r-rwāḥ",
+      "nl": [
+        "ik ben verkouden"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p3-l32-w03",
+      "ar": "كحة",
+      "tr": "kəḥḥa",
+      "nl": [
+        "hoest"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|فيا الكحة} (*fiya l-kəḥḥa*): ik hoest."
+    },
+    {
+      "id": "da-j1-p3-l32-w04",
+      "ar": "دوخة",
+      "tr": "dūxa",
+      "nl": [
+        "duizeligheid"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|فيا الدوخة} (*fiya d-dūxa*): ik ben duizelig."
+    },
+    {
+      "id": "da-j1-p3-l32-w05",
+      "ar": "حساسية",
+      "tr": "ḥəssāsiyya",
+      "nl": [
+        "allergie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l32-w06",
+      "ar": "كانحس",
+      "tr": "kanḥəss",
+      "nl": [
+        "ik voel",
+        "ik voel me"
+      ],
+      "soort": "werkwoord",
+      "notitie": "{ar|كانحس براسي عيان} (*kanḥəss b-rāsi ʿəyyān*): ik voel me moe."
+    },
+    {
+      "id": "da-j1-p3-l32-w07",
+      "ar": "خاصني",
+      "tr": "xəṣṣni",
+      "nl": [
+        "ik moet",
+        "ik heb nodig"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l32-w08",
+      "ar": "خاصك",
+      "tr": "xəṣṣək",
+      "nl": [
+        "je moet",
+        "je hebt nodig"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l32-w09",
+      "ar": "دوا",
+      "tr": "dwa",
+      "nl": [
+        "medicijn"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "الدواء"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l32-w10",
+      "ar": "كينة",
+      "tr": "kīna",
+      "nl": [
+        "pil, tablet"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "فانيد",
+        "كاشي"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l32-w11",
+      "ar": "سيرو",
+      "tr": "sīru",
+      "nl": [
+        "siroop, hoestdrank"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l32-w12",
+      "ar": "ليبرة",
+      "tr": "lībra",
+      "nl": [
+        "prik, injectie",
+        "naald"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "إبرة",
+        "شوكة"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l32-w13",
+      "ar": "سبيطار",
+      "tr": "sbīṭār",
+      "nl": [
+        "ziekenhuis"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l32-w14",
+      "ar": "كابيني",
+      "tr": "kābīni",
+      "nl": [
+        "praktijk (van een dokter)"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*cabinet*).",
+      "alt": [
+        "عيادة"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l32-w15",
+      "ar": "فرملية",
+      "tr": "fərməliyya",
+      "nl": [
+        "verpleegster"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Een man: {ar|فرملي} (*fərməli*)."
+    },
+    {
+      "id": "da-j1-p3-l32-w16",
+      "ar": "من فوقاش",
+      "tr": "mən fuqāš",
+      "nl": [
+        "sinds wanneer"
+      ],
+      "soort": "vraagwoord",
+      "alt": [
+        "من إمتى"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l32-w17",
+      "ar": "قبل الماكلة",
+      "tr": "qbəl l-mākla",
+      "nl": [
+        "voor het eten"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p3-l32-w18",
+      "ar": "بعد",
+      "tr": "bəʿd",
+      "nl": [
+        "na"
+      ],
+      "soort": "voorzetsel",
+      "notitie": "Ook: {ar|من بعد} (*mən bəʿd*)."
+    },
+    {
+      "id": "da-j1-p3-l32-w19",
+      "ar": "نرتاح",
+      "tr": "nərtāḥ",
+      "nl": [
+        "ik rust uit, uitrusten"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Kale vorm, na {ar|خاصني}. Familie van {ar|مرتاح}."
+    },
+    {
+      "id": "da-j1-p3-l32-w20",
+      "ar": "حسن",
+      "tr": "ḥsən",
+      "nl": [
+        "beter"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "alt": [
+        "أحسن"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l32-w21",
+      "ar": "ما تخافش",
+      "tr": "ma txāfš",
+      "nl": [
+        "wees niet bang"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Tegen een vrouw: {ar|ما تخافيش} (*ma txāfīš*)."
+    },
+    {
+      "id": "da-j1-p3-l32-w22",
+      "ar": "الله يجيب الشفا",
+      "tr": "ḷḷāh yjīb š-šfa",
+      "nl": [
+        "moge God genezing brengen"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Zegt de apotheker of dokter bij het afscheid. Antwoord: {ar|آمين} (*āmīn*).",
+      "alt": [
+        "الله يجيب الشفاء"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Ik heb last van: fiya",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "فيا السخانة والكحة.",
+              "tr": "fiya s-sxāna u l-kəḥḥa.",
+              "nl": "Ik heb koorts en ik hoest."
+            },
+            {
+              "ar": "ولدي فيه الرواح.",
+              "tr": "wəldi fih r-rwāḥ.",
+              "nl": "Mijn zoon is verkouden."
+            },
+            {
+              "ar": "شنو فيك؟",
+              "tr": "šnu fīk?",
+              "nl": "Wat heb je?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Je kent {ar|فيا الجوع} (*ik heb honger*). Zo zeg je ook wat je mankeert: **{ar|ف} met een uitgang + de klacht met lidwoord**."
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Darija",
+            "Wie",
+            "Darija"
+          ],
+          "rijen": [
+            [
+              "ik",
+              "فيا|fiya",
+              "wij",
+              "فينا|fīna"
+            ],
+            [
+              "jij",
+              "فيك|fīk",
+              "jullie",
+              "فيكم|fīkum"
+            ],
+            [
+              "hij",
+              "فيه|fih",
+              "zij (groep)",
+              "فيهم|fīhum"
+            ],
+            [
+              "zij",
+              "فيها|fīha",
+              "",
+              ""
+            ]
+          ],
+          "arKolommen": [
+            1,
+            3
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|ف} is *in*. De koorts zit letterlijk **in** jou. {ar|عندي} gebruik je voor wat je bezit, {ar|فيا} voor wat je overvalt. Vandaar *fiya l-jūʿ* en *fiya s-sxāna*, maar *ʿəndi ḥəssāsiyya*: een allergie heb je altijd."
+        },
+        {
+          "type": "letop",
+          "md": "Het rijtje is hetzelfde als {ar|ليا، ليك، ليه} uit les 30, maar dan met *f*."
+        }
+      ]
+    },
+    {
+      "titel": "Je moet: xəṣṣək + werkwoord zonder ka-",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "خاصك ترتاح.",
+              "tr": "xəṣṣək tərtāḥ.",
+              "nl": "Je moet uitrusten."
+            },
+            {
+              "ar": "خاصني نمشي عند الطبيب.",
+              "tr": "xəṣṣni nəmši ʿənd ṭ-ṭbīb.",
+              "nl": "Ik moet naar de dokter."
+            },
+            {
+              "ar": "خاصك تاخد الدوا بعد الماكلة.",
+              "tr": "xəṣṣək tāxud d-dwa bəʿd l-mākla.",
+              "nl": "Je moet het medicijn na het eten nemen."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Moeten* is {ar|خاص} met de persoon erachter: *xəṣṣni* (ik), *xəṣṣək* (jij). Het werkwoord dat volgt, verliest **ka-** maar houdt zijn persoonsletter: *kan-mši → nə-mši*, *kat-āxud → t-āxud*."
+        },
+        {
+          "type": "waarom",
+          "md": "*Ka-* betekent: dit gebeurt nu echt. Maar wat je *moet* doen, gebeurt nog niet. Dus valt het seintje *ka-* weg en blijft het kale werkwoord over. In les 34 leer je dit uitgebreid; hier heb je de zinnen voor bij de dokter."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|خاصني} zonder werkwoord is *ik heb nodig*: {ar|خاصني الدوا} (*ik heb medicijnen nodig*)."
+        }
+      ]
+    },
+    {
+      "titel": "Sinds wanneer en hoe vaak",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "من فوقاش فيك السخانة؟",
+              "tr": "mən fuqāš fīk s-sxāna?",
+              "nl": "Sinds wanneer heb je koorts?"
+            },
+            {
+              "ar": "من نهار الحد.",
+              "tr": "mən nhār l-ḥədd.",
+              "nl": "Sinds zondag."
+            },
+            {
+              "ar": "جوج كينات تلاتة د المرات ف النهار.",
+              "tr": "jūj kīnāt tlāta d l-mərrāt f n-nhār.",
+              "nl": "Twee pillen, drie keer per dag."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Sinds* is {ar|من}, *per dag* is {ar|ف النهار}. Zo begrijp je wat de apotheker zegt."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|من} is *van(af)*: vanaf een plek (*mən fās*) of vanaf een moment (*mən l-bārəḥ*). Tijd wordt in het Darija net zo behandeld als een plaats."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: bij de dokter",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم دكتور.",
+              "tr": "s-salāmu ʿlīkum duktūr.",
+              "nl": "Goedendag dokter."
+            },
+            {
+              "ar": "وعليكم السلام. گلسي. شنو فيك؟",
+              "tr": "u ʿlīkum s-salām. gəlsi. šnu fīk?",
+              "nl": "Goedendag. Ga zitten. Wat scheelt eraan?"
+            },
+            {
+              "ar": "فيا السخانة وكايضرني راسي بزاف.",
+              "tr": "fiya s-sxāna u kayḍərrni rāsi bəzzāf.",
+              "nl": "Ik heb koorts en erge hoofdpijn."
+            },
+            {
+              "ar": "من فوقاش؟",
+              "tr": "mən fuqāš?",
+              "nl": "Sinds wanneer?"
+            },
+            {
+              "ar": "من أول البارح. وما كليت والو.",
+              "tr": "mən uwwəl l-bārəḥ. u ma klīt wālu.",
+              "nl": "Sinds eergisteren. En ik heb niets gegeten."
+            },
+            {
+              "ar": "ما تخافيش، غير الرواح. خاصك ترتاحي وتشربي بزاف د الما.",
+              "tr": "ma txāfīš, ġīr r-rwāḥ. xəṣṣək tərtāḥi u tšərbi bəzzāf d l-ma.",
+              "nl": "Wees niet bang, het is maar een verkoudheid. Je moet uitrusten en veel water drinken."
+            },
+            {
+              "ar": "واش خاصني الدوا؟",
+              "tr": "wāš xəṣṣni d-dwa?",
+              "nl": "Heb ik medicijnen nodig?"
+            },
+            {
+              "ar": "إييه، كينة ف الصباح وكينة ف الليل. الله يجيب الشفا.",
+              "tr": "iyyəh, kīna f ṣ-ṣbāḥ u kīna f l-līl. ḷḷāh yjīb š-šfa.",
+              "nl": "Ja, 's ochtends een pil en 's avonds een pil. Beterschap."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "دوا",
+              "nl": "medicijn",
+              "woord": "da-j1-p3-l32-w09"
+            },
+            {
+              "ar": "كينة",
+              "nl": "pil",
+              "woord": "da-j1-p3-l32-w10"
+            },
+            {
+              "ar": "سيرو",
+              "nl": "siroop",
+              "woord": "da-j1-p3-l32-w11"
+            },
+            {
+              "ar": "ليبرة",
+              "nl": "prik",
+              "woord": "da-j1-p3-l32-w12"
+            },
+            {
+              "ar": "سبيطار",
+              "nl": "ziekenhuis",
+              "woord": "da-j1-p3-l32-w13"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "كحة",
+              "nl": "hoest",
+              "woord": "da-j1-p3-l32-w03"
+            },
+            {
+              "ar": "دوخة",
+              "nl": "duizeligheid",
+              "woord": "da-j1-p3-l32-w04"
+            },
+            {
+              "ar": "حساسية",
+              "nl": "allergie",
+              "woord": "da-j1-p3-l32-w05"
+            },
+            {
+              "ar": "فرملية",
+              "nl": "verpleegster",
+              "woord": "da-j1-p3-l32-w15"
+            },
+            {
+              "ar": "حسن",
+              "nl": "beter",
+              "woord": "da-j1-p3-l32-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-dokter",
+          "tekst": "فيا السخانة",
+          "vraag": "Wat heeft deze persoon?",
+          "opties": [
+            "koorts",
+            "honger",
+            "een allergie"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *fiya s-sxāna*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-dokter",
+          "vraag": "De apotheker zegt {ar|الله يجيب الشفا}. Wat antwoord je?",
+          "opties": [
+            "آمين",
+            "بصحتك",
+            "بلا جميل"
+          ],
+          "juist": 0,
+          "uitleg": "*Amen*: moge het zo zijn.",
+          "woord": "da-j1-p3-l32-w22"
+        }
+      ]
+    },
+    {
+      "titel": "Klachten",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-dokter",
+          "zin": "بنتي ___ الرواح.",
+          "nl": "Mijn dochter is verkouden.",
+          "antwoord": [
+            "فيها"
+          ],
+          "uitleg": "*In haar*: {ar|فيها}.",
+          "woordbank": [
+            "فيها",
+            "عندها",
+            "فيه"
+          ],
+          "woord": "da-j1-p3-l32-w02"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-dokter",
+          "zin": "___ حساسية من الحليب.",
+          "nl": "Ik heb een allergie voor melk.",
+          "antwoord": [
+            "عندي"
+          ],
+          "uitleg": "Een allergie heb je altijd: {ar|عندي}.",
+          "woordbank": [
+            "عندي",
+            "فيا",
+            "خاصني"
+          ],
+          "woord": "da-j1-p3-l32-w05"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-dokter",
+          "instructie": "Geef de vorm van \"ik heb last van\" (ف + uitgang):",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "فيا",
+              "tr": "fiya"
+            },
+            {
+              "label": "jij",
+              "antwoord": "فيك",
+              "tr": "fīk"
+            },
+            {
+              "label": "hij",
+              "antwoord": "فيه",
+              "tr": "fih"
+            },
+            {
+              "label": "wij",
+              "antwoord": "فينا",
+              "tr": "fīna"
+            }
+          ],
+          "uitleg": "Zelfde rijtje als {ar|ليا}."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-dokter",
+          "vraag": "Hoe vraagt de dokter wat er is?",
+          "opties": [
+            "شنو فيك؟",
+            "شكون فيك؟",
+            "شنو بغيتي؟"
+          ],
+          "juist": 0,
+          "uitleg": "*Wat zit er in je?*"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-dokter",
+          "tekst": "من فوقاش كايضرك راسك؟",
+          "vraag": "Wat vraagt de dokter?",
+          "opties": [
+            "Sinds wanneer heb je hoofdpijn?",
+            "Waarom heb je hoofdpijn?",
+            "Heb je hoofdpijn?"
+          ],
+          "juist": 0,
+          "uitleg": "*mən fuqāš*: sinds wanneer."
+        }
+      ]
+    },
+    {
+      "titel": "Advies",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-dokter",
+          "zin": "خاصك ___ بزاف د الما.",
+          "nl": "Je moet veel water drinken.",
+          "antwoord": [
+            "تشرب"
+          ],
+          "uitleg": "Na {ar|خاصك} geen *ka-*.",
+          "woordbank": [
+            "تشرب",
+            "كاتشرب",
+            "شربتي"
+          ],
+          "woord": "da-j1-p3-l32-w08"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-dokter",
+          "zin": "خاصني ___ عند الطبيب.",
+          "nl": "Ik moet naar de dokter.",
+          "antwoord": [
+            "نمشي"
+          ],
+          "uitleg": "*kan-mši → nəmši*.",
+          "woordbank": [
+            "نمشي",
+            "كانمشي",
+            "مشيت"
+          ],
+          "woord": "da-j1-p3-l32-w07"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-dokter",
+          "tekst": "خود الدوا قبل الماكلة",
+          "vraag": "Wanneer neem je het medicijn?",
+          "opties": [
+            "voor het eten",
+            "na het eten",
+            "'s avonds"
+          ],
+          "juist": 0,
+          "uitleg": "*qbəl*: voor."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-dokter",
+          "nl": "Je moet deze pil na het eten nemen.",
+          "woorden": [
+            "خاصك",
+            "تاخد",
+            "هاد",
+            "الكينة",
+            "بعد",
+            "الماكلة."
+          ],
+          "uitleg": "{ar|خاصك} + *tāxud*."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-dokter",
+          "nl": "Wees niet bang, het is niets.",
+          "woorden": [
+            "ما",
+            "تخافش،",
+            "ما",
+            "كاين",
+            "والو."
+          ],
+          "uitleg": "*Er is niets*: {ar|ما كاين والو}."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-dokter",
+          "bron": "خاصك ترتاح اليوم.",
+          "antwoorden": [
+            "je moet vandaag uitrusten",
+            "je moet uitrusten vandaag",
+            "je moet vandaag rusten",
+            "jij moet vandaag uitrusten",
+            "jij moet uitrusten vandaag",
+            "jij moet vandaag rusten"
+          ],
+          "uitleg": "*tərtāḥ*: uitrusten, zonder *ka-*.",
+          "tr": "xəṣṣək tərtāḥ l-yūm.",
+          "woord": "da-j1-p3-l32-w19"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-dokter",
+          "bron": "ولدي فيه السخانة من البارح.",
+          "antwoorden": [
+            "mijn zoon heeft sinds gisteren koorts",
+            "mijn zoon heeft al sinds gisteren koorts",
+            "mijn zoon heeft koorts sinds gisteren"
+          ],
+          "uitleg": "{ar|فيه}: in hem.",
+          "tr": "wəldi fih s-sxāna mən l-bārəḥ.",
+          "woord": "da-j1-p3-l32-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-dokter",
+          "bron": "Ik heb koorts.",
+          "antwoorden": [
+            "فيا السخانة",
+            "فيا سخانة",
+            "عندي السخانة"
+          ],
+          "uitleg": "*fiya s-sxāna*.",
+          "woord": "da-j1-p3-l32-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-dokter",
+          "bron": "Ik heb een medicijn nodig.",
+          "antwoorden": [
+            "خاصني الدوا",
+            "خاصني شي دوا",
+            "خاصني الدواء",
+            "خاصني دوا"
+          ],
+          "uitleg": "*xəṣṣni d-dwa*.",
+          "woord": "da-j1-p3-l32-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-dokter",
+          "bron": "Waar is het ziekenhuis?",
+          "antwoorden": [
+            "فين السبيطار",
+            "فين سبيطار",
+            "فين كاين السبيطار",
+            "فين كاين سبيطار"
+          ],
+          "uitleg": "*fīn s-sbīṭār?*",
+          "woord": "da-j1-p3-l32-w13"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-dokter",
+          "opdracht": "Speel hardop een bezoek aan de dokter: groeten, drie klachten, sinds wanneer, een vraag over de medicijnen en afscheid. Speel ook de dokter.",
+          "model": [
+            {
+              "ar": "شنو فيك؟ — فيا الكحة وكايضرني صدري من السبت.",
+              "tr": "šnu fīk? — fiya l-kəḥḥa u kayḍərrni ṣədri mən s-səbt.",
+              "nl": "Wat heb je? — Ik hoest en heb sinds zaterdag pijn op mijn borst."
+            },
+            {
+              "ar": "خاصك ترتاح وتاخد هاد السيرو. — شحال د المرات ف النهار؟",
+              "tr": "xəṣṣək tərtāḥ u tāxud had s-sīru. — šḥāl d l-mərrāt f n-nhār?",
+              "nl": "Je moet uitrusten en deze siroop nemen. — Hoeveel keer per dag?"
+            }
+          ],
+          "checklist": [
+            "Ik noemde drie klachten met *fiya* of *kayḍərrni*.",
+            "Ik zei sinds wanneer.",
+            "De dokter gaf advies met *xəṣṣək* + werkwoord zonder *ka-*.",
+            "Ik vroeg hoe vaak ik het medicijn neem."
+          ],
+          "uitleg": "Bij de dokter helpt het om eerst thuis hardop te oefenen, ook in je moedertaal."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "كابيني",
+            "nl": "praktijk",
+            "woord": "da-j1-p3-l32-w14"
+          },
+          {
+            "ar": "بعد",
+            "nl": "na",
+            "woord": "da-j1-p3-l32-w18"
+          },
+          {
+            "ar": "كانحس",
+            "nl": "ik voel",
+            "woord": "da-j1-p3-l32-w06"
+          },
+          {
+            "ar": "ما تخافش",
+            "nl": "wees niet bang",
+            "woord": "da-j1-p3-l32-w21"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|فيا الرواح}?",
+        "opties": [
+          "ik ben verkouden",
+          "ik ben moe",
+          "ik heb het warm"
+        ],
+        "juist": 0,
+        "uitleg": "*fiya r-rwāḥ*.",
+        "woord": "da-j1-p3-l32-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dokter",
+        "vraag": "Waar haal je medicijnen?",
+        "opties": [
+          "ف الفرماسيان",
+          "ف البوسطة",
+          "ف السينما"
+        ],
+        "juist": 0,
+        "uitleg": "De apotheek.",
+        "woord": "da-j1-p2-l15-w19"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dokter",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "خاصك تنعس",
+          "خاصك كاتنعس",
+          "كاخاصك تنعس"
+        ],
+        "juist": 0,
+        "uitleg": "Na {ar|خاصك} het kale werkwoord.",
+        "woord": "da-j1-p3-l32-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-dokter",
+        "vraag": "Wat is het verschil tussen {ar|فيا} en {ar|عندي}?",
+        "opties": [
+          "wat je overkomt en wat je hebt",
+          "wat je hebt en wat je overkomt",
+          "Er is geen verschil."
+        ],
+        "juist": 0,
+        "uitleg": "*fiya l-jūʿ*, maar *ʿəndi ktāb*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-dokter",
+        "tekst": "خاصك كينة ف الصباح",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Je hebt 's ochtends een pil nodig.",
+          "Je hebt 's avonds een pil nodig.",
+          "Je hebt 's ochtends een prik nodig."
+        ],
+        "juist": 0,
+        "uitleg": "*kīna f ṣ-ṣbāḥ*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-dokter",
+        "tekst": "جدي ف السبيطار",
+        "vraag": "Waar is opa?",
+        "opties": [
+          "in het ziekenhuis",
+          "bij de apotheek",
+          "in de praktijk"
+        ],
+        "juist": 0,
+        "uitleg": "*s-sbīṭār*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-dokter",
+        "zin": "ختي ___ الدوخة.",
+        "nl": "Mijn zus is duizelig.",
+        "antwoord": [
+          "فيها"
+        ],
+        "uitleg": "*In haar*.",
+        "woordbank": [
+          "فيها",
+          "فيك",
+          "عندو"
+        ],
+        "woord": "da-j1-p3-l32-w04"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-dokter",
+        "zin": "خاصني ___ شوية.",
+        "nl": "Ik moet even uitrusten.",
+        "antwoord": [
+          "نرتاح"
+        ],
+        "uitleg": "Kale vorm voor ik: *n-*.",
+        "woordbank": [
+          "نرتاح",
+          "كانرتاح",
+          "رتاح"
+        ],
+        "woord": "da-j1-p3-l32-w19"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-dokter",
+        "nl": "Sinds wanneer heb je deze hoest?",
+        "woorden": [
+          "من",
+          "فوقاش",
+          "فيك",
+          "هاد",
+          "الكحة؟"
+        ],
+        "uitleg": "Vraagwoord vooraan."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-dokter",
+        "bron": "الحمد لله، اليوم أنا حسن.",
+        "antwoorden": [
+          "gelukkig, vandaag ben ik beter",
+          "gelukkig, vandaag ben ik beter met mij",
+          "gelukkig, vandaag gaat het beter",
+          "gelukkig, vandaag gaat het beter met mij",
+          "gelukkig vandaag ben ik beter",
+          "gelukkig vandaag ben ik beter met mij",
+          "gelukkig vandaag gaat het beter",
+          "gelukkig vandaag gaat het beter met mij",
+          "godzijdank, vandaag ben ik beter",
+          "godzijdank, vandaag ben ik beter met mij",
+          "godzijdank, vandaag gaat het beter",
+          "godzijdank, vandaag gaat het beter met mij",
+          "godzijdank vandaag ben ik beter",
+          "godzijdank vandaag ben ik beter met mij",
+          "godzijdank vandaag gaat het beter",
+          "godzijdank vandaag gaat het beter met mij",
+          "gelukkig, ik ben vandaag beter",
+          "gelukkig, ik ben vandaag beter met mij",
+          "gelukkig, het gaat vandaag beter",
+          "gelukkig, het gaat vandaag beter met mij",
+          "gelukkig ik ben vandaag beter",
+          "gelukkig ik ben vandaag beter met mij",
+          "gelukkig het gaat vandaag beter",
+          "gelukkig het gaat vandaag beter met mij",
+          "godzijdank, ik ben vandaag beter",
+          "godzijdank, ik ben vandaag beter met mij",
+          "godzijdank, het gaat vandaag beter",
+          "godzijdank, het gaat vandaag beter met mij",
+          "godzijdank ik ben vandaag beter",
+          "godzijdank ik ben vandaag beter met mij",
+          "godzijdank het gaat vandaag beter",
+          "godzijdank het gaat vandaag beter met mij",
+          "gelukkig, vandaag voel ik me beter",
+          "gelukkig vandaag voel ik me beter",
+          "godzijdank, vandaag voel ik me beter",
+          "godzijdank vandaag voel ik me beter"
+        ],
+        "uitleg": "{ar|حسن} is *beter*.",
+        "tr": "l-ḥəmdu li-llāh, l-yūm āna ḥsən.",
+        "woord": "da-j1-p3-l32-w20"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-dokter",
+        "bron": "Je moet uitrusten. (tegen een man)",
+        "antwoorden": [
+          "خاصك ترتاح",
+          "خاصك ترتاح شوية"
+        ],
+        "uitleg": "*xəṣṣək tərtāḥ*.",
+        "woord": "da-j1-p3-l32-w08"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-dokter",
+        "bron": "Mijn zoon heeft koorts.",
+        "antwoorden": [
+          "ولدي فيه السخانة",
+          "ولدي فيه سخانة",
+          "ولدي عندو السخانة"
+        ],
+        "uitleg": "*wəldi fih s-sxāna*.",
+        "woord": "da-j1-p3-l32-w01"
+      }
+    ]
+  }
+}

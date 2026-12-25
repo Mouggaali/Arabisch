@@ -1,0 +1,1248 @@
+{
+  "id": "da-j2-p5-l56",
+  "code": "L56",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Iets is kapot",
+  "thema": "Een probleem uitleggen en hulp regelen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "zeggen dat iets kapot, dicht of gestolen is.",
+    "werkwoorden met *t-* gebruiken als er geen dader is.",
+    "een vakman bellen en een afspraak maken."
+  ],
+  "woorden": [
+    {
+      "id": "da-j2-p5-l56-w01",
+      "ar": "تسد",
+      "tr": "ttsədd",
+      "nl": [
+        "het ging dicht, het werd gesloten"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l56-w02",
+      "ar": "تقطع",
+      "tr": "tqəṭṭəʿ",
+      "nl": [
+        "het scheurde, het brak af"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l56-w03",
+      "ar": "تكتب",
+      "tr": "ttəktəb",
+      "nl": [
+        "het werd geschreven"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l56-w04",
+      "ar": "تخسر",
+      "tr": "txəssər",
+      "nl": [
+        "het ging kapot"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l56-w05",
+      "ar": "تصلح",
+      "tr": "tṣəlləḥ",
+      "nl": [
+        "het werd gemaakt, gerepareerd"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "تصاوب"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l56-w06",
+      "ar": "تسرق",
+      "tr": "ttəsrəq",
+      "nl": [
+        "het werd gestolen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l56-w07",
+      "ar": "تباع",
+      "tr": "ttbāʿ",
+      "nl": [
+        "het werd verkocht"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l56-w08",
+      "ar": "ما كايخدمش",
+      "tr": "ma kayxdəmš",
+      "nl": [
+        "het doet het niet"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "ماكايخدمش"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l56-w09",
+      "ar": "مشا الضو",
+      "tr": "mša ḍ-ḍu",
+      "nl": [
+        "de stroom is uitgevallen"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *het licht ging weg*.",
+      "alt": [
+        "تقطع الضو"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l56-w10",
+      "ar": "كايسيل",
+      "tr": "kaysīl",
+      "nl": [
+        "het lekt, het stroomt"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j2-p5-l56-w11",
+      "ar": "پلومبي",
+      "tr": "plumbi",
+      "nl": [
+        "loodgieter"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*plombier*).",
+      "alt": [
+        "بلومبي"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l56-w12",
+      "ar": "تريسيان",
+      "tr": "trisyān",
+      "nl": [
+        "elektricien"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*électricien*)."
+    },
+    {
+      "id": "da-j2-p5-l56-w13",
+      "ar": "ميكانيسيان",
+      "tr": "mikanisyān",
+      "nl": [
+        "monteur"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans."
+    },
+    {
+      "id": "da-j2-p5-l56-w14",
+      "ar": "روبيني",
+      "tr": "rubini",
+      "nl": [
+        "kraan"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*robinet*)."
+    },
+    {
+      "id": "da-j2-p5-l56-w15",
+      "ar": "قادوس",
+      "tr": "qādūs",
+      "nl": [
+        "afvoerpijp"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j2-p5-l56-w16",
+      "ar": "ماكينة",
+      "tr": "mākina",
+      "nl": [
+        "machine"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "{ar|ماكينة د الصابون}: wasmachine."
+    },
+    {
+      "id": "da-j2-p5-l56-w17",
+      "ar": "شوفو",
+      "tr": "šufu",
+      "nl": [
+        "boiler, geiser"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*chauffe-eau*)."
+    },
+    {
+      "id": "da-j2-p5-l56-w18",
+      "ar": "پانة",
+      "tr": "pāna",
+      "nl": [
+        "pech, storing"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*panne*).",
+      "alt": [
+        "بانة"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l56-w19",
+      "ar": "پياس",
+      "tr": "pyās",
+      "nl": [
+        "onderdeel"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*pièce*).",
+      "alt": [
+        "بياس"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l56-w20",
+      "ar": "گارانتي",
+      "tr": "garānti",
+      "nl": [
+        "garantie"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "كارانتي"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l56-w21",
+      "ar": "صلح",
+      "tr": "ṣəlləḥ",
+      "nl": [
+        "maak, repareer"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "صاوب"
+      ]
+    },
+    {
+      "id": "da-j2-p5-l56-w22",
+      "ar": "مستعجل",
+      "tr": "mstəʿjəl",
+      "nl": [
+        "dringend",
+        "gehaast"
+      ],
+      "soort": "bijvoeglijk naamwoord",
+      "alt": [
+        "مزروب"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Niemand deed het: de t- ervoor",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "الكاس تهرس.",
+              "tr": "l-kās thərrəs.",
+              "nl": "Het glas is gebroken."
+            },
+            {
+              "ar": "الباب تسد.",
+              "tr": "l-bāb ttsədd.",
+              "nl": "De deur is dichtgegaan."
+            },
+            {
+              "ar": "الطوموبيل تسرقات!",
+              "tr": "ṭ-ṭumubīl ttsərqat!",
+              "nl": "De auto is gestolen!"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Weet je niet wie het deed, of wil je het niet zeggen? Zet dan een **t-** voor het werkwoord. Het ding waarmee iets gebeurt, wordt de hoofdpersoon:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Iemand doet het",
+            "Het gebeurt",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "هرس|hərrəs",
+              "تهرس|thərrəs",
+              "breken"
+            ],
+            [
+              "سد|sədd",
+              "تسد|ttsədd",
+              "dichtdoen / dichtgaan"
+            ],
+            [
+              "قطع|qəṭṭəʿ",
+              "تقطع|tqəṭṭəʿ",
+              "snijden / afbreken"
+            ],
+            [
+              "كتب|ktəb",
+              "تكتب|ttəktəb",
+              "schrijven / geschreven worden"
+            ],
+            [
+              "باع|bāʿ",
+              "تباع|ttbāʿ",
+              "verkopen / verkocht worden"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Het Nederlands heeft er een extra werkwoord voor nodig: *worden* (*het wordt verkocht*) of *is* (*het is gestolen*). Het Darija plakt er één letter voor. En het is een redder in nood: *l-kās thərrəs* betekent dat **niemand** iets fout deed. Kinderen leren het snel."
+        },
+        {
+          "type": "letop",
+          "md": "Voor een korte stam hoor je de *t* lang: *ttsədd, ttbāʿ*. Geschreven wordt er maar één."
+        }
+      ]
+    },
+    {
+      "titel": "De t- vervoegt gewoon mee",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Wat",
+            "Verleden",
+            "Heden"
+          ],
+          "rijen": [
+            [
+              "het glas",
+              "تهرس|thərrəs",
+              "كايتهرس|kaythərrəs"
+            ],
+            [
+              "de deur (m)",
+              "تسد|ttsədd",
+              "كايتسد|kayttsədd"
+            ],
+            [
+              "de auto (v)",
+              "تباعت|ttbāʿət",
+              "كاتتباع|kattəttbāʿ"
+            ],
+            [
+              "de borden",
+              "تهرسو|thərrsu",
+              "كايتهرسو|kaythərrsu"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "هاد الباب ما كايتسدش.",
+              "tr": "had l-bāb ma kayttsəddš.",
+              "nl": "Deze deur gaat niet dicht."
+            },
+            {
+              "ar": "هادشي ما كايتاكلش!",
+              "tr": "hādši ma kayttākəlš!",
+              "nl": "Dit is niet te eten!"
+            }
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In het heden krijgt het er een betekenis bij: **het kan (niet)**. *Ma kayttākəlš* is *het wordt niet gegeten*, dus *het is niet te eten*. Hetzelfde trucje als *dat eet niet* in het Vlaams."
+        },
+        {
+          "type": "letop",
+          "md": "Noem je de dader toch, gebruik dan gewoon de actieve zin: {ar|الشفار سرق الطوموبيل}."
+        }
+      ]
+    },
+    {
+      "titel": "Hulp regelen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Stap",
+            "Darija",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "wat is er?",
+              "الشوفو ما كايخدمش|š-šufu ma kayxdəmš",
+              "de boiler doet het niet"
+            ],
+            [
+              "sinds wanneer?",
+              "من البارح|mən l-bārəḥ",
+              "sinds gisteren"
+            ],
+            [
+              "kan het gemaakt?",
+              "واش كايتصلح؟|wāš kaytṣəlləḥ?",
+              "is het te repareren?"
+            ],
+            [
+              "hoelang?",
+              "شحال غادي ياخد؟|šḥāl ġādi yāxud?",
+              "hoelang duurt het?"
+            ],
+            [
+              "hoe duur?",
+              "شحال غادي تحسب عليا؟|šḥāl ġādi təḥsəb ʿliya?",
+              "wat gaat u rekenen?"
+            ]
+          ],
+          "arKolommen": [
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|ما كايخدمش} is letterlijk *hij werkt niet*. Net als bij ons kan een machine werken én kapot zijn. Met deze ene zin meld je elke storing."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: water op de vloer",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ألو، المعلم؟ عندي مشكل ف الكوزينة. الروبيني كايسيل.",
+              "tr": "ʾalu, l-mʿəlləm? ʿəndi muškil f l-kuzīna. r-rubini kaysīl.",
+              "nl": "Hallo, bent u de vakman? Ik heb een probleem in de keuken. De kraan lekt."
+            },
+            {
+              "ar": "من فوقاش؟",
+              "tr": "mən fuqāš?",
+              "nl": "Sinds wanneer?"
+            },
+            {
+              "ar": "من البارح. واليوم تقطع القادوس! الما ف كل بلاصة.",
+              "tr": "mən l-bārəḥ. u l-yūm tqəṭṭəʿ l-qādūs! l-ma f kul blāṣa.",
+              "nl": "Sinds gisteren. En vandaag brak de afvoerpijp! Er ligt overal water."
+            },
+            {
+              "ar": "سد الما. أنا جاي من دابا نص ساعة.",
+              "tr": "sədd l-ma. āna jāy mən dāba nəṣṣ sāʿa.",
+              "nl": "Draai het water dicht. Ik kom over een half uur."
+            },
+            {
+              "ar": "واش كايتصلح ولا خاصو يتبدل؟",
+              "tr": "wāš kaytṣəlləḥ wəlla xəṣṣu yttbəddəl?",
+              "nl": "Is hij te maken of moet hij vervangen worden?"
+            },
+            {
+              "ar": "خاصني نشوفو. ما تخافش، كلشي كايتصلح!",
+              "tr": "xəṣṣni nšūfu. ma txāfš, kulši kaytṣəlləḥ!",
+              "nl": "Ik moet hem zien. Wees niet bang, alles is te maken!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "Een vakman spreek je aan met {ar|المعلم} (*l-mʿəlləm*): meester. Het klinkt vol respect en helpt bij de prijs."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-reparatie",
+          "paren": [
+            {
+              "ar": "پلومبي",
+              "nl": "loodgieter",
+              "woord": "da-j2-p5-l56-w11"
+            },
+            {
+              "ar": "تريسيان",
+              "nl": "elektricien",
+              "woord": "da-j2-p5-l56-w12"
+            },
+            {
+              "ar": "ميكانيسيان",
+              "nl": "monteur",
+              "woord": "da-j2-p5-l56-w13"
+            },
+            {
+              "ar": "روبيني",
+              "nl": "kraan",
+              "woord": "da-j2-p5-l56-w14"
+            },
+            {
+              "ar": "ماكينة",
+              "nl": "machine",
+              "woord": "da-j2-p5-l56-w16"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-lijdend",
+          "paren": [
+            {
+              "ar": "تخسر",
+              "nl": "het ging kapot",
+              "woord": "da-j2-p5-l56-w04"
+            },
+            {
+              "ar": "تسرق",
+              "nl": "het werd gestolen",
+              "woord": "da-j2-p5-l56-w06"
+            },
+            {
+              "ar": "تباع",
+              "nl": "het werd verkocht",
+              "woord": "da-j2-p5-l56-w07"
+            },
+            {
+              "ar": "تصلح",
+              "nl": "het werd gemaakt",
+              "woord": "da-j2-p5-l56-w05"
+            },
+            {
+              "ar": "تسد",
+              "nl": "het ging dicht",
+              "woord": "da-j2-p5-l56-w01"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-reparatie",
+          "tekst": "مشا الضو",
+          "vraag": "Wat is er gebeurd?",
+          "opties": [
+            "De stroom is uitgevallen.",
+            "Het licht ging aan.",
+            "Het water is afgesloten."
+          ],
+          "juist": 0,
+          "uitleg": "*mša ḍ-ḍu*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-reparatie",
+          "vraag": "De kraan lekt. Wie bel je?",
+          "opties": [
+            "الپلومبي",
+            "الميكانيسيان",
+            "التريسيان"
+          ],
+          "juist": 0,
+          "uitleg": "De loodgieter.",
+          "woord": "da-j2-p5-l56-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Met t-",
+      "items": [
+        {
+          "type": "meerkeuze",
+          "tag": "da-lijdend",
+          "vraag": "Wat betekent {ar|الكاس تهرس}?",
+          "opties": [
+            "Het glas is gebroken.",
+            "Hij brak het glas.",
+            "Breek het glas."
+          ],
+          "juist": 0,
+          "uitleg": "Niemand is de dader.",
+          "woord": "da-j1-p3-l27-w08"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-lijdend",
+          "zin": "البيسكليت ديالي ___ البارح.",
+          "nl": "Mijn fiets is gisteren gestolen.",
+          "antwoord": [
+            "تسرقات"
+          ],
+          "uitleg": "{ar|بيسكليت} is vrouwelijk.",
+          "woordbank": [
+            "تسرقات",
+            "تسرق",
+            "سرقات"
+          ],
+          "woord": "da-j2-p5-l56-w06"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-lijdend",
+          "zin": "هاد السرجم ما ___.",
+          "nl": "Dit raam gaat niet dicht.",
+          "antwoord": [
+            "كايتسدش"
+          ],
+          "uitleg": "Heden met *t-*: het kan niet.",
+          "woordbank": [
+            "كايتسدش",
+            "كايسدش",
+            "تسدش"
+          ],
+          "woord": "da-j2-p5-l56-w01"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-lijdend",
+          "instructie": "Zet {ar|تهرس} (breken) in de verleden tijd:",
+          "rijen": [
+            {
+              "label": "hij",
+              "antwoord": "تهرس",
+              "tr": "thərrəs"
+            },
+            {
+              "label": "zij (één vrouw)",
+              "antwoord": "تهرسات",
+              "tr": "thərrsat"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "تهرسو",
+              "tr": "thərrsu"
+            }
+          ],
+          "uitleg": "*thərrəs, thərrsat, thərrsu*."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-lijdend",
+          "instructie": "Maak \"het gebeurt vanzelf\" (verleden, hij):",
+          "rijen": [
+            {
+              "label": "كتب",
+              "antwoord": "تكتب",
+              "tr": "ttəktəb"
+            },
+            {
+              "label": "باع",
+              "antwoord": "تباع",
+              "tr": "ttbāʿ"
+            },
+            {
+              "label": "قطع",
+              "antwoord": "تقطع",
+              "tr": "tqəṭṭəʿ"
+            }
+          ],
+          "uitleg": "Zet er *t-* voor."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-lijdend",
+          "tekst": "الدار تباعت الشهر اللي فات",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "Het huis is vorige maand verkocht.",
+            "Hij verkocht vorige maand huizen.",
+            "Het huis is vorige maand gekocht."
+          ],
+          "juist": 0,
+          "uitleg": "*d-dār ttbāʿət*."
+        }
+      ]
+    },
+    {
+      "titel": "Een probleem oplossen",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-reparatie",
+          "zin": "الماكينة ما ___ من البارح.",
+          "nl": "De machine doet het sinds gisteren niet.",
+          "antwoord": [
+            "كاتخدمش"
+          ],
+          "uitleg": "{ar|ماكينة} is vrouwelijk.",
+          "woordbank": [
+            "كاتخدمش",
+            "كايخدمش",
+            "كاينش"
+          ],
+          "woord": "da-j2-p5-l56-w08"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-reparatie",
+          "nl": "Is de telefoon te repareren of moet ik een nieuwe kopen?",
+          "woorden": [
+            "واش",
+            "التيليفون",
+            "كايتصلح",
+            "ولا",
+            "خاصني",
+            "نشري",
+            "واحد",
+            "جديد؟"
+          ],
+          "uitleg": "{ar|ولا}: of."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-reparatie",
+          "nl": "De boiler is kapot, kunt u vandaag komen?",
+          "woorden": [
+            "الشوفو",
+            "خاسر،",
+            "واش",
+            "تقدر",
+            "تجي",
+            "اليوم؟"
+          ],
+          "uitleg": "Probleem, dan de vraag.",
+          "ook": [
+            [
+              "الشوفو",
+              "خاسر،",
+              "واش",
+              "اليوم؟",
+              "تقدر",
+              "تجي"
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-reparatie",
+          "tekst": "خاصنا نبدلو هاد الپياس، غادي ياخد يومين",
+          "vraag": "Hoelang gaat het duren?",
+          "opties": [
+            "twee dagen",
+            "twee uur",
+            "twee weken"
+          ],
+          "juist": 0,
+          "uitleg": "*ġādi yāxud yūmayn*."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-lijdend",
+          "bron": "هاد الكلمة كاتكتب بالقاف.",
+          "antwoorden": [
+            "dit woord schrijf je met een qaf",
+            "dit woord schrijf je met een qaf geschreven",
+            "dit woord schrijf je met de qaf",
+            "dit woord schrijf je met de qaf geschreven",
+            "dit woord schrijf je met qaf",
+            "dit woord schrijf je met qaf geschreven",
+            "dit woord wordt geschreven met een qaf",
+            "dit woord wordt geschreven met een qaf geschreven",
+            "dit woord wordt geschreven met de qaf",
+            "dit woord wordt geschreven met de qaf geschreven",
+            "dit woord wordt geschreven met qaf",
+            "dit woord wordt geschreven met qaf geschreven",
+            "dit woord wordt met een qaf",
+            "dit woord wordt met een qaf geschreven",
+            "dit woord wordt met de qaf",
+            "dit woord wordt met de qaf geschreven",
+            "dit woord wordt met qaf",
+            "dit woord wordt met qaf geschreven",
+            "dit woord wordt met een qaf geschreven",
+            "dit woord wordt met de qaf geschreven",
+            "dit woord wordt met qaf geschreven"
+          ],
+          "uitleg": "Het Nederlands zegt hier vaak *je*.",
+          "tr": "had l-kəlma kattəktəb b l-qāf.",
+          "woord": "da-j2-p5-l56-w03"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-reparatie",
+          "bron": "الطوموبيل وقفات بيا ف الطريق، فيها پانة.",
+          "antwoorden": [
+            "de auto hield er onderweg mee op, hij heeft pech",
+            "de auto hield er onderweg mee op, er is een storing",
+            "de auto hield er onderweg mee op, hij heeft een storing",
+            "de auto hield er onderweg mee op hij heeft pech",
+            "de auto hield er onderweg mee op er is een storing",
+            "de auto hield er onderweg mee op hij heeft een storing",
+            "de auto stopte onderweg, hij heeft pech",
+            "de auto stopte onderweg, er is een storing",
+            "de auto stopte onderweg, hij heeft een storing",
+            "de auto stopte onderweg hij heeft pech",
+            "de auto stopte onderweg er is een storing",
+            "de auto stopte onderweg hij heeft een storing",
+            "de auto is onderweg gestopt, hij heeft pech",
+            "de auto is onderweg gestopt, er is een storing",
+            "de auto is onderweg gestopt, hij heeft een storing",
+            "de auto is onderweg gestopt hij heeft pech",
+            "de auto is onderweg gestopt er is een storing",
+            "de auto is onderweg gestopt hij heeft een storing",
+            "de auto bleef onderweg stilstaan, hij heeft pech",
+            "de auto bleef onderweg stilstaan, er is een storing",
+            "de auto bleef onderweg stilstaan, hij heeft een storing",
+            "de auto bleef onderweg stilstaan hij heeft pech",
+            "de auto bleef onderweg stilstaan er is een storing",
+            "de auto bleef onderweg stilstaan hij heeft een storing",
+            "mijn auto hield er onderweg mee op, hij heeft pech",
+            "mijn auto hield er onderweg mee op, er is een storing",
+            "mijn auto hield er onderweg mee op, hij heeft een storing",
+            "mijn auto hield er onderweg mee op hij heeft pech",
+            "mijn auto hield er onderweg mee op er is een storing",
+            "mijn auto hield er onderweg mee op hij heeft een storing",
+            "mijn auto stopte onderweg, hij heeft pech",
+            "mijn auto stopte onderweg, er is een storing",
+            "mijn auto stopte onderweg, hij heeft een storing",
+            "mijn auto stopte onderweg hij heeft pech",
+            "mijn auto stopte onderweg er is een storing",
+            "mijn auto stopte onderweg hij heeft een storing",
+            "mijn auto is onderweg gestopt, hij heeft pech",
+            "mijn auto is onderweg gestopt, er is een storing",
+            "mijn auto is onderweg gestopt, hij heeft een storing",
+            "mijn auto is onderweg gestopt hij heeft pech",
+            "mijn auto is onderweg gestopt er is een storing",
+            "mijn auto is onderweg gestopt hij heeft een storing",
+            "mijn auto bleef onderweg stilstaan, hij heeft pech",
+            "mijn auto bleef onderweg stilstaan, er is een storing",
+            "mijn auto bleef onderweg stilstaan, hij heeft een storing",
+            "mijn auto bleef onderweg stilstaan hij heeft pech",
+            "mijn auto bleef onderweg stilstaan er is een storing",
+            "mijn auto bleef onderweg stilstaan hij heeft een storing"
+          ],
+          "uitleg": "{ar|وقفات بيا}: hij liet me staan.",
+          "tr": "ṭ-ṭumubīl wəqfat biya f ṭ-ṭrīq, fīha pāna.",
+          "woord": "da-j2-p5-l56-w18"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-lijdend",
+          "bron": "Het glas is gebroken.",
+          "antwoorden": [
+            "الكاس تهرس",
+            "الكاس تكسر"
+          ],
+          "uitleg": "*l-kās thərrəs*.",
+          "woord": "da-j1-p3-l27-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-reparatie",
+          "bron": "De kraan lekt.",
+          "antwoorden": [
+            "الروبيني كايسيل"
+          ],
+          "uitleg": "*r-rubini kaysīl*.",
+          "woord": "da-j2-p5-l56-w10"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-reparatie",
+          "bron": "Hij doet het niet.",
+          "antwoorden": [
+            "ما كايخدمش",
+            "ماكايخدمش",
+            "هو ما كايخدمش",
+            "هو ماكايخدمش"
+          ],
+          "uitleg": "*ma kayxdəmš*.",
+          "woord": "da-j2-p5-l56-w08"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-reparatie",
+          "opdracht": "Bel hardop drie vakmensen: loodgieter, elektricien en monteur. Leg elk keer uit wat er kapot is, sinds wanneer, vraag naar tijd en prijs en maak een afspraak.",
+          "model": [
+            {
+              "ar": "ألو، المعلم؟ الماكينة د الصابون تخسرات. ما بغاتش تدور.",
+              "tr": "ʾalu, l-mʿəlləm? l-mākina d ṣ-ṣābūn txəssrat. ma bġātš ddūr.",
+              "nl": "Hallo, vakman? De wasmachine is kapot. Hij wil niet draaien."
+            },
+            {
+              "ar": "واش كاتتصلح؟ وشحال غادي تحسب عليا؟",
+              "tr": "wāš kattṣəlləḥ? u šḥāl ġādi təḥsəb ʿliya?",
+              "nl": "Is hij te maken? En wat gaat u me rekenen?"
+            }
+          ],
+          "checklist": [
+            "Ik legde drie problemen uit.",
+            "Ik gebruikte minstens drie werkwoorden met *t-*.",
+            "Ik zei sinds wanneer met *mən*.",
+            "Ik vroeg naar de prijs en maakte een afspraak."
+          ],
+          "uitleg": "Kijk thuis rond: wat gaat niet open, niet dicht of niet aan? Zeg bij elk ding één zin."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-reparatie",
+        "paren": [
+          {
+            "ar": "قادوس",
+            "nl": "afvoerpijp",
+            "woord": "da-j2-p5-l56-w15"
+          },
+          {
+            "ar": "شوفو",
+            "nl": "boiler",
+            "woord": "da-j2-p5-l56-w17"
+          },
+          {
+            "ar": "پياس",
+            "nl": "onderdeel",
+            "woord": "da-j2-p5-l56-w19"
+          },
+          {
+            "ar": "گارانتي",
+            "nl": "garantie",
+            "woord": "da-j2-p5-l56-w20"
+          },
+          {
+            "ar": "مستعجل",
+            "nl": "dringend",
+            "woord": "da-j2-p5-l56-w22"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lijdend",
+        "vraag": "Wat vertelt de *t-* je?",
+        "opties": [
+          "dat het gebeurt zonder dader",
+          "dat het in de toekomst is",
+          "dat een vrouw het doet"
+        ],
+        "juist": 0,
+        "uitleg": "Het ding wordt de hoofdpersoon."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lijdend",
+        "vraag": "Welke zin noemt **geen** dader?",
+        "opties": [
+          "التيليفون تسرق",
+          "الشفار سرق التيليفون",
+          "سرقو التيليفون ديالي"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|تسرق}: het is gestolen.",
+        "woord": "da-j2-p5-l56-w06"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lijdend",
+        "vraag": "Wat betekent {ar|هاد الما ما كايتشربش}?",
+        "opties": [
+          "Dit water is niet te drinken.",
+          "Hij drinkt dit water niet.",
+          "Drink dit water niet."
+        ],
+        "juist": 0,
+        "uitleg": "Heden + *t-*: het kan niet."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-reparatie",
+        "vraag": "Hoe spreek je een vakman aan?",
+        "opties": [
+          "المعلم",
+          "الشيباني",
+          "الدري"
+        ],
+        "juist": 0,
+        "uitleg": "Meester.",
+        "woord": "da-j1-p3-l28-w16"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-reparatie",
+        "tekst": "الروبيني د الحمام كايسيل من الصباح",
+        "vraag": "Wat is het probleem?",
+        "opties": [
+          "een lekkende kraan in de badkamer",
+          "een lekkende kraan in de keuken",
+          "geen water in de badkamer"
+        ],
+        "juist": 0,
+        "uitleg": "*r-rubini d l-ḥəmmām*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-lijdend",
+        "tekst": "الطباسل تهرسو ف الرحيل",
+        "vraag": "Wanneer gingen de borden stuk?",
+        "opties": [
+          "bij de verhuizing",
+          "bij de afwas",
+          "op het feest"
+        ],
+        "juist": 0,
+        "uitleg": "*f r-rḥīl*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-lijdend",
+        "zin": "الباب ___ وأنا برا!",
+        "nl": "De deur is dichtgevallen en ik sta buiten!",
+        "antwoord": [
+          "تسد"
+        ],
+        "uitleg": "{ar|باب} is mannelijk.",
+        "woordbank": [
+          "تسد",
+          "سد",
+          "تسدات"
+        ],
+        "woord": "da-j2-p5-l56-w01"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-reparatie",
+        "instructie": "Zet {ar|تهرس} (breken) in het heden:",
+        "rijen": [
+          {
+            "label": "hij",
+            "antwoord": "كايتهرس",
+            "tr": "kaythərrəs"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "كاتتهرس",
+            "tr": "katthərrəs"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كايتهرسو",
+            "tr": "kaythərrsu"
+          }
+        ],
+        "uitleg": "*kaythərrəs, katthərrəs, kaythərrsu*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-reparatie",
+        "nl": "De elektricien komt morgen om de lamp te maken.",
+        "woorden": [
+          "التريسيان",
+          "غادي",
+          "يجي",
+          "غدا",
+          "باش",
+          "يصلح",
+          "الضو."
+        ],
+        "uitleg": "Doel: {ar|باش} + kaal werkwoord.",
+        "ook": [
+          [
+            "غدا",
+            "التريسيان",
+            "غادي",
+            "يجي",
+            "باش",
+            "يصلح",
+            "الضو."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-reparatie",
+        "bron": "ما تخلصش، مازال ف الگارانتي.",
+        "antwoorden": [
+          "betaal niet, het is nog in de garantie",
+          "betaal niet, het is nog onder garantie",
+          "betaal niet, het is nog onder de garantie",
+          "betaal niet, het zit nog in de garantie",
+          "betaal niet, het zit nog onder garantie",
+          "betaal niet, het zit nog onder de garantie",
+          "betaal niet, het valt nog in de garantie",
+          "betaal niet, het valt nog onder garantie",
+          "betaal niet, het valt nog onder de garantie",
+          "betaal niet, hij is nog in de garantie",
+          "betaal niet, hij is nog onder garantie",
+          "betaal niet, hij is nog onder de garantie",
+          "betaal niet, hij zit nog in de garantie",
+          "betaal niet, hij zit nog onder garantie",
+          "betaal niet, hij zit nog onder de garantie",
+          "betaal niet, hij valt nog in de garantie",
+          "betaal niet, hij valt nog onder garantie",
+          "betaal niet, hij valt nog onder de garantie",
+          "betaal niet het is nog in de garantie",
+          "betaal niet het is nog onder garantie",
+          "betaal niet het is nog onder de garantie",
+          "betaal niet het zit nog in de garantie",
+          "betaal niet het zit nog onder garantie",
+          "betaal niet het zit nog onder de garantie",
+          "betaal niet het valt nog in de garantie",
+          "betaal niet het valt nog onder garantie",
+          "betaal niet het valt nog onder de garantie",
+          "betaal niet hij is nog in de garantie",
+          "betaal niet hij is nog onder garantie",
+          "betaal niet hij is nog onder de garantie",
+          "betaal niet hij zit nog in de garantie",
+          "betaal niet hij zit nog onder garantie",
+          "betaal niet hij zit nog onder de garantie",
+          "betaal niet hij valt nog in de garantie",
+          "betaal niet hij valt nog onder garantie",
+          "betaal niet hij valt nog onder de garantie",
+          "je hoeft niet te betalen, het is nog in de garantie",
+          "je hoeft niet te betalen, het is nog onder garantie",
+          "je hoeft niet te betalen, het is nog onder de garantie",
+          "je hoeft niet te betalen, het zit nog in de garantie",
+          "je hoeft niet te betalen, het zit nog onder garantie",
+          "je hoeft niet te betalen, het zit nog onder de garantie",
+          "je hoeft niet te betalen, het valt nog in de garantie",
+          "je hoeft niet te betalen, het valt nog onder garantie",
+          "je hoeft niet te betalen, het valt nog onder de garantie",
+          "je hoeft niet te betalen, hij is nog in de garantie",
+          "je hoeft niet te betalen, hij is nog onder garantie",
+          "je hoeft niet te betalen, hij is nog onder de garantie",
+          "je hoeft niet te betalen, hij zit nog in de garantie",
+          "je hoeft niet te betalen, hij zit nog onder garantie",
+          "je hoeft niet te betalen, hij zit nog onder de garantie",
+          "je hoeft niet te betalen, hij valt nog in de garantie",
+          "je hoeft niet te betalen, hij valt nog onder garantie",
+          "je hoeft niet te betalen, hij valt nog onder de garantie",
+          "je hoeft niet te betalen het is nog in de garantie",
+          "je hoeft niet te betalen het is nog onder garantie",
+          "je hoeft niet te betalen het is nog onder de garantie",
+          "je hoeft niet te betalen het zit nog in de garantie",
+          "je hoeft niet te betalen het zit nog onder garantie",
+          "je hoeft niet te betalen het zit nog onder de garantie",
+          "je hoeft niet te betalen het valt nog in de garantie",
+          "je hoeft niet te betalen het valt nog onder garantie",
+          "je hoeft niet te betalen het valt nog onder de garantie",
+          "je hoeft niet te betalen hij is nog in de garantie",
+          "je hoeft niet te betalen hij is nog onder garantie",
+          "je hoeft niet te betalen hij is nog onder de garantie",
+          "je hoeft niet te betalen hij zit nog in de garantie",
+          "je hoeft niet te betalen hij zit nog onder garantie",
+          "je hoeft niet te betalen hij zit nog onder de garantie",
+          "je hoeft niet te betalen hij valt nog in de garantie",
+          "je hoeft niet te betalen hij valt nog onder garantie",
+          "je hoeft niet te betalen hij valt nog onder de garantie",
+          "niet betalen, het is nog in de garantie",
+          "niet betalen, het is nog onder garantie",
+          "niet betalen, het is nog onder de garantie",
+          "niet betalen, het zit nog in de garantie",
+          "niet betalen, het zit nog onder garantie",
+          "niet betalen, het zit nog onder de garantie",
+          "niet betalen, het valt nog in de garantie",
+          "niet betalen, het valt nog onder garantie",
+          "niet betalen, het valt nog onder de garantie",
+          "niet betalen, hij is nog in de garantie",
+          "niet betalen, hij is nog onder garantie",
+          "niet betalen, hij is nog onder de garantie",
+          "niet betalen, hij zit nog in de garantie",
+          "niet betalen, hij zit nog onder garantie",
+          "niet betalen, hij zit nog onder de garantie",
+          "niet betalen, hij valt nog in de garantie",
+          "niet betalen, hij valt nog onder garantie",
+          "niet betalen, hij valt nog onder de garantie",
+          "niet betalen het is nog in de garantie",
+          "niet betalen het is nog onder garantie",
+          "niet betalen het is nog onder de garantie",
+          "niet betalen het zit nog in de garantie",
+          "niet betalen het zit nog onder garantie",
+          "niet betalen het zit nog onder de garantie",
+          "niet betalen het valt nog in de garantie",
+          "niet betalen het valt nog onder garantie",
+          "niet betalen het valt nog onder de garantie",
+          "niet betalen hij is nog in de garantie",
+          "niet betalen hij is nog onder garantie",
+          "niet betalen hij is nog onder de garantie",
+          "niet betalen hij zit nog in de garantie",
+          "niet betalen hij zit nog onder garantie",
+          "niet betalen hij zit nog onder de garantie",
+          "niet betalen hij valt nog in de garantie",
+          "niet betalen hij valt nog onder garantie",
+          "niet betalen hij valt nog onder de garantie"
+        ],
+        "uitleg": "Verbod: *ma txəlləṣš*.",
+        "tr": "ma txəlləṣš, māzāl f l-garānti.",
+        "woord": "da-j2-p5-l56-w20"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-reparatie",
+        "bron": "De stroom is uitgevallen.",
+        "antwoorden": [
+          "مشا الضو",
+          "الضو مشا",
+          "تقطع الضو"
+        ],
+        "uitleg": "*mša ḍ-ḍu*.",
+        "woord": "da-j2-p5-l56-w09"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-lijdend",
+        "bron": "Mijn telefoon is gestolen.",
+        "antwoorden": [
+          "التيليفون ديالي تسرق",
+          "تسرق ليا التيليفون",
+          "تسرق التيليفون ديالي"
+        ],
+        "uitleg": "*t-tilifūn dyāli ttəsrəq*.",
+        "woord": "da-j2-p5-l56-w06"
+      }
+    ]
+  }
+}

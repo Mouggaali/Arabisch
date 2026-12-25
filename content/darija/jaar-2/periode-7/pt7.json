@@ -1,0 +1,817 @@
+{
+  "id": "da-j2-p7-pt7",
+  "code": "PT7",
+  "type": "periodetoets",
+  "dialect": "darija",
+  "titel": "Periodetoets 7",
+  "thema": "Alle leerdoelen van periode 7 (les 73 tot en met 84)",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "**Getoetst:** formules bij feest, bruiloft, geboorte en rouw (L73–L75).",
+    "**Getoetst:** verkleinwoorden en vergelijken (L76–L78).",
+    "**Getoetst:** fases, nadruk, duur en oorzaak (L79–L82).",
+    "**Getoetst:** spreekwoorden en verslag doen (L83, L84).",
+    "Geslaagd vanaf 70%. Maak eerst de herhalingslessen H19, H20 en H21."
+  ],
+  "woorden": [],
+  "grammatica": [],
+  "oefeningen": [],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "رمضان",
+            "nl": "ramadan",
+            "woord": "da-j2-p7-l73-w01"
+          },
+          {
+            "ar": "عريس",
+            "nl": "bruidegom",
+            "woord": "da-j2-p7-l74-w01"
+          },
+          {
+            "ar": "جنازة",
+            "nl": "begrafenis",
+            "woord": "da-j2-p7-l75-w13"
+          },
+          {
+            "ar": "فوطة",
+            "nl": "handdoek",
+            "woord": "da-j2-p7-l76-w07"
+          },
+          {
+            "ar": "مرقة",
+            "nl": "saus",
+            "woord": "da-j2-p7-l77-w13"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "جفاف",
+            "nl": "droogte",
+            "woord": "da-j2-p7-l78-w14"
+          },
+          {
+            "ar": "حكم",
+            "nl": "scheidsrechter",
+            "woord": "da-j2-p7-l79-w03"
+          },
+          {
+            "ar": "حلقة",
+            "nl": "aflevering",
+            "woord": "da-j2-p7-l80-w13"
+          },
+          {
+            "ar": "مهاجر",
+            "nl": "migrant",
+            "woord": "da-j2-p7-l81-w03"
+          },
+          {
+            "ar": "بيرمي",
+            "nl": "rijbewijs",
+            "woord": "da-j2-p7-l82-w05"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "كانصوم",
+            "nl": "ik vast",
+            "woord": "da-j2-p7-l73-w02"
+          },
+          {
+            "ar": "كانشطح",
+            "nl": "ik dans",
+            "woord": "da-j2-p7-l74-w17"
+          },
+          {
+            "ar": "كانزرع",
+            "nl": "ik zaai",
+            "woord": "da-j2-p7-l78-w11"
+          },
+          {
+            "ar": "كانغني",
+            "nl": "ik zing",
+            "woord": "da-j2-p7-l80-w02"
+          },
+          {
+            "ar": "كانسجل",
+            "nl": "ik neem op",
+            "woord": "da-j2-p7-l84-w01"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "koppelen",
+        "tag": "da-spreekwoorden",
+        "paren": [
+          {
+            "ar": "اللي فات مات",
+            "nl": "wat voorbij is, is voorbij",
+            "woord": "da-j2-p7-l83-w01"
+          },
+          {
+            "ar": "الجار قبل الدار",
+            "nl": "een goede buur is belangrijker dan het huis",
+            "woord": "da-j2-p7-l83-w06"
+          },
+          {
+            "ar": "يد وحدة ما كاتصفقش",
+            "nl": "samen sta je sterk",
+            "woord": "da-j2-p7-l83-w04"
+          },
+          {
+            "ar": "الفلوس وسخ الدنيا",
+            "nl": "geld is niet alles",
+            "woord": "da-j2-p7-l83-w13"
+          },
+          {
+            "ar": "الصبر مفتاح الفرج",
+            "nl": "geduld wordt beloond",
+            "woord": "da-j2-p7-l83-w03"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-feesten",
+        "vraag": "Wat zeg je bij het begin van ramadan?",
+        "opties": [
+          "رمضان مبارك",
+          "بالرفاه والبنين",
+          "بصحة الحمام"
+        ],
+        "juist": 0,
+        "uitleg": "Gezegende ramadan.",
+        "woord": "da-j2-p7-l73-w18"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-feesten",
+        "zin": "الله ___ صيامكم.",
+        "nl": "Moge God jullie vasten aannemen.",
+        "antwoord": [
+          "يتقبل"
+        ],
+        "uitleg": "Wens: *y-*.",
+        "woordbank": [
+          "يتقبل",
+          "تقبل ليا",
+          "كايتقبل"
+        ],
+        "woord": "da-j2-p7-l73-w19"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-feesten",
+        "tekst": "الحولي كبير، غادي نعطيو منو للجيران",
+        "vraag": "Bij welk feest hoort dit?",
+        "opties": [
+          "het offerfeest",
+          "het suikerfeest",
+          "Asjoera"
+        ],
+        "juist": 0,
+        "uitleg": "*l-ḥəwli*: de ram."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bijzin",
+        "zin": "المرا اللي كاتزغرت ___ مّ العريس.",
+        "nl": "De vrouw die joelt, is de moeder van de bruidegom.",
+        "antwoord": [
+          "هي"
+        ],
+        "uitleg": "Het bordje na de bijzin.",
+        "woordbank": [
+          "هي",
+          "هو",
+          "هوما"
+        ],
+        "woord": "da-j2-p7-l74-w14"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-bijzin",
+        "vraag": "Welke zin is goed?",
+        "opties": [
+          "كاين شي فيلم كايخلع",
+          "كاين شي فيلم اللي كايخلع هو",
+          "كاين الفيلم كايخلع"
+        ],
+        "juist": 0,
+        "uitleg": "Onbekend: zonder {ar|اللي}.",
+        "woord": "da-j1-p2-l19-w14"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-bruiloft",
+        "zin": "العروسة ما بانت ___ لنص الليل.",
+        "nl": "De bruid verscheen pas om middernacht.",
+        "antwoord": [
+          "حتى"
+        ],
+        "uitleg": "{ar|ما … حتى}: pas.",
+        "woordbank": [
+          "حتى",
+          "غير",
+          "قد"
+        ],
+        "woord": "da-j2-p5-l50-w10"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-geboorte-rouw",
+        "vraag": "Je collega's vader is overleden. Wat zeg je?",
+        "opties": [
+          "البركة ف راسك",
+          "الله يصلحو",
+          "عقبى ليك"
+        ],
+        "juist": 0,
+        "uitleg": "Gecondoleerd.",
+        "woord": "da-j2-p7-l75-w17"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-geboorte-rouw",
+        "instructie": "Zeg \"moge God … genadig zijn\":",
+        "rijen": [
+          {
+            "label": "hem",
+            "antwoord": "الله يرحمو",
+            "tr": "ḷḷāh yrəḥmu"
+          },
+          {
+            "label": "haar",
+            "antwoord": "الله يرحمها",
+            "tr": "ḷḷāh yrəḥmha"
+          },
+          {
+            "label": "hen",
+            "antwoord": "الله يرحمهم",
+            "tr": "ḷḷāh yrəḥmhum"
+          }
+        ],
+        "uitleg": "Alleen de uitgang verandert."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-geboorte-rouw",
+        "tekst": "السبوع نهار الحد، ما تنساوش تجيو",
+        "vraag": "Waarvoor word je uitgenodigd?",
+        "opties": [
+          "een geboortefeest",
+          "een bruiloft",
+          "een begrafenis"
+        ],
+        "juist": 0,
+        "uitleg": "*s-sbūʿ*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-hammam",
+        "instructie": "Maak het verkleinwoord:",
+        "rijen": [
+          {
+            "label": "بنت",
+            "antwoord": "بنيتة",
+            "tr": "bnīta"
+          },
+          {
+            "label": "طرف",
+            "antwoord": "طريف",
+            "tr": "ṭrīyyəf"
+          },
+          {
+            "label": "دار",
+            "antwoord": "دويرة",
+            "tr": "dwīra"
+          }
+        ],
+        "uitleg": "*-ī-* van binnen."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-hammam",
+        "vraag": "Wat betekent {ar|عينيك حميمرين}?",
+        "opties": [
+          "Je ogen zijn een beetje rood.",
+          "Je ogen zijn heel rood.",
+          "Je hebt kleine ogen."
+        ],
+        "juist": 0,
+        "uitleg": "Verkleinen: een beetje.",
+        "woord": "da-j2-p7-l76-w20"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-keuken",
+        "zin": "بنتي طويلة ___ مها.",
+        "nl": "Mijn dochter is even lang als haar moeder.",
+        "antwoord": [
+          "قد"
+        ],
+        "uitleg": "Maat.",
+        "woordbank": [
+          "قد",
+          "كتر",
+          "د"
+        ],
+        "woord": "da-j2-p7-l77-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-keuken",
+        "vraag": "Welke is goed?",
+        "opties": [
+          "أحسن مغني",
+          "أحسن المغني",
+          "الأحسن المغني"
+        ],
+        "juist": 0,
+        "uitleg": "Zonder lidwoord.",
+        "woord": "da-j2-p7-l80-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-keuken",
+        "bron": "De meeste mensen weten het.",
+        "antwoorden": [
+          "أغلبية الناس كايعرفوها",
+          "أغلبية الناس كايعرفو هادشي",
+          "أغلبية الناس كايعرفو",
+          "أغلبية الناس عارفينها",
+          "أغلبية الناس عارفين هادشي",
+          "أغلبية الناس عارفين",
+          "أغلب الناس كايعرفوها",
+          "أغلب الناس كايعرفو هادشي",
+          "أغلب الناس كايعرفو",
+          "أغلب الناس عارفينها",
+          "أغلب الناس عارفين هادشي",
+          "أغلب الناس عارفين"
+        ],
+        "uitleg": "*ʾaġlabiyyət n-nās kayʿərfu*.",
+        "woord": "da-j2-p7-l77-w03"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-platteland",
+        "zin": "ف القرية كاين ___ د الصداع.",
+        "nl": "In het dorp is er minder lawaai.",
+        "antwoord": [
+          "قل"
+        ],
+        "uitleg": "{ar|قل د}.",
+        "woordbank": [
+          "قل",
+          "قد",
+          "أحسن"
+        ],
+        "woord": "da-j2-p7-l78-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-platteland",
+        "bron": "من جهة قريب، ومن جهة أخرى غالي.",
+        "antwoorden": [
+          "aan de ene kant is het dichtbij, en aan de andere kant is het duur",
+          "aan de ene kant is het dichtbij, en aan de andere kant duur",
+          "aan de ene kant is het dichtbij, maar aan de andere kant is het duur",
+          "aan de ene kant is het dichtbij, maar aan de andere kant duur",
+          "aan de ene kant is het dichtbij, aan de andere kant is het duur",
+          "aan de ene kant is het dichtbij, aan de andere kant duur",
+          "aan de ene kant is het dichtbij en aan de andere kant is het duur",
+          "aan de ene kant is het dichtbij en aan de andere kant duur",
+          "aan de ene kant is het dichtbij maar aan de andere kant is het duur",
+          "aan de ene kant is het dichtbij maar aan de andere kant duur",
+          "aan de ene kant is het dichtbij aan de andere kant is het duur",
+          "aan de ene kant is het dichtbij aan de andere kant duur",
+          "aan de ene kant is het dicht bij, en aan de andere kant is het duur",
+          "aan de ene kant is het dicht bij, en aan de andere kant duur",
+          "aan de ene kant is het dicht bij, maar aan de andere kant is het duur",
+          "aan de ene kant is het dicht bij, maar aan de andere kant duur",
+          "aan de ene kant is het dicht bij, aan de andere kant is het duur",
+          "aan de ene kant is het dicht bij, aan de andere kant duur",
+          "aan de ene kant is het dicht bij en aan de andere kant is het duur",
+          "aan de ene kant is het dicht bij en aan de andere kant duur",
+          "aan de ene kant is het dicht bij maar aan de andere kant is het duur",
+          "aan de ene kant is het dicht bij maar aan de andere kant duur",
+          "aan de ene kant is het dicht bij aan de andere kant is het duur",
+          "aan de ene kant is het dicht bij aan de andere kant duur",
+          "aan de ene kant dichtbij, en aan de andere kant is het duur",
+          "aan de ene kant dichtbij, en aan de andere kant duur",
+          "aan de ene kant dichtbij, maar aan de andere kant is het duur",
+          "aan de ene kant dichtbij, maar aan de andere kant duur",
+          "aan de ene kant dichtbij, aan de andere kant is het duur",
+          "aan de ene kant dichtbij, aan de andere kant duur",
+          "aan de ene kant dichtbij en aan de andere kant is het duur",
+          "aan de ene kant dichtbij en aan de andere kant duur",
+          "aan de ene kant dichtbij maar aan de andere kant is het duur",
+          "aan de ene kant dichtbij maar aan de andere kant duur",
+          "aan de ene kant dichtbij aan de andere kant is het duur",
+          "aan de ene kant dichtbij aan de andere kant duur",
+          "aan de ene kant dicht bij, en aan de andere kant is het duur",
+          "aan de ene kant dicht bij, en aan de andere kant duur",
+          "aan de ene kant dicht bij, maar aan de andere kant is het duur",
+          "aan de ene kant dicht bij, maar aan de andere kant duur",
+          "aan de ene kant dicht bij, aan de andere kant is het duur",
+          "aan de ene kant dicht bij, aan de andere kant duur",
+          "aan de ene kant dicht bij en aan de andere kant is het duur",
+          "aan de ene kant dicht bij en aan de andere kant duur",
+          "aan de ene kant dicht bij maar aan de andere kant is het duur",
+          "aan de ene kant dicht bij maar aan de andere kant duur",
+          "aan de ene kant dicht bij aan de andere kant is het duur",
+          "aan de ene kant dicht bij aan de andere kant duur"
+        ],
+        "uitleg": "Twee kanten.",
+        "tr": "mən jiha qrīb, u mən jiha uxra ġāli.",
+        "woord": "da-j2-p7-l78-w19"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-platteland",
+        "tekst": "البقرات كايشربو من الواد",
+        "vraag": "Waaruit drinken de koeien?",
+        "opties": [
+          "uit de rivier",
+          "uit de put",
+          "uit een emmer"
+        ],
+        "juist": 0,
+        "uitleg": "*mən l-wād*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-sport",
+        "zin": "بدينا ___ مع التمنية.",
+        "nl": "We begonnen om acht uur te eten.",
+        "antwoord": [
+          "كاناكلو"
+        ],
+        "uitleg": "Wij + *ka-*.",
+        "woordbank": [
+          "كاناكلو",
+          "كلينا",
+          "كاياكلو"
+        ],
+        "woord": "da-j2-p7-l79-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-sport",
+        "vraag": "Wat betekent {ar|رجعات كاتخدم}?",
+        "opties": [
+          "Ze werkt weer.",
+          "Ze kwam terug van haar werk.",
+          "Ze werkt niet meer."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|رجع} + *ka-*: weer.",
+        "woord": "da-j2-p7-l79-w21"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-sport",
+        "instructie": "Zet {ar|ربح} (winnen) in de verleden tijd:",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "ربحت",
+            "tr": "rbəḥt"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "ربحات",
+            "tr": "rəbḥat"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "ربحو",
+            "tr": "rəbḥu"
+          }
+        ],
+        "uitleg": "*rbəḥt, rəbḥat, rəbḥu*."
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-film",
+        "instructie": "Vervoeg in het heden: {ar|غنى} (zingen)",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كانغني",
+            "tr": "kanġənni"
+          },
+          {
+            "label": "zij (één vrouw)",
+            "antwoord": "كاتغني",
+            "tr": "katġənni"
+          },
+          {
+            "label": "wij",
+            "antwoord": "كانغنيو",
+            "tr": "kanġənniw"
+          }
+        ],
+        "uitleg": "*kanġənni, katġənni, kanġənniw*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-nadruk",
+        "zin": "ديك المسرحية، ما فهمت___.",
+        "nl": "Dat toneelstuk begreep ik niet.",
+        "antwoord": [
+          "هاش"
+        ],
+        "uitleg": "Vrouwelijk.",
+        "woordbank": [
+          "هاش",
+          "وش",
+          "همش"
+        ],
+        "woord": "da-j2-p7-l80-w14"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-nadruk",
+        "bron": "Deze film heb ik gezien.",
+        "antwoorden": [
+          "هاد الفيلم، شفتو",
+          "هاد الفيلم شفتو",
+          "هادا الفيلم، شفتو",
+          "هادا الفيلم شفتو"
+        ],
+        "uitleg": "*had l-film, šəftu*.",
+        "woord": "da-j1-p4-l37-w01"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-film",
+        "vraag": "Welk oordeel is negatief?",
+        "opties": [
+          "ما فيه ما يتشاف",
+          "كايستاهل",
+          "خاصك تشوفو"
+        ],
+        "juist": 0,
+        "uitleg": "Niks aan.",
+        "woord": "da-j2-p7-l80-w19"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-migratie",
+        "zin": "هادي ست شهور ___ كانقلبو على دار.",
+        "nl": "We zoeken al zes maanden een huis.",
+        "antwoord": [
+          "وحنا"
+        ],
+        "uitleg": "{ar|و} + wie.",
+        "woordbank": [
+          "وحنا",
+          "باش",
+          "ما"
+        ]
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-migratie",
+        "vraag": "Wat betekent {ar|هادي عام باش مات}?",
+        "opties": [
+          "Hij is een jaar geleden overleden.",
+          "Hij is al een jaar ziek.",
+          "Hij overlijdt over een jaar."
+        ],
+        "juist": 0,
+        "uitleg": "{ar|باش} + verleden: geleden.",
+        "woord": "da-j2-p7-l75-w10"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-migratie",
+        "bron": "Ik werk hier al drie jaar. (een man)",
+        "antwoorden": [
+          "هادي تلت سنين وأنا خدام هنا",
+          "هادي تلت سنين وأنا كانخدم هنا",
+          "هادي تلت سنين وانا خدام هنا",
+          "هادي تلت سنين وانا كانخدم هنا",
+          "هادي ثلاث سنين وأنا خدام هنا",
+          "هادي ثلاث سنين وأنا كانخدم هنا",
+          "هادي ثلاث سنين وانا خدام هنا",
+          "هادي ثلاث سنين وانا كانخدم هنا",
+          "هادي تلات سنين وأنا خدام هنا",
+          "هادي تلات سنين وأنا كانخدم هنا",
+          "هادي تلات سنين وانا خدام هنا",
+          "هادي تلات سنين وانا كانخدم هنا"
+        ],
+        "uitleg": "*hādi tlət snīn u āna xəddām hna*.",
+        "woord": "da-j1-p1-l04-w07"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-pech",
+        "zin": "وقفني البوليس ___ السرعة.",
+        "nl": "De politie hield me aan vanwege de snelheid.",
+        "antwoord": [
+          "على ود"
+        ],
+        "uitleg": "Ding: {ar|على ود}.",
+        "woordbank": [
+          "على ود",
+          "حيت",
+          "داكشي علاش"
+        ],
+        "woord": "da-j2-p7-l82-w07"
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-pech",
+        "nl": "De accu was leeg, daarom kwam ik te laat.",
+        "woorden": [
+          "البطري",
+          "كان",
+          "ميت،",
+          "داكشي",
+          "علاش",
+          "جيت",
+          "معطل."
+        ],
+        "uitleg": "Oorzaak → gevolg."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-pech",
+        "tekst": "ماشي بالعاني، زلقات ليا من يدي",
+        "vraag": "Wat zegt deze persoon?",
+        "opties": [
+          "Het was niet expres, het gleed uit mijn hand.",
+          "Het was expres, ik gooide het weg.",
+          "Ik gleed uit op straat."
+        ],
+        "juist": 0,
+        "uitleg": "*māši b l-ʿāni*."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-spreekwoorden",
+        "vraag": "Iemand rijdt je bijna aan omdat hij haast heeft.",
+        "opties": [
+          "اللي زربو ماتو",
+          "الجار قبل الدار",
+          "الفلوس وسخ الدنيا"
+        ],
+        "juist": 0,
+        "uitleg": "Haast is nooit goed.",
+        "woord": "da-j2-p7-l83-w12"
+      },
+      {
+        "type": "invullen",
+        "tag": "da-spreekwoorden",
+        "zin": "ما كاين ___ بلا عافية.",
+        "nl": "Waar rook is, is vuur.",
+        "antwoord": [
+          "دخان"
+        ],
+        "uitleg": "Rook.",
+        "woordbank": [
+          "دخان",
+          "حنش",
+          "حبل"
+        ],
+        "woord": "da-j2-p7-l83-w18"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-interview",
+        "vraag": "Welke vraag is open?",
+        "opties": [
+          "كيفاش كانت أول سيمانة؟",
+          "واش كنتي خايف؟",
+          "واش جيتي ف الباطو؟"
+        ],
+        "juist": 0,
+        "uitleg": "*Hoe*.",
+        "woord": "da-j1-p2-l24-w03"
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-interview",
+        "bron": "حكات ليا بلي هاجرات بوحدها.",
+        "antwoorden": [
+          "ze vertelde me dat ze alleen emigreerde",
+          "ze vertelde me dat ze alleen was geëmigreerd",
+          "ze vertelde me dat ze alleen is geëmigreerd",
+          "ze vertelde me dat ze alleen geëmigreerd was",
+          "ze vertelde me dat ze in haar eentje emigreerde",
+          "ze vertelde me dat ze in haar eentje was geëmigreerd",
+          "ze vertelde me dat ze in haar eentje is geëmigreerd",
+          "ze vertelde me dat ze in haar eentje geëmigreerd was",
+          "ze vertelde me dat zij alleen emigreerde",
+          "ze vertelde me dat zij alleen was geëmigreerd",
+          "ze vertelde me dat zij alleen is geëmigreerd",
+          "ze vertelde me dat zij alleen geëmigreerd was",
+          "ze vertelde me dat zij in haar eentje emigreerde",
+          "ze vertelde me dat zij in haar eentje was geëmigreerd",
+          "ze vertelde me dat zij in haar eentje is geëmigreerd",
+          "ze vertelde me dat zij in haar eentje geëmigreerd was",
+          "zij vertelde me dat ze alleen emigreerde",
+          "zij vertelde me dat ze alleen was geëmigreerd",
+          "zij vertelde me dat ze alleen is geëmigreerd",
+          "zij vertelde me dat ze alleen geëmigreerd was",
+          "zij vertelde me dat ze in haar eentje emigreerde",
+          "zij vertelde me dat ze in haar eentje was geëmigreerd",
+          "zij vertelde me dat ze in haar eentje is geëmigreerd",
+          "zij vertelde me dat ze in haar eentje geëmigreerd was",
+          "zij vertelde me dat zij alleen emigreerde",
+          "zij vertelde me dat zij alleen was geëmigreerd",
+          "zij vertelde me dat zij alleen is geëmigreerd",
+          "zij vertelde me dat zij alleen geëmigreerd was",
+          "zij vertelde me dat zij in haar eentje emigreerde",
+          "zij vertelde me dat zij in haar eentje was geëmigreerd",
+          "zij vertelde me dat zij in haar eentje is geëmigreerd",
+          "zij vertelde me dat zij in haar eentje geëmigreerd was",
+          "ze heeft me verteld dat ze alleen emigreerde",
+          "ze heeft me verteld dat ze alleen was geëmigreerd",
+          "ze heeft me verteld dat ze alleen is geëmigreerd",
+          "ze heeft me verteld dat ze alleen geëmigreerd is",
+          "ze heeft me verteld dat ze in haar eentje emigreerde",
+          "ze heeft me verteld dat ze in haar eentje was geëmigreerd",
+          "ze heeft me verteld dat ze in haar eentje is geëmigreerd",
+          "ze heeft me verteld dat ze in haar eentje geëmigreerd is",
+          "ze heeft me verteld dat zij alleen emigreerde",
+          "ze heeft me verteld dat zij alleen was geëmigreerd",
+          "ze heeft me verteld dat zij alleen is geëmigreerd",
+          "ze heeft me verteld dat zij alleen geëmigreerd is",
+          "ze heeft me verteld dat zij in haar eentje emigreerde",
+          "ze heeft me verteld dat zij in haar eentje was geëmigreerd",
+          "ze heeft me verteld dat zij in haar eentje is geëmigreerd",
+          "ze heeft me verteld dat zij in haar eentje geëmigreerd is",
+          "zij heeft me verteld dat ze alleen emigreerde",
+          "zij heeft me verteld dat ze alleen was geëmigreerd",
+          "zij heeft me verteld dat ze alleen is geëmigreerd",
+          "zij heeft me verteld dat ze alleen geëmigreerd is",
+          "zij heeft me verteld dat ze in haar eentje emigreerde",
+          "zij heeft me verteld dat ze in haar eentje was geëmigreerd",
+          "zij heeft me verteld dat ze in haar eentje is geëmigreerd",
+          "zij heeft me verteld dat ze in haar eentje geëmigreerd is",
+          "zij heeft me verteld dat zij alleen emigreerde",
+          "zij heeft me verteld dat zij alleen was geëmigreerd",
+          "zij heeft me verteld dat zij alleen is geëmigreerd",
+          "zij heeft me verteld dat zij alleen geëmigreerd is",
+          "zij heeft me verteld dat zij in haar eentje emigreerde",
+          "zij heeft me verteld dat zij in haar eentje was geëmigreerd",
+          "zij heeft me verteld dat zij in haar eentje is geëmigreerd",
+          "zij heeft me verteld dat zij in haar eentje geëmigreerd is"
+        ],
+        "uitleg": "{ar|بلي}: dat.",
+        "tr": "ḥkāt liya bəlli hājrat b-wəḥdha.",
+        "woord": "da-j2-p7-l81-w02"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-interview",
+        "tekst": "على حساب ما قال، هو اللي ماركا البيت",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Volgens hem scoorde hij.",
+          "Volgens mij scoorde hij niet.",
+          "Hij zag wie er scoorde."
+        ],
+        "juist": 0,
+        "uitleg": "*ʿla ḥsāb ma qāl*."
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-interview",
+        "bron": "Bedankt voor uw tijd.",
+        "antwoorden": [
+          "شكرا على وقتك",
+          "شكرا على الوقت ديالك"
+        ],
+        "uitleg": "*šukran ʿla wəqtək*.",
+        "woord": "da-j2-p7-l84-w04"
+      }
+    ]
+  }
+}

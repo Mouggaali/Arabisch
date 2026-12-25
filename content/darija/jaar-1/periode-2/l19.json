@@ -1,0 +1,1056 @@
+{
+  "id": "da-j1-p2-l19",
+  "code": "L19",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Dagelijks leven II",
+  "thema": "Over je gezin en vrienden vertellen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "vertellen wat mijn familie en vrienden doen.",
+    "de tegenwoordige tijd maken voor *wij*, *jullie* en *zij*.",
+    "zeggen hoe vaak iets gebeurt."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p2-l19-w01",
+      "ar": "كانلعبو",
+      "tr": "kanləʿbu",
+      "nl": [
+        "wij spelen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w02",
+      "ar": "كانهضرو",
+      "tr": "kanhəḍru",
+      "nl": [
+        "wij praten"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w03",
+      "ar": "كانشوفو",
+      "tr": "kanšūfu",
+      "nl": [
+        "wij zien",
+        "wij kijken"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w04",
+      "ar": "كانسمعو",
+      "tr": "kansəmʿu",
+      "nl": [
+        "wij horen",
+        "wij luisteren"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w05",
+      "ar": "كانشريو",
+      "tr": "kanšriw",
+      "nl": [
+        "wij kopen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w06",
+      "ar": "كانعاونو",
+      "tr": "kanʿāwnu",
+      "nl": [
+        "wij helpen"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w07",
+      "ar": "كانديرو",
+      "tr": "kandīru",
+      "nl": [
+        "wij doen",
+        "wij maken"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w08",
+      "ar": "مجموعين",
+      "tr": "məjmūʿīn",
+      "nl": [
+        "samen"
+      ],
+      "soort": "bijvoeglijk naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w09",
+      "ar": "ديما",
+      "tr": "dīma",
+      "nl": [
+        "altijd"
+      ],
+      "soort": "bijwoord",
+      "alt": [
+        "دايما",
+        "ديمة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l19-w10",
+      "ar": "مرة مرة",
+      "tr": "mərra mərra",
+      "nl": [
+        "af en toe"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l19-w11",
+      "ar": "بزاف د المرات",
+      "tr": "bəzzāf d l-mərrāt",
+      "nl": [
+        "vaak"
+      ],
+      "soort": "uitdrukking"
+    },
+    {
+      "id": "da-j1-p2-l19-w12",
+      "ar": "كورة",
+      "tr": "kūra",
+      "nl": [
+        "voetbal",
+        "bal"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w13",
+      "ar": "موسيقى",
+      "tr": "musīqa",
+      "nl": [
+        "muziek"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "موسيقا",
+        "موزيك"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l19-w14",
+      "ar": "فيلم",
+      "tr": "film",
+      "nl": [
+        "film"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "فيلم"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l19-w15",
+      "ar": "سبور",
+      "tr": "spūr",
+      "nl": [
+        "sport"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "سپور",
+        "رياضة"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l19-w16",
+      "ar": "ماكلة",
+      "tr": "mākla",
+      "nl": [
+        "eten, maaltijd"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Familie van {ar|كاناكل}."
+    },
+    {
+      "id": "da-j1-p2-l19-w17",
+      "ar": "الفطور",
+      "tr": "l-fṭūr",
+      "nl": [
+        "het ontbijt"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p2-l19-w18",
+      "ar": "الغدا",
+      "tr": "l-ġda",
+      "nl": [
+        "het middageten"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "De belangrijkste maaltijd van de dag.",
+      "alt": [
+        "الغداء"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l19-w19",
+      "ar": "العشا",
+      "tr": "l-ʿša",
+      "nl": [
+        "het avondeten"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "العشاء"
+      ]
+    },
+    {
+      "id": "da-j1-p2-l19-w20",
+      "ar": "سيمانة",
+      "tr": "sīmāna",
+      "nl": [
+        "week"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans of Spaans.",
+      "alt": [
+        "أسبوع"
+      ]
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Meer personen: ‑u erachter",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "حنا كانلعبو الكورة.",
+              "tr": "ḥna kanləʿbu l-kūra.",
+              "nl": "Wij voetballen."
+            },
+            {
+              "ar": "نتوما كاتخدمو بزاف.",
+              "tr": "ntuma katxədmu bəzzāf.",
+              "nl": "Jullie werken veel."
+            },
+            {
+              "ar": "هوما كايقراو ف المدرسة.",
+              "tr": "huma kayqrāw f l-mədrāsa.",
+              "nl": "Zij leren op school."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Voor een groep neem je de vorm van één persoon en zet je er **‑u** ({ar|و}) achter:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Eén",
+            "Groep",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "كانكتب|kanktəb",
+              "كانكتبو|kankətbu",
+              "ik / wij"
+            ],
+            [
+              "كاتكتب|katktəb",
+              "كاتكتبو|katkətbu",
+              "jij / jullie"
+            ],
+            [
+              "كايكتب|kayktəb",
+              "كايكتبو|kaykətbu",
+              "hij / zij"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Hier zie je iets bijzonders van Marokko: *ik* en *wij* beginnen allebei met **n-**. Het Darija heeft het systeem strak getrokken: de **letter vooraan** zegt welke persoon (n, t, y), de **‑u achteraan** zegt dat het er meer zijn. Drie letters en één uitgang, en je hebt alles."
+        },
+        {
+          "type": "letop",
+          "md": "Laat je bij *wij* de *‑u* weg, dan zeg je *ik*. Dat is het verschil tussen {ar|كاناكل} en {ar|كاناكلو}."
+        }
+      ]
+    },
+    {
+      "titel": "De ə springt, en ‑u na een klinker",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كايهضرو ف التيليفون.",
+              "tr": "kayhəḍru f t-tilifūn.",
+              "nl": "Ze praten aan de telefoon."
+            },
+            {
+              "ar": "كانمشيو للجردة.",
+              "tr": "kanmšiw l-j-jərda.",
+              "nl": "We gaan naar het park."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Soort",
+            "Eén",
+            "Groep"
+          ],
+          "rijen": [
+            [
+              "met ə",
+              "كايلعب|kaylʿəb",
+              "كايلعبو|kayləʿbu"
+            ],
+            [
+              "lange klinker",
+              "كايشوف|kayšūf",
+              "كايشوفو|kayšūfu"
+            ],
+            [
+              "eindigt op -i",
+              "كايمشي|kaymši",
+              "كايمشيو|kaymšiw"
+            ],
+            [
+              "eindigt op -a",
+              "كايقرا|kayqra",
+              "كايقراو|kayqrāw"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Bij de meeste werkwoorden springt de ə naar voren. Eindigt het werkwoord op een klinker, dan klinkt de *‑u* als **‑w**."
+        },
+        {
+          "type": "waarom",
+          "md": "Het zijn twee regels die je al kent. De ə-sprong: *katktəb → katkətbi*. En twee klinkers die botsen: *xū + i → xūya*. Hier wordt *mši + u* gewoon *mšiw*."
+        }
+      ]
+    },
+    {
+      "titel": "Hoe vaak?",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "ديما كانتغداو مجموعين.",
+              "tr": "dīma kantġəddāw məjmūʿīn.",
+              "nl": "We eten altijd samen 's middags."
+            },
+            {
+              "ar": "مرة مرة كانشوفو فيلم.",
+              "tr": "mərra mərra kanšūfu film.",
+              "nl": "Af en toe kijken we een film."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Altijd, vaak* en *af en toe* zet je meestal vooraan. De rest van de zin verandert niet."
+        },
+        {
+          "type": "waarom",
+          "md": "In het Nederlands draait de volgorde om: *af en toe kijken we*. Dat doet het Darija niet; het werkwoord blijft gewoon staan."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: het weekend van de familie",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "شنو كاديرو ف الويكاند؟",
+              "tr": "šnu kaddīru f l-wikānd?",
+              "nl": "Wat doen jullie in het weekend?"
+            },
+            {
+              "ar": "كانمشيو عند جدي. ديما كاناكلو تما.",
+              "tr": "kanmšiw ʿənd jəddi. dīma kanāklu təmma.",
+              "nl": "We gaan naar mijn opa. We eten daar altijd."
+            },
+            {
+              "ar": "والولاد؟",
+              "tr": "u l-wlād?",
+              "nl": "En de kinderen?"
+            },
+            {
+              "ar": "كايلعبو الكورة ف الزنقة.",
+              "tr": "kayləʿbu l-kūra f z-zənqa.",
+              "nl": "Ze voetballen op straat."
+            },
+            {
+              "ar": "واش كاتعاونو جداتك ف الكوزينة؟",
+              "tr": "wāš katʿāwnu jəddātək f l-kuzīna?",
+              "nl": "Helpen jullie je oma in de keuken?"
+            },
+            {
+              "ar": "إييه، بزاف د المرات.",
+              "tr": "iyyəh, bəzzāf d l-mərrāt.",
+              "nl": "Ja, vaak."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|عند} ken je van {ar|عندي}. Bij een persoon betekent het *naar iemand toe* of *bij iemand thuis*: {ar|عند جدي}."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "ديما",
+              "nl": "altijd",
+              "woord": "da-j1-p2-l19-w09"
+            },
+            {
+              "ar": "مرة مرة",
+              "nl": "af en toe",
+              "woord": "da-j1-p2-l19-w10"
+            },
+            {
+              "ar": "مجموعين",
+              "nl": "samen",
+              "woord": "da-j1-p2-l19-w08"
+            },
+            {
+              "ar": "بزاف د المرات",
+              "nl": "vaak",
+              "woord": "da-j1-p2-l19-w11"
+            },
+            {
+              "ar": "سيمانة",
+              "nl": "week",
+              "woord": "da-j1-p2-l19-w20"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-woorden",
+          "paren": [
+            {
+              "ar": "الفطور",
+              "nl": "het ontbijt",
+              "woord": "da-j1-p2-l19-w17"
+            },
+            {
+              "ar": "الغدا",
+              "nl": "het middageten",
+              "woord": "da-j1-p2-l19-w18"
+            },
+            {
+              "ar": "العشا",
+              "nl": "het avondeten",
+              "woord": "da-j1-p2-l19-w19"
+            },
+            {
+              "ar": "كورة",
+              "nl": "voetbal",
+              "woord": "da-j1-p2-l19-w12"
+            },
+            {
+              "ar": "موسيقى",
+              "nl": "muziek",
+              "woord": "da-j1-p2-l19-w13"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-woorden",
+          "tekst": "ماكلة",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "eten",
+            "muziek",
+            "sport"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|ماكلة} (*mākla*)."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-woorden",
+          "vraag": "Welk woord is familie van {ar|كانتعشى}?",
+          "opties": [
+            "العشا",
+            "الغدا",
+            "الفطور"
+          ],
+          "juist": 0,
+          "uitleg": "*l-ʿša* is het avondeten.",
+          "woord": "da-j1-p2-l19-w19"
+        }
+      ]
+    },
+    {
+      "titel": "De groep: -u",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-heden",
+          "instructie": "Vervoeg {ar|لعب} (spelen):",
+          "rijen": [
+            {
+              "label": "wij",
+              "antwoord": "كانلعبو",
+              "tr": "kanləʿbu"
+            },
+            {
+              "label": "jullie",
+              "antwoord": "كاتلعبو",
+              "tr": "katləʿbu"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "كايلعبو",
+              "tr": "kayləʿbu"
+            }
+          ],
+          "uitleg": "*kan…u, kat…u, kay…u*."
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-heden",
+          "instructie": "Vervoeg {ar|شاف} (zien):",
+          "rijen": [
+            {
+              "label": "ik",
+              "antwoord": "كانشوف",
+              "tr": "kanšūf"
+            },
+            {
+              "label": "wij",
+              "antwoord": "كانشوفو",
+              "tr": "kanšūfu"
+            },
+            {
+              "label": "hij",
+              "antwoord": "كايشوف",
+              "tr": "kayšūf"
+            },
+            {
+              "label": "zij (groep)",
+              "antwoord": "كايشوفو",
+              "tr": "kayšūfu"
+            }
+          ],
+          "uitleg": "Zelfde begin, met *-u* voor de groep."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-heden",
+          "zin": "حنا ___ مجموعين.",
+          "nl": "Wij eten samen.",
+          "antwoord": [
+            "كاناكلو"
+          ],
+          "uitleg": "Wij: *kan-* + *-u*.",
+          "woordbank": [
+            "كاناكلو",
+            "كاناكل",
+            "كاياكلو"
+          ],
+          "woord": "da-j1-p2-l18-w10"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-heden",
+          "zin": "الجيران ___ بزاف.",
+          "nl": "De buren praten veel.",
+          "antwoord": [
+            "كايهضرو"
+          ],
+          "uitleg": "Zij: *kay-* + *-u*.",
+          "woordbank": [
+            "كايهضرو",
+            "كايهضر",
+            "كاتهضرو"
+          ],
+          "woord": "da-j1-p2-l19-w02"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-heden",
+          "vraag": "Wat is het verschil tussen {ar|كانخدم} en {ar|كانخدمو}?",
+          "opties": [
+            "*ik werk* en *wij werken*",
+            "*ik werk* en *zij werken*",
+            "*hij werkt* en *wij werken*"
+          ],
+          "juist": 0,
+          "uitleg": "Alleen de *-u* maakt het verschil.",
+          "woord": "da-j1-p2-l18-w07"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-heden",
+          "tekst": "كاتمشيو",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "jullie gaan",
+            "wij gaan",
+            "zij gaan"
+          ],
+          "juist": 0,
+          "uitleg": "*kat- … -w* is *jullie*."
+        }
+      ]
+    },
+    {
+      "titel": "Zinnen bouwen",
+      "items": [
+        {
+          "type": "ordenen",
+          "tag": "da-dagelijks",
+          "nl": "Af en toe kopen we brood.",
+          "woorden": [
+            "مرة",
+            "مرة",
+            "كانشريو",
+            "الخبز."
+          ],
+          "uitleg": "De tijd vooraan; het werkwoord blijft op zijn plek.",
+          "ook": [
+            [
+              "كانشريو",
+              "الخبز.",
+              "مرة",
+              "مرة"
+            ]
+          ]
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-dagelijks",
+          "nl": "Mijn kinderen luisteren altijd naar muziek.",
+          "woorden": [
+            "ولادي",
+            "ديما",
+            "كايسمعو",
+            "الموسيقى."
+          ],
+          "uitleg": "Naar iets luisteren: zonder voorzetsel.",
+          "ook": [
+            [
+              "ديما",
+              "كايسمعو",
+              "الموسيقى.",
+              "ولادي"
+            ],
+            [
+              "ديما",
+              "ولادي",
+              "كايسمعو",
+              "الموسيقى."
+            ]
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-heden",
+          "vraag": "Je vraagt een groep vrienden wat ze doen. Wat zeg je?",
+          "opties": [
+            "شنو كاديرو؟",
+            "شنو كايديرو؟",
+            "شنو كانديرو؟"
+          ],
+          "juist": 0,
+          "uitleg": "Jullie: *kat-* + *-u*; *kat-dīru* klinkt als *kaddīru*.",
+          "woord": "da-j1-p2-l19-w07"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-dagelijks",
+          "zin": "كانعاونو مي ف ___.",
+          "nl": "We helpen mijn moeder in de keuken.",
+          "antwoord": [
+            "الكوزينة"
+          ],
+          "uitleg": "*f l-kuzīna*.",
+          "woordbank": [
+            "الكوزينة",
+            "السيمانة",
+            "الكورة"
+          ],
+          "woord": "da-j1-p2-l19-w06"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-heden",
+          "bron": "هوما كايلعبو الكورة كل نهار.",
+          "antwoorden": [
+            "zij voetballen elke dag",
+            "zij spelen voetbal elke dag",
+            "ze voetballen elke dag",
+            "ze spelen voetbal elke dag",
+            "zij spelen elke dag voetbal",
+            "zij spelen elke dag met de bal",
+            "ze spelen elke dag voetbal",
+            "ze spelen elke dag met de bal"
+          ],
+          "uitleg": "*kay…u*: zij.",
+          "tr": "huma kayləʿbu l-kūra kul nhār.",
+          "woord": "da-j1-p2-l19-w12"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-dagelijks",
+          "bron": "ديما كانفطرو مجموعين.",
+          "antwoorden": [
+            "we ontbijten altijd samen",
+            "wij ontbijten altijd samen",
+            "altijd ontbijten we samen",
+            "altijd ontbijten wij samen"
+          ],
+          "uitleg": "{ar|مجموعين} is *samen*.",
+          "tr": "dīma kanfəṭru məjmūʿīn.",
+          "woord": "da-j1-p2-l19-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-heden",
+          "bron": "Wij kijken een film.",
+          "antwoorden": [
+            "كانشوفو فيلم",
+            "كانشوفو شي فيلم",
+            "كانشوفو الفيلم",
+            "حنا كانشوفو فيلم",
+            "حنا كانشوفو شي فيلم",
+            "حنا كانشوفو الفيلم"
+          ],
+          "uitleg": "*kanšūfu film*.",
+          "woord": "da-j1-p2-l19-w14"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-heden",
+          "bron": "Zij werken samen.",
+          "antwoorden": [
+            "كايخدمو مجموعين",
+            "هوما كايخدمو مجموعين"
+          ],
+          "uitleg": "*kayxədmu məjmūʿīn*.",
+          "woord": "da-j1-p2-l19-w08"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-heden",
+          "bron": "Drinken jullie thee?",
+          "antwoorden": [
+            "واش كاتشربو أتاي",
+            "واش نتوما كاتشربو أتاي",
+            "كاتشربو أتاي",
+            "نتوما كاتشربو أتاي"
+          ],
+          "uitleg": "*wāš katšərbu atāy?*",
+          "woord": "da-j1-p2-l18-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-dagelijks",
+          "opdracht": "Vertel hardop wat jij en je familie of vrienden samen doen in een gewone week. Zeg bij elke activiteit hoe vaak.",
+          "model": [
+            {
+              "ar": "ديما كانتعشاو مجموعين. مرة مرة كانشوفو فيلم.",
+              "tr": "dīma kantʿəššāw məjmūʿīn. mərra mərra kanšūfu film.",
+              "nl": "We eten 's avonds altijd samen. Af en toe kijken we een film."
+            },
+            {
+              "ar": "خوتي كايلعبو الكورة. الواليدين كايمشيو للسوق كل سيمانة.",
+              "tr": "xūti kayləʿbu l-kūra. l-wālidīn kaymšiw l-s-sūq kul sīmāna.",
+              "nl": "Mijn broers voetballen. Mijn ouders gaan elke week naar de markt."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte vijf werkwoorden met *kan-…-u*.",
+            "Ik vertelde over anderen met *kay-…-u*.",
+            "Ik gebruikte *dīma*, *mərra mərra* of *bəzzāf d l-mərrāt*.",
+            "Ik zei de *-u* duidelijk aan het eind."
+          ],
+          "uitleg": "Zeg eerst de *ik*-vorm en plak er dan *-u* aan: *kanākul – kanāklu*."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-woorden",
+        "paren": [
+          {
+            "ar": "كانشريو",
+            "nl": "wij kopen",
+            "woord": "da-j1-p2-l19-w05"
+          },
+          {
+            "ar": "كانعاونو",
+            "nl": "wij helpen",
+            "woord": "da-j1-p2-l19-w06"
+          },
+          {
+            "ar": "كانهضرو",
+            "nl": "wij praten",
+            "woord": "da-j1-p2-l19-w02"
+          },
+          {
+            "ar": "كانديرو",
+            "nl": "wij doen",
+            "woord": "da-j1-p2-l19-w07"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-woorden",
+        "vraag": "Wat betekent {ar|الغدا}?",
+        "opties": [
+          "het middageten",
+          "het avondeten",
+          "morgen"
+        ],
+        "juist": 0,
+        "uitleg": "*l-ġda* is het middageten.",
+        "woord": "da-j1-p2-l19-w18"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-heden",
+        "vraag": "Welke vorm is \"jullie schrijven\"?",
+        "opties": [
+          "كاتكتبو",
+          "كايكتبو",
+          "كاتكتبي"
+        ],
+        "juist": 0,
+        "uitleg": "*kat- … -u*.",
+        "woord": "da-j1-p2-l18-w09"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-heden",
+        "vraag": "Waaraan zie je dat {ar|كانسمعو} over een groep gaat?",
+        "opties": [
+          "aan de *-u*",
+          "aan de *n*",
+          "aan *ka-*"
+        ],
+        "juist": 0,
+        "uitleg": "De *n* deelt *wij* met *ik*.",
+        "woord": "da-j1-p2-l19-w04"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-heden",
+        "vraag": "Wat is de groepsvorm van {ar|كايمشي}?",
+        "opties": [
+          "كايمشيو",
+          "كايمشو",
+          "كاتمشي"
+        ],
+        "juist": 0,
+        "uitleg": "Na een klinker: *-w*.",
+        "woord": "da-j1-p2-l18-w06"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-heden",
+        "tekst": "كايشوفو التلفازة",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Zij kijken televisie.",
+          "Hij kijkt televisie.",
+          "Wij kijken televisie."
+        ],
+        "juist": 0,
+        "uitleg": "*kay…u*."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-dagelijks",
+        "tekst": "مرة مرة كانطيبو مجموعين",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Af en toe koken we samen.",
+          "We koken altijd samen.",
+          "Af en toe eten we samen."
+        ],
+        "juist": 0,
+        "uitleg": "*mərra mərra … kanṭəyybu*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-heden",
+        "zin": "كريم ويوسف ___ السبور.",
+        "nl": "Karim en Youssef doen aan sport.",
+        "antwoord": [
+          "كايديرو"
+        ],
+        "uitleg": "Twee personen: *kay…u*.",
+        "woordbank": [
+          "كايديرو",
+          "كايدير",
+          "كانديرو"
+        ],
+        "woord": "da-j1-p2-l19-w15"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-heden",
+        "instructie": "Vervoeg {ar|خدم} (werken):",
+        "rijen": [
+          {
+            "label": "ik",
+            "antwoord": "كانخدم",
+            "tr": "kanxdəm"
+          },
+          {
+            "label": "wij",
+            "antwoord": "كانخدمو",
+            "tr": "kanxədmu"
+          },
+          {
+            "label": "jullie",
+            "antwoord": "كاتخدمو",
+            "tr": "katxədmu"
+          },
+          {
+            "label": "zij (groep)",
+            "antwoord": "كايخدمو",
+            "tr": "kayxədmu"
+          }
+        ],
+        "uitleg": "*kan-, kan…u, kat…u, kay…u*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-dagelijks",
+        "nl": "Wij gaan elke week naar de markt.",
+        "woorden": [
+          "حنا",
+          "كانمشيو",
+          "للسوق",
+          "كل",
+          "سيمانة."
+        ],
+        "uitleg": "*Naar de markt*: {ar|للسوق}.",
+        "ook": [
+          [
+            "كل",
+            "سيمانة.",
+            "حنا",
+            "كانمشيو",
+            "للسوق"
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-heden",
+        "bron": "واش كاتسمعو الموسيقى؟",
+        "antwoorden": [
+          "luisteren jullie naar muziek?",
+          "luisteren jullie naar de muziek?",
+          "luisteren jullie muziek?",
+          "horen jullie naar muziek?",
+          "horen jullie naar de muziek?",
+          "horen jullie muziek?"
+        ],
+        "uitleg": "*kat…u* is *jullie*.",
+        "tr": "wāš katsəmʿu l-musīqa?",
+        "woord": "da-j1-p2-l19-w13"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-heden",
+        "bron": "Wij spreken Darija.",
+        "antwoorden": [
+          "كانهضرو الدارجة",
+          "كانهضرو بالدارجة",
+          "كانهضرو دارجة",
+          "حنا كانهضرو الدارجة",
+          "حنا كانهضرو بالدارجة",
+          "حنا كانهضرو دارجة"
+        ],
+        "uitleg": "*kanhəḍru d-dārija*.",
+        "woord": "da-j1-p2-l19-w02"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-heden",
+        "bron": "Zij (groep) eten altijd samen.",
+        "antwoorden": [
+          "ديما كاياكلو مجموعين",
+          "هوما ديما كاياكلو مجموعين",
+          "كاياكلو ديما مجموعين",
+          "هوما كاياكلو ديما مجموعين",
+          "كاياكلو مجموعين ديما",
+          "هوما كاياكلو مجموعين ديما"
+        ],
+        "uitleg": "*dīma kayāklu məjmūʿīn*.",
+        "woord": "da-j1-p2-l19-w09"
+      }
+    ]
+  }
+}

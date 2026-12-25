@@ -1,0 +1,1119 @@
+{
+  "id": "da-j1-p3-l36",
+  "code": "L36",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "De weg en de taxi",
+  "thema": "De weg vragen en uitleggen",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "de weg vragen en de uitleg begrijpen.",
+    "zelf de weg uitleggen.",
+    "met een taxi reizen."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p3-l36-w01",
+      "ar": "طاكسي",
+      "tr": "ṭāksi",
+      "nl": [
+        "taxi"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "تاكسي"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w02",
+      "ar": "طاكسي صغير",
+      "tr": "ṭāksi ṣġīr",
+      "nl": [
+        "kleine taxi (binnen de stad)"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Hooguit drie passagiers. Elke stad heeft een eigen kleur.",
+      "alt": [
+        "تاكسي صغير"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w03",
+      "ar": "طاكسي كبير",
+      "tr": "ṭāksi kbīr",
+      "nl": [
+        "grote taxi (tussen steden)"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Je deelt hem en betaalt per plaats.",
+      "alt": [
+        "تاكسي كبير"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w04",
+      "ar": "شيفور",
+      "tr": "šīfūr",
+      "nl": [
+        "chauffeur"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans."
+    },
+    {
+      "id": "da-j1-p3-l36-w05",
+      "ar": "كونتور",
+      "tr": "kuntūr",
+      "nl": [
+        "taxameter"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l36-w06",
+      "ar": "دور",
+      "tr": "dūr",
+      "nl": [
+        "sla af!, draai om!"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l36-w07",
+      "ar": "سير نيشان",
+      "tr": "sīr nīšān",
+      "nl": [
+        "ga rechtdoor"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "نيشان"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w08",
+      "ar": "على ليمن",
+      "tr": "ʿla līmən",
+      "nl": [
+        "naar rechts, rechtsaf"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "عليمن"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w09",
+      "ar": "على ليسر",
+      "tr": "ʿla līsər",
+      "nl": [
+        "naar links, linksaf"
+      ],
+      "soort": "uitdrukking",
+      "alt": [
+        "عليسر"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w10",
+      "ar": "كمل",
+      "tr": "kəmməl",
+      "nl": [
+        "ga door!, maak af!"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l36-w11",
+      "ar": "حبس",
+      "tr": "ḥbəs",
+      "nl": [
+        "stop!"
+      ],
+      "soort": "werkwoord",
+      "notitie": "Tegen een chauffeur; ook: ophouden met iets."
+    },
+    {
+      "id": "da-j1-p3-l36-w12",
+      "ar": "نزلني",
+      "tr": "nəzzəlni",
+      "nl": [
+        "zet me af"
+      ],
+      "soort": "werkwoord",
+      "alt": [
+        "هبطني"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w13",
+      "ar": "وصلني",
+      "tr": "wəṣṣəlni",
+      "nl": [
+        "breng me (weg)"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l36-w14",
+      "ar": "تلفت",
+      "tr": "tləft",
+      "nl": [
+        "ik ben verdwaald"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l36-w15",
+      "ar": "شارع",
+      "tr": "šāriʿ",
+      "nl": [
+        "straat, laan"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Een brede straat; {ar|زنقة} is smal."
+    },
+    {
+      "id": "da-j1-p3-l36-w16",
+      "ar": "الفيروج",
+      "tr": "l-firūj",
+      "nl": [
+        "het stoplicht"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*feu rouge*).",
+      "alt": [
+        "الضو الحمر"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w17",
+      "ar": "رومبوان",
+      "tr": "rumpwān",
+      "nl": [
+        "rotonde"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Uit het Frans (*rond-point*).",
+      "alt": [
+        "رونبوان"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w18",
+      "ar": "قنطرة",
+      "tr": "qənṭra",
+      "nl": [
+        "brug"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l36-w19",
+      "ar": "خريطة",
+      "tr": "xarīṭa",
+      "nl": [
+        "kaart, plattegrond"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l36-w20",
+      "ar": "كيلومتر",
+      "tr": "kilumitr",
+      "nl": [
+        "kilometer"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "كيلوميتر"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l36-w21",
+      "ar": "على رجليك",
+      "tr": "ʿla rəjlīk",
+      "nl": [
+        "te voet"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "Letterlijk: *op je benen*. Over jezelf: {ar|على رجليا} (*ʿla rəjliyya*)."
+    },
+    {
+      "id": "da-j1-p3-l36-w22",
+      "ar": "المدينة القديمة",
+      "tr": "l-mdīna l-qdīma",
+      "nl": [
+        "de medina, de oude stad"
+      ],
+      "soort": "uitdrukking"
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "De weg vragen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سمح ليا، فين جات المحطة؟",
+              "tr": "sməḥ liya, fīn jāt l-məḥəṭṭa?",
+              "nl": "Sorry, waar is het station?"
+            },
+            {
+              "ar": "كيفاش نمشي للمدينة القديمة؟",
+              "tr": "kīfāš nəmši l-l-mdīna l-qdīma?",
+              "nl": "Hoe kom ik in de medina?"
+            },
+            {
+              "ar": "واش بعيدة على رجليا؟",
+              "tr": "wāš bʿīda ʿla rəjliyya?",
+              "nl": "Is het ver te voet?"
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "*Waar is* bij een gebouw is vaak {ar|فين جا} of {ar|فين جات}: letterlijk *waar kwam het terecht?* {ar|فين كاين} uit les 15 is ook goed. *Hoe kom ik …* is {ar|كيفاش نمشي ل…}."
+        },
+        {
+          "type": "waarom",
+          "md": "{ar|كيفاش نمشي} heeft het kale werkwoord, want je gaat nog niet: je vraagt hoe het **zou** moeten. Zo zie je dat de regel uit les 34 overal opduikt, ook na een vraagwoord."
+        },
+        {
+          "type": "letop",
+          "md": "Mensen in Marokko helpen graag, ook als ze het niet zeker weten. Vraag het dus gerust twee keer."
+        }
+      ]
+    },
+    {
+      "titel": "De weg uitleggen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "سير نيشان ومن بعد دور على ليسر.",
+              "tr": "sīr nīšān u mən bəʿd dūr ʿla līsər.",
+              "nl": "Ga rechtdoor en sla daarna linksaf."
+            },
+            {
+              "ar": "ف الرومبوان، خود الشارع الكبير.",
+              "tr": "f r-rumpwān, xūd š-šāriʿ l-kbīr.",
+              "nl": "Neem op de rotonde de grote laan."
+            },
+            {
+              "ar": "غادي تلقاه قدامك.",
+              "tr": "ġādi təlqāh qəddāmək.",
+              "nl": "Je vindt het recht voor je."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Man",
+            "Vrouw",
+            "Nederlands"
+          ],
+          "rijen": [
+            [
+              "سير نيشان|sīr nīšān",
+              "سيري نيشان|sīri nīšān",
+              "ga rechtdoor"
+            ],
+            [
+              "دور على ليمن|dūr ʿla līmən",
+              "دوري على ليمن|dūri ʿla līmən",
+              "sla rechtsaf"
+            ],
+            [
+              "كمل حتى ل…|kəmməl ḥtta l-",
+              "كملي حتى ل…|kəmmli ḥtta l-",
+              "ga door tot…"
+            ],
+            [
+              "دوز القنطرة|dūz l-qənṭra",
+              "دوزي القنطرة|dūzi l-qənṭra",
+              "ga over de brug"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "Een route is een rij opdrachten, precies zoals bij ons. Je hebt genoeg aan vier werkwoorden: *sīr, dūr, kəmməl, dūz*. De rest zijn herkenningspunten: het stoplicht, de moskee, het postkantoor. Straatnamen gebruikt bijna niemand."
+        },
+        {
+          "type": "letop",
+          "md": "{ar|غادي تلقاه} is *je zult het vinden*. Zo eindigt bijna elke uitleg."
+        }
+      ]
+    },
+    {
+      "titel": "In de taxi",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "وصلني للمطار، عافاك.",
+              "tr": "wəṣṣəlni l-l-maṭār, ʿāfāk.",
+              "nl": "Breng me naar het vliegveld, alsjeblieft."
+            },
+            {
+              "ar": "شعل الكونتور، الله يخليك.",
+              "tr": "šʿəl l-kuntūr, ḷḷāh yxəllīk.",
+              "nl": "Zet de meter aan, alstublieft."
+            },
+            {
+              "ar": "نزلني هنا.",
+              "tr": "nəzzəlni hna.",
+              "nl": "Zet me hier af."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "{ar|وصلني} en {ar|نزلني} zijn opdrachten met *‑ni* (mij) erachter, net als {ar|عطيني}."
+        },
+        {
+          "type": "waarom",
+          "md": "Een kleine taxi rijdt op de meter, een grote heeft een vaste prijs per plaats. Vraag je dus om de meter, dan hoor je bij wie de regels kent. In een grote taxi vraag je vooraf {ar|بشحال البلاصة؟} (*hoeveel kost een plaats?*)."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: met de taxi naar de medina",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "السلام عليكم. واش غادي للمدينة القديمة؟",
+              "tr": "s-salāmu ʿlīkum. wāš ġādi l-l-mdīna l-qdīma?",
+              "nl": "Goedendag. Gaat u naar de medina?"
+            },
+            {
+              "ar": "إييه، طلع.",
+              "tr": "iyyəh, ṭləʿ.",
+              "nl": "Ja, stap in."
+            },
+            {
+              "ar": "شعل الكونتور، عافاك.",
+              "tr": "šʿəl l-kuntūr, ʿāfāk.",
+              "nl": "Zet de meter aan, alsjeblieft."
+            },
+            {
+              "ar": "واخا. فين بغيتي تنزل؟",
+              "tr": "wāxxa. fīn bġīti tənzəl?",
+              "nl": "Oké. Waar wil je uitstappen?"
+            },
+            {
+              "ar": "حدا الجامع الكبير. كمل نيشان ومن بعد دور على ليمن.",
+              "tr": "ḥda j-jāmʿ l-kbīr. kəmməl nīšān u mən bəʿd dūr ʿla līmən.",
+              "nl": "Naast de grote moskee. Rijd rechtdoor en sla daarna rechtsaf."
+            },
+            {
+              "ar": "كاين الزحام. نقدر نحبس هنا؟",
+              "tr": "kāyn z-zḥām. nəqdər nəḥbəs hna?",
+              "nl": "Er is file. Kan ik hier stoppen?"
+            },
+            {
+              "ar": "ماشي مشكل، نكمل على رجليا. شحال؟",
+              "tr": "māši muškil, nkəmməl ʿla rəjliyya. šḥāl?",
+              "nl": "Geen probleem, ik ga te voet verder. Hoeveel is het?"
+            },
+            {
+              "ar": "خمسطاش درهم. الله يعاونك!",
+              "tr": "xəmsṭāš dərhəm. ḷḷāh yʿāwnək!",
+              "nl": "Vijftien dirham. Succes!"
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|طلع} (*ṭləʿ*) is *stap in, ga omhoog*, {ar|نزل} (*nzəl*) *stap uit, ga omlaag*. {ar|الله يعاونك} zeg je tegen iemand die aan het werk is of verder moet."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Woorden herkennen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-weg",
+          "paren": [
+            {
+              "ar": "شارع",
+              "nl": "laan",
+              "woord": "da-j1-p3-l36-w15"
+            },
+            {
+              "ar": "قنطرة",
+              "nl": "brug",
+              "woord": "da-j1-p3-l36-w18"
+            },
+            {
+              "ar": "الفيروج",
+              "nl": "het stoplicht",
+              "woord": "da-j1-p3-l36-w16"
+            },
+            {
+              "ar": "رومبوان",
+              "nl": "rotonde",
+              "woord": "da-j1-p3-l36-w17"
+            },
+            {
+              "ar": "خريطة",
+              "nl": "kaart",
+              "woord": "da-j1-p3-l36-w19"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-weg",
+          "paren": [
+            {
+              "ar": "شيفور",
+              "nl": "chauffeur",
+              "woord": "da-j1-p3-l36-w04"
+            },
+            {
+              "ar": "كونتور",
+              "nl": "taxameter",
+              "woord": "da-j1-p3-l36-w05"
+            },
+            {
+              "ar": "نزلني",
+              "nl": "zet me af",
+              "woord": "da-j1-p3-l36-w12"
+            },
+            {
+              "ar": "وصلني",
+              "nl": "breng me",
+              "woord": "da-j1-p3-l36-w13"
+            },
+            {
+              "ar": "تلفت",
+              "nl": "ik ben verdwaald",
+              "woord": "da-j1-p3-l36-w14"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-weg",
+          "tekst": "على ليسر",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "naar links",
+            "naar rechts",
+            "rechtdoor"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde *ʿla līsər*."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-weg",
+          "vraag": "Welke taxi neem je van Rabat naar Fes?",
+          "opties": [
+            "طاكسي كبير",
+            "طاكسي صغير",
+            "بيسكليت"
+          ],
+          "juist": 0,
+          "uitleg": "Tussen steden: de grote taxi.",
+          "woord": "da-j1-p3-l36-w03"
+        }
+      ]
+    },
+    {
+      "titel": "Luister naar de weg",
+      "items": [
+        {
+          "type": "luisteren",
+          "tag": "da-weg",
+          "tekst": "سير نيشان ودور على ليمن",
+          "vraag": "Wat moet je doen?",
+          "opties": [
+            "rechtdoor en dan rechts",
+            "rechtdoor en dan links",
+            "rechts en dan links"
+          ],
+          "juist": 0,
+          "uitleg": "*sīr nīšān … ʿla līmən*."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-weg",
+          "tekst": "كمل حتى للفيروج ومن بعد دور على ليسر",
+          "vraag": "Waar sla je links af?",
+          "opties": [
+            "bij het stoplicht",
+            "bij de rotonde",
+            "bij de brug"
+          ],
+          "juist": 0,
+          "uitleg": "*ḥtta l-l-firūj*: tot het stoplicht."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-weg",
+          "tekst": "الفرماسيان مورا الجامع، قدام البنكة",
+          "vraag": "Waar is de apotheek?",
+          "opties": [
+            "achter de moskee",
+            "voor de moskee",
+            "achter de bank"
+          ],
+          "juist": 0,
+          "uitleg": "*mūra*: achter; *qəddām*: voor."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-weg",
+          "tekst": "بعيدة، خود الطاكسي",
+          "vraag": "Wat is het advies?",
+          "opties": [
+            "neem een taxi",
+            "ga te voet",
+            "neem de bus"
+          ],
+          "juist": 0,
+          "uitleg": "Het is ver: *bʿīda*."
+        }
+      ]
+    },
+    {
+      "titel": "De weg vragen en uitleggen",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-weg",
+          "zin": "كيفاش ___ للمحطة؟",
+          "nl": "Hoe kom ik bij het station?",
+          "antwoord": [
+            "نمشي"
+          ],
+          "uitleg": "Kale vorm: *nəmši*.",
+          "woordbank": [
+            "نمشي",
+            "كانمشي",
+            "سير"
+          ],
+          "woord": "da-j1-p2-l15-w21"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-weg",
+          "zin": "دوز القنطرة و___ على ليمن.",
+          "nl": "Ga over de brug en sla rechtsaf.",
+          "antwoord": [
+            "دور"
+          ],
+          "uitleg": "Opdracht: de kale stam.",
+          "woordbank": [
+            "دور",
+            "كاتدور",
+            "ندور"
+          ],
+          "woord": "da-j1-p3-l36-w06"
+        },
+        {
+          "type": "vervoegen",
+          "tag": "da-weg",
+          "instructie": "Geef de opdracht tegen een vrouw:",
+          "rijen": [
+            {
+              "label": "ga rechtdoor",
+              "antwoord": "سيري نيشان",
+              "tr": "sīri nīšān"
+            },
+            {
+              "label": "sla af",
+              "antwoord": "دوري",
+              "tr": "dūri"
+            },
+            {
+              "label": "stop",
+              "antwoord": "حبسي",
+              "tr": "ḥəbsi"
+            }
+          ],
+          "uitleg": "*-i* erachter."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-weg",
+          "nl": "Ga rechtdoor tot de rotonde.",
+          "woorden": [
+            "سير",
+            "نيشان",
+            "حتى",
+            "للرومبوان."
+          ],
+          "uitleg": "*Tot*: {ar|حتى ل}."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-weg",
+          "nl": "Zet me af naast het postkantoor, alsjeblieft.",
+          "woorden": [
+            "نزلني",
+            "حدا",
+            "البوسطة،",
+            "عافاك."
+          ],
+          "uitleg": "{ar|عافاك} maakt het beleefd.",
+          "ook": [
+            [
+              "عافاك.",
+              "نزلني",
+              "حدا",
+              "البوسطة،"
+            ]
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-weg",
+          "vraag": "Je bent de weg kwijt. Wat zeg je?",
+          "opties": [
+            "سمح ليا، تلفت",
+            "سمح ليا، تعطلت",
+            "سمح ليا، وصلت"
+          ],
+          "juist": 0,
+          "uitleg": "*tləft*: ik ben verdwaald.",
+          "woord": "da-j1-p3-l36-w14"
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-weg",
+          "bron": "شعل الكونتور، الله يخليك.",
+          "antwoorden": [
+            "zet de meter aan, alstublieft",
+            "zet de meter aan, alsjeblieft",
+            "zet de meter aan alstublieft",
+            "zet de meter aan alsjeblieft",
+            "zet de taxameter aan, alstublieft",
+            "zet de taxameter aan, alsjeblieft",
+            "zet de taxameter aan alstublieft",
+            "zet de taxameter aan alsjeblieft",
+            "doe de meter aan, alstublieft",
+            "doe de meter aan, alsjeblieft",
+            "doe de meter aan alstublieft",
+            "doe de meter aan alsjeblieft",
+            "doe de taxameter aan, alstublieft",
+            "doe de taxameter aan, alsjeblieft",
+            "doe de taxameter aan alstublieft",
+            "doe de taxameter aan alsjeblieft"
+          ],
+          "uitleg": "{ar|شعل} ken je van het licht.",
+          "tr": "šʿəl l-kuntūr, ḷḷāh yxəllīk.",
+          "woord": "da-j1-p3-l36-w05"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-weg",
+          "bron": "المدينة القديمة قريبة، تقدر تمشي على رجليك.",
+          "antwoorden": [
+            "de medina is dichtbij, je kunt te voet gaan",
+            "de medina is dichtbij, je kunt lopen",
+            "de medina is dichtbij, je kunt gaan lopen",
+            "de medina is dichtbij, je kunt te voet",
+            "de medina is dichtbij, je kunt er te voet heen",
+            "de medina is dichtbij, jij kunt te voet gaan",
+            "de medina is dichtbij, jij kunt lopen",
+            "de medina is dichtbij, jij kunt gaan lopen",
+            "de medina is dichtbij, jij kunt te voet",
+            "de medina is dichtbij, jij kunt er te voet heen",
+            "de medina is dichtbij je kunt te voet gaan",
+            "de medina is dichtbij je kunt lopen",
+            "de medina is dichtbij je kunt gaan lopen",
+            "de medina is dichtbij je kunt te voet",
+            "de medina is dichtbij je kunt er te voet heen",
+            "de medina is dichtbij jij kunt te voet gaan",
+            "de medina is dichtbij jij kunt lopen",
+            "de medina is dichtbij jij kunt gaan lopen",
+            "de medina is dichtbij jij kunt te voet",
+            "de medina is dichtbij jij kunt er te voet heen",
+            "de medina is vlakbij, je kunt te voet gaan",
+            "de medina is vlakbij, je kunt lopen",
+            "de medina is vlakbij, je kunt gaan lopen",
+            "de medina is vlakbij, je kunt te voet",
+            "de medina is vlakbij, je kunt er te voet heen",
+            "de medina is vlakbij, jij kunt te voet gaan",
+            "de medina is vlakbij, jij kunt lopen",
+            "de medina is vlakbij, jij kunt gaan lopen",
+            "de medina is vlakbij, jij kunt te voet",
+            "de medina is vlakbij, jij kunt er te voet heen",
+            "de medina is vlakbij je kunt te voet gaan",
+            "de medina is vlakbij je kunt lopen",
+            "de medina is vlakbij je kunt gaan lopen",
+            "de medina is vlakbij je kunt te voet",
+            "de medina is vlakbij je kunt er te voet heen",
+            "de medina is vlakbij jij kunt te voet gaan",
+            "de medina is vlakbij jij kunt lopen",
+            "de medina is vlakbij jij kunt gaan lopen",
+            "de medina is vlakbij jij kunt te voet",
+            "de medina is vlakbij jij kunt er te voet heen",
+            "de oude stad is dichtbij, je kunt te voet gaan",
+            "de oude stad is dichtbij, je kunt lopen",
+            "de oude stad is dichtbij, je kunt gaan lopen",
+            "de oude stad is dichtbij, je kunt te voet",
+            "de oude stad is dichtbij, je kunt er te voet heen",
+            "de oude stad is dichtbij, jij kunt te voet gaan",
+            "de oude stad is dichtbij, jij kunt lopen",
+            "de oude stad is dichtbij, jij kunt gaan lopen",
+            "de oude stad is dichtbij, jij kunt te voet",
+            "de oude stad is dichtbij, jij kunt er te voet heen",
+            "de oude stad is dichtbij je kunt te voet gaan",
+            "de oude stad is dichtbij je kunt lopen",
+            "de oude stad is dichtbij je kunt gaan lopen",
+            "de oude stad is dichtbij je kunt te voet",
+            "de oude stad is dichtbij je kunt er te voet heen",
+            "de oude stad is dichtbij jij kunt te voet gaan",
+            "de oude stad is dichtbij jij kunt lopen",
+            "de oude stad is dichtbij jij kunt gaan lopen",
+            "de oude stad is dichtbij jij kunt te voet",
+            "de oude stad is dichtbij jij kunt er te voet heen",
+            "de oude stad is vlakbij, je kunt te voet gaan",
+            "de oude stad is vlakbij, je kunt lopen",
+            "de oude stad is vlakbij, je kunt gaan lopen",
+            "de oude stad is vlakbij, je kunt te voet",
+            "de oude stad is vlakbij, je kunt er te voet heen",
+            "de oude stad is vlakbij, jij kunt te voet gaan",
+            "de oude stad is vlakbij, jij kunt lopen",
+            "de oude stad is vlakbij, jij kunt gaan lopen",
+            "de oude stad is vlakbij, jij kunt te voet",
+            "de oude stad is vlakbij, jij kunt er te voet heen",
+            "de oude stad is vlakbij je kunt te voet gaan",
+            "de oude stad is vlakbij je kunt lopen",
+            "de oude stad is vlakbij je kunt gaan lopen",
+            "de oude stad is vlakbij je kunt te voet",
+            "de oude stad is vlakbij je kunt er te voet heen",
+            "de oude stad is vlakbij jij kunt te voet gaan",
+            "de oude stad is vlakbij jij kunt lopen",
+            "de oude stad is vlakbij jij kunt gaan lopen",
+            "de oude stad is vlakbij jij kunt te voet",
+            "de oude stad is vlakbij jij kunt er te voet heen"
+          ],
+          "uitleg": "{ar|على رجليك}: te voet.",
+          "tr": "l-mdīna l-qdīma qrība, təqdər təmši ʿla rəjlīk.",
+          "woord": "da-j1-p3-l36-w22"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-weg",
+          "bron": "Ga rechtdoor! (tegen een man)",
+          "antwoorden": [
+            "سير نيشان"
+          ],
+          "uitleg": "*sīr nīšān*.",
+          "woord": "da-j1-p3-l36-w07"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-weg",
+          "bron": "Sla linksaf! (tegen een man)",
+          "antwoorden": [
+            "دور على ليسر",
+            "دور عليسر",
+            "دور على اليسر",
+            "دور ليسر"
+          ],
+          "uitleg": "*dūr ʿla līsər*.",
+          "woord": "da-j1-p3-l36-w09"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-weg",
+          "bron": "Breng me naar het vliegveld.",
+          "antwoorden": [
+            "وصلني للمطار",
+            "وصلني ل المطار",
+            "ديني للمطار",
+            "ديني ل المطار"
+          ],
+          "uitleg": "*wəṣṣəlni l-l-maṭār*.",
+          "woord": "da-j1-p3-l36-w13"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-weg",
+          "opdracht": "Leg hardop de weg uit van je huis naar drie plekken (winkel, station, school). Speel daarna een rit met de taxi: instappen, bestemming, de meter, de prijs en uitstappen.",
+          "model": [
+            {
+              "ar": "خرج من الدار ودور على ليمن. كمل حتى للفيروج، الحانوت على ليسر.",
+              "tr": "xrəj mən d-dār u dūr ʿla līmən. kəmməl ḥtta l-l-firūj, l-ḥānūt ʿla līsər.",
+              "nl": "Ga het huis uit en sla rechtsaf. Ga door tot het stoplicht, de winkel is links."
+            },
+            {
+              "ar": "سلام خويا، وصلني للمحطة. شعل الكونتور، عافاك. نزلني هنا.",
+              "tr": "slām xūya, wəṣṣəlni l-l-məḥəṭṭa. šʿəl l-kuntūr, ʿāfāk. nəzzəlni hna.",
+              "nl": "Hallo, breng me naar het station. Zet de meter aan, alsjeblieft. Zet me hier af."
+            }
+          ],
+          "checklist": [
+            "Ik gebruikte *sīr, dūr* en *kəmməl*.",
+            "Ik zei *ʿla līmən* en *ʿla līsər*.",
+            "Ik noemde drie herkenningspunten.",
+            "Ik vroeg de chauffeur om de meter en noemde de prijs."
+          ],
+          "uitleg": "Zeg de volgende keer dat je ergens heen loopt, hardop elke bocht in het Darija."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-weg",
+        "paren": [
+          {
+            "ar": "طاكسي",
+            "nl": "taxi",
+            "woord": "da-j1-p3-l36-w01"
+          },
+          {
+            "ar": "كمل",
+            "nl": "ga door!",
+            "woord": "da-j1-p3-l36-w10"
+          },
+          {
+            "ar": "حبس",
+            "nl": "stop!",
+            "woord": "da-j1-p3-l36-w11"
+          },
+          {
+            "ar": "كيلومتر",
+            "nl": "kilometer",
+            "woord": "da-j1-p3-l36-w20"
+          },
+          {
+            "ar": "على رجليك",
+            "nl": "te voet",
+            "woord": "da-j1-p3-l36-w21"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weg",
+        "vraag": "Wat betekent {ar|سير نيشان}?",
+        "opties": [
+          "ga rechtdoor",
+          "sla linksaf",
+          "stop hier"
+        ],
+        "juist": 0,
+        "uitleg": "*nīšān*: recht.",
+        "woord": "da-j1-p3-l36-w07"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weg",
+        "vraag": "Wat is het tegenovergestelde van {ar|على ليمن}?",
+        "opties": [
+          "على ليسر",
+          "نيشان",
+          "على رجليك"
+        ],
+        "juist": 0,
+        "uitleg": "Rechts en links.",
+        "woord": "da-j1-p3-l36-w08"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weg",
+        "vraag": "Wat zeg je als je wilt uitstappen?",
+        "opties": [
+          "نزلني هنا",
+          "وصلني هنا",
+          "كمل نيشان"
+        ],
+        "juist": 0,
+        "uitleg": "*Zet me hier af.*",
+        "woord": "da-j1-p3-l36-w12"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-weg",
+        "vraag": "Hoe vraag je de weg naar het ziekenhuis?",
+        "opties": [
+          "كيفاش نمشي للسبيطار؟",
+          "كيفاش كانمشي للسبيطار؟",
+          "علاش نمشي للسبيطار؟"
+        ],
+        "juist": 0,
+        "uitleg": "{ar|كيفاش} + kale vorm.",
+        "woord": "da-j1-p3-l32-w13"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-weg",
+        "tekst": "دوز القنطرة وسير نيشان",
+        "vraag": "Wat moet je eerst doen?",
+        "opties": [
+          "over de brug gaan",
+          "rechtdoor gaan",
+          "rechtsaf slaan"
+        ],
+        "juist": 0,
+        "uitleg": "*dūz l-qənṭra*: ga over de brug."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-weg",
+        "tekst": "وصلني للأوطيل، عافاك",
+        "vraag": "Waar wil deze persoon heen?",
+        "opties": [
+          "naar het hotel",
+          "naar het station",
+          "naar het vliegveld"
+        ],
+        "juist": 0,
+        "uitleg": "*l-l-uṭīl*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-weg",
+        "zin": "كمل ___ للرومبوان.",
+        "nl": "Ga door tot de rotonde.",
+        "antwoord": [
+          "حتى"
+        ],
+        "uitleg": "*Tot*: {ar|حتى ل}.",
+        "woordbank": [
+          "حتى",
+          "من",
+          "بلا"
+        ],
+        "woord": "da-j1-p3-l36-w17"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-weg",
+        "instructie": "Geef de opdracht tegen een man:",
+        "rijen": [
+          {
+            "label": "sla af",
+            "antwoord": "دور",
+            "tr": "dūr"
+          },
+          {
+            "label": "ga door",
+            "antwoord": "كمل",
+            "tr": "kəmməl"
+          },
+          {
+            "label": "stop",
+            "antwoord": "حبس",
+            "tr": "ḥbəs"
+          }
+        ],
+        "uitleg": "De kale stam."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-weg",
+        "nl": "Sla bij het stoplicht rechtsaf.",
+        "woorden": [
+          "ف",
+          "الفيروج",
+          "دور",
+          "على",
+          "ليمن."
+        ],
+        "uitleg": "Eerst het herkenningspunt.",
+        "ook": [
+          [
+            "دور",
+            "على",
+            "ليمن",
+            "ف",
+            "الفيروج."
+          ]
+        ]
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-weg",
+        "bron": "سمح ليا، تلفت. فين جات البوسطة؟",
+        "antwoorden": [
+          "sorry, ik ben verdwaald. waar is het postkantoor?",
+          "sorry, ik ben de weg kwijt. waar is het postkantoor?",
+          "sorry ik ben verdwaald. waar is het postkantoor?",
+          "sorry ik ben de weg kwijt. waar is het postkantoor?"
+        ],
+        "uitleg": "{ar|فين جات}: waar is, bij een gebouw.",
+        "tr": "sməḥ liya, tləft. fīn jāt l-būsṭa?",
+        "woord": "da-j1-p3-l36-w14"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-weg",
+        "bron": "Zet me hier af, alsjeblieft.",
+        "antwoorden": [
+          "نزلني هنا عافاك",
+          "نزلني هنا الله يخليك",
+          "هبطني هنا عافاك",
+          "هبطني هنا الله يخليك",
+          "حبس ليا هنا عافاك",
+          "حبس ليا هنا الله يخليك"
+        ],
+        "uitleg": "*nəzzəlni hna, ʿāfāk*.",
+        "woord": "da-j1-p3-l36-w12"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-weg",
+        "bron": "Waar is de brug?",
+        "antwoorden": [
+          "فين القنطرة",
+          "فين قنطرة",
+          "فين كاينة القنطرة",
+          "فين كاينة قنطرة",
+          "فين جات القنطرة",
+          "فين جات قنطرة"
+        ],
+        "uitleg": "*fīn l-qənṭra?*",
+        "woord": "da-j1-p3-l36-w18"
+      }
+    ]
+  }
+}

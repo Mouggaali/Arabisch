@@ -1,0 +1,1062 @@
+{
+  "id": "da-j1-p3-l31",
+  "code": "L31",
+  "type": "les",
+  "dialect": "darija",
+  "titel": "Het lichaam",
+  "thema": "Zeggen waar het pijn doet",
+  "translitStandaard": true,
+  "leerdoelen": [
+    "de delen van het lichaam noemen.",
+    "zeggen waar het pijn doet.",
+    "vragen waar iemand pijn heeft."
+  ],
+  "woorden": [
+    {
+      "id": "da-j1-p3-l31-w01",
+      "ar": "راس",
+      "tr": "rās",
+      "nl": [
+        "hoofd"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w02",
+      "ar": "وجه",
+      "tr": "wjəh",
+      "nl": [
+        "gezicht"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w03",
+      "ar": "عين",
+      "tr": "ʿīn",
+      "nl": [
+        "oog"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk. Meer: {ar|عينين}."
+    },
+    {
+      "id": "da-j1-p3-l31-w04",
+      "ar": "ودن",
+      "tr": "wdən",
+      "nl": [
+        "oor"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk. Meer: {ar|ودنين} (*wədnīn*)."
+    },
+    {
+      "id": "da-j1-p3-l31-w05",
+      "ar": "نيف",
+      "tr": "nīf",
+      "nl": [
+        "neus"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w06",
+      "ar": "فم",
+      "tr": "fəmm",
+      "nl": [
+        "mond"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w07",
+      "ar": "سنان",
+      "tr": "snān",
+      "nl": [
+        "tanden"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j1-p3-l31-w08",
+      "ar": "لسان",
+      "tr": "lsān",
+      "nl": [
+        "tong"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w09",
+      "ar": "عنق",
+      "tr": "ʿənq",
+      "nl": [
+        "nek, hals"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w10",
+      "ar": "كتف",
+      "tr": "ktəf",
+      "nl": [
+        "schouder"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w11",
+      "ar": "ضهر",
+      "tr": "ḍhər",
+      "nl": [
+        "rug"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "ظهر"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l31-w12",
+      "ar": "صدر",
+      "tr": "ṣdər",
+      "nl": [
+        "borst"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w13",
+      "ar": "كرش",
+      "tr": "kərš",
+      "nl": [
+        "buik"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk."
+    },
+    {
+      "id": "da-j1-p3-l31-w14",
+      "ar": "قلب",
+      "tr": "qəlb",
+      "nl": [
+        "hart"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w15",
+      "ar": "يد",
+      "tr": "yədd",
+      "nl": [
+        "hand"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk."
+    },
+    {
+      "id": "da-j1-p3-l31-w16",
+      "ar": "يدين",
+      "tr": "yəddīn",
+      "nl": [
+        "handen"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j1-p3-l31-w17",
+      "ar": "دراع",
+      "tr": "drāʿ",
+      "nl": [
+        "arm"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "alt": [
+        "ذراع"
+      ]
+    },
+    {
+      "id": "da-j1-p3-l31-w18",
+      "ar": "صبع",
+      "tr": "ṣbəʿ",
+      "nl": [
+        "vinger"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w19",
+      "ar": "رجل",
+      "tr": "rjəl",
+      "nl": [
+        "been, voet"
+      ],
+      "soort": "zelfstandig naamwoord",
+      "notitie": "Vrouwelijk. Het Darija maakt meestal geen verschil tussen been en voet."
+    },
+    {
+      "id": "da-j1-p3-l31-w20",
+      "ar": "رجلين",
+      "tr": "rəjlīn",
+      "nl": [
+        "benen, voeten"
+      ],
+      "soort": "zelfstandig naamwoord (meervoud)"
+    },
+    {
+      "id": "da-j1-p3-l31-w21",
+      "ar": "ركبة",
+      "tr": "rəkba",
+      "nl": [
+        "knie"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w22",
+      "ar": "دم",
+      "tr": "dəmm",
+      "nl": [
+        "bloed"
+      ],
+      "soort": "zelfstandig naamwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w23",
+      "ar": "كايضرني",
+      "tr": "kayḍərrni",
+      "nl": [
+        "het doet me pijn (mannelijk ding)"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w24",
+      "ar": "كاتضرني",
+      "tr": "katḍərrni",
+      "nl": [
+        "het doet me pijn (vrouwelijk ding)"
+      ],
+      "soort": "werkwoord"
+    },
+    {
+      "id": "da-j1-p3-l31-w25",
+      "ar": "حريق الراس",
+      "tr": "ḥrīq r-rās",
+      "nl": [
+        "hoofdpijn"
+      ],
+      "soort": "uitdrukking",
+      "notitie": "{ar|فيا حريق الراس} (*fiya ḥrīq r-rās*): ik heb hoofdpijn."
+    }
+  ],
+  "grammatica": [
+    {
+      "titel": "Mijn hoofd, jouw hand: de uitgang direct eraan",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "راسي كبير بحال با!",
+              "tr": "rāsi kbīr b-ḥāl ba!",
+              "nl": "Mijn hoofd is groot, net als dat van mijn vader!"
+            },
+            {
+              "ar": "عطيني يدك.",
+              "tr": "ʿṭīni yəddək.",
+              "nl": "Geef me je hand."
+            },
+            {
+              "ar": "كريم غسل وجهو.",
+              "tr": "Karīm ġsəl wəjhu.",
+              "nl": "Karim waste zijn gezicht."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Lichaamsdelen krijgen net als familie de uitgang **direct**, zonder {ar|ديال}:"
+        },
+        {
+          "type": "tabel",
+          "kop": [
+            "Wie",
+            "Hoofd",
+            "Hand"
+          ],
+          "rijen": [
+            [
+              "mijn",
+              "راسي|rāsi",
+              "يدي|yəddi"
+            ],
+            [
+              "jouw",
+              "راسك|rāsək",
+              "يدك|yəddək"
+            ],
+            [
+              "zijn",
+              "راسو|rāsu",
+              "يدو|yəddu"
+            ],
+            [
+              "haar",
+              "راسها|rāsha",
+              "يدها|yəddha"
+            ],
+            [
+              "ons",
+              "راسنا|rāsna",
+              "يدنا|yəddna"
+            ]
+          ],
+          "arKolommen": [
+            1,
+            2
+          ]
+        },
+        {
+          "type": "waarom",
+          "md": "In les 13 leerde je: spullen krijgen *dyāl*, want die kun je weggeven. Familie en je lichaam horen altijd bij je, dus die zitten letterlijk aan je vast. De grammatica volgt de werkelijkheid."
+        },
+        {
+          "type": "letop",
+          "md": "Bij korte woorden springt de ə weer: *wjəh → wəjhi, ḍhər → ḍəhri, ktəf → kətfi, rjəl → rəjli*."
+        }
+      ]
+    },
+    {
+      "titel": "Het doet pijn: kayḍərrni",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "كايضرني راسي.",
+              "tr": "kayḍərrni rāsi.",
+              "nl": "Ik heb pijn aan mijn hoofd."
+            },
+            {
+              "ar": "كاتضرني كرشي.",
+              "tr": "katḍərrni kərši.",
+              "nl": "Ik heb pijn in mijn buik."
+            },
+            {
+              "ar": "كايضروني سناني.",
+              "tr": "kayḍərrūni snāni.",
+              "nl": "Mijn tanden doen pijn."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Je zegt *mijn hoofd doet mij pijn*. Het lichaamsdeel is wie het doet: mannelijk **kay-**, vrouwelijk **kat-**, meer dan één **kay-…‑u-**. Achteraan staat wie de pijn voelt: *‑ni, ‑k, ‑u, ‑ha*."
+        },
+        {
+          "type": "waarom",
+          "md": "Het is dezelfde bouw als {ar|كايعجبني} (*het bevalt mij*). Daar deed het eten iets met jou, hier doet je hoofd dat. Eén constructie, twee heel verschillende gevoelens."
+        },
+        {
+          "type": "letop",
+          "md": "Lichaamsdelen die je in **tweetallen** hebt, zijn vrouwelijk: *ʿīn, wdən, yədd, rjəl, rəkba*. Ook {ar|كرش} is vrouwelijk. *Rās, nīf, ḍhər* en *qəlb* zijn mannelijk."
+        }
+      ]
+    },
+    {
+      "titel": "Twee handen, twee ogen",
+      "blokken": [
+        {
+          "type": "tabel",
+          "kop": [
+            "Eén",
+            "Twee of meer",
+            "Mijn …"
+          ],
+          "rijen": [
+            [
+              "عين|ʿīn",
+              "عينين|ʿīnīn",
+              "عيني|ʿīni"
+            ],
+            [
+              "يد|yədd",
+              "يدين|yəddīn",
+              "يدي|yəddi"
+            ],
+            [
+              "رجل|rjəl",
+              "رجلين|rəjlīn",
+              "رجلي|rəjli"
+            ],
+            [
+              "ودن|wdən",
+              "ودنين|wədnīn",
+              "ودني|wədni"
+            ]
+          ],
+          "arKolommen": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "غسلي يديك!",
+              "tr": "ġəsli yəddīk!",
+              "nl": "Was je handen! (tegen een vrouw)"
+            },
+            {
+              "ar": "كايضروني رجليا.",
+              "tr": "kayḍərrūni rəjliyya.",
+              "nl": "Mijn voeten doen pijn."
+            }
+          ]
+        },
+        {
+          "type": "tekst",
+          "md": "Het meervoud eindigt op **‑īn**. Krijgt het een bezitter, dan valt de *n* weg: *yəddīn → yəddīk* (jouw handen), *ʿīnīn → ʿīnīha* (haar ogen)."
+        },
+        {
+          "type": "waarom",
+          "md": "Die *‑īn* is een overblijfsel van een oude **tweevoudsvorm**: niet *handen*, maar *twee handen*. In het Darija leeft hij alleen voort bij het lichaam en bij tijd, zoals {ar|يومين} (*twee dagen*)."
+        },
+        {
+          "type": "letop",
+          "md": "*Mijn handen* is {ar|يديا} (*yəddiyya*) en *mijn benen* {ar|رجليا} (*rəjliyya*)."
+        }
+      ]
+    },
+    {
+      "titel": "Gesprek: gevallen",
+      "blokken": [
+        {
+          "type": "voorbeelden",
+          "items": [
+            {
+              "ar": "مالك؟ علاش كاتبكي؟",
+              "tr": "mālək? ʿlāš katbki?",
+              "nl": "Wat is er? Waarom huil je?"
+            },
+            {
+              "ar": "طحت من البيسكليت. كاتضرني ركبتي.",
+              "tr": "ṭəḥt mən l-bisklīt. katḍərrni rkəbti.",
+              "nl": "Ik ben van de fiets gevallen. Mijn knie doet pijn."
+            },
+            {
+              "ar": "وريني. آه، كاين شوية د الدم.",
+              "tr": "wərrīni. āh, kāyn šwiyya d d-dəmm.",
+              "nl": "Laat eens zien. O, er zit een beetje bloed."
+            },
+            {
+              "ar": "ويدي حتى هي كاتضرني.",
+              "tr": "u yəddi ḥtta hiya katḍərrni.",
+              "nl": "En mijn hand doet ook pijn."
+            },
+            {
+              "ar": "واش كايضرك راسك؟",
+              "tr": "wāš kayḍərrək rāsək?",
+              "nl": "Heb je pijn aan je hoofd?"
+            },
+            {
+              "ar": "لا، راسي لاباس.",
+              "tr": "la, rāsi lābās.",
+              "nl": "Nee, mijn hoofd is in orde."
+            },
+            {
+              "ar": "الحمد لله. أجي، غادي نغسلوها.",
+              "tr": "l-ḥəmdu li-llāh. āji, ġādi nġəslūha.",
+              "nl": "Gelukkig. Kom, we gaan hem wassen."
+            }
+          ]
+        },
+        {
+          "type": "letop",
+          "md": "{ar|وريني} (*wərrīni*) is *laat me zien*. Een handige zin, ook in de winkel."
+        }
+      ]
+    }
+  ],
+  "oefeningen": [
+    {
+      "titel": "Lichaamsdelen",
+      "items": [
+        {
+          "type": "koppelen",
+          "tag": "da-lichaam",
+          "paren": [
+            {
+              "ar": "راس",
+              "nl": "hoofd",
+              "woord": "da-j1-p3-l31-w01"
+            },
+            {
+              "ar": "نيف",
+              "nl": "neus",
+              "woord": "da-j1-p3-l31-w05"
+            },
+            {
+              "ar": "فم",
+              "nl": "mond",
+              "woord": "da-j1-p3-l31-w06"
+            },
+            {
+              "ar": "ودن",
+              "nl": "oor",
+              "woord": "da-j1-p3-l31-w04"
+            },
+            {
+              "ar": "سنان",
+              "nl": "tanden",
+              "woord": "da-j1-p3-l31-w07"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "koppelen",
+          "tag": "da-lichaam",
+          "paren": [
+            {
+              "ar": "كرش",
+              "nl": "buik",
+              "woord": "da-j1-p3-l31-w13"
+            },
+            {
+              "ar": "ضهر",
+              "nl": "rug",
+              "woord": "da-j1-p3-l31-w11"
+            },
+            {
+              "ar": "كتف",
+              "nl": "schouder",
+              "woord": "da-j1-p3-l31-w10"
+            },
+            {
+              "ar": "ركبة",
+              "nl": "knie",
+              "woord": "da-j1-p3-l31-w21"
+            },
+            {
+              "ar": "صبع",
+              "nl": "vinger",
+              "woord": "da-j1-p3-l31-w18"
+            }
+          ],
+          "uitleg": "Herhaal de woordenlijst."
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-lichaam",
+          "tekst": "قلب",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "hart",
+            "hoofd",
+            "hond"
+          ],
+          "juist": 0,
+          "uitleg": "Je hoorde {ar|قلب} (*qəlb*). Hond is *kəlb*: luister naar de diepe q."
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lichaam",
+          "vraag": "Waarmee eet je?",
+          "opties": [
+            "بالفم",
+            "بالودن",
+            "بالركبة"
+          ],
+          "juist": 0,
+          "uitleg": "*b-l-fəmm*: met de mond.",
+          "woord": "da-j1-p3-l31-w06"
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-lichaam",
+          "tekst": "يدين",
+          "vraag": "Wat hoor je?",
+          "opties": [
+            "handen",
+            "hand",
+            "benen"
+          ],
+          "juist": 0,
+          "uitleg": "*-īn*: twee."
+        }
+      ]
+    },
+    {
+      "titel": "Mijn en jouw",
+      "items": [
+        {
+          "type": "vervoegen",
+          "tag": "da-lichaam",
+          "instructie": "Zet de uitgang eraan:",
+          "rijen": [
+            {
+              "label": "mijn hoofd",
+              "antwoord": "راسي",
+              "tr": "rāsi"
+            },
+            {
+              "label": "jouw buik",
+              "antwoord": "كرشك",
+              "tr": "kəršək"
+            },
+            {
+              "label": "zijn neus",
+              "antwoord": "نيفو",
+              "tr": "nīfu"
+            },
+            {
+              "label": "haar hart",
+              "antwoord": "قلبها",
+              "tr": "qəlbha"
+            }
+          ],
+          "uitleg": "*-i, -ək, -u, -ha*, zonder {ar|ديال}."
+        },
+        {
+          "type": "invullen",
+          "tag": "da-lichaam",
+          "zin": "غسل ___ قبل الماكلة!",
+          "nl": "Was je handen voor het eten! (tegen een man)",
+          "antwoord": [
+            "يديك"
+          ],
+          "uitleg": "*yəddīn* + *-k*: de *n* valt weg.",
+          "woordbank": [
+            "يديك",
+            "يدين",
+            "يدو"
+          ],
+          "woord": "da-j1-p3-l31-w16"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lichaam",
+          "vraag": "Hoe zeg je \"mijn rug\"?",
+          "opties": [
+            "ضهري",
+            "الضهر ديالي",
+            "ضهرو"
+          ],
+          "juist": 0,
+          "uitleg": "Lichaamsdelen: direct eraan.",
+          "woord": "da-j1-p3-l31-w11"
+        }
+      ]
+    },
+    {
+      "titel": "Waar doet het pijn?",
+      "items": [
+        {
+          "type": "invullen",
+          "tag": "da-lichaam",
+          "zin": "___ كرشي.",
+          "nl": "Mijn buik doet pijn.",
+          "antwoord": [
+            "كاتضرني"
+          ],
+          "uitleg": "{ar|كرش} is vrouwelijk.",
+          "woordbank": [
+            "كاتضرني",
+            "كايضرني",
+            "كايضروني"
+          ],
+          "woord": "da-j1-p3-l31-w24"
+        },
+        {
+          "type": "invullen",
+          "tag": "da-lichaam",
+          "zin": "___ راسي.",
+          "nl": "Mijn hoofd doet pijn.",
+          "antwoord": [
+            "كايضرني"
+          ],
+          "uitleg": "{ar|راس} is mannelijk.",
+          "woordbank": [
+            "كايضرني",
+            "كاتضرني",
+            "فيا"
+          ],
+          "woord": "da-j1-p3-l31-w23"
+        },
+        {
+          "type": "meerkeuze",
+          "tag": "da-lichaam",
+          "vraag": "Hoe vraag je of iemand pijn aan zijn hoofd heeft?",
+          "opties": [
+            "واش كايضرك راسك؟",
+            "واش كايضرني راسي؟",
+            "واش عندك راس؟"
+          ],
+          "juist": 0,
+          "uitleg": "*Doet jou pijn*: *-ək*.",
+          "woord": "da-j1-p3-l31-w01"
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-lichaam",
+          "nl": "Mijn oma heeft pijn aan haar knie.",
+          "woorden": [
+            "جداتي",
+            "كاتضرها",
+            "ركبتها."
+          ],
+          "uitleg": "*Doet haar pijn*: *-ha*."
+        },
+        {
+          "type": "ordenen",
+          "tag": "da-lichaam",
+          "nl": "Gisteren deed mijn rug pijn.",
+          "woorden": [
+            "البارح",
+            "كان",
+            "كايضرني",
+            "ضهري."
+          ],
+          "uitleg": "*Kān* + heden: het deed (een tijd) pijn.",
+          "ook": [
+            [
+              "كان",
+              "كايضرني",
+              "ضهري",
+              "البارح."
+            ]
+          ]
+        },
+        {
+          "type": "luisteren",
+          "tag": "da-lichaam",
+          "tekst": "كاتضرني عيني",
+          "vraag": "Wat doet pijn?",
+          "opties": [
+            "het oog",
+            "het oor",
+            "de nek"
+          ],
+          "juist": 0,
+          "uitleg": "*ʿīni*: mijn oog."
+        }
+      ]
+    },
+    {
+      "titel": "Vertalen",
+      "items": [
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-lichaam",
+          "bron": "فيا حريق الراس من البارح.",
+          "antwoorden": [
+            "ik heb sinds gisteren hoofdpijn",
+            "ik heb hoofdpijn sinds gisteren",
+            "ik heb al sinds gisteren hoofdpijn",
+            "ik heb al hoofdpijn sinds gisteren",
+            "ik heb al sinds gisteren hoofdpijn"
+          ],
+          "uitleg": "{ar|من البارح} is *sinds gisteren*.",
+          "tr": "fiya ḥrīq r-rās mən l-bārəḥ.",
+          "woord": "da-j1-p3-l31-w25"
+        },
+        {
+          "type": "vertalen",
+          "richting": "ar-nl",
+          "tag": "da-lichaam",
+          "bron": "الولد طاح وكاتضرو يدو.",
+          "antwoorden": [
+            "de jongen viel en zijn hand doet pijn",
+            "de jongen viel en heeft pijn aan zijn hand",
+            "de jongen is gevallen en zijn hand doet pijn",
+            "de jongen is gevallen en heeft pijn aan zijn hand"
+          ],
+          "uitleg": "*katḍərru*: het doet hem pijn.",
+          "tr": "l-wəld ṭāḥ u katḍərru yəddu.",
+          "woord": "da-j1-p3-l31-w15"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-lichaam",
+          "bron": "Mijn hoofd doet pijn.",
+          "antwoorden": [
+            "كايضرني راسي",
+            "راسي كايضرني"
+          ],
+          "uitleg": "*kayḍərrni rāsi*.",
+          "woord": "da-j1-p3-l31-w01"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-lichaam",
+          "bron": "Mijn been doet pijn.",
+          "antwoorden": [
+            "كاتضرني رجلي",
+            "رجلي كاتضرني"
+          ],
+          "uitleg": "{ar|رجل} is vrouwelijk: *kat-*.",
+          "woord": "da-j1-p3-l31-w19"
+        },
+        {
+          "type": "vertalen",
+          "richting": "nl-ar",
+          "tag": "da-lichaam",
+          "bron": "jouw hart",
+          "antwoorden": [
+            "قلبك"
+          ],
+          "uitleg": "*qəlbək*.",
+          "woord": "da-j1-p3-l31-w14"
+        }
+      ]
+    },
+    {
+      "titel": "Zelf spreken",
+      "items": [
+        {
+          "type": "schrijven",
+          "modus": "spreken",
+          "tag": "da-lichaam",
+          "opdracht": "Wijs je eigen lichaam van boven naar beneden aan en noem hardop twaalf delen met *mijn*. Speel daarna een gesprek: iemand is gevallen, jij vraagt waar het pijn doet.",
+          "model": [
+            {
+              "ar": "راسي، عيني، نيفي، فمي، عنقي، كتفي…",
+              "tr": "rāsi, ʿīni, nīfi, fəmmi, ʿənqi, kətfi…",
+              "nl": "Mijn hoofd, mijn oog, mijn neus, mijn mond, mijn nek, mijn schouder…"
+            },
+            {
+              "ar": "مالك؟ فين كايضرك؟ — كاتضرني رجلي.",
+              "tr": "mālək? fīn kayḍərrək? — katḍərrni rəjli.",
+              "nl": "Wat is er? Waar doet het pijn? — Mijn been doet pijn."
+            }
+          ],
+          "checklist": [
+            "Ik noemde twaalf lichaamsdelen met een uitgang.",
+            "Ik gebruikte *kayḍərrni* en *katḍərrni* bij het juiste woord.",
+            "Ik vroeg *fīn kayḍərrək?*",
+            "Ik gebruikte *-ək* voor *jouw*."
+          ],
+          "uitleg": "Doe dit een week lang elke ochtend voor de spiegel."
+        }
+      ]
+    }
+  ],
+  "toets": {
+    "drempel": 0.7,
+    "items": [
+      {
+        "type": "koppelen",
+        "tag": "da-lichaam",
+        "paren": [
+          {
+            "ar": "وجه",
+            "nl": "gezicht",
+            "woord": "da-j1-p3-l31-w02"
+          },
+          {
+            "ar": "لسان",
+            "nl": "tong",
+            "woord": "da-j1-p3-l31-w08"
+          },
+          {
+            "ar": "صدر",
+            "nl": "borst",
+            "woord": "da-j1-p3-l31-w12"
+          },
+          {
+            "ar": "دراع",
+            "nl": "arm",
+            "woord": "da-j1-p3-l31-w17"
+          },
+          {
+            "ar": "دم",
+            "nl": "bloed",
+            "woord": "da-j1-p3-l31-w22"
+          }
+        ],
+        "uitleg": "Herhaal de woordenlijst."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lichaam",
+        "vraag": "Wat betekent {ar|عنق}?",
+        "opties": [
+          "nek",
+          "neus",
+          "schouder"
+        ],
+        "juist": 0,
+        "uitleg": "*ʿənq*.",
+        "woord": "da-j1-p3-l31-w09"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lichaam",
+        "vraag": "Hoe zeg je \"haar gezicht\"?",
+        "opties": [
+          "وجهها",
+          "وجهو",
+          "الوجه ديالك"
+        ],
+        "juist": 0,
+        "uitleg": "*wjəh* + *-ha*.",
+        "woord": "da-j1-p3-l31-w02"
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lichaam",
+        "vraag": "Waarom krijgt {ar|راس} geen {ar|ديال}?",
+        "opties": [
+          "omdat het vast bij je lichaam hoort",
+          "omdat het mannelijk is",
+          "omdat het een kort woord is"
+        ],
+        "juist": 0,
+        "uitleg": "Lichaam en familie krijgen de uitgang direct."
+      },
+      {
+        "type": "meerkeuze",
+        "tag": "da-lichaam",
+        "vraag": "Welk lichaamsdeel is vrouwelijk?",
+        "opties": [
+          "يد",
+          "راس",
+          "نيف"
+        ],
+        "juist": 0,
+        "uitleg": "Wat je in tweetallen hebt, is vrouwelijk.",
+        "woord": "da-j1-p3-l31-w15"
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-lichaam",
+        "tekst": "كايضرني ضهري",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "Mijn rug doet pijn.",
+          "Mijn hoofd doet pijn.",
+          "Zijn rug doet pijn."
+        ],
+        "juist": 0,
+        "uitleg": "*ḍəhri*: mijn rug."
+      },
+      {
+        "type": "luisteren",
+        "tag": "da-lichaam",
+        "tekst": "رجلين",
+        "vraag": "Wat hoor je?",
+        "opties": [
+          "benen",
+          "been",
+          "handen"
+        ],
+        "juist": 0,
+        "uitleg": "*rəjlīn*."
+      },
+      {
+        "type": "invullen",
+        "tag": "da-lichaam",
+        "zin": "كريم ___ كرشو.",
+        "nl": "Karim heeft pijn in zijn buik.",
+        "antwoord": [
+          "كاتضرو"
+        ],
+        "uitleg": "Buik is vrouwelijk (*kat-*), hem (*-u*).",
+        "woordbank": [
+          "كاتضرو",
+          "كاتضرني",
+          "كايضرها"
+        ],
+        "woord": "da-j1-p3-l31-w13"
+      },
+      {
+        "type": "vervoegen",
+        "tag": "da-lichaam",
+        "instructie": "Zet de uitgang eraan:",
+        "rijen": [
+          {
+            "label": "mijn mond",
+            "antwoord": "فمي",
+            "tr": "fəmmi"
+          },
+          {
+            "label": "jouw hand",
+            "antwoord": "يدك",
+            "tr": "yəddək"
+          },
+          {
+            "label": "haar hoofd",
+            "antwoord": "راسها",
+            "tr": "rāsha"
+          }
+        ],
+        "uitleg": "*-i, -ək, -ha*."
+      },
+      {
+        "type": "ordenen",
+        "tag": "da-lichaam",
+        "nl": "Hij viel en zijn knie doet pijn.",
+        "woorden": [
+          "طاح",
+          "وكاتضرو",
+          "ركبتو."
+        ],
+        "uitleg": "*katḍərru*: het doet hem pijn."
+      },
+      {
+        "type": "vertalen",
+        "richting": "ar-nl",
+        "tag": "da-lichaam",
+        "bron": "واش كاتضرك ودنك؟",
+        "antwoorden": [
+          "doet je oor pijn?",
+          "doet jouw oor pijn?",
+          "heb je pijn aan je oor?",
+          "heb je oorpijn?",
+          "heb je pijn in je oor?",
+          "heb jij pijn aan je oor?",
+          "heb jij oorpijn?",
+          "heb jij pijn in je oor?"
+        ],
+        "uitleg": "*-ək*: jou, jouw.",
+        "tr": "wāš katḍərrək wədnək?",
+        "woord": "da-j1-p3-l31-w04"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-lichaam",
+        "bron": "Mijn buik doet pijn.",
+        "antwoorden": [
+          "كاتضرني كرشي",
+          "كرشي كاتضرني"
+        ],
+        "uitleg": "*katḍərrni kərši*.",
+        "woord": "da-j1-p3-l31-w13"
+      },
+      {
+        "type": "vertalen",
+        "richting": "nl-ar",
+        "tag": "da-lichaam",
+        "bron": "Ik heb hoofdpijn.",
+        "antwoorden": [
+          "فيا حريق الراس",
+          "فيا الراس",
+          "فيا حريق راس",
+          "كايضرني راسي",
+          "راسي كايضرني",
+          "عندي حريق الراس"
+        ],
+        "uitleg": "*fiya ḥrīq r-rās*.",
+        "woord": "da-j1-p3-l31-w25"
+      }
+    ]
+  }
+}
