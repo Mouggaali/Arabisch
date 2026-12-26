@@ -52,11 +52,11 @@ function fresh() {
   return {
     v: VERSION,
     settings: { ...DEFAULTS },
-    lessen: {}, // id -> { onderdelen: {woorden, grammatica, oefeningen, toets}, oefen: {goed, totaal}, toetsen: [] }
+    lessen: {}, // id -> { onderdelen: {woorden, grammatica, oefeningen, toets}, oefen: {goed, totaal}, toetsen: [], sets?, pad?: ['w0', …] }
     srs: {}, // woord-id -> kaart (zie srs.js)
     tags: {}, // grammatica-tag -> { goed, fout, laatste } (laatste: de laatste 10 antwoorden als '1'/'0', nieuwste rechts)
     trainer: {}, // werkwoord-id -> { goed, fout }
-    dagen: {}, // 'JJJJ-MM-DD' -> { kaarten, oefen, nieuw, herhaald, onthouden, beheerst, sec }
+    dagen: {}, // 'JJJJ-MM-DD' -> { kaarten, oefen, nieuw, herhaald, onthouden, beheerst, sec, stappen, zwak }
     teksten: {}, // leestekst-id -> { gelezen: 'JJJJ-MM-DD', best: 0..1 }
     reeks: { bevriezingen: 0, gebruikt: [], verdiend: [] }, // bevriezingen van de reeks (zie progress-model.js)
   };
@@ -157,6 +157,13 @@ export const store = {
       l.onderdelen[part] = today();
       save();
     }
+  },
+  /** Een stap van het lespad is klaar (zie core/path.js). Telt mee voor het lesdeel van vandaag. */
+  markStep(id, key) {
+    const l = this.lesson(id);
+    l.pad ||= [];
+    if (!l.pad.includes(key)) l.pad.push(key);
+    this.countDay('stappen');
   },
   recordAnswer(lessonId, tag, correct) {
     if (lessonId) {

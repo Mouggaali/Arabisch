@@ -11,8 +11,7 @@ import { dueToday, grade, preview, GRADES, allCards } from '../core/srs.js';
 import { checkArabic } from '../core/arabic.js';
 import { speech } from '../core/speech.js';
 import { ar, tr, playButton, answerField } from '../ui/components.js';
-import { lightPart } from '../ui/world.js';
-import { masteredCount } from './progress-model.js';
+import { masteredCount, todayGoal } from './progress-model.js';
 
 let mode = 'herkennen'; // 'herkennen' | 'actief' | 'luisteren'
 let clozeTurn = false; // om de beurt een zinskaart (als het woord een zin heeft)
@@ -39,7 +38,7 @@ export function renderFlashcards(main) {
 
   const counts = { herkennen: dueToday().length, actief: dueToday({ dir: 'actief' }).length };
   counts.luisteren = counts.herkennen;
-  const dirSeg = h('div.segment.glass', { role: 'tablist', 'aria-label': 'Soort kaart' },
+  const dirSeg = h('div.segment', { role: 'tablist', 'aria-label': 'Soort kaart' },
     MODES.map(([k, label, full]) => {
       const off = k === 'luisteren' && !speech.available;
       return h('button', {
@@ -52,19 +51,19 @@ export function renderFlashcards(main) {
   speech.onVoices(() => { listenBtn.disabled = !speech.available; if (speech.available) listenBtn.title = MODES[2][2]; });
 
   const stageEl = h('div.card-stage');
-  const panel = h('section.panel.glass', stageEl);
+  const panel = h('section.panel', stageEl);
   const counter = h('span.soft');
 
   main.replaceChildren(
     h('div.page-head', h('h1', 'Flashcards'),
-      h('p', 'Woorden uit alle lessen die je geopend hebt komen hier terug. Eerst herken je een woord; daarna moet je het zelf kunnen geven (Nl → Ar). Elke richting heeft een eigen planning (SM-2).')),
+      h('p', 'Eerst herken je een woord, daarna geef je het zelf. De app plant wanneer het terugkomt.')),
     h('div.btn-row.card-toolbar', dirSeg, counter),
     panel);
 
-  requestAnimationFrame(() => lightPart('woorden', panel));
-
   function update() {
-    counter.textContent = queue.length ? `${done} gedaan · nog ${queue.length}` : '';
+    counter.replaceChildren(queue.length ? `${done} gedaan · nog ${queue.length}` : '');
+    // Dagdoel gehaald met kaarten: je mag door naar de les, ook al liggen er nog meer.
+    if (done && queue.length && todayGoal().kaartenKlaar) counter.append(' · ', h('a', { href: '#/vandaag' }, 'genoeg voor vandaag'));
   }
 
   async function show() {
@@ -184,7 +183,7 @@ export function renderFlashcards(main) {
     stageEl.replaceChildren(h('div.card-inner', { dataset: { card: card.id, mode } },
       h('div.soft.small', { style: { marginBottom: '10px' } },
         mode === 'herkennen' && card.isNew ? 'Nieuw woord' : zin ? `Zinskaart · les ${card.lesCode}` : `Les ${card.lesCode}`),
-      front, result, back, h('div', { style: { marginTop: '18px' } }, controls), grades));
+      front, result, back, h('div' + (typing ? '' : '.card-controls'), { style: { marginTop: '18px' } }, controls), grades));
 
     if (mode === 'luisteren') speech.speak(card.ar, { dialect: card.dialect });
     if (field) field.input.focus({ preventScroll: true });
@@ -212,7 +211,7 @@ export function renderFlashcards(main) {
           ? h('button.btn', { type: 'button', onclick: () => { mode = mode === 'actief' ? 'herkennen' : 'actief'; renderFlashcards(main); } },
               mode === 'actief' ? `Nog ${other} om te herkennen` : `Nog ${other} Nl → Ar`, icon('arrow'))
           : '',
-        h('a.btn.btn--ghost', { href: total ? '#/vandaag' : '#/lessen' }, total ? 'Naar Vandaag' : 'Naar de lessen'))));
+        h('a.btn' + (other && mode !== 'luisteren' ? '.btn--ghost' : ''), { href: '#/vandaag' }, total ? 'Verder' : 'Naar Vandaag'))));
   }
 
   show();

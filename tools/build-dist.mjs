@@ -13,6 +13,8 @@ import { writeIndex as writeAudioIndex } from './build-audio.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 const INCLUDE = ['index.html', 'manifest.webmanifest', 'sw.js', 'css', 'js', 'vendor', 'icons', 'content'];
+// Onderdelen van scroll-glass die de app niet meer gebruikt (de stylesheets wel).
+const UNUSED = ['vendor/scrollcraft.js', 'vendor/glass.js'];
 
 const walk = (p) => (statSync(p).isDirectory() ? readdirSync(p).flatMap((f) => walk(join(p, f))) : [p]);
 const rel = (p) => relative(root, p).split(sep).join('/');
@@ -27,7 +29,7 @@ const files = INCLUDE.flatMap((name) => {
   const p = join(root, name);
   if (!existsSync(p)) throw new Error(`Ontbreekt: ${name}`);
   return walk(p);
-});
+}).filter((f) => !UNUSED.includes(rel(f)));
 for (const f of files) {
   const to = join(dist, rel(f));
   mkdirSync(dirname(to), { recursive: true });

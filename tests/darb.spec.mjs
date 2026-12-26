@@ -2,6 +2,7 @@
 // - Elke pagina laadt zonder consolefouten en zonder horizontaal scrollen op telefoonbreedte.
 // - De inhoudstest uit tools/selftest.js: alles goed (run), alles fout (runFout), alle werkwoorden (runTrainer).
 // - Zoeken, diepe links en offline gebruik (service worker).
+// - Het lespad van begin tot eind (runPad) en de ene knop op Vandaag.
 // - Leesteksten (runLezen: woord aantikken, vragen goed en fout) en zwakke plekken oefenen (runHerhalen).
 // - Woordfamilies (runWortels: elke wortelpagina toont de juiste woorden; het patroon klopt).
 // - Flashcards en statistieken (runKaarten: planning per richting, typen, zinskaarten, reeks met bevriezing, retentie).
@@ -14,7 +15,7 @@ const FULL = process.env.DARB_FULL === '1';
 const SAMPLE = ['j1-p1-l01', 'j2-p5-l50', 'j3-p12-l139', 'j3-p12-d29', 'j3-p12-ne6'];
 
 const ROUTES = [
-  '#/vandaag', '#/lessen', '#/les/j1-p1-l01/woorden', '#/les/j1-p1-l01/grammatica', '#/les/j1-p1-l01/oefeningen',
+  '#/vandaag', '#/lessen', '#/oefenen', '#/les/j1-p1-l01', '#/les/j1-p1-l01/pad/g0', '#/les/j1-p1-l01/pad/s0', '#/les/j1-p1-l01/woorden', '#/les/j1-p1-l01/grammatica', '#/les/j1-p1-l01/oefeningen',
   '#/les/j1-p1-l01/toets', '#/les/j3-p12-d29/woorden', '#/kaarten', '#/trainer', '#/trainer/qaala', '#/voortgang',
   '#/instellingen', '#/controle', '#/zoeken/huis', '#/herhalen', '#/lezen', '#/lezen/j1-p1-t1', '#/lezen/j3-p12-t2', '#/wortel/كتب', '#/zoeken/ك ت ب',
 ];
@@ -77,6 +78,47 @@ test.describe('woordfamilie', () => {
     await expect(page.locator('main .word-row').filter({ hasText: 'كِتابٌ' })).toBeVisible();
     await expect(page.locator('main .pattern').first()).toBeVisible();
   });
+});
+
+test.describe('lespad', () => {
+  test('Vandaag heeft één knop; die opent de les en onthoudt waar je was', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await openApp(page);
+    await expect(page.locator('.btn--hero')).toHaveCount(1);
+    await expect(page.locator('.hero-today')).toContainText('L01 Begroeten en afscheid');
+    await page.locator('.btn--hero').click();
+    await expect(page.locator('.pad-words .word-row').first()).toBeVisible();
+    await expect(page.locator('.rail')).toBeHidden();
+    // De knop staat onderaan in beeld, ook als de woordenlijst langer is dan het scherm.
+    await expect(page.locator('.pad-next')).toBeInViewport({ ratio: 1 });
+    await page.locator('.pad-next').click();
+    for (let i = 0; i < 2; i++) {
+      await page.locator('.choice').first().click();
+      await page.locator('.ex-actions .btn').click();
+      await expect(page.locator('.feedback .title')).toBeInViewport();
+      await page.locator('.ex-actions .btn').click();
+    }
+    await expect(page).toHaveURL(/#\/les\/j1-p1-l01\/pad\/g0$/);
+    await page.locator('.pad-top a[href="#/vandaag"]').click();
+    await expect(page.locator('.hero-today')).toContainText('Kaarten herhalen'); // de net geleerde woorden eerst
+    await page.locator('.day-plan a').nth(1).click();
+    await expect(page.locator('.pad-steps .is-now')).toHaveAttribute('href', /pad\/g0$/);
+  });
+
+  test('route: de weg toont waar je bent en opent de les', async ({ page }) => {
+    await openApp(page, '#/lessen');
+    await expect(page.locator('.stop.is-now')).toContainText('Begroeten en afscheid');
+    await page.locator('.stop.is-now').click();
+    await expect(page.locator('.pad')).toBeVisible();
+  });
+
+  if (!FULL) {
+    test('steekproef: het hele lespad met goede antwoorden', async ({ page }) => {
+      await openApp(page);
+      const report = await selftest(page, 'runPad', ['j1-p1-l01', 'j2-p5-l50', 'j3-p12-l139', 'j3-p12-d29']);
+      expect(report, report).toMatch(/afwijkingen: 0$/);
+    });
+  }
 });
 
 test.describe('inhoud', () => {
@@ -204,7 +246,7 @@ test.describe('twee cursussen', () => {
     await page.locator('.choose-card[data-cursus="darija"]').click();
     await expect(page.locator('.brand')).toContainText('Darija');
     const L = '#/les/da-j1-p1-l01/';
-    for (const route of ['#/vandaag', '#/lessen', L + 'woorden', L + 'grammatica', L + 'oefeningen', L + 'toets', L.replace('l01', 'l12') + 'grammatica', '#/les/da-j2-p8-l96/grammatica', '#/kaarten', '#/trainer', '#/trainer/msha', '#/voortgang', '#/instellingen', '#/controle', '#/zoeken', '#/zoeken/goed', '#/herhalen', '#/lezen', '#/wortel/كتب']) {
+    for (const route of ['#/vandaag', '#/lessen', '#/oefenen', L, L + 'pad/g0', L + 'pad/s0', L + 'woorden', L + 'grammatica', L + 'oefeningen', L + 'toets', L.replace('l01', 'l12') + 'grammatica', '#/les/da-j2-p8-l96/grammatica', '#/kaarten', '#/trainer', '#/trainer/msha', '#/voortgang', '#/instellingen', '#/controle', '#/zoeken', '#/zoeken/goed', '#/herhalen', '#/lezen', '#/wortel/كتب']) {
       await page.evaluate((h) => { location.hash = h; }, route);
       await page.waitForTimeout(400);
       await expect(page.locator('main#view'), route).not.toHaveText(/^\s*Laden…\s*$/);
@@ -215,6 +257,8 @@ test.describe('twee cursussen', () => {
     expect(goed, goed).toMatch(/^da-j1-p1-l12 toets: .*100%.*$/);
     const fout = await selftest(page, 'runFout', ['da-j1-p1-l12']);
     expect(fout, fout).toMatch(/afwijkingen: 0$/);
+    const pad = await selftest(page, 'runPad', ['da-j1-p1-l12', 'da-j1-p1-h01']);
+    expect(pad, pad).toMatch(/afwijkingen: 0$/);
     const trainer = await selftest(page, 'runTrainer');
     expect(trainer, trainer).toMatch(/afwijkingen: 0$/);
     expect(errors).toEqual([]);

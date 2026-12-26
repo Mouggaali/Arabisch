@@ -1,5 +1,6 @@
-// Lesweergave: vier vaste onderdelen (woordenschat, grammatica, oefenen, toets).
-// Route: #/les/<id>/<onderdeel>
+// Een les, op twee manieren:
+// - Lespad (#/les/<id> of #/les/<id>/pad/<stap>): de gewone weg. Korte stappen na elkaar, één ding per scherm (core/path.js).
+// - Naslag (#/les/<id>/<onderdeel>): dezelfde les per onderdeel (woorden, uitleg, oefenen, toets), om iets op te zoeken of over te doen.
 
 import { h, icon, rich, bidi, toast, pct, today } from '../core/util.js';
 import { content } from '../core/content.js';
@@ -7,9 +8,11 @@ import { store, course } from '../core/store.js';
 import { newCard } from '../core/srs.js';
 import { speech } from '../core/speech.js';
 import { ar, tr, playButton, reviewFlag, meter, rootChip } from '../ui/components.js';
-import { PARTS, lightPart } from '../ui/world.js';
+import { PARTS } from '../ui/parts.js';
 import { runExercises, score, smart, typeLabel } from '../exercises/runner.js';
-import { applyTranslit } from '../ui/translit.js';
+import { applyTranslit, translitVisible } from '../ui/translit.js';
+import { wordQuestions, grammarQuestions } from '../core/path.js';
+import { pathState, stepDone, currentUnit } from './progress-model.js';
 
 const ORDER = ['woorden', 'grammatica', 'oefeningen', 'toets'];
 // Periodetoetsen en niveau-evaluaties hebben alleen een toets.
@@ -17,37 +20,40 @@ const TEST_ONLY = ['periodetoets', 'evaluatie'];
 
 // Optioneel derde deel van de route: een woord-id (#/les/<id>/woorden/<woordId>) of het nummer van
 // een grammaticaonderwerp (#/les/<id>/grammatica/<index>). Dat item wordt in beeld gebracht en kort uitgelicht.
-export async function renderLesson(main, [id, part = 'woorden', target]) {
+export async function renderLesson(main, [id, part, target]) {
   const lesson = await content.lesson(id);
   if (!lesson) return renderPlanned(main, id);
   const parts = TEST_ONLY.includes(lesson.type) ? ['toets'] : ORDER;
-  if (!parts.includes(part)) part = parts[0];
   applyTranslit(lesson);
+  const dialect = lesson.dialect || 'fusha';
+  if (parts.length > 1 && !parts.includes(part)) {
+    const path = pathState(lesson);
+    if (target || path.next) return renderPath(main, lesson, dialect, path, target);
+  }
+  if (!parts.includes(part)) part = parts[0]; // alleen een toets, of een les die al helemaal klaar is: meteen de naslag
 
   const progress = store.lesson(id);
-  const dialect = lesson.dialect || 'fusha';
 
-  const tabs = h('div.segment.glass.parts', { role: 'tablist', 'aria-label': 'Onderdelen van de les' },
+  const tabs = h('div.segment.parts', { role: 'tablist', 'aria-label': 'Onderdelen van de les' },
     parts.map((p) => h('button', {
       type: 'button', role: 'tab', 'aria-selected': String(p === part),
       onclick: () => (location.hash = `#/les/${id}/${p}`),
     }, h('span.dot', { style: { '--c': PARTS[p].kleur } }), PARTS[p].naam, progress.onderdelen[p] ? h('span.ok', { 'aria-label': 'afgerond' }, '✓') : null)));
 
-  const body = h('section.panel.glass', { 'aria-live': 'polite' });
+  const body = h('section.panel', { 'aria-live': 'polite' });
   main.replaceChildren(
-    h('header.panel.glass.lesson-head',
+    h('header.panel.lesson-head',
       h('div',
         h('div.code', `Jaar ${lesson.unit.jaar} · Periode ${lesson.unit.periode} · ${lesson.code}`),
         h('h1', { style: { fontSize: 'var(--sc-t-xl)', marginTop: '4px' } }, lesson.titel),
-        lesson.thema ? h('p.soft', { style: { margin: '4px 0 0' } }, 'Thema: ' + lesson.thema) : null,
-        h('ul.goals', lesson.leerdoelen.map((g) => h('li', { html: rich((TEST_ONLY.includes(lesson.type) ? '' : 'Ik kan ') + g) })))),
-      dialect === 'darija' && course.id !== 'darija' ? h('span.flag', 'Darija · moedertaalcontrole') : null),
+        parts.length > 1 ? h('p.soft', { style: { margin: '4px 0 0' } }, 'Naslag: de hele les per onderdeel.') : h('ul.goals', lesson.leerdoelen.map((g) => h('li', { html: rich(g) })))),
+      dialect === 'darija' && course.id !== 'darija' ? h('span.flag', 'Darija · moedertaalcontrole') : null,
+      parts.length > 1 ? h('a.btn', { href: `#/les/${id}/pad/${(pathState(lesson).next || pathState(lesson).steps[0]).key}` }, progress.onderdelen.toets ? 'Loop de les opnieuw door' : 'Volg de les', icon('arrow')) : null),
     parts.length > 1 ? tabs : '',
     body);
 
   const views = { woorden: renderWords, grammatica: renderGrammar, oefeningen: renderPractice, toets: renderTest };
   await views[part](body, lesson, dialect);
-  requestAnimationFrame(() => lightPart(part, body));
   if (target) highlight(body.querySelector(`[data-target="${CSS.escape(target)}"]`));
 }
 
@@ -63,6 +69,100 @@ function highlight(el) {
   }, 300);
 }
 
+/* ----------------------------------------------------------------- lespad -- */
+function renderPath(main, lesson, dialect, path, key) {
+  const { steps } = path;
+  const step = steps.find((s) => s.key === key) || path.next || steps[0];
+  const at = steps.indexOf(step);
+  const href = (s) => `#/les/${lesson.id}/pad/${s.key}`;
+  document.body.classList.add('is-focus');
+  store.lesson(lesson.id);
+
+  const body = h('section.panel.pad-body');
+  main.replaceChildren(h('div.pad',
+    h('header.pad-top',
+      h('a.icon-btn', { href: '#/vandaag', title: 'Stoppen; je gaat later hier verder', 'aria-label': 'Les sluiten, je gaat later hier verder' }, icon('x')),
+      h('nav.pad-steps', { 'aria-label': `Stap ${at + 1} van ${steps.length}` }, steps.map((s, i) => {
+        const done = stepDone(lesson.id, s);
+        const open = done || s === path.next || i <= at;
+        return h(open ? 'a' : 'span', { href: open ? href(s) : null, class: [done ? 'is-done' : '', s === step ? 'is-now' : ''].join(' ').trim() || null, title: bidiPlain(s.titel), 'aria-label': `Stap ${i + 1}: ${bidiPlain(s.titel)}${done ? ', gedaan' : ''}`, 'aria-current': s === step ? 'step' : null });
+      })),
+      translitButton(),
+      h('a.icon-btn', { href: `#/les/${lesson.id}/woorden`, title: 'Naslag: de hele les per onderdeel', 'aria-label': 'Naslag: de hele les per onderdeel' }, icon('book'))),
+    at === 0
+      ? h('div.pad-intro',
+          h('div.code', `${lesson.code} · jaar ${lesson.unit.jaar}, periode ${lesson.unit.periode}`),
+          h('h1', lesson.titel),
+          h('ul.goals', lesson.leerdoelen.map((g) => h('li', { html: rich('Ik kan ' + g) }))))
+      : h('div.pad-les', `${lesson.code} ${lesson.titel}`),
+    body));
+
+  function done() {
+    store.markStep(lesson.id, step.key);
+    // Alle stappen van een soort klaar: dan is dat onderdeel ook in de naslag afgerond.
+    if (['woorden', 'grammatica'].includes(step.soort) && steps.every((s) => s.soort !== step.soort || stepDone(lesson.id, s))) {
+      store.markPart(lesson.id, step.soort);
+    }
+    if (!steps.some((s) => s.soort === 'woorden')) store.markPart(lesson.id, 'woorden'); // herhalingsles zonder nieuwe woorden
+    location.hash = href(steps[at + 1]);
+  }
+
+  const dock = (label, onclick, extra) => h('div.dock', h('div.pad-actions', extra || h('span'), h('button.btn.pad-next', { type: 'button', onclick }, label, icon('arrow'))));
+
+  /** Twee vragen over wat je net zag; daarna vanzelf door naar de volgende stap. */
+  function ask(items) {
+    const host = h('div');
+    // De leerdoelen maken plaats voor de vraag, zodat de antwoorden op de telefoon in beeld staan.
+    main.querySelector('.pad-intro')?.replaceWith(h('div.pad-les', `${lesson.code} ${lesson.titel}`));
+    body.replaceChildren(host);
+    window.scrollTo(0, 0);
+    runExercises(host, items, { mode: 'oefen', lessonId: lesson.id, dialect, lastLabel: 'Verder', onDone: done });
+  }
+
+  if (step.soort === 'woorden') {
+    store.addCards(step.woorden.map((w) => newCard(w, lesson)));
+    const vragen = wordQuestions(step, lesson);
+    body.replaceChildren(
+      h('h2', step.titel),
+      h('p.sub', 'Luister, zeg het woord hardop na en kijk naar de vorm. Daarna volgen twee vragen.'),
+      h('ul.list.rows.pad-words', step.woorden.map((w) => wordRow(w, dialect))),
+      dock('Ik ken ze', () => (vragen.length ? ask(vragen) : done())));
+  } else if (step.soort === 'grammatica') {
+    const vragen = grammarQuestions(step, lesson);
+    body.replaceChildren(
+      h('article.gram-block', h('h2', { html: bidi(step.titel) }), step.punt.blokken.map((b) => renderBlock(b, dialect))),
+      dock(vragen.length ? 'Ik snap het' : 'Verder', () => (vragen.length ? ask(vragen) : done())));
+  } else if (step.soort === 'oefenen') {
+    const host = h('div');
+    body.replaceChildren(h('h2', step.titel), host);
+    const start = () => runExercises(host, step.items, {
+      mode: 'oefen', lessonId: lesson.id, dialect,
+      onDone(results) {
+        const s = score(results);
+        store.recordSet(lesson.id, step.set, s.pct, lesson.oefeningen.length);
+        host.replaceChildren(
+          h('div.result-head', h('div.big-num', pct(s.pct)), h('div', h('b', `${s.points} van ${s.max} goed`),
+            h('div.soft.small', s.pct >= 0.7 ? 'Mooi zo, door naar de volgende stap.' : 'Je kunt deze vragen nog eens doen, of doorgaan. Foute woorden komen terug in je kaarten.'))),
+          dock('Verder', done, h('button.btn.btn--ghost', { type: 'button', onclick: start }, icon('refresh'), 'Nog eens')));
+      },
+    });
+    start();
+  } else {
+    renderTest(body, lesson, dialect);
+  }
+}
+
+/** In het lespad is de bovenbalk weg; daarom hier een eigen knop voor de transliteratie. */
+function translitButton() {
+  const btn = h('button.icon-btn', { type: 'button', title: 'Transliteratie aan/uit', 'aria-label': 'Transliteratie aan of uit',
+    'aria-pressed': String(translitVisible()),
+    onclick: () => { store.setSetting('translit', translitVisible() ? 'uit' : 'aan'); applyTranslit(); btn.setAttribute('aria-pressed', String(translitVisible())); } }, icon('latin'));
+  return btn;
+}
+
+/** Titel zonder opmaak, voor title en aria-label. */
+const bidiPlain = (t) => t.replace(/\{(?:ar|tr)\|([^}]+)\}/g, '$1').replace(/\*+/g, '');
+
 function nextPartButton(lesson, part, label) {
   const i = ORDER.indexOf(part);
   const next = ORDER[i + 1];
@@ -77,31 +177,34 @@ function nextPartButton(lesson, part, label) {
 }
 
 /* ------------------------------------------------------------ woordenschat -- */
+/** Rij met een woordkaart: Arabisch groot, uitspraak en vertaling kleiner. */
+function wordRow(w, dialect) {
+  const row = h('li.word-row.row-hit', { dataset: { target: w.id } },
+    playButton(w.ar, { dialect }),
+    h('div', { style: { textAlign: 'right' } }, ar(w.ar, 'lg'), h('div', tr(w.tr))),
+    h('div.nl-wrap', { onclick: () => row.classList.remove('hide-nl') },
+      h('span.nl', w.nl.join(' · ')),
+      w.notitie ? h('span.note', { html: rich(w.notitie) }) : null,
+      w.wortel ? rootChip(w.wortel) : null),
+    h('div', reviewFlag(w.review)));
+  return row;
+}
+
 function renderWords(body, lesson, dialect) {
   if (!lesson.woorden.length) {
     body.replaceChildren(
       h('h2', 'Woordenschat'),
       h('p.sub', lesson.woordenUitleg || 'In deze eenheid komen geen nieuwe woorden. Herhaal de woorden van de vorige lessen in je flashcards.'),
       h('div.btn-row', h('a.btn.btn--ghost', { href: '#/kaarten' }, icon('cards'), 'Naar de flashcards')),
-      nextPartButton(lesson, 'woorden', 'Naar de grammatica'));
+      nextPartButton(lesson, 'woorden', 'Naar de uitleg'));
     return;
   }
   const added = store.addCards(lesson.woorden.map((w) => newCard(w, lesson)));
   if (added) toast(`${added} woorden toegevoegd aan je flashcards`);
 
   let hideNl = false;
-  const rows = lesson.woorden.map((w) => {
-    const row = h('li.word-row.row-hit', { dataset: { target: w.id } },
-      playButton(w.ar, { dialect }),
-      h('div', { style: { textAlign: 'right' } }, ar(w.ar, 'lg'), h('div', tr(w.tr))),
-      h('div.nl-wrap', { onclick: () => row.classList.remove('hide-nl') },
-        h('span.nl', w.nl.join(' · ')),
-        w.notitie ? h('span.note', { html: rich(w.notitie) }) : null,
-        w.wortel ? rootChip(w.wortel) : null),
-      h('div', reviewFlag(w.review)));
-    return row;
-  });
-  const list = h('ul.list.rows', rows);
+  const rows = lesson.woorden.map((w) => wordRow(w, dialect));
+  const list = h('ul.list.rows.pad-words', rows);
 
   const toggle = h('button.btn.btn--ghost.btn--small', {
     type: 'button', 'aria-pressed': 'false',
@@ -136,7 +239,7 @@ function renderWords(body, lesson, dialect) {
     h('p.sub', 'Beluister elk woord en zeg het hardop na. Verberg daarna de vertalingen en test jezelf; tik op een vervaagde vertaling om hem te zien.'),
     h('div.btn-row', { style: { marginBottom: '10px' } }, toggle, playAll),
     list,
-    nextPartButton(lesson, 'woorden', 'Naar de grammatica'));
+    nextPartButton(lesson, 'woorden', 'Naar de uitleg'));
 }
 
 /* -------------------------------------------------------------- grammatica -- */
@@ -263,7 +366,7 @@ function renderTest(body, lesson, dialect) {
     if (passed && tab && !tab.querySelector('.ok')) tab.append(h('span.ok', { 'aria-label': 'afgerond' }, '✓'));
     host.replaceChildren(
       h('div.result-head',
-        h('div.glass.glass--lens', { style: { width: '150px' } }, h('div.big-num', { style: { color: passed ? 'var(--good)' : 'var(--bad)' } }, pct(s.pct))),
+        h('div', h('div.big-num', { style: { color: passed ? 'var(--good)' : 'var(--bad)' } }, pct(s.pct))),
         h('div',
           h('h3', { style: { margin: 0, fontSize: '1.3rem' } }, passed ? 'Geslaagd' : 'Nog niet geslaagd'),
           h('p.soft', { style: { margin: '4px 0 0' } }, `${s.points} van ${s.max} punten. ${passed ? 'Deze les is afgerond.' : `Je hebt ${pct(drempel)} nodig. Bekijk de uitleg hieronder en oefen de onderdelen in het rood.`}`))),
@@ -283,7 +386,13 @@ function renderTest(body, lesson, dialect) {
             r.item.uitleg ? h('div', { html: rich(r.item.uitleg) }) : null) : null))),
       h('div.btn-row', { style: { marginTop: '20px' } },
         h('button.btn.btn--ghost', { type: 'button', onclick: intro }, icon('refresh'), 'Opnieuw'),
-        h('a.btn', { href: '#/lessen' }, 'Naar het lesoverzicht')));
+        passed ? h('a.btn', { href: '#/vandaag' }, 'Verder', icon('arrow')) : h('a.btn', { href: `#/les/${lesson.id}/oefeningen` }, 'Oefen de les')));
+    window.scrollTo(0, 0);
+    // Na een voldoende kun je meteen door met de volgende eenheid.
+    if (passed) content.curriculum().then((c) => {
+      const next = currentUnit(c);
+      if (next && host.isConnected) host.querySelector('.btn-row:last-child').append(h('a.btn.btn--ghost', { href: `#/les/${next.id}` }, `Meteen naar ${next.code}`));
+    });
   }
 
   intro();
@@ -293,14 +402,14 @@ function renderTest(body, lesson, dialect) {
 async function renderPlanned(main, id) {
   const unit = await content.unit(id);
   if (!unit) {
-    main.replaceChildren(h('div.panel.glass.empty', 'Deze les bestaat niet. ', h('a', { href: '#/lessen' }, 'Naar het lesoverzicht')));
+    main.replaceChildren(h('div.panel.empty', 'Deze les bestaat niet. ', h('a', { href: '#/lessen' }, 'Naar de route')));
     return;
   }
-  main.replaceChildren(h('section.panel.glass',
+  main.replaceChildren(h('section.panel',
     h('div.code.soft.small', `Jaar ${unit.jaar} · Periode ${unit.periode} · ${unit.code}`),
     h('h1', { style: { fontSize: 'var(--sc-t-xl)', margin: '4px 0 10px' } }, unit.titel),
     unit.grammatica ? h('p', { html: '<b>Grammatica:</b> ' + rich(unit.grammatica) }) : null,
     unit.leerdoel ? h('p', 'Leerdoel: ik kan ' + unit.leerdoel) : null,
     h('p.soft', 'Deze les staat in het leerplan maar is nog niet uitgewerkt. Ze wordt toegevoegd in fase 4.'),
-    h('a.btn.btn--ghost', { href: '#/lessen' }, icon('back'), 'Lesoverzicht')));
+    h('a.btn.btn--ghost', { href: '#/lessen' }, icon('back'), 'Route')));
 }

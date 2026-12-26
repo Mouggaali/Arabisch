@@ -1,9 +1,16 @@
 <!doctype html>
-<html lang="nl">
+<html lang="nl" data-cursus="fusha" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#06100f">
+<meta name="theme-color" content="#edf0f6">
+<script>
+// Cursus en thema al vóór de eerste weergave, tegen een flits in de verkeerde kleur. De app zelf zet ze daarna definitief (js/ui/theme.js).
+try { if (localStorage.getItem('darb.cursus') === 'darija') document.documentElement.dataset.cursus = 'darija'; } catch {}
+// Chrome op Android: het toetsenbord van de telefoon maakt de pagina korter, zodat de antwoordbalk erboven blijft. Safari kent dit niet.
+if ('virtualKeyboard' in navigator) document.querySelector('meta[name=viewport]').content += ', interactive-widget=resizes-content';
+if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+</script>
 <title>Darb · Arabisch</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
@@ -11,21 +18,17 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darb">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Noto+Naskh+Arabic:wght@400..700&family=Amiri&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Literata:opsz,wght@7..72,400..700&family=Noto+Naskh+Arabic:wght@400..700&family=Amiri:wght@400;700&family=Rakkas&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="vendor/scrollcraft.css">
 <link rel="stylesheet" href="vendor/glass.css">
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<div class="world" aria-hidden="true"></div>
-<div class="sc-grain" aria-hidden="true"></div>
 <main id="view"><p class="soft">Laden…</p></main>
 <noscript><p style="padding:2rem">Deze app heeft JavaScript nodig.</p></noscript>
-<script src="vendor/scrollcraft.js"></script>
-<script src="vendor/glass.js"></script>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>

@@ -7,6 +7,7 @@
 //   await t.runHerhalen();                          // zwakke plekken oefenen: pool, ronde, mini-toets, tags bijgewerkt
 //   await t.runWortels();                           // woordfamilies: elke wortelpagina toont de juiste woorden; patroon
 //   await t.runKaarten();                           // flashcards per richting, typen, zinskaarten, reeks, statistieken
+//   await t.runPad(['j1-p1-l05']);                 // het lespad van begin tot eind: elke stap, hervatten, voortgang, toets
 //   t.ids({ jaar: 1 }) / t.ids({ jaar: 3, periode: 12 })   // lijst met les-id's om door te geven
 // run() schrijft voortgang weg (toetsresultaten, tags). runFout() bewaart de voortgang vooraf en zet die achteraf terug.
 
@@ -135,6 +136,80 @@ export async function run(ids) {
     await wait(200);
     report.push(`${id} toets: ${document.querySelector('.result-head')?.innerText.replace(/\n+/g, ' ') || 'GEEN RESULTAAT'}`);
   }
+  console.log(report.join('\n'));
+  return report.join('\n');
+}
+
+/**
+ * Het lespad: loopt elke les stap voor stap door via de knoppen, met goede antwoorden. Controleert dat elke stap
+ * twee vragen of een set geeft, dat de app onthoudt waar je was (heropenen gaat naar de volgende stap), dat alle
+ * woorden kaarten zijn, dat alle onderdelen afgerond zijn en dat elke oefenvraag precies één keer langskwam.
+ * De voortgang wordt vooraf bewaard en achteraf teruggezet.
+ */
+export async function runPad(ids) {
+  const { content } = await import('/js/core/content.js');
+  const { store } = await import('/js/core/store.js');
+  const { live } = await import('/js/exercises/runner.js');
+  const { buildPath } = await import('/js/core/path.js');
+  const snapshot = store.exportJson();
+  const report = [];
+  let stappen = 0, vragen = 0;
+  const until = async (fn) => { for (let t = 0; t < 60; t++) { if (fn()) return true; await wait(25); } return false; };
+  try {
+    for (const id of ids) {
+      store.reset();
+      const les = await content.lesson(id);
+      const steps = buildPath(les);
+      const seen = [];
+      for (const s of steps) {
+        // Steeds opnieuw openen zonder stap: de app moet zelf de juiste stap kiezen.
+        await go(`#/les/${id}`);
+        const now = document.querySelector('.pad-steps .is-now');
+        if ([...document.querySelectorAll('.pad-steps > *')].indexOf(now) !== steps.indexOf(s)) { report.push(`${id} ${s.key}: opent niet op deze stap`); break; }
+        if (document.documentElement.scrollWidth > window.innerWidth) report.push(`${id} ${s.key}: te breed`);
+        stappen++;
+        if (s.soort === 'toets') {
+          press(/^Start de toets$/);
+          await until(() => live.item);
+          for (const it of les.toets.items) await answer(it);
+          await wait(150);
+          if (!/100%/.test(document.querySelector('.result-head')?.innerText || '')) report.push(`${id} toets: niet 100%`);
+          continue;
+        }
+        if (s.soort === 'woorden' && document.querySelectorAll('.pad-words .word-row').length !== s.woorden.length) report.push(`${id} ${s.key}: verkeerd aantal woorden`);
+        if (s.soort !== 'oefenen') document.querySelector('.pad-next').click();
+        let n = 0;
+        while (await until(() => live.item || document.querySelector('.result-head') || document.querySelector('.pad-steps .is-now') !== now)) {
+          const it = live.item;
+          if (!it || n > 20 || document.querySelector('.pad-steps .is-now') !== now) break; // de volgende stap is al begonnen
+          await answer(it);
+          const title = document.querySelector('.feedback .title')?.textContent;
+          if (title !== 'Goed!') report.push(`${id} ${s.key} vraag ${n + 1} (${it.type}): "${title}"`);
+          seen.push(it);
+          n++;
+          btn().click();
+          await wait(40);
+        }
+        vragen += n;
+        if (s.soort === 'woorden' && n !== 2) report.push(`${id} ${s.key}: ${n} vragen i.p.v. 2`);
+        if (s.soort === 'oefenen') {
+          if (n !== s.items.length) report.push(`${id} ${s.key}: ${n} vragen i.p.v. ${s.items.length}`);
+          document.querySelector('.pad-next').click();
+          await wait(60);
+        }
+      }
+      const all = les.oefeningen.flatMap((o) => o.items);
+      const twice = all.filter((it) => seen.filter((x) => x === it).length !== 1).length;
+      if (twice) report.push(`${id}: ${twice} oefenvragen niet precies één keer gesteld`);
+      const st = store.state.lessen[id];
+      const open = ['woorden', 'grammatica', 'oefeningen', 'toets'].filter((p) => !st.onderdelen[p]);
+      if (open.length) report.push(`${id}: niet afgerond: ${open.join(', ')}`);
+      if (les.woorden.some((w) => !store.card(w.id))) report.push(`${id}: niet alle woorden zijn een kaart geworden`);
+    }
+  } finally {
+    store.importJson(snapshot);
+  }
+  report.push(`Lespad: ${ids.length} lessen, ${stappen} stappen, ${vragen} vragen; afwijkingen: ${report.length}`);
   console.log(report.join('\n'));
   return report.join('\n');
 }

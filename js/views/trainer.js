@@ -7,7 +7,6 @@ import { store, course } from '../core/store.js';
 import { conjugate, PERSONS, TENSES } from '../core/conjugate.js';
 import { ar, tr, playButton, reviewFlag, rootChip } from '../ui/components.js';
 import { runExercises, score } from '../exercises/runner.js';
-import { lightPart } from '../ui/world.js';
 
 const DARIJA = course.id === 'darija';
 
@@ -64,14 +63,13 @@ export async function renderTrainer(main, [verbId] = []) {
   const tenseSeg = segment(Object.entries(TENSES).map(([k, t]) => [k, t.kort]), () => sel.tijd, (k) => { sel.tijd = k; showTable(); }, 'Tijd');
   const groupSeg = segment(Object.entries(GROUPS), () => sel.groep, (k) => { sel.groep = k; showTable(); }, 'Personen');
 
-  const panel = h('section.panel.glass');
+  const panel = h('section.panel');
   main.replaceChildren(
     h('div.page-head', h('h1', 'Vervoegingstrainer'),
-      h('p', DARIJA ? 'Oefen de vervoeging voor alle acht personen: heden, verleden, toekomst, de kale vorm, de gebiedende wijs en de ontkenning.' : 'Oefen de vervoeging in alle personen: verleden en tegenwoordige tijd, de aanvoegende wijs (manṣūb), de verkorte wijs (majzūm) en de gebiedende wijs. Voor regelmatige werkwoorden van vorm I, de afgeleide vormen II–VIII en X, en zwakke werkwoorden (hol, defectief, verdubbeld, hamza, assimilerend en dubbel zwak).')),
-    h('section.panel.glass', { style: { marginBottom: '18px' } },
+      h('p', 'Kies een werkwoord en een tijd, bekijk de tabel en vul hem daarna zelf in.')),
+    h('section.panel', { style: { marginBottom: '18px' } },
       h('div.btn-row.trainer-controls', { style: { gap: '14px' } }, verbSelect, tenseSeg, groupSeg)),
     panel);
-  requestAnimationFrame(() => lightPart('oefeningen', panel));
 
   function showTable() {
     const v = verb();

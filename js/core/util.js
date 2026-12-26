@@ -1,6 +1,6 @@
 // Kleine DOM- en datumhulpjes die door alle modules gedeeld worden.
 
-/** Maak een element: h('div.panel.glass', { onclick }, kind1, 'tekst', ...) */
+/** Maak een element: h('div.panel', { onclick }, kind1, 'tekst', ...) */
 export function h(tag, attrs, ...children) {
   const [name, ...classes] = tag.split('.');
   const el = document.createElement(name || 'div');
@@ -99,7 +99,7 @@ export function pct(x) {
 
 export function toast(message) {
   document.querySelectorAll('.toast').forEach((t) => t.remove());
-  const t = h('div.toast.glass', { role: 'status' }, message);
+  const t = h('div.toast', { role: 'status' }, message);
   document.body.appendChild(t);
   setTimeout(() => t.remove(), 2600);
 }
@@ -124,6 +124,8 @@ const PATHS = {
   refresh: 'M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5',
   search: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm9 16-4-4',
   flame: 'M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2 3.5C11.5 9 11 6 12 3z',
+  dumbbell: 'M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11',
+  route: 'M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm2-2h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6m1-0a2 2 0 1 0 4 0 2 2 0 0 0-4 0z',
   calendar: 'M4 6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6zm0 4h16M8 3v4m8-4v4',
   bell: 'M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2zm4 4h4',
   read: 'M3 5.5C5.5 4 9 4 12 6c3-2 6.5-2 9-.5V19c-2.5-1.5-6-1.5-9 .5-3-2-6.5-2-9-.5V5.5zM12 6v13.5',

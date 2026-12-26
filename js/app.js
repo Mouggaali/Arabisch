@@ -1,6 +1,6 @@
 // Darb: Arabisch leren. Opstart, navigatie (hash-router) en de vaste schil.
-// Routes: #/vandaag  #/lessen  #/les/<id>/<onderdeel>[/<woord-id of grammatica-nr>]  #/kaarten  #/trainer[/<werkwoord>]
-//         #/cursus (keuzescherm)
+// Routes: #/vandaag  #/lessen  #/les/<id>[/pad/<stap>] (lespad)  #/les/<id>/<onderdeel>[/<woord-id of grammatica-nr>] (naslag)  #/kaarten  #/trainer[/<werkwoord>]
+//         #/oefenen (kaarten, werkwoorden, leesteksten, zwakke plekken)  #/cursus (keuzescherm)
 //         #/voortgang  #/instellingen  #/controle  #/zoeken[/<term>]  #/wortel/<letters>  #/herhalen[/<tag,…>]  #/lezen[/<id>]
 
 import { h, icon } from './core/util.js';
@@ -9,12 +9,12 @@ import { setSpelling } from './core/arabic.js';
 import { setConjugation } from './core/conjugate.js';
 import { dueCount } from './core/srs.js';
 import { keyboard } from './ui/keyboard.js';
-import { mountWorld, dimAll, relayoutWorld } from './ui/world.js';
 import { applyTranslit } from './ui/translit.js';
 import { applyTheme } from './ui/theme.js';
 import { renderToday } from './views/today.js';
 import { renderLessons } from './views/lessons.js';
 import { renderLesson } from './views/lesson.js';
+import { renderPractice } from './views/practice.js';
 import { renderFlashcards } from './views/flashcards.js';
 import { renderTrainer } from './views/trainer.js';
 import { renderProgress } from './views/progress.js';
@@ -28,32 +28,28 @@ import { streak, applyFreezes } from './views/progress-model.js';
 const ROUTES = {
   cursus: { render: renderChoose, title: 'Kies je cursus' },
   vandaag: { render: renderToday, title: 'Vandaag' },
-  lessen: { render: renderLessons, title: 'Lessen' },
+  lessen: { render: renderLessons, title: 'Route' },
   les: { render: renderLesson, title: 'Les', nav: 'lessen' },
-  kaarten: { render: renderFlashcards, title: 'Flashcards' },
-  trainer: { render: renderTrainer, title: 'Vervoegingstrainer' },
+  oefenen: { render: renderPractice, title: 'Oefenen' },
+  kaarten: { render: renderFlashcards, title: 'Flashcards', nav: 'oefenen' },
+  trainer: { render: renderTrainer, title: 'Vervoegingstrainer', nav: 'oefenen' },
   voortgang: { render: renderProgress, title: 'Voortgang' },
   instellingen: { render: renderSettings, title: 'Instellingen' },
   controle: { render: renderReviewList, title: 'Controlelijst', nav: 'instellingen' },
   zoeken: { render: renderSearch, title: 'Zoeken' },
   wortel: { render: renderRoot, title: 'Woordfamilie', nav: 'zoeken' },
-  lezen: { render: renderReading, title: 'Leesteksten' },
-  herhalen: { render: renderReview, title: 'Zwakke plekken oefenen', nav: 'voortgang' },
+  lezen: { render: renderReading, title: 'Leesteksten', nav: 'oefenen' },
+  herhalen: { render: renderReview, title: 'Zwakke plekken oefenen', nav: 'oefenen' },
 };
 
 const NAV = [
   ['vandaag', 'Vandaag', 'today'],
-  ['lessen', 'Lessen', 'book'],
-  ['kaarten', 'Kaarten', 'cards'],
-  ['trainer', 'Trainer', 'verb'],
+  ['lessen', 'Route', 'route'],
+  ['oefenen', 'Oefenen', 'cards'],
   ['voortgang', 'Voortgang', 'chart'],
-  ['lezen', 'Lezen', 'read', 'rail-extra'],
-  ['zoeken', 'Zoeken', 'search', 'rail-extra'],
-  ['instellingen', 'Instellingen', 'gear', 'rail-extra'],
 ];
 
 const main = document.getElementById('view');
-let sc = null;
 
 function buildShell() {
   const translitBtn = h('button.icon-btn', {
@@ -63,7 +59,7 @@ function buildShell() {
       store.setSetting('translit', showing ? 'uit' : 'aan');
       syncTranslitBtn();
     },
-  }, icon('latin'), h('span.label', 'Translit.'));
+  }, icon('latin'), h('span.label.translit-label', 'Translit.'));
   function syncTranslitBtn() {
     applyTranslit();
     translitBtn.setAttribute('aria-pressed', String(!document.body.classList.contains('hide-tr')));
@@ -80,8 +76,8 @@ function buildShell() {
       h('a.icon-btn', { href: '#/instellingen', title: 'Instellingen', 'aria-label': 'Instellingen' }, icon('gear'))));
 
   const rail = h('nav.rail.glass', { 'aria-label': 'Hoofdmenu' },
-    NAV.map(([id, label, ic, extra]) =>
-      h('a' + (extra ? '.' + extra : ''), { href: '#/' + id, dataset: { nav: id } }, icon(ic), h('span', label), id === 'kaarten' ? h('span.badge.hidden', { id: 'due-badge' }) : null)));
+    NAV.map(([id, label, ic]) =>
+      h('a', { href: '#/' + id, dataset: { nav: id } }, icon(ic), h('span', label), id === 'oefenen' ? h('span.badge.hidden', { id: 'due-badge' }) : null)));
 
   document.body.insertBefore(rail, main);
   document.body.insertBefore(bar, rail);
@@ -105,13 +101,13 @@ async function route() {
   }
   const r = ROUTES[name] || ROUTES.vandaag;
   document.body.classList.toggle('is-choosing', r === ROUTES.cursus);
+  document.body.classList.remove('is-focus'); // het lespad zet deze klasse zelf (views/lesson.js)
   const navId = r.nav || (ROUTES[name] ? name : 'vandaag');
   document.querySelectorAll('.rail a').forEach((a) =>
     a.dataset.nav === navId ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   document.title = `${r.title} · Darb`;
 
   keyboard.close();
-  dimAll();
   if (name !== 'les') applyTranslit(null);
   shell.syncTranslitBtn();
 
@@ -120,7 +116,7 @@ async function route() {
     await r.render(main, params);
   } catch (err) {
     console.error(err);
-    main.replaceChildren(h('section.panel.glass',
+    main.replaceChildren(h('section.panel',
       h('h2', 'Er ging iets mis'),
       h('p', err.message),
       location.protocol === 'file:' ? h('p.soft', 'Open de app via start.bat (lokale server). Browsers blokkeren het laden van lesbestanden via file://.') : null));
@@ -128,11 +124,6 @@ async function route() {
   shell.syncTranslitBtn();
   window.scrollTo(0, 0);
   updateBadge();
-  relayout();
-}
-
-function relayout() {
-  if (sc) requestAnimationFrame(() => { sc.layout(); relayoutWorld(); });
 }
 
 setSpelling(course.id);
@@ -145,11 +136,6 @@ if (/^(#\/?(vandaag)?)?$/.test(location.hash) && !sessionStorage.getItem('darb.g
 }
 sessionStorage.setItem('darb.gekozen', '1');
 const shell = buildShell();
-mountWorld();
-if (window.ScrollCraft) {
-  sc = window.ScrollCraft.mount(document.body);
-  new ResizeObserver(relayout).observe(main);
-}
 store.onChange(updateBadge);
 window.addEventListener('hashchange', route);
 route();
@@ -236,7 +222,7 @@ function registerServiceWorker() {
 
 function offerUpdate(worker) {
   document.querySelectorAll('.toast').forEach((t) => t.remove());
-  document.body.appendChild(h('div.toast.glass', { role: 'status' },
+  document.body.appendChild(h('div.toast', { role: 'status' },
     'Er is een nieuwe versie van Darb. ',
     h('button.btn.btn--small', { type: 'button', onclick: () => worker.postMessage({ type: 'SKIP_WAITING' }) }, 'Herladen')));
 }

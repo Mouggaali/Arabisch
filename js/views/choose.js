@@ -32,7 +32,7 @@ function card(c, size) {
   const af = lessen.filter((l) => l.onderdelen?.toets).length;
   const klaar = Object.values(state?.srs || {})
     .reduce((n, k) => n + (!k.isNew && k.due <= today() ? 1 : 0) + (k.actief && k.actief.due <= today() ? 1 : 0), 0);
-  return h('button.panel.glass.choose-card', { type: 'button', dataset: { cursus: c.id }, onclick: () => openCourse(c.id) },
+  return h('button.panel.choose-card', { type: 'button', dataset: { cursus: c.id }, onclick: () => openCourse(c.id) },
     h('span.choose-ar', { lang: 'ar', dir: 'rtl' }, c.ar),
     h('span.choose-name', c.voluit),
     h('span.soft', c.kort),

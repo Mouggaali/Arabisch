@@ -1,7 +1,8 @@
 // Afgeleide voortgangscijfers uit store + curriculum. Geen DOM.
 
 import { store, course } from '../core/store.js';
-import { allCards, stage, stageActief } from '../core/srs.js';
+import { allCards, stage, stageActief, dueCount } from '../core/srs.js';
+import { buildPath } from '../core/path.js';
 import { today, daysBetween, shuffle } from '../core/util.js';
 
 /** Tempo van het leerplan in eenheden per kalenderweek (per cursus, zie course.js). */
@@ -13,7 +14,57 @@ export function unitStatus(u) {
   if (!l) return { key: 'nieuw', label: 'nieuw' };
   if (l.onderdelen.toets) return { key: 'afgerond', label: 'afgerond' };
   const n = ['woorden', 'grammatica', 'oefeningen'].filter((p) => l.onderdelen[p]).length;
-  return { key: 'bezig', label: n ? `${n}/4 onderdelen` : 'begonnen' };
+  return { key: 'bezig', label: n || l.pad?.length ? 'bezig' : 'begonnen' };
+}
+
+/** Is een stap van het lespad klaar? Ook als hetzelfde onderdeel al via de naslag gedaan is (of vóór het lespad bestond). */
+export function stepDone(id, step) {
+  const l = store.state.lessen[id];
+  if (!l) return false;
+  if (l.pad?.includes(step.key)) return true;
+  if (step.soort === 'oefenen') return l.sets?.[step.set] != null;
+  return Boolean(l.onderdelen[step.soort]);
+}
+
+/** Het lespad met de stand: { steps, done: aantal, next: eerste stap die nog niet klaar is }. */
+export function pathState(lesson) {
+  const steps = buildPath(lesson);
+  const next = steps.find((s) => !stepDone(lesson.id, s)) || null;
+  return { steps, next, done: steps.filter((s) => stepDone(lesson.id, s)).length };
+}
+
+/** De eenheid waar je nu bent: de eerste die nog niet afgerond is. */
+export function currentUnit(curriculum) {
+  return curriculum.order.find((u) => u.bestand && unitStatus(u).key !== 'afgerond') || null;
+}
+
+const LES_PER_DAG = 5; // stappen van het lespad: ± 1,5 eenheid per week bij 4 à 5 oefendagen
+
+/**
+ * Het plan voor vandaag, in vaste volgorde: kaarten herhalen, verder met de les, zwakke plekken.
+ * Elke stap: { key, titel, kort, href, klaar }. Stappen waar niets te doen valt, ontbreken.
+ */
+export function todayPlan(curriculum) {
+  const d = store.state.dagen[today()] || {};
+  const plan = [];
+  const due = dueCount();
+  const kaarten = d.kaarten || 0;
+  const genoeg = kaarten >= Math.max(1, store.settings.dagdoel || 20);
+  if (due || kaarten) {
+    plan.push({ key: 'kaarten', titel: 'Kaarten herhalen', kort: due ? `${due} ${due === 1 ? 'kaart staat' : 'kaarten staan'} klaar` : 'alles herhaald', href: '#/kaarten', klaar: !due || genoeg });
+  }
+  const u = currentUnit(curriculum);
+  if (u) plan.push({ key: 'les', titel: `${u.code} ${u.titel}`, kort: unitStatus(u).key === 'nieuw' ? 'nieuwe les' : 'verder waar je was', href: `#/les/${u.id}`, klaar: (d.stappen || 0) >= LES_PER_DAG });
+  const weak = weakTags(3);
+  if (weak.length || d.zwak) {
+    plan.push({ key: 'zwak', titel: 'Zwakke plekken', kort: weak.length ? `${weak.length} ${weak.length === 1 ? 'punt' : 'punten'} om bij te spijkeren` : 'bijgewerkt', href: weak.length ? `#/herhalen/${encodeURIComponent(weak.map((t) => t.tag).join(','))}` : '#/herhalen', klaar: Boolean(d.zwak) });
+  }
+  return plan;
+}
+
+/** De eerstvolgende stap van vandaag; is alles klaar, dan gewoon verder met de les. */
+export function nextStep(plan) {
+  return plan.find((s) => !s.klaar) || plan.find((s) => s.key === 'les') || plan[0] || null;
 }
 
 /** Een eenheid telt als afgerond als de toets gehaald is. */
@@ -115,7 +166,7 @@ export function dayTotal(key) {
 export function todayGoal() {
   const doel = Math.max(1, store.settings.dagdoel || 20);
   const gedaan = dayTotal(today());
-  return { gedaan, doel, ratio: Math.min(1, gedaan / doel), gehaald: gedaan >= doel };
+  return { gedaan, doel, ratio: Math.min(1, gedaan / doel), gehaald: gedaan >= doel, kaartenKlaar: (store.state.dagen[today()]?.kaarten || 0) >= doel };
 }
 
 /** Is deze dag ('JJJJ-MM-DD') een ingestelde rustdag? */

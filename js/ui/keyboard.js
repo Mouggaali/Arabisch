@@ -66,7 +66,7 @@ function build() {
     key('⌫', backspace, 'wide', 'Wissen'),
     key('Enter ↵', () => target?.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true })), 'wide', 'Controleer (Enter)'),
   ];
-  return h('div.kbd.glass', { role: 'dialog', 'aria-label': 'Arabisch toetsenbord' },
+  return h('div.kbd', { role: 'dialog', 'aria-label': 'Arabisch toetsenbord' },
     h('div.kbd-head', h('span', 'Arabisch toetsenbord: tik een letter, daarna eventueel een klinkerteken'),
       h('button.icon-btn', { type: 'button', onclick: () => keyboard.close(), 'aria-label': 'Toetsenbord sluiten' }, 'Sluiten')),
     h('div.kbd-keys', keys));
@@ -85,6 +85,7 @@ export const keyboard = {
     panel = build();
     document.body.appendChild(panel);
     document.body.classList.add('kbd-open');
+    document.body.style.setProperty('--kbd-h', `${panel.offsetHeight + 16}px`); // de antwoordbalk schuift erboven (css)
     target?.focus({ preventScroll: true });
     target?.scrollIntoView({ block: 'center', behavior: 'smooth' });
   },
@@ -92,5 +93,6 @@ export const keyboard = {
     panel?.remove();
     panel = null;
     document.body.classList.remove('kbd-open');
+    document.body.style.removeProperty('--kbd-h');
   },
 };

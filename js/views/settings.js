@@ -24,10 +24,10 @@ export function renderSettings(main) {
 
   main.replaceChildren(
     h('div.page-head', h('h1', 'Instellingen')),
-    h('section.panel.glass.rows', { style: { marginBottom: '18px' } },
+    h('section.panel.rows', { style: { marginBottom: '18px' } },
       setting('Cursus', `Je leert nu ${course.voluit}. Elke cursus heeft een eigen voortgang; wisselen kan altijd zonder iets te verliezen.`,
         h('a.btn.btn--ghost', { href: '#/cursus' }, 'Wissel van cursus'))),
-    h('section.panel.glass.rows',
+    h('section.panel.rows',
       setting('Transliteratie', darija
         ? 'Latijnse uitspraak onder het Arabisch. Laat haar bij Darija liefst aan: de spelling laat de uitspraak niet zien.'
         : 'Latijnse uitspraak onder het Arabisch. "Automatisch" volgt het leerplan: aan in jaar 1 periode 1 en 2, daarna uit. Bij Darija altijd aan.',
@@ -47,7 +47,7 @@ export function renderSettings(main) {
       setting('Weergave', 'Licht, donker of volgens je systeem.',
         select([['auto', 'Systeem'], ['licht', 'Licht'], ['donker', 'Donker']], s.thema, (v) => { store.setSetting('thema', v); applyTheme(); }))),
 
-    h('section.panel.glass.rows', { style: { marginTop: '18px' } },
+    h('section.panel.rows', { style: { marginTop: '18px' } },
       h('h2', 'Planning en motivatie'),
       setting('Startdatum', 'Vanaf deze dag rekent de planning met ± ' + String(course.tempo).replace('.', ',') + ' eenheid per week. Leeg = je eerste oefendag.',
         h('input.num', { type: 'date', value: s.startdatum, style: { width: '160px' }, onchange: (e) => store.setSetting('startdatum', e.target.value) })),
@@ -59,7 +59,7 @@ export function renderSettings(main) {
 
     offlinePanel(),
 
-    h('section.panel.glass', { style: { marginTop: '18px' } },
+    h('section.panel', { style: { marginTop: '18px' } },
       h('h2', `Voortgang ${course.naam} bewaren`),
       h('p.sub', 'Dit geldt voor de cursus die nu open is. Je voortgang staat alleen in deze browser, en per adres: wat je op http://localhost:8080 deed, staat niet automatisch in de online versie of op je telefoon. Exporteer daar en importeer hier om verder te gaan. Maak ook regelmatig een back-up, zeker voordat je browsergegevens wist.'),
       h('div.btn-row',
@@ -68,7 +68,7 @@ export function renderSettings(main) {
         fileInput,
         h('button.btn.btn--ghost', { type: 'button', style: { marginLeft: 'auto' }, onclick: resetAll }, `Voortgang ${course.naam} wissen`))),
 
-    h('section.panel.glass', { style: { marginTop: '18px' } },
+    h('section.panel', { style: { marginTop: '18px' } },
       h('h2', 'Controlelijst voor een moedertaalspreker'),
       h('p.sub', 'Inhoud waarover twijfel bestaat is gemarkeerd. Laat deze punten nakijken en pas daarna de lesbestanden aan (zie CLAUDE.md).'),
       h('a.btn.btn--ghost', { href: '#/controle' }, icon('flag'), 'Open de controlelijst')));
@@ -177,7 +177,7 @@ function offlinePanel() {
     if (ix.bytes) audioBtn.textContent = `Ook alle opnames (${Math.max(1, Math.round(ix.bytes / 1048576))} MB)`;
     audioBtn.disabled = !(ix.sleutels || []).length;
   }).catch(() => {});
-  return h('section.panel.glass', { style: { marginTop: '18px' } },
+  return h('section.panel', { style: { marginTop: '18px' } },
     h('h2', 'Offline en op je telefoon'),
     h('p.sub', supported
       ? 'Lessen die je hebt geopend werken ook zonder internet. Met deze knop laad je alle lessen van beide cursussen in één keer (ongeveer 4,5 MB). Op je telefoon kun je Darb daarna als app installeren: in Chrome via het menu > "App installeren", in Safari via Delen > "Zet op beginscherm".'
@@ -262,7 +262,7 @@ export async function renderReviewList(main) {
 
   main.replaceChildren(
     h('div.page-head', h('h1', 'Controlelijst'), h('p', `${items.length} gemarkeerde onderdelen. Elk punt bevat wat er gecontroleerd moet worden.`)),
-    h('section.panel.glass', items.length
+    h('section.panel', items.length
       ? h('ul.list.rows', items.map(({ where, obj }) =>
           h('li', h('div.soft.small', where),
             h('div', { style: { display: 'flex', gap: '10px', alignItems: 'center', flexWrap: 'wrap' } },

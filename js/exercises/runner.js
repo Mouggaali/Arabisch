@@ -8,7 +8,6 @@ import { isArabic } from '../core/arabic.js';
 import { store } from '../core/store.js';
 import { lapseWord } from '../core/srs.js';
 import { ar, meter } from '../ui/components.js';
-import { flash } from '../ui/world.js';
 import * as meerkeuze from './choice.js';
 import * as luisteren from './listen.js';
 import * as invullen from './fill.js';
@@ -19,6 +18,9 @@ import * as ordenen from './order.js';
 import * as schrijven from './write.js';
 
 export const TYPES = { meerkeuze, luisteren, invullen, vertalen, vervoegen, koppelen, ordenen, schrijven };
+
+/** De vraag die nu in beeld is (alleen gebruikt door tools/selftest.js). */
+export const live = { item: null };
 
 export const TYPE_LABELS = {
   meerkeuze: 'Meerkeuze',
@@ -45,7 +47,8 @@ export function smart(text) {
 /**
  * @param {HTMLElement} host
  * @param {object[]} items
- * @param {{mode: 'oefen'|'toets', lessonId?: string, dialect?: string, onDone: (results) => void, onStep?: () => void}} opts
+ * @param {{mode: 'oefen'|'toets', lessonId?: string, dialect?: string, onDone: (results) => void, onStep?: () => void, lastLabel?: string}} opts
+ * lastLabel: tekst op de knop na de laatste vraag (standaard 'Afronden').
  * Items uit verschillende lessen (herhalen) dragen zelf `_lesId` en `_dialect`; die gaan voor opts.
  */
 export function runExercises(host, items, opts) {
@@ -55,11 +58,13 @@ export function runExercises(host, items, opts) {
 
   const bar = meter(0, mode === 'toets' ? 'var(--part-toets)' : 'var(--part-oefenen)');
   const count = h('span');
-  const stage = h('div');
+  const stage = h('div.ex-stage');
+  host.classList.add('ex-host');
   host.replaceChildren(h('div.ex-progress', bar, count), stage);
 
   function show() {
     const item = items[index];
+    live.item = item;
     const mod = TYPES[item.type];
     count.textContent = `${index + 1} / ${items.length}`;
     bar.style.setProperty('--v', index / items.length);
@@ -92,9 +97,8 @@ export function runExercises(host, items, opts) {
       store.recordAnswer(mode === 'oefen' ? (item._lesId ?? opts.lessonId) : null, item.tag, res.ok);
       if (!res.ok && mode === 'oefen' && item.woord) lapseWord(item.woord);
       if (mode === 'toets') return next();
-      flash(res.ok);
       feedback.replaceChildren(renderFeedback(item, res));
-      primary.replaceChildren(index + 1 < items.length ? 'Volgende' : 'Afronden', icon('arrow'));
+      primary.replaceChildren(index + 1 < items.length ? 'Volgende' : (opts.lastLabel || 'Afronden'), icon('arrow'));
       primary.disabled = false;
       primary.focus({ preventScroll: true });
     }
@@ -110,13 +114,16 @@ export function runExercises(host, items, opts) {
     stage.replaceChildren(
       h('div.ex-type', typeLabel(item)),
       view.el,
-      feedback,
-      h('div.ex-actions', h('span'), primary));
+      h('div.dock', feedback, h('div.ex-actions', h('span'), primary)));
+    view.el.classList.add('ex-view');
+    stage.classList.toggle('is-first', index === 0);
+    if (index) stage.parentElement.scrollIntoView({ block: 'start' }); // één vraag per scherm: steeds bovenaan beginnen
     view.focus?.();
     opts.onStep?.();
   }
 
   function finish() {
+    live.item = null;
     bar.style.setProperty('--v', 1);
     count.textContent = `${items.length} / ${items.length}`;
     opts.onDone(results, stage);

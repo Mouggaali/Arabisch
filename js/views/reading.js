@@ -9,7 +9,6 @@ import { stripMarks } from '../core/arabic.js';
 import { speech } from '../core/speech.js';
 import { newCard } from '../core/srs.js';
 import { ar, tr, playButton, reviewFlag, rootLetters } from '../ui/components.js';
-import { lightPart } from '../ui/world.js';
 import { runExercises, score } from '../exercises/runner.js';
 import { unitStatus } from './progress-model.js';
 
@@ -50,11 +49,11 @@ export async function renderReading(main, [id] = []) {
   main.replaceChildren(
     h('div.page-head', h('h1', 'Leesteksten'),
       h('p', 'Korte teksten met alleen woorden die je in de lessen al gehad hebt. Tik op een woord voor de vertaling, laat de tekst voorlezen en beantwoord daarna de vragen.')),
-    list.length ? '' : h('section.panel.glass', h('p.soft', { style: { margin: 0 } }, 'Voor deze cursus zijn er nog geen leesteksten. Ze volgen als er genoeg lessen zijn om uit te putten.')),
+    list.length ? '' : h('section.panel', h('p.soft', { style: { margin: 0 } }, 'Voor deze cursus zijn er nog geen leesteksten. Ze volgen als er genoeg lessen zijn om uit te putten.')),
     ...c.jaren.map((jaar) => {
       const ofYear = list.filter((t) => t.jaar === jaar.nr);
       if (!ofYear.length) return '';
-      return h('section.year.panel.glass',
+      return h('section.year.panel',
         h('h2', `Jaar ${jaar.nr}: ${jaar.titel}`),
         jaar.periodes.map((p) => {
           const ofPeriod = ofYear.filter((t) => t.periode === p.nr);
@@ -66,7 +65,7 @@ export async function renderReading(main, [id] = []) {
 async function renderText(main, id) {
   const [text, c, map] = await Promise.all([content.text(id), content.curriculum(), wordMap()]);
   if (!text) {
-    main.replaceChildren(h('section.panel.glass', h('h1', 'Tekst niet gevonden'), h('a.btn', { href: '#/lezen' }, 'Alle leesteksten')));
+    main.replaceChildren(h('section.panel', h('h1', 'Tekst niet gevonden'), h('a.btn', { href: '#/lezen' }, 'Alle leesteksten')));
     return;
   }
   const naLes = c.index.get(text.naLes);
@@ -74,7 +73,7 @@ async function renderText(main, id) {
 
   const readerBody = h('div.reader');
   const card = h('div');
-  const panel = h('section.panel.glass', readerBody);
+  const panel = h('section.panel', readerBody);
 
   const harakatBtn = h('button.btn.btn--ghost.btn--small', { type: 'button', 'aria-pressed': 'true', onclick: () => { view.harakat = !view.harakat; harakatBtn.setAttribute('aria-pressed', String(view.harakat)); draw(); } }, 'Harakat');
   const transBtn = h('button.btn.btn--ghost.btn--small', { type: 'button', 'aria-pressed': 'false', onclick: () => { view.vertaling = !view.vertaling; transBtn.setAttribute('aria-pressed', String(view.vertaling)); draw(); } }, 'Vertaling');
@@ -85,10 +84,10 @@ async function renderText(main, id) {
     },
   }, icon('sound'), 'Voorlezen');
 
-  const questions = h('section.panel.glass', { style: { marginTop: '18px' }, 'aria-live': 'polite' });
+  const questions = h('section.panel', { style: { marginTop: '18px' }, 'aria-live': 'polite' });
 
   main.replaceChildren(
-    h('header.panel.glass.lesson-head',
+    h('header.panel.lesson-head',
       h('div',
         h('div.code', `Jaar ${text.jaar} · Periode ${text.periode} · ${text.entry.code} · ${SOORT[text.soort] || text.soort}`),
         h('h1', { style: { fontSize: 'var(--sc-t-xl)', marginTop: '4px' } }, text.titel),
@@ -98,7 +97,6 @@ async function renderText(main, id) {
     h('div.btn-row.reader-tools', readAll, harakatBtn, transBtn),
     panel,
     questions);
-  requestAnimationFrame(() => lightPart('woorden', panel));
 
   function draw() {
     readerBody.replaceChildren(...text.zinnen.map((z, i) => sentence(z, i)));

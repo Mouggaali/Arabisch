@@ -32,7 +32,7 @@ Opgezet als schoolmethode, met een vaste lesopbouw, een systematische grammatica
 | Techniek | Vanilla HTML, CSS en JS (ES-modules), **geen build-stap en geen backend**. Voortgang in `localStorage` met export en import (JSON). Lokale server via `start.bat` |
 | Tijd | 5–7 uur per week. Ongeveer 1,5 eenheid per week, 40 studieweken per jaar. B1 na 3 jaar |
 | Transliteratie | **Optioneel.** Instelling `auto` volgt de les (`translitStandaard`): aan in jaar 1 periode 1–2, daarna uit. Bij Darija altijd aan |
-| Design | `scroll-glass`-skill (liquid glass). Grammatica: *live surface*. Engine en glas staan in `vendor/` |
+| Design | Sinds 2026-12-26: rustig schoolboek, met een eigen sfeer per cursus (zie "Design"). Glas alleen voor de navigatie. Daarvoor: `scroll-glass`-skill |
 
 Het leerplan staat in **`leerplan.md`** (goedgekeurd). Wijzig de opbouw alleen daar en draai daarna de generator (zie hieronder). Leg elke wijziging vast in het wijzigingslog onderaan `leerplan.md`.
 
@@ -71,7 +71,7 @@ publiceer.bat           inhoud controleren, commit en push → GitHub Pages
 sw.js                   service worker (offline, installeerbaar); manifest.webmanifest; icons/
 .github/workflows/pages.yml   bouwt dist/ en publiceert op GitHub Pages bij een push naar main
 leerplan.md             bron van waarheid voor de opbouw (jaren, periodes, eenheden)
-vendor/                 scrollcraft.css/js (MIT, NIET bewerken) + glass.css/js + LICENSE-scrollcraft.txt
+vendor/                 scrollcraft.css/js (MIT, NIET bewerken) + glass.css/js + LICENSE-scrollcraft.txt; de twee .js-bestanden worden niet meer geladen en gaan niet mee naar dist/
 css/app.css             eigen thema (tokens), componenten, Arabische typografie
 js/
   app.js                opstart, hash-router, rail/tabbalk, badge
@@ -81,15 +81,16 @@ js/
     content.js          laadt content/*.json (curriculum, lessen, werkwoorden), cache
     arabic.js           normaliseren/vergelijken (harakat, hamza-hints, eindklinker), Nederlands vergelijken,
                         rootKey/looksLikeRoot, pattern(ar, wortel) → patroon (wazn) met ف ع ل
+    path.js             lespad: buildPath(les) → stappen, wordQuestions, grammarQuestions (zie "Lespad")
     srs.js              SM-2 spaced repetition met een planning per richting (herkennen/actief): grade(kaart, q, richting), dueToday({dir}), dueCount, lapseWord
     speech.js           uitspraak: eerst een opname uit content/audio/, anders de Web Speech API (Arabische stem kiezen); speakAll, canSpeak
     audio-key.js        sleutel en pad van een opname (tekst + dialect → content/audio/<xx>/<sleutel>.mp3), gedeeld met tools/build-audio.mjs
     conjugate.js        generator māḍī/muḍāriʿ/manṣūb/majzūm/gebiedende wijs (amr) voor regelmatige werkwoorden van vorm I–VIII en X; expliciete tabellen (vormen) voor zwakke werkwoorden
   ui/                   components.js (playButton, answerField, textArea, meter, reviewFlag, rootChip), keyboard.js,
-                        world.js (signature), translit.js, theme.js
+                        parts.js (namen en kleuren van de lesonderdelen), translit.js, theme.js (data-theme en data-cursus op <html>)
   exercises/            één module per oefentype + runner.js (feedback, toetsmodus, score)
-  views/                today (dagdoel, reeks, weekplanning, aanbevolen leestekst), lessons (+ leesteksten per periode),
-                        lesson (diepe links #/les/<id>/<onderdeel>/<woord-id|grammatica-nr>), flashcards, trainer (#/trainer/<werkwoord>),
+  views/                today (één knop "Ga verder"), lessons (Route: de weg per periode, met leesteksten), practice (#/oefenen),
+                        lesson (lespad #/les/<id>[/pad/<stap>]; naslag #/les/<id>/<onderdeel>/<woord-id|grammatica-nr>), flashcards, trainer (#/trainer/<werkwoord>),
                         progress (planning), settings (+ controlelijst), search (#/zoeken/<term>; renderRoot: #/wortel/<letters>),
                         review (#/herhalen[/<tag,…>]: zwakke plekken oefenen), reading (#/lezen[/<id>]: leesteksten),
                         progress-model.js (afgeleide cijfers, geen DOM; weakTags, weakItemPool, tagSource)
@@ -200,6 +201,17 @@ In tekstvelden is de mini-opmaak toegestaan:
   - dat elk token `w` of `g` heeft
   - de vragen
 - **Voortgang:** `store.state.teksten[id] = { gelezen, best }`.
+
+### Vandaag en menu
+- **Menu:** Vandaag, Route (`#/lessen`), Oefenen (`#/oefenen`: kaarten, werkwoorden, leesteksten, zwakke plekken, woordenboek) en Voortgang. Zoeken en instellingen staan bovenaan.
+- **Vandaag** heeft één knop. `todayPlan()` in `progress-model.js` bepaalt de volgorde: kaarten, les, zwakke plekken. `nextStep()` kiest de eerste die niet klaar is; `LES_PER_DAG` stappen van het lespad is genoeg voor een dag. Planning en cijfers staan bij Voortgang.
+
+### Lespad (`#/les/<id>`, `core/path.js`)
+- **Stappen:** `buildPath(les)` maakt van het lesbestand één pad: een groepje van ± 5 woorden (`w0…`), een grammaticapunt (`g0…`), de oefensets (`s0…`) en de toets (`t`). Het lesbestand verandert niet.
+- **Vragen:** na elk groepje woorden twee vragen. Na een grammaticapunt hooguit twee, gekozen uit de oefensets op woordoverlap of gemaakt van een voorbeeld; bij sommige punten past er maar één of geen. Een vraag die hier gesteld is, komt niet terug in de set.
+- **Voortgang:** `store.lesson(id).pad` (sleutels van gedane stappen, `store.markStep`) en de dagtellers `stappen` en `zwak`. De sleutels moeten stabiel blijven: verander de groepsgrootte niet zomaar.
+- **Naslag:** `#/les/<id>/woorden|grammatica|oefeningen|toets` toont de hele les per onderdeel; een afgeronde les opent daar.
+- **Telefoon:** `body.is-focus` verbergt de balken. `.dock` houdt feedback en knop onderaan; `--kbd-h` schuift hem boven het Arabische toetsenbord.
 
 ### Flashcards (`#/kaarten`)
 - **Twee planningen per kaart (SM-2):**
@@ -313,27 +325,21 @@ In tekstvelden is de mini-opmaak toegestaan:
 - Voor Nederlandse tekst met losse Arabische stukken: gebruik `rich()` met `{ar|...}`, of `bidi()` voor platte tekst. Anders loopt de leesrichting door elkaar.
 - Arabisch altijd met `lang="ar" dir="rtl"`. Het lettertype is Noto Naskh Arabic, met Amiri en Traditional Arabic als fallback. Gebruik een ruime regelafstand (≥ 1.9), zodat harakat niet botsen.
 
-## Design (scroll-glass)
-- **Grammatica:** live surface.
-  - Glazen rail links op desktop, glazen tabbalk onderaan op telefoon (< 860 px).
-  - Capsules rechtsboven: transliteratie, toetsenbord, instellingen.
-- **Signature (`ui/world.js`):** vier lichten achter het glas, één per lesonderdeel.
-  | Onderdeel | Kleur |
-  |---|---|
-  | woordenschat | blauw |
-  | grammatica | saffraan |
-  | oefenen | roze |
-  | toets | koraal |
-  - Het licht van het actieve onderdeel glijdt achter het paneel waar je werkt.
-  - Na een antwoord kleurt het kort groen of rood.
-  - Op het dashboard is de grootte van een licht de beheersing van dat onderdeel.
-- **Kleuren:** één accent (zellige-turkoois). Lesdeel-kleuren en goed/fout zijn datakleuren.
+## Design
+- **Arabisch is de hoofdzaak:** groot, op een effen vlak; transliteratie en vertaling zijn kleiner. Panelen (`.panel`) zijn papier, geen glas.
+- **Glas** alleen op de navigatie: `.brand`, `.tools` en `.rail`. Nooit glas in glas.
+- **Sfeer per cursus** (tokens bovenaan `css/app.css`, op `html[data-cursus][data-theme]`):
+  | Cursus | Kleur | Titelletter Arabisch | Motief |
+  |---|---|---|---|
+  | Fusha | diepblauw, inkt | Amiri | dubbele sierrand |
+  | Darija | terracotta, zellige | Rakkas | zellige-patroon |
+- **Letters:** Literata voor koppen en uitleg, Geist voor de bediening, Noto Naskh Arabic voor Arabisch.
+- **Datakleuren:** lesonderdelen (`ui/parts.js`) en goed/fout; die zijn in beide cursussen gelijk van betekenis.
 - **Regels:**
-  - Nooit glas in glas.
   - Velden zijn ingelaten (`.answer-field`, `.inset`).
-  - Geen `data-sc-cue`/`data-sc-reveal` om glas heen.
   - Hover alleen bij `(hover: hover)`.
   - `prefers-reduced-motion` wordt gerespecteerd.
+  - Tekstcontrast minstens 4,5:1 in alle vier de combinaties van cursus en thema.
 
 ## Fasen en status
 | Fase | Inhoud | Status |
@@ -352,6 +358,7 @@ In tekstvelden is de mini-opmaak toegestaan:
   - in de toets: ✗ met de uitleg
 
   De voortgang wordt vooraf bewaard en achteraf teruggezet.
+- `await t.runPad(['j1-p1-l05', ...])` loopt het lespad van begin tot eind door: hervatten op de juiste stap, het aantal vragen, elke oefenvraag precies één keer, kaarten, afgeronde onderdelen en de toets.
 - `await t.runTrainer()` controleert alle werkwoorden van de trainer.
 - `await t.runLezen()` opent alle leesteksten. Per tekst:
   - tikt hij een woord aan
@@ -373,6 +380,7 @@ In tekstvelden is de mini-opmaak toegestaan:
 - `npx playwright test` draait een steekproef van 5 eenheden in Chromium, Safari/WebKit (iPhone 13) en Firefox (± 4 min):
   - alle pagina's zonder consolefouten en zonder horizontaal scrollen op 375 px
   - zoeken en een diepe link
+  - de ene knop op Vandaag, de Route en `runPad` op een paar lessen
   - `run`/`runFout` op de steekproef
   - `runTrainer`
   - `runLezen` op 3 teksten (met `DARB_FULL=1` alle 24) en `runHerhalen`

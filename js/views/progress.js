@@ -5,12 +5,12 @@ import { content } from '../core/content.js';
 import { store } from '../core/store.js';
 import { dueToday, dueCount, difficult } from '../core/srs.js';
 import { ar, tr, meter } from '../ui/components.js';
-import { sizeParts } from '../ui/world.js';
+import { PARTS } from '../ui/parts.js';
 import { periodProgress, planProgress, partLevels, weakTags, vocabStats, activity, weekPlan, yearTargets, streak, todayGoal, PACE, retention, forecast, vocabGrowth, studyTime } from './progress-model.js';
 
 export async function renderProgress(main) {
   const c = await content.curriculum();
-  sizeParts(partLevels(c));
+  const levels = partLevels(c);
   const plan = planProgress(c);
   const vocab = vocabStats();
   const tags = Object.entries(store.state.tags)
@@ -29,17 +29,19 @@ export async function renderProgress(main) {
     planningPanel(c),
     memoryPanel(),
     h('div.grid-2',
-      h('section.panel.glass',
+      h('section.panel',
         h('h2', 'Totaal meerjarenplan'),
         h('div.kv', h('span.big-num', pct(plan.ratio)), h('span.soft', `${plan.done} / ${plan.total} eenheden`)),
         h('div', { style: { marginTop: '12px' } }, meter(plan.ratio)),
+        h('h3', 'Beheersing per onderdeel'),
+        h('div', Object.entries(PARTS).map(([k, p]) => h('div.tag-row', h('span', p.naam), meter(levels[k], p.kleur), h('span.pct', pct(levels[k]))))),
         ...c.jaren.map((j) => h('div', h('h3', `Jaar ${j.nr} · ${j.niveau}`),
           j.periodes.map((p) => {
             const pr = periodProgress(p);
             return h('div.tag-row', h('span.small', `P${p.nr} ${p.titel}`), meter(pr.ratio), h('span.pct', `${pr.done}/${pr.total}`));
           })))),
       h('div.stack',
-        h('section.panel.glass',
+        h('section.panel',
           h('h2', 'Woordenschat'),
           h('div.kv', h('span.big-num', vocab.totaal), h('span.soft', 'woorden in je flashcards')),
           h('div', { style: { marginTop: '12px' } },
@@ -53,7 +55,7 @@ export async function renderProgress(main) {
           h('div', { style: { display: 'flex', alignItems: 'flex-end', gap: '4px', height: '64px' }, 'aria-hidden': 'true' },
             act.map((d) => h('div', { title: `${formatDate(d.key, { day: 'numeric', month: 'short' })}: ${d.kaarten} kaarten, ${d.oefen} vragen`, style: { flex: 1, height: `${Math.max(3, ((d.kaarten + d.oefen) / maxAct) * 100)}%`, borderRadius: '4px 4px 0 0', background: d.kaarten + d.oefen ? 'var(--chart-1)' : 'var(--track)' } }))),
           srTable('Activiteit per dag', ['Dag', 'Kaarten', 'Vragen'], act.map((d) => [formatDate(d.key, { day: 'numeric', month: 'short' }), d.kaarten, d.oefen]))),
-        h('section.panel.glass',
+        h('section.panel',
           h('h2', `Opnieuw oefenen (${dueTotal})`),
           due.length
             ? h('ul.list.rows', due.slice(0, 8).map((w) => h('li.kv', h('span', w.nl[0], h('span.soft.small', ` · ${w.lesCode}`)), h('span', ar(w.ar), tr(' ' + w.tr)))))
@@ -61,13 +63,13 @@ export async function renderProgress(main) {
           dueTotal ? h('a.btn.btn--small', { href: '#/kaarten', style: { marginTop: '12px' } }, 'Naar de flashcards') : null))),
 
     h('div.grid-2', { style: { marginTop: '18px' } },
-      h('section.panel.glass',
+      h('section.panel',
         h('h2', 'Grammaticale beheersing'),
         h('p.sub', 'Percentage goed per grammatica-onderwerp, uit oefeningen en toetsen. Laagste eerst.'),
         tags.length
           ? h('div', tags.map((t) => h('div.tag-row', h('span', content.tagLabel(t.tag), h('span.soft.small', ` (${t.n})`)), meter(t.ratio, t.ratio >= 0.7 ? 'var(--good)' : t.ratio >= 0.5 ? 'var(--mid)' : 'var(--bad)'), h('span.pct', pct(t.ratio)))))
           : h('p.soft', 'Nog geen gegevens.')),
-      h('section.panel.glass',
+      h('section.panel',
         h('h2', 'Toetsresultaten'),
         tests.length
           ? h('ul.list.rows', tests.map(({ u, list }) => {
@@ -93,7 +95,7 @@ function planningPanel(c) {
   const w = weekPlan(c);
   const goal = todayGoal();
   const reeks = streak();
-  return h('section.panel.glass', { style: { marginBottom: '18px' } },
+  return h('section.panel', { style: { marginBottom: '18px' } },
     h('h2', icon('calendar'), ' Planning'),
     h('p.sub', `Gestart op ${formatDate(w.start)} · week ${w.week} · tempo van het leerplan: ${String(PACE).replace('.', ',')} eenheid per week (vakanties meegerekend). `
       + (w.diff === 0 ? 'Je ligt op schema.' : w.diff > 0 ? `Je ligt ${w.diff} voor.` : `Je loopt ${-w.diff} achter.`)),
@@ -101,6 +103,7 @@ function planningPanel(c) {
       h('span', h('b', `${reeks}`), reeks === 1 ? ' dag op rij geoefend' : ' dagen op rij geoefend',
         store.state.reeks?.bevriezingen ? h('span.soft', ` · ❄ ${store.state.reeks.bevriezingen} bevriezing${store.state.reeks.bevriezingen > 1 ? 'en' : ''} beschikbaar`) : ''),
       h('span', 'Vandaag ', h('b', `${goal.gedaan}`), ` van je dagdoel ${goal.doel}`),
+      w.next.length ? h('span', 'Deze week: ', h('b', w.next.map((u) => u.code).join(', '))) : '',
       h('span', 'Verwacht klaar: ', h('b', formatDate(w.eind, { month: 'long', year: 'numeric' })))),
     h('div', yearTargets(c).map((y) => h('div.tag-row.tag-row--date',
       h('span.small', `Jaar ${y.nr} · ${y.niveau.replace(/^Niveau\s*/, '')}`),
@@ -130,7 +133,7 @@ function memoryPanel() {
   const maxTijd = Math.max(1, ...tijd.weken.map((w) => w.min));
   const dag = (k) => formatDate(k, { day: 'numeric', month: 'short' });
 
-  return h('section.panel.glass', { style: { marginBottom: '18px' } },
+  return h('section.panel', { style: { marginBottom: '18px' } },
     h('h2', 'Geheugen en tempo'),
     h('div.grid-2.memory-grid',
       h('div',

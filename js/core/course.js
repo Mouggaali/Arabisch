@@ -14,6 +14,8 @@ export const COURSES = {
     prefix: '',
     sleutel: 'arabisch.v1', // bestaande voortgang blijft zo behouden
     dialect: 'fusha',
+    // Begroeting op Vandaag: [Arabisch, uitspraak]
+    groet: { ochtend: ['صَباحُ الْخَيْرِ', 'ṣabāḥu l-ḫayr'], middag: ['مَرْحَبًا', 'marḥaban'], avond: ['مَساءُ الْخَيْرِ', 'masāʾu l-ḫayr'] },
     tempo: 1.5, // eenheden per kalenderweek: 228 in 3 jaar, vakanties meegerekend
   },
   darija: {
@@ -28,6 +30,7 @@ export const COURSES = {
     prefix: 'da-', // voor alle id's, zodat ze nooit botsen met die van Fusha
     sleutel: 'arabisch.darija.v1',
     dialect: 'darija',
+    groet: { ochtend: ['صباح الخير', 'ṣbāḥ l-xīr'], middag: ['سلام', 'slām'], avond: ['مسا الخير', 'msa l-xīr'] },
     tempo: 1.3, // 132 in 2 jaar
   },
 };

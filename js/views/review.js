@@ -6,7 +6,6 @@ import { h, icon, pct, rich } from '../core/util.js';
 import { content } from '../core/content.js';
 import { store } from '../core/store.js';
 import { meter } from '../ui/components.js';
-import { lightPart } from '../ui/world.js';
 import { runExercises, score, smart, typeLabel } from '../exercises/runner.js';
 import { weakTags, tagRatio, startedUnits, weakItemPool, tagSource } from './progress-model.js';
 
@@ -28,17 +27,16 @@ async function startedLessons() {
 const color = (r) => (r >= 0.7 ? 'var(--good)' : 'var(--bad)');
 
 export async function renderReview(main, [param] = []) {
-  const panel = h('section.panel.glass', { 'aria-live': 'polite' }, h('p.soft', 'Je lessen worden geladen…'));
+  const panel = h('section.panel', { 'aria-live': 'polite' }, h('p.soft', 'Je lessen worden geladen…'));
   main.replaceChildren(
     h('div.page-head', h('h1', 'Zwakke plekken oefenen'),
       h('p', 'Een ronde met vragen uit de lessen die je al gehad hebt, voor de grammaticapunten waar je de meeste fouten maakt. Eerst oefen je met directe uitleg, daarna volgt een korte toets.')),
     panel);
-  requestAnimationFrame(() => lightPart('oefeningen', panel));
 
   const lessons = await startedLessons();
   if (!lessons.length) {
     panel.replaceChildren(h('h2', 'Nog niets om te herhalen'), h('p.soft', 'Begin eerst met een les. Zodra je oefeningen hebt gemaakt, zie je hier je zwakke punten.'),
-      h('a.btn', { href: '#/lessen' }, 'Naar de lessen', icon('arrow')));
+      h('a.btn', { href: '#/lessen' }, 'Naar de route', icon('arrow')));
     return;
   }
 
@@ -54,7 +52,7 @@ function overview(panel, lessons) {
   if (!weak.length) {
     panel.replaceChildren(h('h2', 'Geen duidelijke zwakke punten'),
       h('p.soft', 'Je hebt bij geen enkel grammaticapunt (met minstens 3 antwoorden) minder dan 85% goed. Mooi zo. Herhaal je flashcards of ga verder met de volgende les.'),
-      h('div.btn-row', h('a.btn', { href: '#/kaarten' }, 'Flashcards'), h('a.btn.btn--ghost', { href: '#/lessen' }, 'Lessen')));
+      h('div.btn-row', h('a.btn', { href: '#/kaarten' }, 'Flashcards'), h('a.btn.btn--ghost', { href: '#/lessen' }, 'Route')));
     return;
   }
   const all = weak.slice(0, 4).map((t) => t.tag);
@@ -107,6 +105,7 @@ function round(panel, lessons, tags) {
   }
 
   function finish(results) {
+    store.countDay('zwak'); // deze stap van Vandaag is gedaan
     const s = score(results);
     host.replaceChildren(
       results.length ? h('div.result-head', h('div.big-num', { style: { color: color(s.pct) } }, pct(s.pct)),
@@ -134,7 +133,8 @@ function round(panel, lessons, tags) {
 function backButtons(lessons, tags, again = false) {
   const src = tags.length === 1 ? tagSource(lessons, tags[0]) : null;
   return h('div.btn-row', { style: { marginTop: '20px' } },
-    again ? h('button.btn', { type: 'button', onclick: () => window.dispatchEvent(new HashChangeEvent('hashchange')) }, icon('refresh'), 'Nog een ronde') : null,
+    again ? h('a.btn', { href: '#/vandaag' }, 'Verder', icon('arrow')) : null,
+    again ? h('button.btn.btn--ghost', { type: 'button', onclick: () => window.dispatchEvent(new HashChangeEvent('hashchange')) }, icon('refresh'), 'Nog een ronde') : null,
     src ? h('a.btn.btn--ghost', { href: `#/les/${src.id}/grammatica` }, `Uitleg in ${src.code}`) : null,
     h('a.btn.btn--ghost', { href: '#/herhalen' }, 'Alle zwakke punten'));
 }

@@ -11,7 +11,6 @@ import { isArabic, searchKeyAr, searchKeyLat, rootKey, looksLikeRoot } from '../
 import { ar, tr, playButton, reviewFlag, rootChip, rootLetters } from '../ui/components.js';
 import { unitStatus } from './progress-model.js';
 import { keyboard } from '../ui/keyboard.js';
-import { lightPart } from '../ui/world.js';
 
 const MAX = { woorden: 60, grammatica: 20, lessen: 12, werkwoorden: 10 };
 let prepared = null;
@@ -75,9 +74,8 @@ export async function renderSearch(main, [term = '']) {
   main.replaceChildren(
     h('div.page-head', h('h1', 'Zoeken'),
       h('p', `Woordenboek van de hele cursus: ${data.woorden.length} woorden, ${data.grammatica.length} grammaticaonderwerpen, ${data.lessen.length} eenheden en ${data.werkwoorden.length} werkwoorden.`)),
-    h('section.panel.glass', { style: { marginBottom: '18px' } }, field),
+    h('section.panel', { style: { marginBottom: '18px' } }, field),
     results);
-  requestAnimationFrame(() => lightPart('woordenschat', results));
 
   let timer = null;
   input.addEventListener('input', () => {
@@ -92,7 +90,7 @@ export async function renderSearch(main, [term = '']) {
   function show() {
     const r = search(data, input.value);
     if (!r) {
-      results.replaceChildren(h('section.panel.glass', h('div.empty',
+      results.replaceChildren(h('section.panel', h('div.empty',
         h('p', 'Typ een woord om te zoeken. Voorbeelden:'),
         h('div.btn-row', { style: { justifyContent: 'center' } },
           (course.id === 'darija' ? ['لاباس', 'smiyti', 'goed', 'begroeten'] : ['كتاب', 'kitāb', 'huis', 'iḍāfa', 'gebiedende wijs']).map((v) =>
@@ -103,18 +101,18 @@ export async function renderSearch(main, [term = '']) {
     if (looksLikeRoot(input.value)) {
       const key = rootKey(input.value);
       const fam = family(data, key);
-      sections.push(h('section.panel.glass.root-card',
+      sections.push(h('section.panel.root-card',
         h('div', h('h2', { style: { margin: 0 } }, 'Wortel ', ar(rootLetters(key))),
           h('p.soft.small', { style: { margin: '4px 0 0' } }, fam.total ? `${fam.total} woorden in de cursus met deze wortel.` : 'Geen woorden met deze wortel in de cursus.')),
         fam.total ? h('a.btn', { href: '#/wortel/' + encodeURIComponent(key) }, 'Woordfamilie', icon('arrow')) : ''));
     }
     if (r.woorden.length) {
-      sections.push(h('section.panel.glass',
+      sections.push(h('section.panel',
         h('h2', r.totaalWoorden > r.woorden.length ? `Woorden (${r.woorden.length} van ${r.totaalWoorden})` : `Woorden (${r.woorden.length})`),
         h('ul.list.rows', r.woorden.map(wordRow))));
     }
     if (r.werkwoorden.length) {
-      sections.push(h('section.panel.glass',
+      sections.push(h('section.panel',
         h('h2', `In de vervoegingstrainer (${r.werkwoorden.length})`),
         h('ul.list.rows', r.werkwoorden.map((v) => h('li.kv',
           h('div', { style: { display: 'flex', gap: '10px', alignItems: 'center' } }, ar(v.a), tr(v.t)),
@@ -122,21 +120,21 @@ export async function renderSearch(main, [term = '']) {
           h('a.btn.btn--ghost.btn--small', { href: '#/trainer/' + v.id }, icon('verb'), 'Oefenen'))))));
     }
     if (r.grammatica.length) {
-      sections.push(h('section.panel.glass',
+      sections.push(h('section.panel',
         h('h2', `Grammatica (${r.grammatica.length})`),
         h('ul.list.rows', r.grammatica.map((g) => h('li',
           h('a.result-link', { href: `#/les/${g.unit}/grammatica/${g.i}` },
             h('span.code', g.code), h('span', { html: bidi(g.titel) })))))));
     }
     if (r.lessen.length) {
-      sections.push(h('section.panel.glass',
+      sections.push(h('section.panel',
         h('h2', `Lessen (${r.lessen.length})`),
         h('ul.list.rows', r.lessen.map((l) => h('li',
           h('a.result-link', { href: `#/les/${l.unit}` },
             h('span.code', l.code), h('span', h('b', l.titel), l.thema ? h('span.soft', { html: ' · ' + rich(l.thema) }) : null)))))));
     }
     results.replaceChildren(...(sections.length ? sections
-      : [h('section.panel.glass', h('div.empty', h('p', 'Niets gevonden voor ', h('b', input.value.trim()), '.'),
+      : [h('section.panel', h('div.empty', h('p', 'Niets gevonden voor ', h('b', input.value.trim()), '.'),
         h('p.small', r.arabic ? 'Zoek eventueel op een deel van het woord of zonder lidwoord (ال).' : 'Probeer een ander woord, of zoek in het Arabisch of de transliteratie.')))]));
   }
 
@@ -188,7 +186,7 @@ export async function renderRoot(main, [param = '']) {
   const fam = family(data, key);
   const letters = rootLetters(key);
   if (!fam.total && !fam.werkwoorden.length) {
-    main.replaceChildren(h('section.panel.glass',
+    main.replaceChildren(h('section.panel',
       h('h1', 'Woordfamilie ', ar(letters)),
       h('p.soft', 'Er zijn geen woorden met deze wortel in de cursus. Schrijf de wortel zonder harakat, bijvoorbeeld ', ar('ك ت ب'), '.'),
       h('a.btn', { href: '#/zoeken' }, icon('search'), 'Zoeken')));
@@ -211,24 +209,23 @@ export async function renderRoot(main, [param = '']) {
   }
   const list = h('div');
   main.replaceChildren(
-    h('header.panel.glass.lesson-head',
+    h('header.panel.lesson-head',
       h('div',
         h('div.code', 'Woordfamilie'),
         h('h1', { style: { marginTop: '4px' } }, ar(letters.split(' ').join(' ـ '), 'xl')),
         meaning ? h('p.soft', { style: { margin: '4px 0 0' } }, `Basisbetekenis: ${meaning}`) : null,
         h('p.soft.small', { style: { margin: '6px 0 0' }, html: rich(
           `${fam.total} ${fam.total === 1 ? 'woord' : 'woorden'} in de cursus. Het patroon toont de vorm van een woord met {ar|ف ع ل} in plaats van de wortelletters.`) }))),
-    fam.werkwoorden.length ? h('section.panel.glass', { style: { marginTop: '18px' } },
+    fam.werkwoorden.length ? h('section.panel', { style: { marginTop: '18px' } },
       h('h2', 'In de vervoegingstrainer'),
       h('ul.list.rows', fam.werkwoorden.map((v) => h('li.kv',
         h('div', { style: { display: 'flex', gap: '10px', alignItems: 'center' } }, ar(v.a), tr(v.t)),
         h('span.soft', `${v.nl} · ${v.soort}`),
         h('a.btn.btn--ghost.btn--small', { href: '#/trainer/' + v.id }, icon('verb'), 'Vervoegen'))))) : '',
     list);
-  list.append(...groups.map(([label, words]) => h('section.panel.glass', { style: { marginTop: '18px' } },
+  list.append(...groups.map(([label, words]) => h('section.panel', { style: { marginTop: '18px' } },
     h('h2', `${label} (${words.length})`),
     h('ul.list.rows', words.map((w) => familyRow(w, later(w)))))));
-  requestAnimationFrame(() => lightPart('woordenschat', list));
 }
 
 function familyRow(w, notYet) {
